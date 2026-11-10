@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: bcaa1c72e48671bf
+stub_fill_body_sha: 509c6f18078cf77a
 ---
 
 # Janus Mobile Ios App
@@ -23,7 +23,7 @@ Ship Janus Digital's own-branded iOS app to the Apple App Store, released and ho
 
 ## Key decisions
 
-- [[uae-only-ios-release-and-data-separation]] — iOS release and backend must be UAE-resident with no China connectivity
+- uae-only-ios-release-and-data-separation — iOS release and backend must be UAE-resident with no China connectivity
 
 ## Status
 

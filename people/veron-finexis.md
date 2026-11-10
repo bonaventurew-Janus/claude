@@ -14,14 +14,14 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-05
-stub_fill_body_sha: 24a663ff27a50088
+stub_fill_body_sha: 9e57d5dda5a65d1b
 ---
 
 # Veron Finexis
 
 ## Role
 
-A top-tier producer at [[finexis]], a Singapore wealth-advisory firm consolidated under the KKR-backed Ascend Asia group; ex-HSBC Life. Her team lead is [[alex-finexis]], who runs an exclusive Singaporean-businessmen investment club and has his own capital to deploy. External contact — not a Janus employee. She is referred to as "Veron" across every source; one source additionally identifies her working through [[joyce-woo]] as "a Singapore financial adviser."
+A top-tier producer at [[finexis]], a Singapore wealth-advisory firm consolidated under the KKR-backed Ascend Asia group; ex-HSBC Life. Her team lead is alex-finexis, who runs an exclusive Singaporean-businessmen investment club and has his own capital to deploy. External contact — not a Janus employee. She is referred to as "Veron" across every source; one source additionally identifies her working through [[joyce-woo]] as "a Singapore financial adviser."
 
 ## Org / affiliation
 
@@ -33,12 +33,12 @@ As of 2026-07-17, Veron agreed to help raise roughly S$3 million toward Janus's 
 
 ## Janus context
 
-Veron is one of the two Finexis contacts (with [[alex-finexis]]) driving investor introductions into Janus's [[three-million-safe-raise]] and the broader Singapore capital raise, and is also the source of Janus's Malaysia market-entry contact ([[malaysia-market-entry]]) via her Johor Bahru relationships. [[joyce-woo]] owns the relationship day-to-day, reporting progress to [[bonaventure-wong]] at their weekly Singapore catch-up; any referral-fee arrangement with Finexis has been explicitly deferred until investor interest is gauged ([[defer-finexis-referral-fees-until-investor-interest-gauged]]). Bonaventure separately offered to connect Finexis with Charles for a Dubai [[gcc-club]] luncheon ([[dubai-investor-event]]), targeted for September or October.
+Veron is one of the two Finexis contacts (with alex-finexis) driving investor introductions into Janus's [[three-million-safe-raise]] and the broader Singapore capital raise, and is also the source of Janus's Malaysia market-entry contact ([[malaysia-market-entry]]) via her Johor Bahru relationships. [[joyce-woo]] owns the relationship day-to-day, reporting progress to [[bonaventure-wong]] at their weekly Singapore catch-up; any referral-fee arrangement with Finexis has been explicitly deferred until investor interest is gauged (defer-finexis-referral-fees-until-investor-interest-gauged). Bonaventure separately offered to connect Finexis with Charles for a Dubai [[gcc-club]] luncheon ([[dubai-investor-event]]), targeted for September or October.
 
 ## Related
 
 - [[finexis]]
-- [[alex-finexis]]
+- alex-finexis
 - [[joyce-woo]]
 - [[bonaventure-wong]]
 - [[three-million-safe-raise]]
@@ -46,7 +46,7 @@ Veron is one of the two Finexis contacts (with [[alex-finexis]]) driving investo
 - [[dubai-investor-event]]
 - [[gcc-club]]
 - [[janus-engineers-digital]]
-- [[defer-finexis-referral-fees-until-investor-interest-gauged]]
+- defer-finexis-referral-fees-until-investor-interest-gauged
 
 ## Sources
 

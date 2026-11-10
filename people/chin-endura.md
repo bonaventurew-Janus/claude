@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 86d893b9ef25d9a2
+stub_fill_body_sha: 81087b87e1667ef6
 ---
 
 # Chin Endura
@@ -25,7 +25,7 @@ Chairman of [[endura]], the private equity fund. No further title detail (divisi
 
 ## Org / affiliation
 
-Endura — a new private equity fund led by Andrew (formerly CIO of Morgan Stanley Private Equity). Note on this page's naming: "Chin" is his personal first name, and "Endura" in the slug denotes the firm he chairs, not a surname — no surname is recorded in sources. He was met by [[william-aitken]] (of [[acrs-capital]]) alongside [[andrew-endura]] during William's Asia trip, as reported to [[bonaventure-wong]] on 2026-07-22.
+Endura — a new private equity fund led by Andrew (formerly CIO of Morgan Stanley Private Equity). Note on this page's naming: "Chin" is his personal first name, and "Endura" in the slug denotes the firm he chairs, not a surname — no surname is recorded in sources. He was met by [[william-aitken]] (of [[acrs-capital]]) alongside andrew-endura during William's Asia trip, as reported to [[bonaventure-wong]] on 2026-07-22.
 
 ## What they do
 
@@ -38,7 +38,7 @@ External contact, one step removed from Janus so far — William Aitken met Chin
 ## Related
 
 - [[endura]]
-- [[andrew-endura]]
+- andrew-endura
 - [[william-aitken]]
 - [[acrs-capital]]
 

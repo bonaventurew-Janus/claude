@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 669025f485022839
+stub_fill_body_sha: 3960f8b408643c40
 ---
 
 # Norman Foster
@@ -33,11 +33,11 @@ Not stated beyond being identified as an architecture practice relevant to Janus
 
 ## Janus context
 
-As of 2026-09-21, named once in a CEO RoundTable covering the UK/Singapore pipeline and fund-manager pivot, in a list of architecture-related entities the group associated with trialing the [[architect-application-as-b2b-professional-product]] — the B2B professional product aimed at architects that was discussed in that same meeting. No direct Janus relationship, meeting, or commercial engagement is described.
+As of 2026-09-21, named once in a CEO RoundTable covering the UK/Singapore pipeline and fund-manager pivot, in a list of architecture-related entities the group associated with trialing the architect-application-as-b2b-professional-product — the B2B professional product aimed at architects that was discussed in that same meeting. No direct Janus relationship, meeting, or commercial engagement is described.
 
 ## Related
 
-- [[architect-application-as-b2b-professional-product]] — decision to ship the architect application as a paid B2B product, in the context where this name was mentioned.
+- architect-application-as-b2b-professional-product — decision to ship the architect application as a paid B2B product, in the context where this name was mentioned.
 
 ## Sources
 

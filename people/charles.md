@@ -33,7 +33,7 @@ Note: other same-name mentions surfaced during stub creation (e.g., "Charles Sta
 ## Related
 
 - [[william]] — incoming UK CEO, involved in the Bali PE-channel meeting Charles facilitated.
-- [[bjorn-niclas]] — leading the Sweden market where a 'Charles' was proposed as the investor-outreach contact.
+- bjorn-niclas — leading the Sweden market where a 'Charles' was proposed as the investor-outreach contact.
 - [[bonaventure-wong]] — proposed engaging Charles to reach Swedish family offices.
 
 ## Sources

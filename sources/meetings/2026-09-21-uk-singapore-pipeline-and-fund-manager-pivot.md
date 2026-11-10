@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
 people_binding_sha: cd19e49484c8a33f
 reparse_requested: people-labels
-digest_body_sha: 6001c3b1bf4aae9e
+digest_body_sha: a6f74c2b54d51b56
 ---
 
 # CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026
@@ -44,10 +44,10 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 
 ## Decisions and directions
 
-- **Sell to fund managers, not facility managers.** Janus will stop leading commercial conversations with facility managers and instead target fund managers and heads of AI and technology strategy inside fully integrated asset managers. See [[sell-to-fund-managers-not-facility-managers]].
-- **No-cost three-building discovery, with KPI-gated POCs.** Janus will offer a free, time-only discovery on about three buildings rather than a priced POC, and will fund POCs itself, but every POC must carry an explicit objective and KPI that gates progression to the next stage. See [[no-cost-discovery-with-kpi-gated-pocs]].
-- **Push Round Hill toward a London asset, not the Manchester property.** Janus will not pursue Round Hill's partly-occupied Manchester property as the pilot site and has asked instead for an existing London asset. Not fully settled. See [[round-hill-pilot-on-london-asset-not-manchester]].
-- **Ship the architect application as a paid B2B professional product.** The architect-facing application will be sold as a paid professional B2B seat product, indicatively around USD 1,000 per seat, rather than as a consumer-facing frontier-LLM interface. Not fully settled. See [[architect-application-as-b2b-professional-product]].
+- **Sell to fund managers, not facility managers.** Janus will stop leading commercial conversations with facility managers and instead target fund managers and heads of AI and technology strategy inside fully integrated asset managers. See sell-to-fund-managers-not-facility-managers.
+- **No-cost three-building discovery, with KPI-gated POCs.** Janus will offer a free, time-only discovery on about three buildings rather than a priced POC, and will fund POCs itself, but every POC must carry an explicit objective and KPI that gates progression to the next stage. See no-cost-discovery-with-kpi-gated-pocs.
+- **Push Round Hill toward a London asset, not the Manchester property.** Janus will not pursue Round Hill's partly-occupied Manchester property as the pilot site and has asked instead for an existing London asset. Not fully settled. See round-hill-pilot-on-london-asset-not-manchester.
+- **Ship the architect application as a paid B2B professional product.** The architect-facing application will be sold as a paid professional B2B seat product, indicatively around USD 1,000 per seat, rather than as a consumer-facing frontier-LLM interface. Not fully settled. See architect-application-as-b2b-professional-product.
 
 ## Action items
 
@@ -203,11 +203,11 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[anthropic-claude]] — CEO ran out of credit mid-week and had to switch providers, used as the argument for a single orchestration interface
-- [[openai-chatgpt]] — fallback model provider after the Anthropic credit ran out, and the example used for AI changing search behaviour
-- [[google-gemini]] — named alongside Anthropic and OpenAI as general models unfit for structural design assurance
-- [[autodesk-revit]] — target format question for BIM file uploads in the certification and digital-twin workflow
-- [[astra]] — named as the design tool that can now generate building interiors, and as a BIM conversion target
+- anthropic-claude — CEO ran out of credit mid-week and had to switch providers, used as the argument for a single orchestration interface
+- openai-chatgpt — fallback model provider after the Anthropic credit ran out, and the example used for AI changing search behaviour
+- google-gemini — named alongside Anthropic and OpenAI as general models unfit for structural design assurance
+- autodesk-revit — target format question for BIM file uploads in the certification and digital-twin workflow
+- astra — named as the design tool that can now generate building interiors, and as a BIM conversion target
 - [[docusign]] — cited as absent in tanker operations, which still require physical wet-ink sign-off
 
 ## People review

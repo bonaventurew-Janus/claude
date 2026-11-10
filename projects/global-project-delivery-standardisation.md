@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: ab3a5828f5189ebb
+stub_fill_body_sha: 63c43ec814c7f560
 ---
 
 # Global Project Delivery Standardisation
@@ -23,7 +23,7 @@ Rewrite Janus's project-delivery workflow and standard delivery documents so the
 
 ## Key decisions
 
-- [[two-track-split-of-china-transition-ownership]] — the China R&D transition was split into two owned tracks, with Rosa Wu's track covering training, documentation and project-delivery workflow, which is the track this rewrite sits under.
+- two-track-split-of-china-transition-ownership — the China R&D transition was split into two owned tracks, with Rosa Wu's track covering training, documentation and project-delivery workflow, which is the track this rewrite sits under.
 
 ## Status
 

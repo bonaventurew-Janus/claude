@@ -37,7 +37,7 @@ meeting_qa_blocked_count: 4
 related: [long-harbour, acrs-capital]
 non_person_attendees: [meeting-room-1-piccadilly]
 reparse_requested: people-labels
-digest_body_sha: 9beb598ee5b01dc7
+digest_body_sha: df46b484972bc076
 ---
 
 # Long Harbour AI Platform Pitch — 2 Oct 2026
@@ -50,8 +50,8 @@ Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched t
 
 ## Decisions and directions
 
-- **Route the Long Harbour opportunity through asset management, not the technology office.** Long Harbour's group technology officer closed the technology-office route and directed Janus Digital to pursue the opportunity through the asset management function, starting with an introduction to Joe Middleton, asset manager for multifamily. See [[route-long-harbour-through-asset-management]].
-- **Offer a Janus Digital-funded pilot on one Long Harbour building.** Bonaventure committed Janus Digital to fund a pilot deployment on one Long Harbour building at Janus Digital's own cost, positioned as an outcome-based service rather than a capex purchase. See [[offer-janus-funded-single-building-pilot]].
+- **Route the Long Harbour opportunity through asset management, not the technology office.** Long Harbour's group technology officer closed the technology-office route and directed Janus Digital to pursue the opportunity through the asset management function, starting with an introduction to Joe Middleton, asset manager for multifamily. See route-long-harbour-through-asset-management.
+- **Offer a Janus Digital-funded pilot on one Long Harbour building.** Bonaventure committed Janus Digital to fund a pilot deployment on one Long Harbour building at Janus Digital's own cost, positioned as an outcome-based service rather than a capex purchase. See offer-janus-funded-single-building-pilot.
 
 ## Action items
 
@@ -129,7 +129,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - Vendor: [[long-harbour]] — prospect and primary subject of the meeting; UK real estate asset manager pitched on the Janus Digital platform
 - Vendor: [[acrs-capital]] — Will Aitken of ACRS Capital brokered the introduction that created this meeting
-- Person: [[joe-middleton]] — Long Harbour asset manager for multifamily; named as the commercial decision stakeholder and the subject of a committed introduction
+- Person: joe-middleton — Long Harbour asset manager for multifamily; named as the commercial decision stakeholder and the subject of a committed introduction
 - Concept candidate: Outcome Based Engagement Model — Janus Digital's commercial structure of being paid only on value delivered, used to overcome Long Harbour's capex freeze
 - Concept candidate: Live Bim — Janus Digital's stated core differentiator against static BIM; demonstrated live on the Singapore property
 - Person: [[bonaventure-wong]] — led the pitch and owns all Janus Digital follow-up on the account
@@ -137,8 +137,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[bim]] — the incumbent static building model standard Janus Digital positions its live BIM against, and the subject of Long Harbour's failed 2019-20 internal push
-- [[building-management-system]] — named as the silo system class Janus Digital claims vendor-agnostic integration with, alongside IoT and sensor estates
+- bim — the incumbent static building model standard Janus Digital positions its live BIM against, and the subject of Long Harbour's failed 2019-20 internal push
+- building-management-system — named as the silo system class Janus Digital claims vendor-agnostic integration with, alongside IoT and sensor estates
 
 ## People review
 

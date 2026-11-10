@@ -30,7 +30,7 @@ speaker_resolution: inferred
 people_binding_sha: e571810881ceed18
 related: [keppel]
 reparse_requested: people-labels
-digest_body_sha: 32afc444d1dcff39
+digest_body_sha: cf43467a277201a9
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026
@@ -43,12 +43,12 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 
 ## Decisions and directions
 
-- **Janus fronts the China PE mandate and subcontracts delivery to the sister company.** Janus takes the lead contractor role on the private-equity-owned China mall management transformation and subcontracts execution to its China sister company. See [[janus-leads-china-pe-mandate-sister-company-subcontracts]].
-- **Sell the client's own platform powered by Janus, not a Janus vendor product.** Keppel and Wanda engagements are positioned as the client's own platform powered by Janus, with Janus absorbing the technology responsibility rather than selling a vendor product. See [[sell-client-owned-platform-powered-by-janus]].
-- **Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company.** Janus will work with the Morgan Stanley Asia-Pac private equity team that has just exited as a new private equity company, giving them the technology and platform while they open Asia-Pac family and institutional doors for Janus. See [[partner-with-ex-morgan-stanley-apac-pe-team]].
-- **Bring on Peter Sawat for legal support.** Janus is taking on Peter Sawat, formerly global head of legal at Mubadala, to provide legal support on the institutional and private equity engagements, with only minor engagement details left to finalise. Not fully settled. See [[engage-peter-sawat-as-legal-support]].
-- **Position engagements as the client's own platform, powered by Janus.** Janus will not be positioned as a vendor to Keppel and Wonder; each engagement is sold as the client's own platform, powered by Janus. Not fully settled. See [[client-owned-platform-powered-by-janus]].
-- **Build the platform front end the same way as the live demos.** The dynamically generated, standalone demo approach used in the Wonder pitch becomes how Janus builds its platform front end, with the front end treated as interchangeable. Not fully settled. See [[live-generated-demos-as-platform-front-end-approach]].
+- **Janus fronts the China PE mandate and subcontracts delivery to the sister company.** Janus takes the lead contractor role on the private-equity-owned China mall management transformation and subcontracts execution to its China sister company. See janus-leads-china-pe-mandate-sister-company-subcontracts.
+- **Sell the client's own platform powered by Janus, not a Janus vendor product.** Keppel and Wanda engagements are positioned as the client's own platform powered by Janus, with Janus absorbing the technology responsibility rather than selling a vendor product. See sell-client-owned-platform-powered-by-janus.
+- **Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company.** Janus will work with the Morgan Stanley Asia-Pac private equity team that has just exited as a new private equity company, giving them the technology and platform while they open Asia-Pac family and institutional doors for Janus. See partner-with-ex-morgan-stanley-apac-pe-team.
+- **Bring on Peter Sawat for legal support.** Janus is taking on Peter Sawat, formerly global head of legal at Mubadala, to provide legal support on the institutional and private equity engagements, with only minor engagement details left to finalise. Not fully settled. See engage-peter-sawat-as-legal-support.
+- **Position engagements as the client's own platform, powered by Janus.** Janus will not be positioned as a vendor to Keppel and Wonder; each engagement is sold as the client's own platform, powered by Janus. Not fully settled. See client-owned-platform-powered-by-janus.
+- **Build the platform front end the same way as the live demos.** The dynamically generated, standalone demo approach used in the Wonder pitch becomes how Janus builds its platform front end, with the front end treated as interchangeable. Not fully settled. See live-generated-demos-as-platform-front-end-approach.
 
 ## This week
 

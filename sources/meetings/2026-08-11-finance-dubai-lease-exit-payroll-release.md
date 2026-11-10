@@ -27,7 +27,7 @@ original_title: "Finance: Dubai office lease exit, payroll release and headcount
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 813c823f35c8ba02
-digest_body_sha: 54461b6af638f7f7
+digest_body_sha: 074b67d5454f2f7a
 ---
 
 # Finance Sync: Dubai Lease Exit and Payroll Release — 11 Aug 2026
@@ -40,8 +40,8 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
 
 ## Decisions and directions
 
-- **Seek an exit from the unoccupied Dubai office lease without defaulting.** The company will negotiate its way out of the Dubai office lease it has never occupied - offering the landlord the option to relet or sell the space to offset their short-term loss rather than formally defaulting - and will escalate above the account contact, ultimately to the owners in Hong Kong, if the counterparty insists on the full amount. See [[dubai-office-lease-exit-posture]].
-- **Executive chairman per market with a local CEO owning the P&L.** Bonaventure will take the executive chairman role in every market the company enters, with a local CEO responsible for delivering the P&L and reporting. See [[executive-chairman-per-market-operating-model]].
+- **Seek an exit from the unoccupied Dubai office lease without defaulting.** The company will negotiate its way out of the Dubai office lease it has never occupied - offering the landlord the option to relet or sell the space to offset their short-term loss rather than formally defaulting - and will escalate above the account contact, ultimately to the owners in Hong Kong, if the counterparty insists on the full amount. See dubai-office-lease-exit-posture.
+- **Executive chairman per market with a local CEO owning the P&L.** Bonaventure will take the executive chairman role in every market the company enters, with a local CEO responsible for delivering the P&L and reporting. See executive-chairman-per-market-operating-model.
 
 ## Action items
 
@@ -165,5 +165,5 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[airwallex]] — banking account onboarding blocked on KYC documentation
 - [[wework]] — the company's preferred serviced office provider, contrasted with the disputed landlord
-- [[amara-tax]] — VAT portal Ann can no longer access; spelled as heard, likely the UAE EmaraTax portal
-- [[clara]] — second portal Bonaventure also cannot access, suggesting a shared cause with the VAT portal lockout
+- amara-tax — VAT portal Ann can no longer access; spelled as heard, likely the UAE EmaraTax portal
+- clara — second portal Bonaventure also cannot access, suggesting a shared cause with the VAT portal lockout

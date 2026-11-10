@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 61fa3cfc72e19723
+stub_fill_body_sha: 57817e69266925b0
 ---
 
 # Jan Lau
@@ -36,15 +36,15 @@ At Altus Group she runs APAC go-to-market for the valuation-advisory and softwar
 
 As of 2026-09-26, the relationship is a hiring evaluation, not yet a working relationship. The 2026-09-23 interview ([[2026-09-23-singapore-country-head-commercial-interview-jan-lau]]) was mostly Bonaventure Wong explaining the business — the physics-based pre-trained model, per-market model domestication for data sovereignty, outcome-based pricing, and the Keppel BIM proof of concept. She pressed him on data sovereignty and on how a global client such as [[blackstone]] would consolidate data out of decoupled per-market models. Two questions were left open: how commercial leadership would split between a Singapore country lead and the regional/global commercial lead Janus Digital does not yet have, and whether Janus Digital should extend its go-to-market upstream into design and construction.
 
-Agreed next steps: an in-person meeting with [[bonaventure-wong]] in Singapore on 2026-09-29, likely followed by an interview with [[joyce-woo]] (who runs the Singapore market), then a hiring-team debrief and a possible offer. The interview's recorded decision was to advance her to that in-person stage before any offer: [[advance-jan-lau-to-singapore-in-person-interview]].
+Agreed next steps: an in-person meeting with [[bonaventure-wong]] in Singapore on 2026-09-29, likely followed by an interview with [[joyce-woo]] (who runs the Singapore market), then a hiring-team debrief and a possible offer. The interview's recorded decision was to advance her to that in-person stage before any offer: advance-jan-lau-to-singapore-in-person-interview.
 
 ## Related
 
 - [[janus-digital-singapore]] — the market/role this hire would lead
 - [[janus-digital-hiring-plan]] — the Country Head of Commercial Singapore search this interview is part of
-- [[hire-head-of-commercial-singapore]] — the decision this interview executes
-- [[commercial-hire-target-consultancy-proptech-profile]] — the target candidate profile she is being evaluated against
-- [[advance-jan-lau-to-singapore-in-person-interview]] — decision to progress her to an in-person stage
+- hire-head-of-commercial-singapore — the decision this interview executes
+- commercial-hire-target-consultancy-proptech-profile — the target candidate profile she is being evaluated against
+- advance-jan-lau-to-singapore-in-person-interview — decision to progress her to an in-person stage
 - [[altus-group]] — current employer
 - [[procore]] — prior employer
 - [[keppel]] — proof-of-concept she discussed with Bonaventure Wong

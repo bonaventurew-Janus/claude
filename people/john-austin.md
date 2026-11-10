@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: fc57bc492a6b68b7
+stub_fill_body_sha: 4b3c519b90d1442f
 merged_from: [jon-a]
 ---
 
@@ -30,7 +30,7 @@ Janus Digital — CTO, transitioning from a remote/part-time "Mission Plus" enga
 
 ## What they do
 
-- As of 2026-09-28, assigned by the CEO to define bank-grade security and audit-logging requirements (agent authorisation, in/out logging, retention and audit reporting) for the new client knowledge/IP-custody layer — one of three independently priced layers (knowledge/IP custody, platform, applications) the CEO decided to split Janus Digital into (see [[unbundle-janus-digital-into-three-priced-layers]]). His requirements note is to be accepted by [[michael-bruck]], who was separately tasked with designing the knowledge layer itself as a standalone product. Owner confidence on this item was recorded as low, since room-account attribution made it unclear the CEO was addressing him directly at that moment, and the task could not yet be assigned in Monday because his account does not exist on the roster.
+- As of 2026-09-28, assigned by the CEO to define bank-grade security and audit-logging requirements (agent authorisation, in/out logging, retention and audit reporting) for the new client knowledge/IP-custody layer — one of three independently priced layers (knowledge/IP custody, platform, applications) the CEO decided to split Janus Digital into (see unbundle-janus-digital-into-three-priced-layers). His requirements note is to be accepted by [[michael-bruck]], who was separately tasked with designing the knowledge layer itself as a standalone product. Owner confidence on this item was recorded as low, since room-account attribution made it unclear the CEO was addressing him directly at that moment, and the task could not yet be assigned in Monday because his account does not exist on the roster.
 - Infrastructure and hosting counterpart on the BIM data-layer / [[prime-radiant]] scale question: Steve Gray committed to consulting both [[michael-bruck]] and John Austin before any database architecture for the BIM engine is finalized (2026-09-15).
 - Cloud hosting and security for Prime Radiant: Michael Bruck was tasked with agreeing Prime Radiant's cloud hosting infrastructure and security with him, since Prime Radiant then ran on individual machines with no remote management (2026-08-31 townhall).
 - Owns AWS operations: an AWS operations email reply from him was pending action by Rosa Wu, and the AWS operations workstream stalled for roughly two weeks while he was on medical leave (2026-08-11).
@@ -54,7 +54,7 @@ Note for curator identity-resolution: separate vault pages `people/jono.md` and 
 - [[steve-gray]] — reviewed together as senior-bench hires; their respective start dates were treated as linked triggers for the Singapore tech-team and infrastructure migration
 - [[rosa-wu]] — recipient of, and follow-up owner on, his AWS operations review comments
 - [[bonaventure-wong]] — CEO; direct delegator of his security/audit-logging and development-roadmap responsibilities
-- [[unbundle-janus-digital-into-three-priced-layers]] — the platform-architecture decision whose knowledge-layer component he is responsible for securing
+- unbundle-janus-digital-into-three-priced-layers — the platform-architecture decision whose knowledge-layer component he is responsible for securing
 
 ## Sources
 

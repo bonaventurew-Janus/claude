@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 5f52073f30e71466
+stub_fill_body_sha: 1817afc2f7e7e6e9
 ---
 
 # Ai Native Saas Product
@@ -23,14 +23,14 @@ Build the AI-native operating engine inside Janus itself as the proving ground, 
 
 ## Key decisions
 
-- [[iso-top-priority]] — ISO implementation is the current top priority, since standards are meant to be the first layer the AI-native operating model is built on.
-- [[processes-as-text-specs]] — Capture business processes as text/markdown specs (AI-readable), rendering visuals only when needed.
-- [[rfq-minimum-three-quotes]] — Any RFQ/procurement process (including tooling for this project) requires a minimum of three comparable quotes.
-- [[reject-proprietary-llm-knowledge-embedding]] — Reject the Microsoft-style pattern of embedding client knowledge into a proprietary LLM.
-- [[lock-in-through-tools-not-data-ownership]] — Client owns their data; Janus's lock-in comes from the tools, not from holding data hostage.
-- [[hostinger-first-aws-long-term-platform]] — Hostinger (Malaysia) for the first cloud deployment, AWS (including GovCloud for government clients) as the long-term platform.
-- [[fintech-background-required-for-full-stack-hire]] — The full-stack engineering hire brought in to ruggedize the platform must have a FinTech background.
-- [[prospect-qualification-threshold-and-relationship-sourcing]] — Qualify prospects at roughly $5B in assets or 50+ buildings, sourced from commercial-team and CEO relationships rather than inbound channels such as LinkedIn.
+- iso-top-priority — ISO implementation is the current top priority, since standards are meant to be the first layer the AI-native operating model is built on.
+- processes-as-text-specs — Capture business processes as text/markdown specs (AI-readable), rendering visuals only when needed.
+- rfq-minimum-three-quotes — Any RFQ/procurement process (including tooling for this project) requires a minimum of three comparable quotes.
+- reject-proprietary-llm-knowledge-embedding — Reject the Microsoft-style pattern of embedding client knowledge into a proprietary LLM.
+- lock-in-through-tools-not-data-ownership — Client owns their data; Janus's lock-in comes from the tools, not from holding data hostage.
+- hostinger-first-aws-long-term-platform — Hostinger (Malaysia) for the first cloud deployment, AWS (including GovCloud for government clients) as the long-term platform.
+- fintech-background-required-for-full-stack-hire — The full-stack engineering hire brought in to ruggedize the platform must have a FinTech background.
+- prospect-qualification-threshold-and-relationship-sourcing — Qualify prospects at roughly $5B in assets or 50+ buildings, sourced from commercial-team and CEO relationships rather than inbound channels such as LinkedIn.
 
 ## Status
 

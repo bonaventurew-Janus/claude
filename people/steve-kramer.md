@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: 8104119747436873
+stub_fill_body_sha: a13256d9d9bf87ea
 ---
 
 # Steve Kramer
@@ -29,7 +29,7 @@ Joining Janus, but based with the client in Singapore rather than Janus's Dubai 
 
 ## What they do
 
-Builds the front-end onboarding portal and contributes to the client-facing demo ("wow factor"), replacing the current bespoke deck. As of 2026-07-27, his start was deferred from August to September and he was deployed directly with the client in Singapore instead of the Dubai office first — the reasoning given was that there was nothing substantive to set up in August, the leadership team was traveling for most of it, and his value is highest working alongside the client on the onboarding portal and demo build. See [[steve-kramer-start-september-singapore]].
+Builds the front-end onboarding portal and contributes to the client-facing demo ("wow factor"), replacing the current bespoke deck. As of 2026-07-27, his start was deferred from August to September and he was deployed directly with the client in Singapore instead of the Dubai office first — the reasoning given was that there was nothing substantive to set up in August, the leadership team was traveling for most of it, and his value is highest working alongside the client on the onboarding portal and demo build. See steve-kramer-start-september-singapore.
 
 ## Janus context
 
@@ -37,7 +37,7 @@ New Janus hire deployed to client-facing delivery work rather than an internal r
 
 ## Related
 
-- [[steve-kramer-start-september-singapore]] — decision deferring his start to September and basing him with the client in Singapore
+- steve-kramer-start-september-singapore — decision deferring his start to September and basing him with the client in Singapore
 
 ## Sources
 

@@ -24,7 +24,7 @@ decisions: []
 action_items_count: 1
 confidence_overall: medium
 original_title: JANUS x CBRE
-related: [2026-10-16-cbre-building-operations-platform-pitch]
+related: [2026-10-16-cbre-building-operations-platform-pitch, cbre]
 child_meetings: [2026-10-16-cbre-building-operations-platform-pitch]
 people_review: pending
 speaker_resolution: unresolved

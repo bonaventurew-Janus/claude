@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: de3ca7b707726dc1
+stub_fill_body_sha: 486883ce059e67e8
 ---
 
 # Emmam
@@ -43,7 +43,7 @@ Internal teammate on the training/certification workstream that reports into the
 - [[bonaventure-wong]] — CEO; runs the recurring learning-track/certification sync with her.
 - [[lysander-liu]] — owns PM and SDC learning-track formatting, tasked by her.
 - [[emma-mccall]] — possibly the same person under a separate identity record (unresolved); does closely related certification-programme work.
-- [[build-generic-persona-programmes-not-keppel-specific]] — decision from the same 2026-08-13 sync, relevant to the training-programme scope she owns.
+- build-generic-persona-programmes-not-keppel-specific — decision from the same 2026-08-13 sync, relevant to the training-programme scope she owns.
 
 ## Sources
 

@@ -31,7 +31,7 @@ child_meetings: [2026-11-02-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: eb189a0598b1613a
-digest_body_sha: 1f78c166ca809fc6
+digest_body_sha: 2a6222580decfa65
 ---
 
 # CTO Update: Persagy Source Handover and Engineering Budget — 4 Nov 2026
@@ -46,11 +46,11 @@ What stays open is where the insourced engineering team sits and what it costs. 
 
 ## Decisions and directions
 
-- **Take the Persagy source code and rebuild it in-house instead of deploying supplied binaries.** Code ownership moves into the janusd.com entity and the platform is compiled from source in GitHub and pushed to the environment, replacing the compiled Docker images Persagy has supplied until now. See [[rebuild-persagy-platform-from-source-under-janusd]].
-- **Joyce Woo is the point person and owner for the OUE client, with technical-to-technical channels….** Joyce Woo remains responsible for the OUE relationship and all client matters, while technical teams on both sides talk to each other directly so that Janus is not bottlenecked through the client's single contact. See [[joyce-woo-owns-the-oue-client-relationship]].
-- **Charge the recurring POC fee to a client credit card every month rather than invoice it.** The monthly platform and POC fee is deducted from a client credit card each month, and that is stated as a requirement of the engagement. Not fully settled: the payment gateway behind the card charge is unresolved: Airwallex is preferred short term but holds no bank licence, and Stripe was raised as the fallback with heavy onboarding. See [[charge-recurring-poc-fees-to-a-client-credit-card]].
-- **Put the engineering insourcing headcount inside the finance budget rather than raise it separately.** Jon Austin will walk the engineering headcount through with Ann Greed so it is incorporated into the budget she is firming up for next year, instead of landing on Bonaventure as a separate ask afterwards. Not fully settled: the underlying headcount and location are themselves undecided, so what goes into the budget depends on the Thailand question being settled first. See [[fold-engineering-headcount-into-the-finance-budget]].
-- **Reframe the London raise as a staged Europe-wide round.** After Richard Livingston proposed investing fifty million pounds for the whole of Europe, the raise has been changed from a London round to a regional one, to be taken in stages rather than in one tranche. Not fully settled: bonaventure has not yet reviewed the numbers and the staging is still his own intention rather than an agreed structure. See [[raise-for-europe-in-stages-not-london-alone]].
+- **Take the Persagy source code and rebuild it in-house instead of deploying supplied binaries.** Code ownership moves into the janusd.com entity and the platform is compiled from source in GitHub and pushed to the environment, replacing the compiled Docker images Persagy has supplied until now. See rebuild-persagy-platform-from-source-under-janusd.
+- **Joyce Woo is the point person and owner for the OUE client, with technical-to-technical channels….** Joyce Woo remains responsible for the OUE relationship and all client matters, while technical teams on both sides talk to each other directly so that Janus is not bottlenecked through the client's single contact. See joyce-woo-owns-the-oue-client-relationship.
+- **Charge the recurring POC fee to a client credit card every month rather than invoice it.** The monthly platform and POC fee is deducted from a client credit card each month, and that is stated as a requirement of the engagement. Not fully settled: the payment gateway behind the card charge is unresolved: Airwallex is preferred short term but holds no bank licence, and Stripe was raised as the fallback with heavy onboarding. See charge-recurring-poc-fees-to-a-client-credit-card.
+- **Put the engineering insourcing headcount inside the finance budget rather than raise it separately.** Jon Austin will walk the engineering headcount through with Ann Greed so it is incorporated into the budget she is firming up for next year, instead of landing on Bonaventure as a separate ask afterwards. Not fully settled: the underlying headcount and location are themselves undecided, so what goes into the budget depends on the Thailand question being settled first. See fold-engineering-headcount-into-the-finance-budget.
+- **Reframe the London raise as a staged Europe-wide round.** After Richard Livingston proposed investing fifty million pounds for the whole of Europe, the raise has been changed from a London round to a regional one, to be taken in stages rather than in one tranche. Not fully settled: bonaventure has not yet reviewed the numbers and the staging is still his own intention rather than an agreed structure. See raise-for-europe-in-stages-not-london-alone.
 
 ## Action items
 
@@ -226,7 +226,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[airwallex]] — preferred short-term route for monthly client card billing despite holding no bank licence
 - [[stripe]] — named as the default alternative payment gateway, with heavy onboarding
 - [[aws]] — alumni lunch in Sydney that produced two partner leads
-- [[amd]] — APAC head of cloud sales flagged partner programmes Janus might qualify for
+- amd — APAC head of cloud sales flagged partner programmes Janus might qualify for
 - [[google-cloud]] — senior account manager met at the alumni lunch, a possible source of introductions in Australia
 - [[jll]] — its head of AI validated the platform and framed the relationship as collaborative
 - [[ihg]] — holds the group sustainability mandate but not the capital budget; the platform-level prize behind the OUE engagement

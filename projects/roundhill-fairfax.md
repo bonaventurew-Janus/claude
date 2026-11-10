@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: f604f8f96d4e7bad
+stub_fill_body_sha: 639d99630f4a3eaf
 ---
 
 # Roundhill Fairfax
@@ -23,11 +23,11 @@ Land and grow the Round Hill Capital engagement centred on the Fairfax Mancheste
 
 ## Key decisions
 
-- [[gate-uk-expansion-on-michael-bruck-confirmation]] — 2026-04-27: Fairfax/Roundhill progress gated on personal confirmation of intent from Round Hill's chairman; Janus has no UK team and Singapore staff cannot easily get UK visas.
-- [[drop-asset-light-framing-for-round-hill-fairfax-pitch]] — 2026-06-05: Reframed the value case as growing the portfolio without growing engineering headcount, dropping "asset light" language since Fairfax is asset-heavy.
-- [[position-janus-on-real-time-noi]] — 2026-06-05: Central pitch positioning shifted to streaming a proprietary, multi-source NOI rather than a periodic modelled figure.
-- [[wednesday-session-is-discovery-not-phase-one-close]] — 2026-06-05: The 10 June client session with Tom France was explicitly reframed as discovery, not a Phase 1 close.
-- [[slow-down-round-hill-fairfax-until-occupancy-recovers]] — 2026-06-11: Engagement deliberately slowed — at 11-15% occupancy against a claimed 50%-in-three-months target, no credible OPEX-savings case can be built yet.
+- gate-uk-expansion-on-michael-bruck-confirmation — 2026-04-27: Fairfax/Roundhill progress gated on personal confirmation of intent from Round Hill's chairman; Janus has no UK team and Singapore staff cannot easily get UK visas.
+- drop-asset-light-framing-for-round-hill-fairfax-pitch — 2026-06-05: Reframed the value case as growing the portfolio without growing engineering headcount, dropping "asset light" language since Fairfax is asset-heavy.
+- position-janus-on-real-time-noi — 2026-06-05: Central pitch positioning shifted to streaming a proprietary, multi-source NOI rather than a periodic modelled figure.
+- wednesday-session-is-discovery-not-phase-one-close — 2026-06-05: The 10 June client session with Tom France was explicitly reframed as discovery, not a Phase 1 close.
+- slow-down-round-hill-fairfax-until-occupancy-recovers — 2026-06-11: Engagement deliberately slowed — at 11-15% occupancy against a claimed 50%-in-three-months target, no credible OPEX-savings case can be built yet.
 
 ## Status
 

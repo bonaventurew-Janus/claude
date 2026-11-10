@@ -34,12 +34,12 @@ meeting_qa_score: 0.88
 meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge
-digest_body_sha: acd48911a90a5c28
+digest_body_sha: 2bb7139ce3bdc23a
 ---
 
 # Singapore Update: Closing Guang and POC Pipeline — 26 Oct 2026
 
-**Source:** Fireflies recording, 39 minutes, with [[Bonaventure Wong|Bonaventure Wong]], [[Joyce Woo|Joyce Woo]], [[bonaventure-wong|Bonaventure Wong]] and [[joyce-woo|Joyce Woo]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 39 minutes, with Bonaventure Wong, [[Joyce Woo|Joyce Woo]], [[bonaventure-wong|Bonaventure Wong]] and [[joyce-woo|Joyce Woo]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -49,11 +49,11 @@ Underneath that, every live thread is stuck on someone else's clock. Keppel has 
 
 ## Decisions and directions
 
-- **Put a numbered offer to Guang in writing instead of more back-and-forth.** Janus will email Guang a concrete offer of a 30 percent discount plus 1 percent advisory on the next round, structured as a SAFE note, and let him respond to terms rather than continue an open-ended negotiation. See [[put-a-numbered-offer-to-guang-instead-of-more-dialogue]].
-- **Give Joyce leeway to open price with investors, with a same-day yes or no.** Joyce may put a starting number in front of Guang or any other close prospect and ask what they want to see, and Bonaventure will confirm yes or no within a couple of hours. Not fully settled: the leeway was granted verbally with no stated floor on discount or ticket size, and Joyce's agreement was a single 'Yeah'. See [[give-joyce-leeway-to-open-price-with-a-same-day-answer]].
+- **Put a numbered offer to Guang in writing instead of more back-and-forth.** Janus will email Guang a concrete offer of a 30 percent discount plus 1 percent advisory on the next round, structured as a SAFE note, and let him respond to terms rather than continue an open-ended negotiation. See put-a-numbered-offer-to-guang-instead-of-more-dialogue.
+- **Give Joyce leeway to open price with investors, with a same-day yes or no.** Joyce may put a starting number in front of Guang or any other close prospect and ask what they want to see, and Bonaventure will confirm yes or no within a couple of hours. Not fully settled: the leeway was granted verbally with no stated floor on discount or ticket size, and Joyce's agreement was a single 'Yeah'. See give-joyce-leeway-to-open-price-with-a-same-day-answer.
 - **Bonaventure takes ownership of Singapore and Joyce moves to IR and corporate development.** In response to board pressure, Bonaventure will personally own the Singapore effort while Joyce shifts to investor relations and corporate development covering more markets, with no added headcount and no change in capital deployment. Not fully settled: bonaventure phrased the move conditionally ('if I move you to IR and corporate development') and Joyce explicitly agreed only to the travel request, not to the new remit. See [[bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev]].
-- **Keep Prime Radiant out of the current investor conversations.** Singapore investor conversations will ask for capital to fund POCs and will not lead with Prime Radiant, which stays internal-use only until the next raise. See [[keep-prime-radiant-out-of-the-poc-capital-raise]].
-- **Win a POC before pitching for a role in a new development.** Janus will pursue a proof of concept at Resorts World rather than trying to be engaged directly in the funded new development programme. Not fully settled: bonaventure framed it as his own read ('That's how I feel') and Joyce accepted it with a single 'Okay' rather than arguing her alternative through. See [[win-a-poc-before-pitching-for-a-development-role]].
+- **Keep Prime Radiant out of the current investor conversations.** Singapore investor conversations will ask for capital to fund POCs and will not lead with Prime Radiant, which stays internal-use only until the next raise. See keep-prime-radiant-out-of-the-poc-capital-raise.
+- **Win a POC before pitching for a role in a new development.** Janus will pursue a proof of concept at Resorts World rather than trying to be engaged directly in the funded new development programme. Not fully settled: bonaventure framed it as his own read ('That's how I feel') and Joyce accepted it with a single 'Okay' rather than arguing her alternative through. See win-a-poc-before-pitching-for-a-development-role.
 
 ## Action items
 

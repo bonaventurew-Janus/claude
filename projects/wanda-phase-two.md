@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 63da03c725c68acc
+stub_fill_body_sha: 5b5f1850586be5e0
 ---
 
 # Wanda Phase Two
@@ -23,10 +23,10 @@ Convert the Wanda relationship — the mall management group behind the Beijing 
 
 ## Key decisions
 
-- [[white-label-programme-as-primary-go-to-market]] — white-label is confirmed as the primary go-to-market model, with the Wanda deal as a lead case alongside Keppel and Accor.
-- [[wanda-engagement-sequencing-after-adia-identity-briefing]] — Janus deliberately delays substantive Wanda phase-two engagement until after Hugo (the ADIA representative) is briefed on Janus's identity and ADIA affiliation; earlier involvement was explicitly ruled out as unhelpful.
-- [[focus-markets-uae-and-singapore]] — near-term market effort is concentrated on the UAE and Singapore, the base from which the Wanda deal is run.
-- [[key-account-ownership-by-local-ceo]] and [[key-account-introducer-remuneration-over-two-to-three-years]] — the governance and incentive model under which the Wanda key account (and other key accounts) is owned and introducers are paid.
+- white-label-programme-as-primary-go-to-market — white-label is confirmed as the primary go-to-market model, with the Wanda deal as a lead case alongside Keppel and Accor.
+- wanda-engagement-sequencing-after-adia-identity-briefing — Janus deliberately delays substantive Wanda phase-two engagement until after Hugo (the ADIA representative) is briefed on Janus's identity and ADIA affiliation; earlier involvement was explicitly ruled out as unhelpful.
+- focus-markets-uae-and-singapore — near-term market effort is concentrated on the UAE and Singapore, the base from which the Wanda deal is run.
+- key-account-ownership-by-local-ceo and key-account-introducer-remuneration-over-two-to-three-years — the governance and incentive model under which the Wanda key account (and other key accounts) is owned and introducers are paid.
 
 ## Status
 

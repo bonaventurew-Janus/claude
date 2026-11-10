@@ -34,6 +34,7 @@ meeting_qa_version: 1
 meeting_qa_status: revise
 reparse_requested: people-labels
 digest_body_sha: 8033bf8a83fabcd1
+related: [bitdeer]
 ---
 
 # Bitdeer Oman Bitcoin Mining Introduction — 17 Oct 2026

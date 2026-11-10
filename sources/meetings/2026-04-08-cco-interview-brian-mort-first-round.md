@@ -30,12 +30,12 @@ unresolved_speakers: [unidentified-emmanuel]
 people_binding_sha: 4906648643ece88d
 reparse_requested: people-labels
 related: [difc]
-digest_body_sha: fd89a49d7d8d02ac
+digest_body_sha: b31d13255d99a806
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026
 
-**Source:** Fireflies recording, 94 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[brian-mort|Brian Mort]], [[mariam-mahmood|Mariam Mahmood]], Unidentified speaker (unconfirmed: Emmanuel), [[sunshine-v|Sunshine Vundisa]] and [[jdg-cr02|jdg-cr02@janusd.com]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 94 minutes, with [[bonaventure-wong|Bonaventure Wong]], Brian Mort, [[mariam-mahmood|Mariam Mahmood]], Unidentified speaker (unconfirmed: Emmanuel), [[sunshine-v|Sunshine Vundisa]] and [[jdg-cr02|jdg-cr02@janusd.com]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -43,11 +43,11 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 
 ## Decisions and directions
 
-- **Partner with incumbent technology vendors as introducers, not revenue-share partners.** Janus will let large technology and building-systems vendors such as Siemens and Honeywell introduce it to their clients, but will not enter revenue-sharing or white-label partnerships with them. See [[no-revenue-share-with-large-technology-partners]].
-- **Fund expansion through per-market working capital instead of dilutive VC rounds.** Each new market is opened as a local company in which an investor provides roughly USD 5M (or GBP 5M, whichever is higher) of working capital for about 10%, against the global entity's contributed tech stack, with no B or C round at the global holding company. See [[fund-market-expansion-through-local-spvs-not-vc-rounds]].
-- **Staff every market entirely with citizens of that country.** The CEO and every team member in each market must be a citizen of that country, rather than expatriates or globally-rotated staff. See [[citizen-only-staffing-in-every-market]].
-- **Stop running per-project delivery teams and full proof-of-concept engagements.** Janus will no longer staff each engagement with a dedicated post-sales delivery team and project manager per PLC, and will not run full proofs of concept; it moves to a pre-built digital twin with client-uploaded documentation and a lighter consultancy-style engagement. Not fully settled. See [[retire-per-project-delivery-team-and-poc-model]].
-- **Price on 30% of the savings Delta with a no-profit recovery cost fee.** Janus's commercial model is to take 30% of the measured savings Delta - if the client does not save, the client does not pay - underpinned by a no-profit recovery cost fee that covers the cloud cost of serving the building. See [[outcome-based-thirty-percent-delta-pricing]].
+- **Partner with incumbent technology vendors as introducers, not revenue-share partners.** Janus will let large technology and building-systems vendors such as Siemens and Honeywell introduce it to their clients, but will not enter revenue-sharing or white-label partnerships with them. See no-revenue-share-with-large-technology-partners.
+- **Fund expansion through per-market working capital instead of dilutive VC rounds.** Each new market is opened as a local company in which an investor provides roughly USD 5M (or GBP 5M, whichever is higher) of working capital for about 10%, against the global entity's contributed tech stack, with no B or C round at the global holding company. See fund-market-expansion-through-local-spvs-not-vc-rounds.
+- **Staff every market entirely with citizens of that country.** The CEO and every team member in each market must be a citizen of that country, rather than expatriates or globally-rotated staff. See citizen-only-staffing-in-every-market.
+- **Stop running per-project delivery teams and full proof-of-concept engagements.** Janus will no longer staff each engagement with a dedicated post-sales delivery team and project manager per PLC, and will not run full proofs of concept; it moves to a pre-built digital twin with client-uploaded documentation and a lighter consultancy-style engagement. Not fully settled. See retire-per-project-delivery-team-and-poc-model.
+- **Price on 30% of the savings Delta with a no-profit recovery cost fee.** Janus's commercial model is to take 30% of the measured savings Delta - if the client does not save, the client does not pay - underpinned by a no-profit recovery cost fee that covers the cloud cost of serving the building. See outcome-based-thirty-percent-delta-pricing.
 
 ## Action items
 
@@ -63,7 +63,7 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
   - Search terms: Brian Mort, CCO written test, Ignite Selection, second round interview, Chief Commercial Officer
   - Evidence: Bonaventure Wong: There is a written test involved to kind of think through some of the, the questions that we've kind of answered
 - Brian Mort digests the company material from this session and comes back with further questions for the second round. Owner: Brian Mort. Raised by [[bonaventure-wong|Bonaventure Wong]].
-- Arrange an in-person meeting in Dubai on Bonaventure's next visit, as an addition to the formal interview stages. Owner: Bonaventure Wong / Brian Mort. Raised by [[brian-mort|Brian Mort]].
+- Arrange an in-person meeting in Dubai on Bonaventure's next visit, as an addition to the formal interview stages. Owner: Bonaventure Wong / Brian Mort. Raised by Brian Mort.
 
 ### Longer horizon
 
@@ -142,7 +142,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[blue-prism]] — candidate's prior company and the evidence base for his 25-country expansion track record
 - [[red-sand]] — candidate's current company building a sovereign on-prem agentic appliance, floated unprompted as a possible Janus partner
 - [[nvidia]] — GPUs powering the Red Sand off-cloud agentic appliance and cited as what agentic RPA needs to go beyond screen scraping
-- [[uipath]] — named with SS&C as agentic RPA vendors whose agents are limited without GPU-backed intelligence
+- uipath — named with SS&C as agentic RPA vendors whose agents are limited without GPU-backed intelligence
 - [[siemens]] — proposed by the candidate as a possible PLM white-label partner; Bonaventure counted it among legacy incumbents facing churn and ruled out revenue sharing
 
 ## People review

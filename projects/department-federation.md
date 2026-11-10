@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 9252a0adf5b02d50
+stub_fill_body_sha: 50b570d6d85aa827
 ---
 
 # Department Federation
@@ -23,7 +23,7 @@ Connect Janus's per-department Prime Radiant knowledge vaults into a federated/m
 
 ## Key decisions
 
-- [[monday-com-seat-for-every-employee]] — give every employee a Monday.com seat tied to their department, so departmental knowledge bases can drive tasks (2026-07-20).
+- monday-com-seat-for-every-employee — give every employee a Monday.com seat tied to their department, so departmental knowledge bases can drive tasks (2026-07-20).
 
 ## Status
 

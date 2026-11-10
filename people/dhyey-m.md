@@ -14,7 +14,7 @@ captured_by: bonaventure-wong
 person_status: internal
 aliases: [Dhyey Mehta, dhyey mehta, dhyey-mehta]
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 3305643cca4d93a4
+stub_fill_body_sha: c9fdbbde220eef15
 ---
 
 # Dhyey Mehta
@@ -25,11 +25,11 @@ Dhyey Mehta is a Dubai-based member of Janus Digital's IT Support function, work
 
 ## Role
 
-IT Support Specialist, IT Support / [[it-ops]] department, based in the Dubai office.
+IT Support Specialist, IT Support / it-ops department, based in the Dubai office.
 
 ## Context
 
-As of 2026-08-31, Dhyey Mehta is a recurring participant in the Dubai IT team's working cadence. He attends the weekly IT review that [[andrey-timokhov]] runs for [[bonaventure-wong]] alongside [[euclid-wong]] (e.g. the 2026-07-20 IT Ops Security, Device Fleet and Monday Upgrade session), where the group covers endpoint security, privileged access, device procurement, licensing compliance, the [[monday]] upgrade, POC connectivity and knowledge-base topics. He also attended earlier Dubai IT working sessions, including the 2026-05-19 IT Meeting (M365 licensing, laptop migration, Zendesk rollout, AV procurement, Singapore onboarding) and the 2026-06-17 Dubai IT Infrastructure and Procurement Review (office networking, licensing, procurement governance, shadow IT).
+As of 2026-08-31, Dhyey Mehta is a recurring participant in the Dubai IT team's working cadence. He attends the weekly IT review that [[andrey-timokhov]] runs for [[bonaventure-wong]] alongside [[euclid-wong]] (e.g. the 2026-07-20 IT Ops Security, Device Fleet and Monday Upgrade session), where the group covers endpoint security, privileged access, device procurement, licensing compliance, the monday upgrade, POC connectivity and knowledge-base topics. He also attended earlier Dubai IT working sessions, including the 2026-05-19 IT Meeting (M365 licensing, laptop migration, Zendesk rollout, AV procurement, Singapore onboarding) and the 2026-06-17 Dubai IT Infrastructure and Procurement Review (office networking, licensing, procurement governance, shadow IT).
 
 On 2026-07-20, during the CEO Day covering Prime Radiant enrolment, IT Ops and Keppel, an action item was assigned to secure a Google Meet room licence through a UAE reseller for the Dubai meeting room's Logitech AV kit (due 2026-07-21, raised by [[andrey-timokhov]]); the meeting notes flag the owner attribution as inferred rather than Fireflies-labelled, so this should be treated as medium confidence.
 
@@ -37,11 +37,11 @@ Beyond IT-specific sessions, Dhyey Mehta appears as a listed attendee across num
 
 ## Related
 
-- [[it-ops]] — department
+- it-ops — department
 - [[andrey-timokhov]] — runs the weekly IT review Dhyey Mehta attends
 - [[euclid-wong]] — co-attends the IT review and Dubai IT working sessions
 - [[bonaventure-wong]] — CEO; IT review reports to him
-- [[monday]] — Monday.com upgrade handled within the IT review cadence
+- monday — Monday.com upgrade handled within the IT review cadence
 
 ## Sources
 

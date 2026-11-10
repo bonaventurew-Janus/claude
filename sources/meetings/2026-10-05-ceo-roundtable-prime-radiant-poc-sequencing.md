@@ -34,13 +34,13 @@ meeting_qa_blocked_count: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_score: 0.86
-digest_body_sha: e1a1e2da037696c7
+digest_body_sha: 7305860dcf3cdc39
 ---
 
 # CEO Roundtable: Prime Radiant and POC Sequencing
 
 **Date:** 2026-10-05
-**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[jon-austin]], [[rosa-wu]], [[euclid-wong]], [[theresa-wong]], [[joyce-woo]], [[ann-greed]], [[emma-mccall]], [[steve-g]], [[andrew-soane]], [[9-battery-road]], [[jdg-cr01]], Unidentified speaker (unconfirmed: Jdg Cr01 Dxb Office)
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[jon-austin]], [[rosa-wu]], [[euclid-wong]], [[theresa-wong]], [[joyce-woo]], [[ann-greed]], [[emma-mccall]], [[steve-g]], [[andrew-soane]], 9-battery-road, [[jdg-cr01]], Unidentified speaker (unconfirmed: Jdg Cr01 Dxb Office)
 **Duration:** 74 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M3JRPWG89JDKRHCSQARJHRK9)
 
@@ -52,11 +52,11 @@ The CEO roundtable covered the commercial pipeline, the departure of the marketi
 
 ## Decisions
 
-- [[prime-radiant-internal-first]] — Prime Radiant stays internal-only for now
-- [[poc-delivery-takes-priority-over-prime-radiant-expansion]] — Singapore then UK POC delivery is the top priority
-- [[certification-programme-runs-on-prime-radiant-knowledge-base]] — Certification programme ships on a Prime Radiant knowledge base
-- [[prime-radiant-commercialisation-within-twelve-months]] — Prime Radiant must commercialise within 12 months
-- [[endora-development-on-a-side-track]] — Endora development stays on a side track
+- prime-radiant-internal-first — Prime Radiant stays internal-only for now
+- poc-delivery-takes-priority-over-prime-radiant-expansion — Singapore then UK POC delivery is the top priority
+- certification-programme-runs-on-prime-radiant-knowledge-base — Certification programme ships on a Prime Radiant knowledge base
+- prime-radiant-commercialisation-within-twelve-months — Prime Radiant must commercialise within 12 months
+- endora-development-on-a-side-track — Endora development stays on a side track
 
 ## Action items
 

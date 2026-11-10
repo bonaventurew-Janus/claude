@@ -12,7 +12,7 @@ related: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 79d5c7e75eec2495
+stub_fill_body_sha: 87e627f67e5600ad
 ---
 
 # Greece Market Entry
@@ -27,8 +27,8 @@ As of 2026-02-09, exploratory only — this is not yet a committed market-entry 
 
 ## Key decisions
 
-- [[family-office-franchise-market-entry-model]] — the general low-dilution, capital-raising-plus-franchising model by which every new market (Greece included, if opened) would be expected to grow and roll into the HoldCo.
-- [[independent-per-market-model-deployment]] — the sovereign, per-market deployment architecture (own URL, own model, local execution, shared central R&D) that Bonaventure described to Christos as the answer for entering markets like Greece without exposing them to Chinese-origin technology concerns.
+- family-office-franchise-market-entry-model — the general low-dilution, capital-raising-plus-franchising model by which every new market (Greece included, if opened) would be expected to grow and roll into the HoldCo.
+- independent-per-market-model-deployment — the sovereign, per-market deployment architecture (own URL, own model, local execution, shared central R&D) that Bonaventure described to Christos as the answer for entering markets like Greece without exposing them to Chinese-origin technology concerns.
 
 ## Open questions
 

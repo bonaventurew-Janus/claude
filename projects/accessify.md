@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 80ff8c0f35b7d8ca
+stub_fill_body_sha: 6355672b4a81aeb7
 ---
 
 # Accessify
@@ -23,8 +23,8 @@ Build an in-house HR, recruiting and finance/payroll platform — covering count
 
 ## Key decisions
 
-- [[use-exa-for-candidate-search]] — use Exa for candidate sourcing rather than rebuilding search in-house or buying LinkedIn Recruiter.
-- [[multi-source-tax-data-with-third-party-validation]] — country tax tables need one blessed source plus third-party accounting-firm validation before they drive payroll.
+- use-exa-for-candidate-search — use Exa for candidate sourcing rather than rebuilding search in-house or buying LinkedIn Recruiter.
+- multi-source-tax-data-with-third-party-validation — country tax tables need one blessed source plus third-party accounting-firm validation before they drive payroll.
 
 ## Status
 

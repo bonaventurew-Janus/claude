@@ -33,7 +33,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_blocked_count: 1
 related: [certification-programme]
-digest_body_sha: 84af067327dda47e
+digest_body_sha: ba842b1549afe743
 ---
 
 # Emma Certification Strategy Briefing
@@ -51,9 +51,9 @@ An onboarding briefing that walks the incoming Head of Certification/Training th
 
 ## Decisions
 
-- [[certification-branding-shift]] — Shift from training to certification language
-- [[first-cohort-vms-engineers]] — Target customer VMS engineers as the first certification cohort
-- [[singapore-test-market]] — Use Singapore as the proving market, UK as the second lighthouse
+- certification-branding-shift — Shift from training to certification language
+- first-cohort-vms-engineers — Target customer VMS engineers as the first certification cohort
+- singapore-test-market — Use Singapore as the proving market, UK as the second lighthouse
 
 ## 🎯 This week
 

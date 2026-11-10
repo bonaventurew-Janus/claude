@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: 23d0834b663c0a8c
+stub_fill_body_sha: 0facdea65962626e
 ---
 
 # Elton Pag
@@ -42,7 +42,7 @@ As of 2026-10-26, with PAG's side gone quiet and Elton reported back in town, Bo
 ## Related
 
 - [[pag]]
-- [[andy-nicholson]]
+- andy-nicholson
 - [[joyce-woo]]
 - [[bonaventure-wong]]
 - [[singapore-poc-programme]]

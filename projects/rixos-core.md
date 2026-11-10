@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: a2222f5f22c0e044
+stub_fill_body_sha: 6a2ceb979907f864
 ---
 
 # Rixos Core
@@ -21,7 +21,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Goal
 
-Establish the client relationship with the Rixos asset's owner-operator family by entering through a failing asset and routing the initial relationship through the second-generation family member, using a visible result to convert a sceptical first-generation principal — the worked example behind Janus's broader family-office engagement pattern (documented in [[enter-real-estate-families-through-failing-assets]]).
+Establish the client relationship with the Rixos asset's owner-operator family by entering through a failing asset and routing the initial relationship through the second-generation family member, using a visible result to convert a sceptical first-generation principal — the worked example behind Janus's broader family-office engagement pattern (documented in enter-real-estate-families-through-failing-assets).
 
 ## Key decisions
 

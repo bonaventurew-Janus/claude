@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 99cec58221040da9
+stub_fill_body_sha: 05b885721fe18977
 ---
 
 # Persegi Transition
@@ -23,10 +23,10 @@ Transition the acquired Chinese platform business — its people, IP, processes 
 
 ## Key decisions
 
-- [[persegi-transition-routed-through-euclid-and-rosa]] — all Persegi-related traffic and requests route through [[euclid-wong]] and [[rosa-wu]] as transition leads (2025-11-17)
-- [[uae-owned-positioning-separate-from-china]] — position Janus externally as a UAE-owned company that acquired the technology, not as a Chinese-run business (2025-11-17)
-- [[platform-branded-locally-per-market]] — the platform is positioned as a local company in every market it launches in (2025-11-17)
-- [[slack-as-record-wechat-as-side-channel]] — Slack is the system of record for the transition; WeChat remains the off-stack channel to the Chinese side (2025-11-17)
+- persegi-transition-routed-through-euclid-and-rosa — all Persegi-related traffic and requests route through [[euclid-wong]] and [[rosa-wu]] as transition leads (2025-11-17)
+- uae-owned-positioning-separate-from-china — position Janus externally as a UAE-owned company that acquired the technology, not as a Chinese-run business (2025-11-17)
+- platform-branded-locally-per-market — the platform is positioned as a local company in every market it launches in (2025-11-17)
+- slack-as-record-wechat-as-side-channel — Slack is the system of record for the transition; WeChat remains the off-stack channel to the Chinese side (2025-11-17)
 
 ## Status
 

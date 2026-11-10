@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [speaker-2, unidentified-max]
 people_binding_sha: 6d664c581c6c732e
 related: [reuben-brothers, fireflies]
-digest_body_sha: faed22ebfa6aaa36
+digest_body_sha: d7f1bd744b3203f2
 ---
 
 # Janus UK Intro Pitch to PE AI Transformation Lead — 16 Sep 2026
@@ -42,7 +42,7 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 
 ## Decisions and directions
 
-- **Start the PE relationship with portfolio-company screening, not the cap table.** Both sides agreed the first step is Janus sending a short overview plus qualification criteria and the counterparty screening its portfolio companies for candidate sites, rather than pursuing an investment into the UK entity. Not fully settled. See [[janus-uk-pe-engagement-starts-with-portfolio-screening]].
+- **Start the PE relationship with portfolio-company screening, not the cap table.** Both sides agreed the first step is Janus sending a short overview plus qualification criteria and the counterparty screening its portfolio companies for candidate sites, rather than pursuing an investment into the UK entity. Not fully settled. See janus-uk-pe-engagement-starts-with-portfolio-screening.
 
 ## Action items
 

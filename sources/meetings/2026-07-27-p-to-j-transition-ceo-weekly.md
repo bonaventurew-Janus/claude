@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 3b812a654f4e248d
 related: [p-to-j-transition, persagy, keppel]
-digest_body_sha: 641e54b0818cd763
+digest_body_sha: 7c12f396a878955c
 ---
 
 # P to J Transition CEO Weekly — 27 Jul 2026
@@ -41,14 +41,14 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 
 ## Decisions and directions
 
-- **Handle the China developer back door as verified housekeeping, not an architecture change.** The temporary back door opened in AWS for China-based developers will be framed and remediated as housekeeping, with someone confirming at the end of each day that the access is closed rather than left open. See [[aws-developer-backdoor-treated-as-housekeeping]].
-- **Rebuild remaining Tencent Cloud assets inside AWS within three months.** The BIM family library, test environment, source code repository and image storage still sitting on Tencent Cloud will be rebuilt and migrated into AWS on PJ's roughly three-month plan, accepting the resulting increase in AWS cost. See [[tencent-cloud-assets-consolidate-into-aws]].
-- **Route all cross-party infrastructure communication through PJ.** John, the sister company and the Janus teams will not communicate directly with each other about the transition; every exchange goes through PJ so Janus keeps a single, documented knowledge trail. See [[single-communication-channel-through-pj]].
-- **Client sources construction and hardware suppliers; Janus sets compatibility and audits.** Outside the POC, third-party constructors, hardware and accessory suppliers are sourced by the client rather than by Janus; Janus publishes the compatibility and connectivity requirements and flags gaps at audit time. Not fully settled. See [[third-party-construction-and-hardware-out-of-janus-scope]].
-- **No offshore outsourcing of modeling; AI builds, a local engineer verifies.** Modeling work will not be outsourced to the Philippines, Thailand or any other low-cost location; AI produces the models and a locally hired digital delivery engineer checks the output for a short engagement. See [[no-outsourcing-of-modeling-work]].
+- **Handle the China developer back door as verified housekeeping, not an architecture change.** The temporary back door opened in AWS for China-based developers will be framed and remediated as housekeeping, with someone confirming at the end of each day that the access is closed rather than left open. See aws-developer-backdoor-treated-as-housekeeping.
+- **Rebuild remaining Tencent Cloud assets inside AWS within three months.** The BIM family library, test environment, source code repository and image storage still sitting on Tencent Cloud will be rebuilt and migrated into AWS on PJ's roughly three-month plan, accepting the resulting increase in AWS cost. See tencent-cloud-assets-consolidate-into-aws.
+- **Route all cross-party infrastructure communication through PJ.** John, the sister company and the Janus teams will not communicate directly with each other about the transition; every exchange goes through PJ so Janus keeps a single, documented knowledge trail. See single-communication-channel-through-pj.
+- **Client sources construction and hardware suppliers; Janus sets compatibility and audits.** Outside the POC, third-party constructors, hardware and accessory suppliers are sourced by the client rather than by Janus; Janus publishes the compatibility and connectivity requirements and flags gaps at audit time. Not fully settled. See third-party-construction-and-hardware-out-of-janus-scope.
+- **No offshore outsourcing of modeling; AI builds, a local engineer verifies.** Modeling work will not be outsourced to the Philippines, Thailand or any other low-cost location; AI produces the models and a locally hired digital delivery engineer checks the output for a short engagement. See no-outsourcing-of-modeling-work.
 - **Keep sister-company R&D, procurement and modeling as backup for now.** Janus will not try to replace the sister company's R&D, China hardware procurement and modeling support yet; it stays as backup and stays reachable for help while the team focuses on the front end. See [[defer-replacing-sister-company-rd-support]].
-- **No free POCs.** Janus will not run free proofs of concept; a POC proceeds only where the client has a letter and is willing to pay, as Keppel has agreed to for phase one. See [[no-free-pocs]].
-- **Pursue a white-label 70/30 partnership with Keppel rather than a vendor contract.** The target structure with Keppel is an unofficial joint venture in which Keppel fronts the platform as its own, keeps 70% of net profit and Janus takes 30% while absorbing feature build-out and support, with an outcome-based component still to be defined. Not fully settled. See [[keppel-white-label-partnership-70-30]].
+- **No free POCs.** Janus will not run free proofs of concept; a POC proceeds only where the client has a letter and is willing to pay, as Keppel has agreed to for phase one. See no-free-pocs.
+- **Pursue a white-label 70/30 partnership with Keppel rather than a vendor contract.** The target structure with Keppel is an unofficial joint venture in which Keppel fronts the platform as its own, keeps 70% of net profit and Janus takes 30% while absorbing feature build-out and support, with an outcome-based component still to be defined. Not fully settled. See keppel-white-label-partnership-70-30.
 - **No two-legal-team meeting on the DA.** The proposed meeting between the two legal teams on the DA circulated by Joyce Woo will not be held; the document is treated as a simple agree-or-not-agree decision by the counterparty. Not fully settled. See [[da-handled-without-joint-legal-meeting]].
 
 ## Action items

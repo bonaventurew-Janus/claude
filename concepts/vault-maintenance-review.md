@@ -19,8 +19,8 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 
 ## Pages awaiting evidence
 - [[2026-06-04]] - `review/orphans-index.md`
-- [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans-index.md`
-- [[Clippings/Home]] - `review/orphans-index.md`
+- `Claude outputs/keppel-dashboard-design-brief` - `review/orphans-index.md`
+- `Clippings/Home` - `review/orphans-index.md`
 - [[briefs/janus-architect-subscription-structure]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans-index.md`

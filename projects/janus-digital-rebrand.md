@@ -12,7 +12,7 @@ related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-17-d
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 330c60eb74ed4210
+stub_fill_body_sha: 161e084bf27ae780
 ---
 
 # Janus Digital Rebrand
@@ -23,9 +23,9 @@ Establish a single, consistent "Janus Digital" brand identity — logo, colour p
 
 ## Key decisions
 
-- [[janus-digital-logo-lockup]] — adopt the "Janus Digital" logo lockup with the gold "Making Real Asset Intelligence" strapline and trademark (2026-06-17).
-- [[two-master-brand-designs]] — simplify to one light and one dark master design rather than multiple variants (2026-06-17).
-- [[it-in-loop-for-ai-office-tools]] — departments must route AI-office tool requests through IT, raised in the same review (2026-06-17).
+- janus-digital-logo-lockup — adopt the "Janus Digital" logo lockup with the gold "Making Real Asset Intelligence" strapline and trademark (2026-06-17).
+- two-master-brand-designs — simplify to one light and one dark master design rather than multiple variants (2026-06-17).
+- it-in-loop-for-ai-office-tools — departments must route AI-office tool requests through IT, raised in the same review (2026-06-17).
 
 ## Status
 

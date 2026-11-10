@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: 49fa4bb0bb6e3432
+stub_fill_body_sha: a5344a89063a2d19
 ---
 
 # Jp Toppino
@@ -33,12 +33,12 @@ According to Andrew's account, Jp Toppino built Secured Capital in Japan, which 
 
 ## Janus context
 
-As of 2026-08-25, Jp Toppino has no direct contact with Janus. He was mentioned only in passing by Andrew during the first introductory call between Bonaventure Wong (Janus Digital) and [[andrew-pag]], as background on PAG's leadership and the Secured Capital / PAG Real Estate history. The meeting record shows no interaction between Jp Toppino and anyone at Janus.
+As of 2026-08-25, Jp Toppino has no direct contact with Janus. He was mentioned only in passing by Andrew during the first introductory call between Bonaventure Wong (Janus Digital) and andrew-pag, as background on PAG's leadership and the Secured Capital / PAG Real Estate history. The meeting record shows no interaction between Jp Toppino and anyone at Janus.
 
 ## Related
 
 - [[pag]] — the fund he reportedly leads as president
-- [[andrew-pag]] — the PAG contact who named him on this call
+- andrew-pag — the PAG contact who named him on this call
 
 ## Sources
 

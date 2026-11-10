@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: fc3f04d8268402c3
+stub_fill_body_sha: e66659940d48c225
 ---
 
 # Institutional Memory Wiki
@@ -23,11 +23,11 @@ Build an institutional-memory system that captures the firm's own work product �
 
 ## Key decisions
 
-- [[llm-wiki-continual-learning]] — institutional memory via a markdown LLM wiki with continual learning, not RAG (2026-06-11)
-- [[adopt-hermes-framework]] — evaluate Hermes as the agentic framework for safer, non-technical access to the system (2026-06-11)
-- [[centralised-shared-knowledge-vault-for-tech-stack]] — put tech-stack knowledge in one centralised shared vault rather than copied per person (2026-07-06)
-- [[github-canonical-with-cloud-and-local-vaults]] — GitHub becomes the canonical record, with cloud and on-device sync (2026-07-06)
-- [[blooms-taxonomy-as-learning-framework]] — adopt Bloom's Taxonomy so the system's certification content reaches apply/create levels, not just memorisation (2026-07-06)
+- llm-wiki-continual-learning — institutional memory via a markdown LLM wiki with continual learning, not RAG (2026-06-11)
+- adopt-hermes-framework — evaluate Hermes as the agentic framework for safer, non-technical access to the system (2026-06-11)
+- centralised-shared-knowledge-vault-for-tech-stack — put tech-stack knowledge in one centralised shared vault rather than copied per person (2026-07-06)
+- github-canonical-with-cloud-and-local-vaults — GitHub becomes the canonical record, with cloud and on-device sync (2026-07-06)
+- blooms-taxonomy-as-learning-framework — adopt Bloom's Taxonomy so the system's certification content reaches apply/create levels, not just memorisation (2026-07-06)
 
 ## Status
 

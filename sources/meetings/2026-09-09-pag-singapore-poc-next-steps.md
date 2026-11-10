@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
-digest_body_sha: 04c36ada68988481
+digest_body_sha: f62fdbe0ee79916d
 ---
 
 # PAG Singapore POC Next Steps — 9 Sep 2026
@@ -48,11 +48,11 @@ Internal debrief of the previous day's PAG intro call, held before Bonaventure t
 
 ## Decisions and directions
 
-- **Send PAG the nine-step POC process and timeline as the next deliverable.** Janus will respond to PAG by sending the nine-step POC process and timeline, which was not shown on the intro call, rather than producing new bespoke technical material. See [[send-pag-the-nine-step-poc-process]].
-- **Ask PAG for two to three candidate buildings, not one.** Janus will ask PAG to nominate two or three buildings or scenarios for discovery, then make a proposal and get sign-off on one to carry into the POC. See [[request-multiple-poc-candidate-buildings]].
-- **Share Janus's own POC process with prospects before an NDA is in place.** Janus will send its POC process material to PAG now rather than gating it on a signed NDA; the NDA is positioned for the point where PAG shares its own confidential asset data. Not fully settled. See [[share-poc-process-material-before-nda]].
-- **Stop calling the POC "free" and present it as a Janus investment.** Client-facing language will stop describing the proof of concept as free and will instead present it as a significant Janus Digital investment with an indicative cost, contingent on an agreed proposal. Not fully settled. See [[stop-marketing-the-poc-as-free]].
-- **Client-facing POC collateral must fit on one page.** The POC summary sent to clients must be reduced to a single, simple page, with any deeper explanation moved to separate follow-on pages. Not fully settled. See [[one-page-limit-for-client-collateral]].
+- **Send PAG the nine-step POC process and timeline as the next deliverable.** Janus will respond to PAG by sending the nine-step POC process and timeline, which was not shown on the intro call, rather than producing new bespoke technical material. See send-pag-the-nine-step-poc-process.
+- **Ask PAG for two to three candidate buildings, not one.** Janus will ask PAG to nominate two or three buildings or scenarios for discovery, then make a proposal and get sign-off on one to carry into the POC. See request-multiple-poc-candidate-buildings.
+- **Share Janus's own POC process with prospects before an NDA is in place.** Janus will send its POC process material to PAG now rather than gating it on a signed NDA; the NDA is positioned for the point where PAG shares its own confidential asset data. Not fully settled. See share-poc-process-material-before-nda.
+- **Stop calling the POC "free" and present it as a Janus investment.** Client-facing language will stop describing the proof of concept as free and will instead present it as a significant Janus Digital investment with an indicative cost, contingent on an agreed proposal. Not fully settled. See stop-marketing-the-poc-as-free.
+- **Client-facing POC collateral must fit on one page.** The POC summary sent to clients must be reduced to a single, simple page, with any deeper explanation moved to separate follow-on pages. Not fully settled. See one-page-limit-for-client-collateral.
 - **Default new client deployments to janusd subdomains.** New client platform deployments will start on a janusd subdomain, with a later switch to a client-owned domain or subdomain once the client's own organisation decides. Not fully settled. See [[default-client-deployments-to-janusd-subdomains]].
 
 ## Action items

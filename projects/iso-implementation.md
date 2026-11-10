@@ -23,10 +23,10 @@ Give Janus a documented, machine-readable set of its business processes as the s
 
 ## Key decisions
 
-- [[iso-implementation-is-top-priority]] — ISO implementation is the current top priority, department by department; each department head pulls together its own process documentation ahead of the toolkit being fixed.
-- [[processes-as-text-specs]] — Process specs are authored as text and rendered to visuals only on demand; Figma was rejected as the source of truth because it has no text representation and is token-expensive to read/write via MCP.
-- [[department-heads-own-their-own-rfqs]] — Department heads own their own ISO documentation and RFQs; the AI Office supplies technical requirements, not finished deliverables.
-- [[rfq-minimum-three-comparable-quotes]] — All procurement, including any tooling bought to run the ISO effort, requires a minimum of three comparable quotes against one written brief, per ISO 9004.
+- iso-implementation-is-top-priority — ISO implementation is the current top priority, department by department; each department head pulls together its own process documentation ahead of the toolkit being fixed.
+- processes-as-text-specs — Process specs are authored as text and rendered to visuals only on demand; Figma was rejected as the source of truth because it has no text representation and is token-expensive to read/write via MCP.
+- department-heads-own-their-own-rfqs — Department heads own their own ISO documentation and RFQs; the AI Office supplies technical requirements, not finished deliverables.
+- rfq-minimum-three-comparable-quotes — All procurement, including any tooling bought to run the ISO effort, requires a minimum of three comparable quotes against one written brief, per ISO 9004.
 
 ## Status
 

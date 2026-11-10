@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 9285b826c577d6d4
+stub_fill_body_sha: 9ceeab77dc6f0cab
 ---
 
 # Technical Intern Programme
@@ -23,7 +23,7 @@ Design and launch a technically-literate junior/intern role — a Python- or Jav
 
 ## Key decisions
 
-- [[interns-sourced-by-university-not-department]] — source interns by university degree profile rather than by department request.
+- interns-sourced-by-university-not-department — source interns by university degree profile rather than by department request.
 
 ## Status
 

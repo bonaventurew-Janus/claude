@@ -23,12 +23,12 @@ stub_filled_at: 2026-09-20
 
 ## Context
 
-External vendor-side contact at [[wework]], Janus's office-space provider. On 2026-04-10 he addressed complaints about pantry/coffee-area service lapses and a persistent conference-room door vibration/noise issue, and offered to waive all meeting-room-credit overage charges for two months so Janus could book alternative rooms while the underlying HVAC air-balancing issue was fixed ([[wework-meeting-room-credit-waiver]]). Bonaventure noted the team's own whiteboard/meeting setup made relocating impractical and said he would think it over.
+External vendor-side contact at [[wework]], Janus's office-space provider. On 2026-04-10 he addressed complaints about pantry/coffee-area service lapses and a persistent conference-room door vibration/noise issue, and offered to waive all meeting-room-credit overage charges for two months so Janus could book alternative rooms while the underlying HVAC air-balancing issue was fixed (wework-meeting-room-credit-waiver). Bonaventure noted the team's own whiteboard/meeting setup made relocating impractical and said he would think it over.
 
 ## Related
 
 - [[wework]] — the vendor/landlord he represents
-- [[wework-meeting-room-credit-waiver]] — the credit-waiver decision he offered
+- wework-meeting-room-credit-waiver — the credit-waiver decision he offered
 - [[salah-medhat]] — WeWork community manager co-attendee
 
 ## Sources

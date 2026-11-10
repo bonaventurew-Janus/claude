@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: af73b11baf1312cc
+stub_fill_body_sha: b85846cf0db2aaff
 ---
 
 # Thailand Tech Hub
@@ -23,7 +23,7 @@ Stand up a contingency technical hub in Thailand so Janus can relocate its Asia-
 
 ## Key decisions
 
-- [[thailand-tech-hub-contingency]] — Stand up a Thailand tech hub as contingency if the conflict continues into July/August.
+- thailand-tech-hub-contingency — Stand up a Thailand tech hub as contingency if the conflict continues into July/August.
 
 ## Status
 

@@ -28,7 +28,7 @@ related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4968dd32be63582
-digest_body_sha: a5c8116b54b8c54d
+digest_body_sha: dfe34e3cbc5da95a
 ---
 
 # ACRS Regional Capital Raise and Europe Pipeline — 5 Nov 2026
@@ -43,10 +43,10 @@ Still open is where the regional entity sits (UAE, Cayman or Singapore) and whet
 
 ## Decisions and directions
 
-- **Raise regionally in tranches instead of market by market.** Janus Digital will raise through one regional vehicle sold in tranches, with tranche one anchored by a few strategic families who each bring a market presence and a building, rather than running a separate round in every country. See [[raise-regionally-in-tranches-not-market-by-market]].
-- **Sequence the raise Asia first, then Europe, with the Middle East held for a later round.** Asia is raised first, Europe second, and the Middle East is deliberately held back, with Abu Dhabi offered first refusal on a later Middle East round rather than being asked for money now. Not fully settled: the Middle East first-refusal framing is Bonaventure's plan for an Abu Dhabi conversation that had not yet happened at the time of the call. See [[sequence-the-raise-asia-then-europe-middle-east-later]].
-- **Hold the Asia regional valuation and give discounts rather than cut the headline.** The Asia ex-China first round is priced at a 250 million dollar valuation that Janus Digital will not reduce; special deals and discounts are offered within the round instead. Not fully settled: the number is an internal assumption that no investor has tested yet, and Bonaventure concedes the market has tumbled and last year's numbers cannot be reused. See [[hold-the-asia-regional-valuation-and-discount-instead]].
-- **Anchor each region with one marquee, walkable PoC building.** Janus Digital funds a single well-known, physically walkable reference asset per region as a sandbox prospects can visit, with London playing for Europe the role Singapore plays for Asia, after which clients pay for their own PoCs. See [[anchor-each-region-with-a-marquee-walkable-poc]].
+- **Raise regionally in tranches instead of market by market.** Janus Digital will raise through one regional vehicle sold in tranches, with tranche one anchored by a few strategic families who each bring a market presence and a building, rather than running a separate round in every country. See raise-regionally-in-tranches-not-market-by-market.
+- **Sequence the raise Asia first, then Europe, with the Middle East held for a later round.** Asia is raised first, Europe second, and the Middle East is deliberately held back, with Abu Dhabi offered first refusal on a later Middle East round rather than being asked for money now. Not fully settled: the Middle East first-refusal framing is Bonaventure's plan for an Abu Dhabi conversation that had not yet happened at the time of the call. See sequence-the-raise-asia-then-europe-middle-east-later.
+- **Hold the Asia regional valuation and give discounts rather than cut the headline.** The Asia ex-China first round is priced at a 250 million dollar valuation that Janus Digital will not reduce; special deals and discounts are offered within the round instead. Not fully settled: the number is an internal assumption that no investor has tested yet, and Bonaventure concedes the market has tumbled and last year's numbers cannot be reused. See hold-the-asia-regional-valuation-and-discount-instead.
+- **Anchor each region with one marquee, walkable PoC building.** Janus Digital funds a single well-known, physically walkable reference asset per region as a sandbox prospects can visit, with London playing for Europe the role Singapore plays for Asia, after which clients pay for their own PoCs. See anchor-each-region-with-a-marquee-walkable-poc.
 - **Decouple the tech stack into independently revenue-generating parts.** The stack is being surgically separated into independent components that each carry their own revenue, rather than sold as one bundle. See [[decouple-the-tech-stack-into-independent-revenue-lines]].
 
 ## Action items
@@ -238,8 +238,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[jll]] — global AI lead became an internal champion after seeing the platform
 - [[morgan-stanley]] — candidate book-runner for an Asian blind pool, via George Taylor
-- [[edmond-de-rothschild]] — newly created MENA desk being introduced to Oman's Royal Fund
+- edmond-de-rothschild — newly created MENA desk being introduced to Oman's Royal Fund
 - [[blackstone]] — stalled account to be re-approached during the London window
 - [[bangkok-bank]] — route to the Thai market through Andrew's relationship
 - [[brookfield]] — named as the kind of capital Oman would need for the investment park
-- [[dcp-capital]] — its founder is a data-minded Rangers shareholder and a possible way into George Taylor
+- dcp-capital — its founder is a data-minded Rangers shareholder and a possible way into George Taylor

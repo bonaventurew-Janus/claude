@@ -12,7 +12,7 @@ related: [2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: f7412666297498a5
+stub_fill_body_sha: 95f023b9cd432f59
 ---
 
 # Janus Digital Website
@@ -23,8 +23,8 @@ Build and launch a website for Janus Digital carrying the new Druul Creative bra
 
 ## Key decisions
 
-- [[janus-digital-logo-lockup]] — adopt the Janus Digital logo lockup with the 'Making Real Asset Intelligence' strapline.
-- [[two-master-brand-designs]] — simplify the site design system to one light and one dark master design rather than many variants.
+- janus-digital-logo-lockup — adopt the Janus Digital logo lockup with the 'Making Real Asset Intelligence' strapline.
+- two-master-brand-designs — simplify the site design system to one light and one dark master design rather than many variants.
 
 ## Status
 
@@ -41,7 +41,7 @@ Build and launch a website for Janus Digital carrying the new Druul Creative bra
 ## Related projects
 
 - [[janus-digital-rebrand]]
-- [[crm]]
+- crm
 
 ## Sources
 

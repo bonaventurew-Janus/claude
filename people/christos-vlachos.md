@@ -33,12 +33,12 @@ Christos evaluates and introduces local real-estate family-office investors for 
 Two recorded meetings with [[bonaventure-wong]], both from the office of the CEO:
 
 - 2026-02-09 — Bonaventure gave Christos a broad update on the company (origin story, the physics/thermodynamics-based model, the Wonder 500-mall project, and the market-by-market expansion plan) and explored Greece as a future market. Nothing was decided; Christos agreed to familiarize himself with the product and reconnect, with a possible Dubai visit floated.
-- 2026-04-16 — Bonaventure detailed the market-expansion/franchise model and long-term IPO ambitions. This meeting produced the decision [[greece-first-market]], with Christos committing to lead the Greece introduction and pursue further introductions in Italy, Romania and Turkey. As of that meeting, open action items include Bonaventure sending Christos a written introducer term sheet, confirming London meeting dates, and checking whether Christos can attend a London meeting as a silent observer alongside [[simon-ruben]], [[jamie-ruben]], [[richard-livingston]] and [[michael-bickford]].
+- 2026-04-16 — Bonaventure detailed the market-expansion/franchise model and long-term IPO ambitions. This meeting produced the decision greece-first-market, with Christos committing to lead the Greece introduction and pursue further introductions in Italy, Romania and Turkey. As of that meeting, open action items include Bonaventure sending Christos a written introducer term sheet, confirming London meeting dates, and checking whether Christos can attend a London meeting as a silent observer alongside [[simon-ruben]], [[jamie-ruben]], [[richard-livingston]] and [[michael-bickford]].
 
 ## Related
 
 - [[bonaventure-wong]] — primary Janus counterpart across both meetings
-- [[greece-first-market]] — decision to start expansion with Greece via Christos
+- greece-first-market — decision to start expansion with Greece via Christos
 - [[simon-ruben]], [[jamie-ruben]], [[richard-livingston]], [[michael-bickford]] — UK real-estate contacts Bonaventure planned to meet in London, which Christos discussed possibly attending as a silent observer
 
 ## Sources

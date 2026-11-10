@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: d07ce0dfdf648f70
+stub_fill_body_sha: e4266493c6783f40
 ---
 
 # Sean Pang
@@ -34,14 +34,14 @@ The source tags Sean Pang's function as operational excellence but does not reco
 
 ## Janus context
 
-External Keppel counterparty contact. Attended the 2026-06-25 first full introduction meeting between Janus Digital leadership ([[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]]) and Keppel's senior team, in which Keppel asked Janus to convert the [[keppel-south-central-poc]] into an outcome-based commercial proposal ([[keppel-south-central-as-outcome-based-pilot]]) and the two sides agreed to execute a mutual NDA under Singapore law ([[keppel-nda-executed-under-singapore-law]]) before opening their full technology stacks.
+External Keppel counterparty contact. Attended the 2026-06-25 first full introduction meeting between Janus Digital leadership ([[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]]) and Keppel's senior team, in which Keppel asked Janus to convert the [[keppel-south-central-poc]] into an outcome-based commercial proposal (keppel-south-central-as-outcome-based-pilot) and the two sides agreed to execute a mutual NDA under Singapore law (keppel-nda-executed-under-singapore-law) before opening their full technology stacks.
 
 ## Related
 
 - [[keppel]]
 - [[keppel-south-central-poc]]
 - [[keppel-key-account]]
-- [[keppel-south-central-as-outcome-based-pilot]]
+- keppel-south-central-as-outcome-based-pilot
 - [[wong-liang]]
 - [[bonaventure-wong]]
 

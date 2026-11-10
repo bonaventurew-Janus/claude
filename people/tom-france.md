@@ -26,14 +26,14 @@ Head of UK/Ireland acquisitions and European development at Round Hill Capital (
 
 Tom France is the primary Round Hill Capital decision-maker evaluating Janus's proptech platform for Fairfax, a two-block Manchester build-to-rent asset. He was first introduced to Janus on 2026-03-25 alongside Ollie Bowring, via an introduction from William Aitken of ACRS Capital ([[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]], [[2026-03-25-round-hill-capital-uk-market-entry-pitch]]); Janus (Bonaventure Wong) pitched its physics-based, outcome-based AI building-management platform, claiming roughly 29-30% utility savings, 28% labour savings and 33% predictive-maintenance savings.
 
-At the 2026-06-10 NOI proposal review, Andrew Soane walked Tom France through Janus's OPEX-reduction and retention-engine value case for Fairfax. Tom pushed back hard on the near-term case: the asset was only around 18% let (about 77 of 476 units), the M&E was still inside its 12-month defects/warranty period, Round Hill pays only for common-area energy, rents were already set high against comps, and staffing was already at the property manager's minimum ([[2026-06-10-round-hill-fairfax-noi-proposal-review]]). Following that pushback, the team scoped near-term Fairfax modelling to OPEX and energy only and dropped year-one maintenance-savings claims from the value case ([[fairfax-near-term-modelling-scoped-to-opex-and-energy]], [[drop-year-one-maintenance-savings-from-fairfax-case]]).
+At the 2026-06-10 NOI proposal review, Andrew Soane walked Tom France through Janus's OPEX-reduction and retention-engine value case for Fairfax. Tom pushed back hard on the near-term case: the asset was only around 18% let (about 77 of 476 units), the M&E was still inside its 12-month defects/warranty period, Round Hill pays only for common-area energy, rents were already set high against comps, and staffing was already at the property manager's minimum ([[2026-06-10-round-hill-fairfax-noi-proposal-review]]). Following that pushback, the team scoped near-term Fairfax modelling to OPEX and energy only and dropped year-one maintenance-savings claims from the value case (fairfax-near-term-modelling-scoped-to-opex-and-energy, drop-year-one-maintenance-savings-from-fairfax-case).
 
 As of 2026-06-11, Tom France was reported to have refused even a discovery call until Janus could show evidence of cost cuts, which led the team to slow the engagement and route further Round Hill contact through a separate counterpart (Michael Bickford) rather than push Tom directly ([[2026-06-11-fairfax-round-hill-keppel-poc-strategy]]).
 
 ## Related
 
-- [[fairfax-near-term-modelling-scoped-to-opex-and-energy]] — decision scoping the Fairfax value case in response to his pushback
-- [[drop-year-one-maintenance-savings-from-fairfax-case]] — related decision dropping year-one maintenance savings
+- fairfax-near-term-modelling-scoped-to-opex-and-energy — decision scoping the Fairfax value case in response to his pushback
+- drop-year-one-maintenance-savings-from-fairfax-case — related decision dropping year-one maintenance savings
 - [[andrew-soane]] — ran the Fairfax NOI proposal walkthroughs with him
 - [[bonaventure-wong]] — led the original Round Hill Capital pitch and relationship
 - [[william-aitken]] — ACRS Capital contact who introduced Janus to Tom France

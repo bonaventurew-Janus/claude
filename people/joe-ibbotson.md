@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: 282d1c0af1de7ee6
+stub_fill_body_sha: fedbe69ed19b6fea
 ---
 
 # joe@hummingbirdcapital.co.uk
@@ -36,7 +36,7 @@ Joe owns the commercial and technical relationship for Hummingbird's product: he
 
 ## Janus context
 
-Joe is the external counterparty in an evaluation of a software-on-hardware partnership between Janus and Hummingbird Capital, tracked under [[janus-uk-market-entry]]. As of 2026-09-16 (source: [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]]), the working sequence agreed with [[bonaventure-wong]] is: execute an NDA ([[nda-before-partner-technical-disclosure]]), Joe sends existing UK data (Wingstop Hounslow), Janus's technical team benchmarks Janus's layer against Hummingbird's incumbent software ([[benchmark-against-incumbent-energy-software-first]]), then a UK/London pilot, followed by discussion of rollout, engineer certification, and US deployment through [[curtis-stout]]. Joe is also the decision-maker behind routing Hummingbird's DTU telemetry to Janus rather than to the incumbent supplier ([[route-partner-dtu-telemetry-to-janus]]). As of 2026-09-16, Janus was waiting on Joe to send the Wingstop Hounslow data pack before the technical assessment could start.
+Joe is the external counterparty in an evaluation of a software-on-hardware partnership between Janus and Hummingbird Capital, tracked under [[janus-uk-market-entry]]. As of 2026-09-16 (source: [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]]), the working sequence agreed with [[bonaventure-wong]] is: execute an NDA (nda-before-partner-technical-disclosure), Joe sends existing UK data (Wingstop Hounslow), Janus's technical team benchmarks Janus's layer against Hummingbird's incumbent software (benchmark-against-incumbent-energy-software-first), then a UK/London pilot, followed by discussion of rollout, engineer certification, and US deployment through [[curtis-stout]]. Joe is also the decision-maker behind routing Hummingbird's DTU telemetry to Janus rather than to the incumbent supplier (route-partner-dtu-telemetry-to-janus). As of 2026-09-16, Janus was waiting on Joe to send the Wingstop Hounslow data pack before the technical assessment could start.
 
 ## Related
 
@@ -46,9 +46,9 @@ Joe is the external counterparty in an evaluation of a software-on-hardware part
 - [[william-aitken]] — introduced the Hummingbird opportunity and co-attended the benchmark call
 - [[bonaventure-wong]] — Janus principal driving the partnership evaluation
 - [[janus-uk-market-entry]] — the project context in which the proposed UK pilot sits
-- [[benchmark-against-incumbent-energy-software-first]] — decision gating the partnership on a technical benchmark
-- [[nda-before-partner-technical-disclosure]] — decision to execute an NDA before further disclosure
-- [[route-partner-dtu-telemetry-to-janus]] — decision Joe drove to redirect telemetry to Janus
+- benchmark-against-incumbent-energy-software-first — decision gating the partnership on a technical benchmark
+- nda-before-partner-technical-disclosure — decision to execute an NDA before further disclosure
+- route-partner-dtu-telemetry-to-janus — decision Joe drove to redirect telemetry to Janus
 
 ## Sources
 

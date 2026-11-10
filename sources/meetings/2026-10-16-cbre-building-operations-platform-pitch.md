@@ -37,7 +37,7 @@ meeting_qa_score: 0.84
 fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
-digest_body_sha: edcdb30ed71a6f96
+digest_body_sha: 6dedd67e7dbceea7
 ---
 
 # CBRE Building Operations Platform Pitch — 16 Oct 2026
@@ -164,7 +164,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Related
 
 - Vendor: [[cbre]] — the counterparty; its Building Operations and Experience division took the pitch and routed it onward
-- Person: [[sarah-shaw]] — named as CBRE's UK head of ESG and head of smart buildings, and the counterparty the account now depends on
+- Person: sarah-shaw — named as CBRE's UK head of ESG and head of smart buildings, and the counterparty the account now depends on
 - Vendor: [[acrs-capital]] — William Aitken's firm; he made the CBRE introduction and is described on the call as running Janus's European market
 - Project: [[keppel-south-central-poc]] — the live digital twin demoed on screen and identified by the CBRE side as Keppel South Central
 - Vendor: [[keppel]] — owner of the Singapore tower used as the only quantified reference asset on the call

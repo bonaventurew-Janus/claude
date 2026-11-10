@@ -27,7 +27,7 @@ Hamid and Bonaventure originally seed-invested together in a China-based firm fo
 
 - [[bonaventure-wong]] — co-shareholder and business partner
 - [[dr-jiang]] — founder of the original China-based company they both invested in
-- [[connect-foundation-to-opco]] — decision currently blocked by the unresolved governance issue with Hamid
+- connect-foundation-to-opco — decision currently blocked by the unresolved governance issue with Hamid
 - [[adia]] — asset-management group where Hamid serves as CFO
 - [[zaid-al-qaimi]] — mutual connection; Hamid mentioned as supporting a share-swap pitch
 

@@ -35,7 +35,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
 meeting_qa_blocked_count: 5
 meeting_qa_at: 2026-11-07T08:32:11Z
-digest_body_sha: 5f6e8421bb85f27f
+digest_body_sha: d4468e6461a99bab
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website — 27 Jul 2026
@@ -48,17 +48,17 @@ A four-hour rolling recording of Bonaventure Wong's working day, covering four b
 
 ## Decisions and directions
 
-- **Monday boards restructured by department, not per person.** Monday.com boards will be organised by department rather than as per-person 1:1 boards, with multi-person departments sharing a single board. See [[monday-boards-by-department-not-person]].
-- **Prime Radiant, not CRM or Monday, holds the reasoning.** Context, rationale, findings and open questions stay in the Prime Radiant meeting notes and are not duplicated into the CRM or Monday.com, which hold facts and task state only. Not fully settled. See [[prime-radiant-canonical-store-of-reasoning]].
-- **Slack becomes the inter-department agent bus.** Departmental Prime Radiant vaults stay isolated, and Slack becomes the communication layer between them, with Prime Radiant bots moved from Michael's laptop onto the production Slack workspace. Not fully settled. See [[slack-as-inter-department-agent-bus]].
-- **No free proofs of concept.** Janus will charge for proofs of concept; Keppel's Phase 1 POC has been formally accepted and Keppel has agreed to pay for it. See [[no-free-pocs]].
-- **Keppel engaged as a 70/30 commercial partnership, not a vendor.** Keppel will be engaged as a commercial joint venture rather than a legal JV or a vendor relationship, with roughly a 70/30 net profit split in Keppel's favour and the platform presented as Keppel's, powered by Janus. Not fully settled. See [[keppel-commercial-joint-venture-70-30]].
-- **Singapore roundtable stays in September.** The Singapore invitation-only roundtable will run in the third week of September rather than being deferred again to coincide with the November FinTech Festival. See [[singapore-roundtable-september]].
-- **No low-cost outsourcing of modelling and delivery capability.** Janus will not outsource modelling or delivery work to low-cost geographies such as the Philippines or Thailand; AI does the production work and a locally hired reviewer checks the output. See [[no-low-cost-outsourcing-of-modelling]].
-- **LinkedIn six-month pilot package approved for hiring.** Janus will take the LinkedIn six-month pilot recruitment package at $8,926, covering one licence, four reusable job postings and a LinkedIn Life employer-branding page, payable upfront in at most two instalments. Not fully settled. See [[linkedin-pilot-hiring-package]].
-- **Publish the website at ~70% and iterate.** The new janusd.com site will be published once it is roughly 70% complete and improved continuously, rather than held back until every section is finished. Not fully settled. See [[website-publish-at-seventy-percent]].
-- **Steve Kramer starts in September, based with the client.** Steve Kramer's start is deferred from August to September and he will be deployed with the client in Singapore rather than brought to the Dubai office first. Not fully settled. See [[steve-kramer-start-september-singapore]].
-- **HR team member exited with pay in lieu of notice.** A named HR team member is being exited at the end of the month with salary to date, two weeks' notice paid in lieu and unused leave paid out, after a six-month period judged not to have worked. Not fully settled. See [[hr-exit-end-of-month-with-notice-in-lieu]].
+- **Monday boards restructured by department, not per person.** Monday.com boards will be organised by department rather than as per-person 1:1 boards, with multi-person departments sharing a single board. See monday-boards-by-department-not-person.
+- **Prime Radiant, not CRM or Monday, holds the reasoning.** Context, rationale, findings and open questions stay in the Prime Radiant meeting notes and are not duplicated into the CRM or Monday.com, which hold facts and task state only. Not fully settled. See prime-radiant-canonical-store-of-reasoning.
+- **Slack becomes the inter-department agent bus.** Departmental Prime Radiant vaults stay isolated, and Slack becomes the communication layer between them, with Prime Radiant bots moved from Michael's laptop onto the production Slack workspace. Not fully settled. See slack-as-inter-department-agent-bus.
+- **No free proofs of concept.** Janus will charge for proofs of concept; Keppel's Phase 1 POC has been formally accepted and Keppel has agreed to pay for it. See no-free-pocs.
+- **Keppel engaged as a 70/30 commercial partnership, not a vendor.** Keppel will be engaged as a commercial joint venture rather than a legal JV or a vendor relationship, with roughly a 70/30 net profit split in Keppel's favour and the platform presented as Keppel's, powered by Janus. Not fully settled. See keppel-commercial-joint-venture-70-30.
+- **Singapore roundtable stays in September.** The Singapore invitation-only roundtable will run in the third week of September rather than being deferred again to coincide with the November FinTech Festival. See singapore-roundtable-september.
+- **No low-cost outsourcing of modelling and delivery capability.** Janus will not outsource modelling or delivery work to low-cost geographies such as the Philippines or Thailand; AI does the production work and a locally hired reviewer checks the output. See no-low-cost-outsourcing-of-modelling.
+- **LinkedIn six-month pilot package approved for hiring.** Janus will take the LinkedIn six-month pilot recruitment package at $8,926, covering one licence, four reusable job postings and a LinkedIn Life employer-branding page, payable upfront in at most two instalments. Not fully settled. See linkedin-pilot-hiring-package.
+- **Publish the website at ~70% and iterate.** The new janusd.com site will be published once it is roughly 70% complete and improved continuously, rather than held back until every section is finished. Not fully settled. See website-publish-at-seventy-percent.
+- **Steve Kramer starts in September, based with the client.** Steve Kramer's start is deferred from August to September and he will be deployed with the client in Singapore rather than brought to the Dubai office first. Not fully settled. See steve-kramer-start-september-singapore.
+- **HR team member exited with pay in lieu of notice.** A named HR team member is being exited at the end of the month with salary to date, two weeks' notice paid in lieu and unused leave paid out, after a six-month period judged not to have worked. Not fully settled. See hr-exit-end-of-month-with-notice-in-lieu.
 
 ## Action items
 
@@ -291,8 +291,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- related: [[2026-07-24-it-team-meeting]] — Michael opened a meeting note in Obsidian from the previous Friday's discussion with the IT team about access and action items
-- related: [[2026-07-27-town-hall]] — Andrew referenced notes he took during the town hall the same morning where the BIM offering was presented
+- related: 2026-07-24-it-team-meeting — Michael opened a meeting note in Obsidian from the previous Friday's discussion with the IT team about access and action items
+- related: 2026-07-27-town-hall — Andrew referenced notes he took during the town hall the same morning where the BIM offering was presented
 
 ## Tool mentions
 
@@ -305,12 +305,12 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[aws]] — live production environment with a temporary access route opened for China-based developers
 - [[tencent-cloud]] — still hosts the BIM family library, test environment, source repository and image storage
 - [[linkedin]] — six-month recruitment pilot package approved at $8,926 covering one licence, four job postings and a Life page
-- [[singlife]] — emerged as the competitive Singapore health insurance option against AIA
+- singlife — emerged as the competitive Singapore health insurance option against AIA
 - [[aia]] — previously preferred Singapore health insurer, now roughly three times Singlife's company cash outlay
 - [[tmf-group]] — Dubai-based payroll provider proposing a single package covering UK HMRC and Singapore CPF and IR8A
 - [[chatgpt]] — kept for Andrew because of image generation, with Codex offering a chat plus cowork split mirroring Claude
 - [[github]] — hosts the Prime Radiant version, visible only to three people, raised in the confidentiality discussion
-- [[remarkable]] — current destination for Bonaventure's briefing output, which does not yet read Monday
+- remarkable — current destination for Bonaventure's briefing output, which does not yet read Monday
 
 ## People review
 

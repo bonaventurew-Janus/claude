@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 31bb31196a27911a
+stub_fill_body_sha: 83c2831368edcafd
 ---
 
 # Iso Process Mapping
@@ -23,8 +23,8 @@ Convert Janus's real departmental processes into structured, ISO-shaped forms/fl
 
 ## Key decisions
 
-- [[iso-start-with-one-sample-flow]] — Start ISO mapping with one simple sample flow (model verification) via [[simon-tarskih]], rather than mapping every process at once.
-- [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]] — Scope the ISO mandate to internal process mapping and embedding into AI agents, not investor-driven certification.
+- iso-start-with-one-sample-flow — Start ISO mapping with one simple sample flow (model verification) via [[simon-tarskih]], rather than mapping every process at once.
+- iso-mandate-scoped-to-internal-process-and-agents-not-certification — Scope the ISO mandate to internal process mapping and embedding into AI agents, not investor-driven certification.
 
 ## Status
 

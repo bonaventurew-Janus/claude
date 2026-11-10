@@ -36,6 +36,7 @@ meeting_qa_score: 0.9
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
 reparse_requested: people-labels
 digest_body_sha: 90523fde76575b55
+related: [p-to-j-transition, persagy]
 ---
 
 # P-to-J Transition CEO Weekly — 17 Feb 2026

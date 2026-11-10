@@ -28,6 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9796c2e70aacec4f
 digest_body_sha: 85f8d4a71e8ced2e
+related: [prime-radiant]
 ---
 
 # AI Native CEO: Decision Layer and Value Metrics — 9 Nov 2026

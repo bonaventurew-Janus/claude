@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: db5553c55daad987
+stub_fill_body_sha: 2d0e1926c2629918
 ---
 
 # Singapore Marketing Launch
@@ -23,12 +23,12 @@ Build the Singapore-facing client collateral and event programme — a client on
 
 ## Key decisions
 
-- [[hold-video-until-leaflets-defined]] — hold the client video until the leaflets are defined
-- [[single-generic-client-one-pager]] — one generic client one-pager instead of split owner/operator suites
-- [[poc-framed-as-client-technical-due-diligence]] — position the POC as the client's own technical due diligence
-- [[nda-before-poc-building-selection]] — sign the NDA before nominating a POC building
-- [[roundtable-topic-data-silos-to-predictive-correlation]] — keep the data-silo-to-predictive-correlation roundtable topic
-- [[no-printed-collateral-by-default]] — no printed handouts by default
+- hold-video-until-leaflets-defined — hold the client video until the leaflets are defined
+- single-generic-client-one-pager — one generic client one-pager instead of split owner/operator suites
+- poc-framed-as-client-technical-due-diligence — position the POC as the client's own technical due diligence
+- nda-before-poc-building-selection — sign the NDA before nominating a POC building
+- roundtable-topic-data-silos-to-predictive-correlation — keep the data-silo-to-predictive-correlation roundtable topic
+- no-printed-collateral-by-default — no printed handouts by default
 
 ## Status
 

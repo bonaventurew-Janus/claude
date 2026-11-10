@@ -29,12 +29,12 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steveg, unidentified-jona]
 people_binding_sha: 746fc8d6eaa9ffe2
 reparse_requested: people-labels
-digest_body_sha: 1c21fe42b4291833
+digest_body_sha: 22f05a26eef653f5
 ---
 
 # CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026
 
-**Source:** Fireflies recording, 85 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[michael-bruck|Michael Bruck]], [[joyce-woo|Joyce Woo]], [[janus-legal-team|Janus Legal Team]], [[jdg-cr02-dxb-office-voice-1|Jdg Cr02 Dxb Office Voice 1]], [[jdg-cr02-dxb-office-voice-2|Jdg Cr02 Dxb Office Voice 2]], [[theresa-wong|Theresa Wong]], [[rosa-wu|Rosa Wu]], [[emma-mccall|Emma McCall]], [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 85 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[michael-bruck|Michael Bruck]], [[joyce-woo|Joyce Woo]], Janus Legal Team, Jdg Cr02 Dxb Office Voice 1, Jdg Cr02 Dxb Office Voice 2, [[theresa-wong|Theresa Wong]], [[rosa-wu|Rosa Wu]], [[emma-mccall|Emma McCall]], [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -42,11 +42,11 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
 
 ## Decisions and directions
 
-- **Raise at a regional holding company instead of market by market.** The board has approved setting up a regional holding company, and Janus Digital will raise capital at that holdco rather than raising a separate round for each market. See [[regional-holding-company-for-fundraising]].
-- **Concentrate POC delivery in Singapore and London.** Janus Digital will run its proofs of concept in Singapore and London where it has people and will sell anonymised results into other markets, instead of standing up a POC in each new market. See [[concentrate-pocs-in-singapore-and-london]].
-- **Hire for domain depth, not adaptability, in UK delivery roles.** For the UK solution-delivery and project-management hires, Janus Digital will take the candidate with the deepest domain experience rather than a less experienced candidate with more appetite to learn. Not fully settled: it is a direction given in discussion rather than an offer made - no candidate was chosen, and the interviewer's open question about how face-to-face training fits the certification model is still undefined. See [[hire-for-domain-depth-in-uk-delivery-roles]].
-- **Scope the Endura build as a closed knowledge bank on one deal, not a product line.** Janus Digital will give the Endura team a segregated slice of its own AWS environment running a closed knowledge bank, scoped to carrying a single live deal through to investment committee, rather than building them a product line. Not fully settled: michael Bruck still has to confirm with Naz and John what capability can actually be brought up, and the two agreed to continue the resourcing discussion the following day. See [[endura-closed-knowledge-bank-mvp-scope]].
-- **Drop the Oman bitcoin-mining opportunity on power cost.** The bitcoin-mining opportunity in Oman is off the table because electricity there is too expensive, and the team will instead look at data centres in Johor, Malaysia. Not fully settled: reported as already settled rather than discussed, and the location was heard as Omar - read as Oman from the surrounding context - so the geography should be confirmed before this is relied on. See [[drop-oman-bitcoin-mining-opportunity]].
+- **Raise at a regional holding company instead of market by market.** The board has approved setting up a regional holding company, and Janus Digital will raise capital at that holdco rather than raising a separate round for each market. See regional-holding-company-for-fundraising.
+- **Concentrate POC delivery in Singapore and London.** Janus Digital will run its proofs of concept in Singapore and London where it has people and will sell anonymised results into other markets, instead of standing up a POC in each new market. See concentrate-pocs-in-singapore-and-london.
+- **Hire for domain depth, not adaptability, in UK delivery roles.** For the UK solution-delivery and project-management hires, Janus Digital will take the candidate with the deepest domain experience rather than a less experienced candidate with more appetite to learn. Not fully settled: it is a direction given in discussion rather than an offer made - no candidate was chosen, and the interviewer's open question about how face-to-face training fits the certification model is still undefined. See hire-for-domain-depth-in-uk-delivery-roles.
+- **Scope the Endura build as a closed knowledge bank on one deal, not a product line.** Janus Digital will give the Endura team a segregated slice of its own AWS environment running a closed knowledge bank, scoped to carrying a single live deal through to investment committee, rather than building them a product line. Not fully settled: michael Bruck still has to confirm with Naz and John what capability can actually be brought up, and the two agreed to continue the resourcing discussion the following day. See endura-closed-knowledge-bank-mvp-scope.
+- **Drop the Oman bitcoin-mining opportunity on power cost.** The bitcoin-mining opportunity in Oman is off the table because electricity there is too expensive, and the team will instead look at data centres in Johor, Malaysia. Not fully settled: reported as already settled rather than discussed, and the location was heard as Omar - read as Oman from the surrounding context - so the geography should be confirmed before this is relied on. See drop-oman-bitcoin-mining-opportunity.
 
 ## Action items
 
@@ -203,17 +203,17 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[long-harbour]] — has agreed to a POC; three buildings to walk through during the London trip
 - Vendor: [[resorts-world-sentosa]] — meeting on next week's agenda with Chen Hao joining
 - Vendor: [[sunway]] — Malaysian group raised as a prospect; the listed entities in the group identified as the way in
-- Person: [[andrew-hockyard]] — named as one of the main Endura counterparts for the engagement
+- Person: andrew-hockyard — named as one of the main Endura counterparts for the engagement
 - Person: [[richard-livingston]] — has offered GBP 50 million for Europe, which the holdco structure is designed to accept
-- Person: [[michael-yao]] — runs post-acquisition efficiency at Endura; identified as a second entry point
-- Person: [[michael-chong]] — named as one of the main Endura counterparts for the engagement
+- Person: michael-yao — runs post-acquisition efficiency at Endura; identified as a second entry point
+- Person: michael-chong — named as one of the main Endura counterparts for the engagement
 - Concept candidate: Knowledge Ip As Asset Class — the CEO's stated endgame: decouple the knowledge and decisions from the physical building and make that IP an asset class, because the hard asset is worth nothing by comparison
 
 ## Tool mentions
 
 - [[claude]] — used by the CEO to produce a marketing video derivative, script and voice selection, and cited for new motion-animation capability
 - [[elevenlabs]] — voiceover generation for the marketing video; the chosen voice was judged wrong
-- [[higgsfield]] — AI video tool used by Andrew for the original videos (heard as Higsfield)
+- higgsfield — AI video tool used by Andrew for the original videos (heard as Higsfield)
 - [[aws]] — proposed host for a segregated slice of the environment to run the Endura closed knowledge bank
 - [[meos]] — the system Michael Bruck would take over and present on the JLL call if the CEO's connection drops
 

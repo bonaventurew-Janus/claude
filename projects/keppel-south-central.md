@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 89d3d8a77c0b0ba4
+stub_fill_body_sha: 68cd1385cd46e1de
 ---
 
 # Keppel South Central
@@ -23,7 +23,7 @@ Serve as Janus's Singapore beachhead and reference building/market lab: the phys
 
 ## Key decisions
 
-- [[keppel-commercial-joint-venture-70-30]] — Keppel is engaged as a commercial (not legal) 70/30 joint venture: Keppel keeps 70% and Janus takes 30% of outcome-based value delivered, with Keppel Urban Solutions selling the platform into its own portfolio, on its own P&L, powered by Janus.
+- keppel-commercial-joint-venture-70-30 — Keppel is engaged as a commercial (not legal) 70/30 joint venture: Keppel keeps 70% and Janus takes 30% of outcome-based value delivered, with Keppel Urban Solutions selling the platform into its own portfolio, on its own P&L, powered by Janus.
 
 ## Status
 

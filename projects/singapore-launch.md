@@ -12,7 +12,7 @@ related: [2026-05-25-townhall-singapore-launch-ai-tooling]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: f72dab18e4c58274
+stub_fill_body_sha: 695259aefe03e8f4
 ---
 
 # Singapore Launch
@@ -23,11 +23,11 @@ Launch Singapore as Janus's first international market — commercial pipeline, 
 
 ## Key decisions
 
-- [[singapore-first-market]] — focus on Singapore as the first market (2026-05-11).
-- [[joyce-owns-setup-in-the-box]] — Joyce Woo owns the Singapore "setup in the box" (templates, NDA, Asana) (2026-05-11).
-- [[singapore-as-department-function]] — treat the Singapore office as a department-level function (2026-05-18).
-- [[push-roundtable-to-september]] — push the Singapore investor roundtable from July to early September (2026-05-18).
-- [[uk-delivery-sequenced-behind-singapore-until-q4]] — UK delivery stays sequenced behind Singapore, Q4 at the earliest (2026-06-05).
+- singapore-first-market — focus on Singapore as the first market (2026-05-11).
+- joyce-owns-setup-in-the-box — Joyce Woo owns the Singapore "setup in the box" (templates, NDA, Asana) (2026-05-11).
+- singapore-as-department-function — treat the Singapore office as a department-level function (2026-05-18).
+- push-roundtable-to-september — push the Singapore investor roundtable from July to early September (2026-05-18).
+- uk-delivery-sequenced-behind-singapore-until-q4 — UK delivery stays sequenced behind Singapore, Q4 at the earliest (2026-06-05).
 
 ## Status
 

@@ -36,12 +36,12 @@ meeting_qa_blocked_on: person_merge
 fact_checked_at: 2026-11-06
 fact_checked_claims: 7
 reparse_requested: people-labels
-digest_body_sha: 8157b12d51ce69a7
+digest_body_sha: 5cce3685ae7de5a1
 ---
 
 # Commercial and CEO Role JD Update — 27 Oct 2026
 
-**Source:** Fireflies recording, 24 minutes, with [[Bonaventure|Bonaventure]], [[Michael Long|Michael Long]], [[Bonaventure Wong|Bonaventure Wong]], [[Matt De Castro Silva|Matt De Castro Silva]], [[bonaventure-wong|Bonaventure]] and [[michael-long|Michael Long]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 24 minutes, with Bonaventure, Michael Long, Bonaventure Wong, Matt De Castro Silva, [[bonaventure-wong|Bonaventure]] and [[michael-long|Michael Long]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -51,11 +51,11 @@ The profile argument was settled by the go-to-market reality Bonaventure describ
 
 ## Decisions and directions
 
-- **Hire a Head of Commercial for an existing relationship book, not for hunting.** The Head of Commercial brief is a farmer profile who already holds relationships with GPs, real estate funds, REITs, asset managers and developers, in the way private and investment banks hire for a client book. See [[head-of-commercial-hires-an-existing-relationship-book]].
-- **Target client-side strategy and transformation contacts, not facilities management.** Candidate sourcing for the Head of Commercial moves off the facilities management and BMS layer and onto the client account and AI or digital transformation layer inside CBRE, JLL and Knight Frank. Not fully settled: bonaventure softened the line mid-meeting by allowing that FM-contact candidates are halfway there, so the sourcing filter is a preference rather than a hard exclusion. See [[target-client-side-transformation-not-facilities-management]].
+- **Hire a Head of Commercial for an existing relationship book, not for hunting.** The Head of Commercial brief is a farmer profile who already holds relationships with GPs, real estate funds, REITs, asset managers and developers, in the way private and investment banks hire for a client book. See head-of-commercial-hires-an-existing-relationship-book.
+- **Target client-side strategy and transformation contacts, not facilities management.** Candidate sourcing for the Head of Commercial moves off the facilities management and BMS layer and onto the client account and AI or digital transformation layer inside CBRE, JLL and Knight Frank. Not fully settled: bonaventure softened the line mid-meeting by allowing that FM-contact candidates are halfway there, so the sourcing filter is a preference rather than a hard exclusion. See target-client-side-transformation-not-facilities-management.
 - **Run the CEO search outside real estate, on digital transformation profiles.** The CEO search leaves REIT and CRE candidates behind and targets strategy and transformation consultants who have moved into traditional businesses, with the search framed as digital rather than AI. See [[ceo-search-runs-outside-real-estate-on-transformation-profiles]].
-- **Split the commercial and CEO mandates by time horizon, with no overlap.** The Head of Commercial owns the short horizon, roughly three to twelve months, taking a POC through to contract, while the CEO owns the eighteen-month transformation and getting clients onto the wider commercialisation. See [[split-commercial-and-ceo-mandates-by-horizon]].
-- **Go to market through the real estate operators, not direct to occupiers.** Janus sells through CBRE and JLL as the operators who bespoke services to their occupier clients, rather than approaching those occupiers directly. See [[go-to-market-through-operators-not-direct-to-occupiers]].
+- **Split the commercial and CEO mandates by time horizon, with no overlap.** The Head of Commercial owns the short horizon, roughly three to twelve months, taking a POC through to contract, while the CEO owns the eighteen-month transformation and getting clients onto the wider commercialisation. See split-commercial-and-ceo-mandates-by-horizon.
+- **Go to market through the real estate operators, not direct to occupiers.** Janus sells through CBRE and JLL as the operators who bespoke services to their occupier clients, rather than approaching those occupiers directly. See go-to-market-through-operators-not-direct-to-occupiers.
 
 ## Action items
 
@@ -171,9 +171,9 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[procter-and-gamble]] — China POC client and the route into a JLL proof of concept
 - Vendor: [[demandlogic]] — cited as a comparable commercial profile
 - Vendor: [[meos]] — named as the entry product for the commercial hire's domain
-- Person: [[sarah-shaw]] — named as the CBRE AI strategy contact whose profile becomes a sourcing template
-- Person: [[james-fawcett]] — named as JLL global digital transformation lead in London, decision maker for the group
-- Person: [[dan-dixon]] — named as Knight Frank head of Asia Pacific markets, in conversation about the London commercial role
+- Person: sarah-shaw — named as the CBRE AI strategy contact whose profile becomes a sourcing template
+- Person: james-fawcett — named as JLL global digital transformation lead in London, decision maker for the group
+- Person: dan-dixon — named as Knight Frank head of Asia Pacific markets, in conversation about the London commercial role
 
 ## Tool mentions
 

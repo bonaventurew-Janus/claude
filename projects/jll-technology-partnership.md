@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 4c7e411faf656a42
+stub_fill_body_sha: 3dfcc3019d9a9672
 ---
 
 # Jll Technology Partnership
@@ -23,7 +23,7 @@ Position Janus as JLL's AI/data technology partner — cleaning JLL's uncleaned 
 
 ## Key decisions
 
-- [[focus-markets-uk-singapore]] — UK and Singapore set as Janus's focus markets, the geographies where the JLL relationship is being tested via proof-of-concept work.
+- focus-markets-uk-singapore — UK and Singapore set as Janus's focus markets, the geographies where the JLL relationship is being tested via proof-of-concept work.
 
 (No decision page yet tracks the JLL commercial/legal terms themselves; as of 2026-08-11 that framework was still being drafted — see Status.)
 

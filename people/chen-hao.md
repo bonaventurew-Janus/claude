@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: e3d50d230bfb3ead
+stub_fill_body_sha: 570ffa3c635a5a8a
 ---
 
 # Chen Hao
@@ -43,7 +43,7 @@ Chen Hao's hire closed sometime between the 2026-09-18 funding-and-hiring review
 
 - [[singapore-hiring]]
 - [[singapore-market-entry]]
-- [[singapore-hiring-onboards-from-january]]
+- singapore-hiring-onboards-from-january
 - [[learning-tracks-certification-programme]]
 - [[resorts-world-sentosa]]
 

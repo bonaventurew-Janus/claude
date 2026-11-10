@@ -27,7 +27,7 @@ original_title: HR meeting
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 2ab927e54dc4c7ca
-digest_body_sha: db7108d4d67275b4
+digest_body_sha: 13f060deb117e97c
 ---
 
 # HR Recruitment Collateral and Hiring Bar Review — 2 Sep 2026
@@ -40,12 +40,12 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
 
 ## Decisions and directions
 
-- **Head of Marketing spec shifts to commercial and investor collateral.** The marketing "number two" hire will be specified around producing commercial, business-development and investor-facing pitch collateral for high-touch conversations, not brand, campaign or account-based-marketing work. See [[marketing-number-two-commercial-collateral-profile]].
-- **Keep the marketing pipeline moving instead of pausing for a re-spec.** The existing marketing candidates stay in process and decisions get made now, rather than holding the pipeline while the hiring manager re-assesses the role. Not fully settled. See [[continue-marketing-candidate-pipeline-despite-respec]].
-- **Add a live do-the-work AI assessment as a final interview stage.** Late-stage candidates will be given real company context and asked to build a deliverable live on their own AI tools, while one or two interviewers watch, probe and record. See [[live-ai-tool-assessment-final-interview-stage]].
-- **CEO one-pager becomes the source content for recruitment collateral.** The CEO-authored company one-pager is released to the recruitment team as the source material for candidate-facing content and as a pre-interview read for senior candidates. See [[ceo-one-pager-as-recruitment-collateral-source]].
-- **CEO takes the final interview stage for the marketing number two hire.** Bonaventure will personally take the final stage for the marketing number two candidate, after the recruiter/hiring-manager stage and the assessment panel. See [[ceo-final-interview-for-marketing-number-two]].
-- **Domain knowledge stays the top hiring priority over AI literacy.** Domain knowledge remains the first hiring filter and AI proficiency is assessed as a second criterion, rather than inverting the order to AI-literacy-first. Not fully settled. See [[domain-knowledge-over-ai-literacy-for-now]].
+- **Head of Marketing spec shifts to commercial and investor collateral.** The marketing "number two" hire will be specified around producing commercial, business-development and investor-facing pitch collateral for high-touch conversations, not brand, campaign or account-based-marketing work. See marketing-number-two-commercial-collateral-profile.
+- **Keep the marketing pipeline moving instead of pausing for a re-spec.** The existing marketing candidates stay in process and decisions get made now, rather than holding the pipeline while the hiring manager re-assesses the role. Not fully settled. See continue-marketing-candidate-pipeline-despite-respec.
+- **Add a live do-the-work AI assessment as a final interview stage.** Late-stage candidates will be given real company context and asked to build a deliverable live on their own AI tools, while one or two interviewers watch, probe and record. See live-ai-tool-assessment-final-interview-stage.
+- **CEO one-pager becomes the source content for recruitment collateral.** The CEO-authored company one-pager is released to the recruitment team as the source material for candidate-facing content and as a pre-interview read for senior candidates. See ceo-one-pager-as-recruitment-collateral-source.
+- **CEO takes the final interview stage for the marketing number two hire.** Bonaventure will personally take the final stage for the marketing number two candidate, after the recruiter/hiring-manager stage and the assessment panel. See ceo-final-interview-for-marketing-number-two.
+- **Domain knowledge stays the top hiring priority over AI literacy.** Domain knowledge remains the first hiring filter and AI proficiency is assessed as a second criterion, rather than inverting the order to AI-literacy-first. Not fully settled. See domain-knowledge-over-ai-literacy-for-now.
 
 ## Action items
 
@@ -165,9 +165,9 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[linkedin]] — main sourcing and employer-brand channel discussed throughout
 - Vendor: [[jll]] — named among the facilities-management majors whose adoption would cascade platform presence across markets
 - Vendor: [[keppel]] — referenced as an existing joint venture illustrating the operator-partnership commercial model
-- Decision: [[hire-head-of-commercial-singapore]] — the Singapore commercial leadership hire revisited here, including whether the role is CEO or head of commercial
-- Decision: [[marketing-hire-csuite-profile]] — prior marketing hire profile that this meeting re-specified toward commercial and investor collateral
-- Decision: [[candidate-live-walkthrough-call]] — prior decision on live candidate walkthroughs, extended here into a do-the-work AI assessment stage
+- Decision: hire-head-of-commercial-singapore — the Singapore commercial leadership hire revisited here, including whether the role is CEO or head of commercial
+- Decision: marketing-hire-csuite-profile — prior marketing hire profile that this meeting re-specified toward commercial and investor collateral
+- Decision: candidate-live-walkthrough-call — prior decision on live candidate walkthroughs, extended here into a do-the-work AI assessment stage
 
 ## Tool mentions
 

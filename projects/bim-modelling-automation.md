@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: a500f2092dc49874
+stub_fill_body_sha: 0a86aabc07c74dfe
 ---
 
 # Bim Modelling Automation
@@ -23,7 +23,7 @@ Remove Janus's dependence on third-party BIM modelling — named as the single b
 
 ## Key decisions
 
-- [[bim-as-sole-engineering-priority]] — Steve works on BIM and nothing else until file-format handling is solved; all other platform work is deferred (2026-09-14, same-day companion meeting to this project's own source).
+- bim-as-sole-engineering-priority — Steve works on BIM and nothing else until file-format handling is solved; all other platform work is deferred (2026-09-14, same-day companion meeting to this project's own source).
 
 ## Status
 

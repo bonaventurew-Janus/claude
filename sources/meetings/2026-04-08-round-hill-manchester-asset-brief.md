@@ -36,7 +36,7 @@ meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 related: [round-hill, manchester-asset, round-hill-capital]
-digest_body_sha: ad478333f5518404
+digest_body_sha: 2f600524a6c6b330
 ---
 
 # Round Hill Manchester Asset Brief — 8 Apr 2026
@@ -49,8 +49,8 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 
 ## Decisions and directions
 
-- **Scope the Round Hill Manchester engagement as a pre-POC asset assessment, not a POC.** Janus will approach the Round Hill Manchester apartment as a pre-POC assessment of what can be done with the property, rather than running a proof of concept. See [[round-hill-manchester-pre-poc-scope]].
-- **Request Manchester asset data from Round Hill via a structured questionnaire.** The next step agreed on the call is to produce a questionnaire for Round Hill to complete so Janus can obtain the missing income, cost and energy data for the Manchester apartment. Not fully settled. See [[round-hill-manchester-data-questionnaire]].
+- **Scope the Round Hill Manchester engagement as a pre-POC asset assessment, not a POC.** Janus will approach the Round Hill Manchester apartment as a pre-POC assessment of what can be done with the property, rather than running a proof of concept. See round-hill-manchester-pre-poc-scope.
+- **Request Manchester asset data from Round Hill via a structured questionnaire.** The next step agreed on the call is to produce a questionnaire for Round Hill to complete so Janus can obtain the missing income, cost and energy data for the Manchester apartment. Not fully settled. See round-hill-manchester-data-questionnaire.
 
 ## Action items
 
@@ -135,7 +135,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[microsoft-excel]] — the only Manchester asset data shared so far is a spreadsheet of room prices, with no cost or energy detail
+- microsoft-excel — the only Manchester asset data shared so far is a spreadsheet of room prices, with no cost or energy detail
 
 ## People review
 

@@ -10,7 +10,7 @@ departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm,
 status: observed
 stated_by:
 sources: [2026-10-08-keppel-nda-ip-clause-deadlock-debrief]
-related: [keppel-poc-extension, keppel-key-account, keppel-poc]
+related: [keppel-poc-extension, keppel-key-account, keppel-poc, keppel]
 confidence: high
 ---
 

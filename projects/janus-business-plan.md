@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 83c3bd05447455aa
+stub_fill_body_sha: 9345f2cfa693baad
 ---
 
 # Janus Business Plan
@@ -25,10 +25,10 @@ Produce the document Janus uses to talk to strategic investors: a condensed vers
 
 ## Key decisions
 
-- [[business-plan-audience-strategic-investors]] — The business plan is written for strategic investors, not a general audience.
-- [[singapore-business-plan-as-market-template]] — The Singapore business plan becomes the base template other markets adapt.
-- [[singapore-first-year-focus-existing-accounts]] — The plan's first-12-month framing for Singapore is deepening usage with existing key accounts and the strategic-investor portfolio, not chasing new clients.
-- [[joyce-woo-singapore-ceo-mandate]] — Joyce Woo's mandate as CEO for Singapore, representing Bonaventure Wong, was settled in the same conversation that reviewed the plan.
+- business-plan-audience-strategic-investors — The business plan is written for strategic investors, not a general audience.
+- singapore-business-plan-as-market-template — The Singapore business plan becomes the base template other markets adapt.
+- singapore-first-year-focus-existing-accounts — The plan's first-12-month framing for Singapore is deepening usage with existing key accounts and the strategic-investor portfolio, not chasing new clients.
+- joyce-woo-singapore-ceo-mandate — Joyce Woo's mandate as CEO for Singapore, representing Bonaventure Wong, was settled in the same conversation that reviewed the plan.
 
 ## Status
 

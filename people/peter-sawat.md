@@ -14,14 +14,14 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: abbed9b0b7afe990
+stub_fill_body_sha: e5d730ca8347605e
 ---
 
 # Peter Sawat
 
 ## Role
 
-As of 2026-08-11, Peter Sawat is being onboarded as Janus's legal counsel. The exact shape of the role was unsettled through mid-2026 — as of 2026-07-10 Finance was still asking whether he would join as full-time General Counsel or part-time with equity — and the arrangement that emerged is a consultancy engagement on pro-rated pay until he can move full-time, with full-time timing tied to Janus operating in five to ten countries (decision: [[peter-engaged-as-consultancy-until-full-time]]). He is referred to internally as "our legal guy" / company legal, reporting into the CEO relationship rather than a formal department.
+As of 2026-08-11, Peter Sawat is being onboarded as Janus's legal counsel. The exact shape of the role was unsettled through mid-2026 — as of 2026-07-10 Finance was still asking whether he would join as full-time General Counsel or part-time with equity — and the arrangement that emerged is a consultancy engagement on pro-rated pay until he can move full-time, with full-time timing tied to Janus operating in five to ten countries (decision: peter-engaged-as-consultancy-until-full-time). He is referred to internally as "our legal guy" / company legal, reporting into the CEO relationship rather than a formal department.
 
 ## Org / affiliation
 
@@ -29,7 +29,7 @@ External contact, not yet a Janus employee. Formerly global head of legal at Mub
 
 ## What they do
 
-- Provides legal support across several live workstreams: he was engaged specifically as legal support for the China private equity mandate (decision: [[engage-peter-sawat-as-legal-support]]), which begins with an NDA and then a commercial/legal structure with a sovereign-LP-backed owner.
+- Provides legal support across several live workstreams: he was engaged specifically as legal support for the China private equity mandate (decision: engage-peter-sawat-as-legal-support), which begins with an NDA and then a commercial/legal structure with a sovereign-LP-backed owner.
 - Tasked, alongside [[jon-austin]], with drafting the legal and commercial framework for the JLL/Keppel partner-delivery arrangement so the shared platform model stays auditable.
 - His own Mubadala relationship is being used to try to open Mubadala as a client account, extending Janus's scope there beyond asset and property management into ground-up transformation of internal processes and the tech stack, starting with an NDA. He is also cited as having relationships with other sovereign institutions, including [[temasek]] and [[adia]].
 - Advises on compensation/equity structuring: [[michael-long]] is to bring him a phantom-share and long-term incentive proposal (for the regional IR hire comp design) for review and a proposal back to Bonaventure.
@@ -47,8 +47,8 @@ External, high-trust contact with a direct relationship to CEO [[bonaventure-won
 - [[mubadala]] — former employer; target client account his relationship is meant to open
 - [[temasek]] — sovereign institution he has dealt with
 - [[adia]] — sovereign institution he has dealt with
-- [[engage-peter-sawat-as-legal-support]] — decision engaging him for the China PE mandate
-- [[peter-engaged-as-consultancy-until-full-time]] — decision on his engagement structure
+- engage-peter-sawat-as-legal-support — decision engaging him for the China PE mandate
+- peter-engaged-as-consultancy-until-full-time — decision on his engagement structure
 
 ## Sources
 

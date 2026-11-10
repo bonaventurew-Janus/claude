@@ -30,7 +30,7 @@ parent_meeting: 2026-10-27-certification-programme-planning
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8677acf6b9761bf6
-digest_body_sha: 47759513a1062c33
+digest_body_sha: 0d1b3716e1e1c2ec
 ---
 
 # Certification Programme CEO Check-in — 28 Oct 2026
@@ -47,9 +47,9 @@ Bonaventure also reset the BIM work. After walking through the build with Steve 
 
 - **Measure production time on one clean learning module before committing to the certification timeline.** Rather than extrapolate from the trial module, Emma will build one clean module for a new task with the production tools and use that as the baseline for estimating the rest, scaled by task complexity. See [[baseline-module-production-time-before-committing-certification-timeline]].
 - **Give Steve until the end of November to wire the BIM front end and get it exporting.** After reassessing the earlier judgement, Bonaventure kept Steve on the BIM work with a single deliverable and a hard gate at the end of November, while the search for a BIM modeller continues. Not fully settled: emma accepted the second chance but left permanent-versus-contract explicitly open for after that review, so the arrangement beyond end of November is unsettled. See [[bim-build-end-of-november-gate]].
-- **Hand the certification production tooling over to Emma.** The production tools used to build learning modules move from Michael and Jihad to Emma, with the handover procedure starting in the next couple of days. Not fully settled: agreed in the previous afternoon's session with Michael and Jihad and reported here rather than re-decided, and it is still conditional on the trial module's final build being completed with her. See [[hand-certification-production-tooling-to-training]].
-- **Build one clean learning module end to end before quoting a production timeline.** A fresh learning module for a single task will be built start to finish to produce a representative production time, which is then extrapolated by task complexity instead of estimated. Not fully settled: agreed in the prior day's session with Michael and Jihad and reported here; the measurement itself depends on the tooling handover completing first. See [[measure-one-clean-module-before-quoting-timeline]].
-- **Prototype the production process, not just the modules, before going full steam.** The team keeps prototyping the way modules are made as well as the modules themselves, to get a stable production foundation before scaling output. See [[prototype-production-process-before-scaling]].
+- **Hand the certification production tooling over to Emma.** The production tools used to build learning modules move from Michael and Jihad to Emma, with the handover procedure starting in the next couple of days. Not fully settled: agreed in the previous afternoon's session with Michael and Jihad and reported here rather than re-decided, and it is still conditional on the trial module's final build being completed with her. See hand-certification-production-tooling-to-training.
+- **Build one clean learning module end to end before quoting a production timeline.** A fresh learning module for a single task will be built start to finish to produce a representative production time, which is then extrapolated by task complexity instead of estimated. Not fully settled: agreed in the prior day's session with Michael and Jihad and reported here; the measurement itself depends on the tooling handover completing first. See measure-one-clean-module-before-quoting-timeline.
+- **Prototype the production process, not just the modules, before going full steam.** The team keeps prototyping the way modules are made as well as the modules themselves, to get a stable production foundation before scaling output. See prototype-production-process-before-scaling.
 
 ## This week
 
@@ -174,8 +174,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- parent: [[2026-10-27-certification-programme-planning]] — Bonaventure and Emma both refer to yesterday's call that brought all the parties together to set expectations and the longer delivery line
-- related: [[2026-10-27-certification-production-tools-handover]] — Emma describes a separate productive session yesterday afternoon with Michael and Jehad about the handover of the production tools, where the clean-module baseline was agreed
+- parent: 2026-10-27-certification-programme-planning — Bonaventure and Emma both refer to yesterday's call that brought all the parties together to set expectations and the longer delivery line
+- related: 2026-10-27-certification-production-tools-handover — Emma describes a separate productive session yesterday afternoon with Michael and Jehad about the handover of the production tools, where the clean-module baseline was agreed
 
 ## Tool mentions
 

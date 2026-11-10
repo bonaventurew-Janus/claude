@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michaelb, unidentified-steveg, unidentified-jona]
 people_binding_sha: 059943fe25c8dc8f
 reparse_requested: people-labels
-digest_body_sha: 38e8ded79f80c768
+digest_body_sha: 9230d1014f41b162
 ---
 
 # CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026
@@ -44,9 +44,9 @@ Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthl
 
 ## Decisions and directions
 
-- **Monday forum splits into a monthly town hall and a weekly C-suite session.** The Monday all-hands town hall moves to a monthly cadence and the weekly Monday slot becomes a C-suite strategy and delivery-tracking session. Not fully settled. See [[monday-forum-monthly-town-hall-weekly-c-suite]].
-- **Janus funds the proof of concept rather than billing the client.** Proof-of-concept engagements are paid for by Janus and delivered free to the counterparty, run as a gated journey the client can exit at any stage. See [[janus-funds-poc-not-billed-to-client]].
-- **Five POCs per market, converted to revenue, as the country KPI.** Every new market runs five proof of concepts, converts them into revenue and then repeats, targeting ten revenue-generating buildings in the first year as the country CEO's KPI. Not fully settled. See [[five-pocs-per-market-conversion-playbook]].
+- **Monday forum splits into a monthly town hall and a weekly C-suite session.** The Monday all-hands town hall moves to a monthly cadence and the weekly Monday slot becomes a C-suite strategy and delivery-tracking session. Not fully settled. See monday-forum-monthly-town-hall-weekly-c-suite.
+- **Janus funds the proof of concept rather than billing the client.** Proof-of-concept engagements are paid for by Janus and delivered free to the counterparty, run as a gated journey the client can exit at any stage. See janus-funds-poc-not-billed-to-client.
+- **Five POCs per market, converted to revenue, as the country KPI.** Every new market runs five proof of concepts, converts them into revenue and then repeats, targeting ten revenue-generating buildings in the first year as the country CEO's KPI. Not fully settled. See five-pocs-per-market-conversion-playbook.
 
 ## Action items
 
@@ -192,7 +192,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[coliwoo]] — serviced-apartment provider proposed for the Singapore rotation team
+- coliwoo — serviced-apartment provider proposed for the Singapore rotation team
 - [[wework]] — candidate Singapore office space, claimed to fit ten people
 - [[anthropic]] — cited as a frontier lab not solving the knowledge and context problem Janus is targeting
 - [[palantir]] — named with the large consultancies as the competitive set pitching federated data warehouses

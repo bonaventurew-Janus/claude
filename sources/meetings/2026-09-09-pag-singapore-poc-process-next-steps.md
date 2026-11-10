@@ -29,7 +29,7 @@ parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e3c9d9916ff05689
-digest_body_sha: 4d78227c3bed13bb
+digest_body_sha: 601ad20882586be0
 ---
 
 # PAG Singapore POC Process Next Steps — 9 Sep 2026
@@ -42,11 +42,11 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 
 ## Decisions and directions
 
-- **Send PAG the step-by-step POC process before any further pitching.** Janus will respond to PAG by sending the step-by-step POC and discovery process document, including the POC timeline that was never shown in the intro call, instead of more platform or marketing material. See [[send-pag-the-nine-step-poc-process]].
-- **Ask PAG for two or three candidate scenarios, not one.** Janus will ask PAG to nominate at least two or three buildings or scenarios to run discovery against rather than accepting a single use case. See [[request-multiple-poc-candidate-buildings]].
-- **Share the POC process material without waiting for an NDA.** The POC and discovery process material will be sent to PAG now, without an NDA in place, because PAG is already effectively inside the POC journey and the process steps themselves are not the sensitive asset. Not fully settled. See [[share-poc-process-material-before-nda]].
-- **Stop describing the POC as free.** Client-facing language will stop calling the proof of concept free and will instead frame it as a significant investment Janus is making in the client's building. Not fully settled. See [[stop-marketing-the-poc-as-free]].
-- **Client-facing POC collateral must fit one page.** The POC process leave-behind will be rewritten to fit a single page in plain language, with detail pushed to separate follow-on pages only once the client is engaged. Not fully settled. See [[one-page-limit-for-client-collateral]].
+- **Send PAG the step-by-step POC process before any further pitching.** Janus will respond to PAG by sending the step-by-step POC and discovery process document, including the POC timeline that was never shown in the intro call, instead of more platform or marketing material. See send-pag-the-nine-step-poc-process.
+- **Ask PAG for two or three candidate scenarios, not one.** Janus will ask PAG to nominate at least two or three buildings or scenarios to run discovery against rather than accepting a single use case. See request-multiple-poc-candidate-buildings.
+- **Share the POC process material without waiting for an NDA.** The POC and discovery process material will be sent to PAG now, without an NDA in place, because PAG is already effectively inside the POC journey and the process steps themselves are not the sensitive asset. Not fully settled. See share-poc-process-material-before-nda.
+- **Stop describing the POC as free.** Client-facing language will stop calling the proof of concept free and will instead frame it as a significant investment Janus is making in the client's building. Not fully settled. See stop-marketing-the-poc-as-free.
+- **Client-facing POC collateral must fit one page.** The POC process leave-behind will be rewritten to fit a single page in plain language, with detail pushed to separate follow-on pages only once the client is engaged. Not fully settled. See one-page-limit-for-client-collateral.
 
 ## Action items
 
@@ -116,7 +116,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Related
 
 - Vendor: [[pag]] — the client account this entire meeting is about
-- Person: [[andy-nicholson]] — PAG contact whose demand for step-by-step implementation detail drove the agenda
+- Person: andy-nicholson — PAG contact whose demand for step-by-step implementation detail drove the agenda
 - Person: [[elton-pag]] — PAG counterpart who gave the 5,000-person facility-management figure
 - Project: [[cross-street-exchange]] — 18 Cross Street named as one of PAG's two largest Singapore assets
 - Project: [[singapore-poc-programme]] — the PAG POC would run inside the Singapore POC programme
@@ -126,9 +126,9 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[keppel]] — Andy said he knows Keppel and would go and talk to them directly
 - Vendor: [[jll]] — PAG service provider and manager of 60 Anson
 - Vendor: [[cbre]] — PAG service provider of unclear scope
-- Decision: [[pag-declines-single-building-poc-pending-deployment-walkthrough]] — this meeting is the response to that prior-day decision
-- Decision: [[janus-funds-poc-not-billed-to-client]] — underpins the debate about whether to keep calling the POC free
-- Decision: [[poc-collateral-generic-and-templated]] — the one-page rewrite continues this collateral standard
+- Decision: pag-declines-single-building-poc-pending-deployment-walkthrough — this meeting is the response to that prior-day decision
+- Decision: janus-funds-poc-not-billed-to-client — underpins the debate about whether to keep calling the POC free
+- Decision: poc-collateral-generic-and-templated — the one-page rewrite continues this collateral standard
 
 ## Related meetings
 

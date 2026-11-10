@@ -12,7 +12,7 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-10-02
-stub_fill_body_sha: b333ff31bc2b0dff
+stub_fill_body_sha: 13f0a91269c21ddf
 ---
 
 # Ascott
@@ -37,7 +37,7 @@ No source yet confirms Ascott has actually engaged — it is a named target insi
 
 ## Related
 
-- [[move-all-poc-work-from-uae-to-singapore]] — the decision naming Ascott as one of the Singapore PoC targets
+- move-all-poc-work-from-uae-to-singapore — the decision naming Ascott as one of the Singapore PoC targets
 - [[shangri-la]], [[capitaland]], [[frasers-property]] — the other three named accounts in the same Singapore-concentration move
 - [[keppel]], [[adia]] — cited alongside Ascott as the sovereign-fund-scale client archetype behind the AAA-data pitch
 

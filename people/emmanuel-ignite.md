@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 18dd33056247a2ac
+stub_fill_body_sha: 9dd15f8063b6d638
 ---
 
 # Emmanuel (Ignite Selection)
@@ -39,7 +39,7 @@ Emmanuel is the external contact keeping two live Janus hiring pipelines moving:
 ## Related
 
 - [[ignite-selection]]
-- [[brian-mort]]
+- brian-mort
 - [[wayne-ang]]
 - [[mariam-mahmood]]
 - [[bonaventure-wong]]

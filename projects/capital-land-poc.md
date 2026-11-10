@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 6f7c42dfcc4f5682
+stub_fill_body_sha: c7353dba69ffcbd3
 ---
 
 # Capital Land Poc
@@ -21,12 +21,12 @@ A proof-of-concept engagement with CapitaLand Group — one of Asia's largest, m
 
 ## Goal
 
-Prove out Janus's device-control and AI reporting capability on a CapitaLand building well enough to convert an open-ended benchmarking exercise into a paying, KPI-bound commercial relationship — while competing head-to-head with incumbent vendor [[johnson-control]], who is running concurrent device control on the same property for comparison. CapitaLand is regarded internally as the "bigger prize" versus Keppel (see [[keppel-first-capitaland-later]]), partly because a CapitaLand relationship also opens a path into the UK market.
+Prove out Janus's device-control and AI reporting capability on a CapitaLand building well enough to convert an open-ended benchmarking exercise into a paying, KPI-bound commercial relationship — while competing head-to-head with incumbent vendor [[johnson-control]], who is running concurrent device control on the same property for comparison. CapitaLand is regarded internally as the "bigger prize" versus Keppel (see keppel-first-capitaland-later), partly because a CapitaLand relationship also opens a path into the UK market.
 
 ## Key decisions
 
-- [[keppel-first-capitaland-later]] — 2026-04-29: deliberately held off engaging Capital Land (even though achievable) in favor of prioritizing Keppel as the faster anchor win, to protect delivery capacity; Capital Land was to wait until the Keppel engagement was further along.
-- [[capital-land-poc-extension]] — 2026-06-09: extended the POC to year-end, with Janus and [[johnson-control]] alternating weekly device control on the same building to compare outcomes, added a new AI-report deliverable, and set cost recovery at $10,000/month. Decision explicitly frames this as needing clear KPIs and a Janus-controlled end date, not an open-ended arrangement.
+- keppel-first-capitaland-later — 2026-04-29: deliberately held off engaging Capital Land (even though achievable) in favor of prioritizing Keppel as the faster anchor win, to protect delivery capacity; Capital Land was to wait until the Keppel engagement was further along.
+- capital-land-poc-extension — 2026-06-09: extended the POC to year-end, with Janus and [[johnson-control]] alternating weekly device control on the same building to compare outcomes, added a new AI-report deliverable, and set cost recovery at $10,000/month. Decision explicitly frames this as needing clear KPIs and a Janus-controlled end date, not an open-ended arrangement.
 
 ## Status
 
@@ -45,7 +45,7 @@ Prove out Janus's device-control and AI reporting capability on a CapitaLand bui
 
 ## Related projects
 
-- [[keppel-poc]] — the comparable Singapore REIT/landlord POC thread; Janus deliberately sequenced Keppel first and Capital Land second (see [[keppel-first-capitaland-later]]), and both threads share the same underlying tension of converting an extended POC into a bounded, KPI-driven commercial deal rather than letting it drift.
+- [[keppel-poc]] — the comparable Singapore REIT/landlord POC thread; Janus deliberately sequenced Keppel first and Capital Land second (see keppel-first-capitaland-later), and both threads share the same underlying tension of converting an extended POC into a bounded, KPI-driven commercial deal rather than letting it drift.
 
 ## Sources
 

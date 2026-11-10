@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: a35fb7b616d529b5
+stub_fill_body_sha: 9bcf42483d0b99d3
 ---
 
 # White Label Product
@@ -23,11 +23,11 @@ Make white-label the lead commercial motion for Janus: sell the platform as a cu
 
 ## Key decisions
 
-- [[white-label-as-primary-product-strategy]] — the founding decision, taken at the same 2025-12-11 Singapore offsite: white label becomes the primary product, Keppel's request for exclusivity was refused, and Michael Bruck's "Intel inside" framing (visible Janus attribution even under a partner's brand) was adopted.
-- [[white-label-platform-through-operators]] — related decision to go to market through operator-branded platforms (Keppel named as the first example) rather than Janus owning last-mile delivery directly.
-- [[client-owned-platform-powered-by-janus]] — later decision generalising the same posture: engagements with Keppel and Wonder are each sold as the client's own platform, powered by Janus, not as a vendor relationship.
-- [[keppel-as-white-label-technology-partner]] and [[keppel-white-label-partnership-70-30]] — account-specific decisions applying the white-label model to Keppel (fronting its own platform, outcome-based and revenue-share terms).
-- [[wanda-white-label-arr-over-technology-sale]] — account-specific decision applying the same model to Wanda (recurring ARR partnership instead of a one-off technology sale).
+- white-label-as-primary-product-strategy — the founding decision, taken at the same 2025-12-11 Singapore offsite: white label becomes the primary product, Keppel's request for exclusivity was refused, and Michael Bruck's "Intel inside" framing (visible Janus attribution even under a partner's brand) was adopted.
+- white-label-platform-through-operators — related decision to go to market through operator-branded platforms (Keppel named as the first example) rather than Janus owning last-mile delivery directly.
+- client-owned-platform-powered-by-janus — later decision generalising the same posture: engagements with Keppel and Wonder are each sold as the client's own platform, powered by Janus, not as a vendor relationship.
+- keppel-as-white-label-technology-partner and keppel-white-label-partnership-70-30 — account-specific decisions applying the white-label model to Keppel (fronting its own platform, outcome-based and revenue-share terms).
+- wanda-white-label-arr-over-technology-sale — account-specific decision applying the same model to Wanda (recurring ARR partnership instead of a one-off technology sale).
 
 ## Status
 

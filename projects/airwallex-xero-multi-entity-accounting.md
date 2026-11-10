@@ -12,7 +12,7 @@ related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: fd3055045ab0c983
+stub_fill_body_sha: 0649963d8f81fc42
 ---
 
 # Airwallex Xero Multi Entity Accounting
@@ -23,9 +23,9 @@ Make Janus Digital's multi-entity accounting — Janus Global/UAE, Janus Digital
 
 ## Key decisions
 
-- [[global-pays-all-with-monthly-intercompany-invoicing]] — Fund everything from Janus Global and settle local entities by monthly intercompany invoice on actuals (a transfer-pricing margin to be added later), replacing manual CSV journals.
-- [[trial-separate-airwallex-organisation-for-singapore]] — Trial a genuinely separate Airwallex organisation for Singapore first, then the UK, with UAE parked.
-- [[no-audited-accounts-this-year-or-next]] — Run on unaudited actuals for this year and next rather than committing to an audit while the entity structure is still unsettled.
+- global-pays-all-with-monthly-intercompany-invoicing — Fund everything from Janus Global and settle local entities by monthly intercompany invoice on actuals (a transfer-pricing margin to be added later), replacing manual CSV journals.
+- trial-separate-airwallex-organisation-for-singapore — Trial a genuinely separate Airwallex organisation for Singapore first, then the UK, with UAE parked.
+- no-audited-accounts-this-year-or-next — Run on unaudited actuals for this year and next rather than committing to an audit while the entity structure is still unsettled.
 
 ## Status
 

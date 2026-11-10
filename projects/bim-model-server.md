@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: a5f68e345dc42543
+stub_fill_body_sha: 9d87b540b82a3d7c
 ---
 
 # Bim Model Server
@@ -23,7 +23,7 @@ Replace outsourced BIM production with an in-house model server that turns build
 
 ## Key decisions
 
-- [[bim-engine-in-house-to-disrupt-bim-modelling]] — build BIM models in-house and use the resulting cost gap as a market wedge (2026-07-27)
+- bim-engine-in-house-to-disrupt-bim-modelling — build BIM models in-house and use the resulting cost gap as a market wedge (2026-07-27)
 
 ## Status
 

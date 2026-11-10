@@ -29,7 +29,7 @@ speaker_resolution: inferred
 people_binding_sha: d2cefb0caf4bf3eb
 related: [hummingbird-capital, acrs-capital]
 reparse_requested: people-labels
-digest_body_sha: 53166fbc43a1e837
+digest_body_sha: 0ef6848fac7e92f2
 ---
 
 # Hummingbird Big-Box Energy Savings Benchmark — 16 Sep 2026
@@ -42,9 +42,9 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 
 ## Decisions and directions
 
-- **Benchmark Janus against Hummingbird's incumbent software before any pilot.** The collaboration starts by benchmarking Janus's optimisation layer against the third-party software Hummingbird uses today, using data from a completed site, before committing to a pilot or a bespoke build. See [[benchmark-against-incumbent-energy-software-first]].
-- **Execute an NDA before the technical and product-line exchange.** Janus will have its legal team issue an NDA to Hummingbird Capital, and the team-to-team technical session and product-line disclosure happen after it is in place. Not fully settled. See [[nda-before-partner-technical-disclosure]].
-- **Point Hummingbird's DTU telemetry at Janus, not the supplier's software.** Hummingbird will direct the data from the DTU it installs at each site to Janus's system rather than to the equipment supplier's software layer, replacing that layer. Not fully settled. See [[route-partner-dtu-telemetry-to-janus]].
+- **Benchmark Janus against Hummingbird's incumbent software before any pilot.** The collaboration starts by benchmarking Janus's optimisation layer against the third-party software Hummingbird uses today, using data from a completed site, before committing to a pilot or a bespoke build. See benchmark-against-incumbent-energy-software-first.
+- **Execute an NDA before the technical and product-line exchange.** Janus will have its legal team issue an NDA to Hummingbird Capital, and the team-to-team technical session and product-line disclosure happen after it is in place. Not fully settled. See nda-before-partner-technical-disclosure.
+- **Point Hummingbird's DTU telemetry at Janus, not the supplier's software.** Hummingbird will direct the data from the DTU it installs at each site to Janus's system rather than to the equipment supplier's software layer, replacing that layer. Not fully settled. See route-partner-dtu-telemetry-to-janus.
 
 ## Action items
 

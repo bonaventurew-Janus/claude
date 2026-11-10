@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 0a4daa75aab0b5ef
+stub_fill_body_sha: 4b57036c93ed0ae5
 ---
 
 # Janus Website
@@ -23,9 +23,9 @@ Rebuild the Janus marketing website — moving from static HTML to a TypeScript/
 
 ## Key decisions
 
-- [[redesign-janus-website]] — Redesign the website from static HTML to TypeScript/React via Claude Code, rather than just adding a landing page.
-- [[drop-monitor-from-messaging]] — Drop "monitor" from Janus messaging in favour of real-time managing/optimising language, which the site copy is meant to follow.
-- [[prefer-messaging-variant-a]] — Use messaging variant A (narrative, investor/partner-facing) as the site's positioning direction.
+- redesign-janus-website — Redesign the website from static HTML to TypeScript/React via Claude Code, rather than just adding a landing page.
+- drop-monitor-from-messaging — Drop "monitor" from Janus messaging in favour of real-time managing/optimising language, which the site copy is meant to follow.
+- prefer-messaging-variant-a — Use messaging variant A (narrative, investor/partner-facing) as the site's positioning direction.
 
 ## Status
 

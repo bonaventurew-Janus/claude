@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: be7a53d5fdf15ae9
+stub_fill_body_sha: bb9dbe4506a03913
 ---
 
 # Sweden Market
@@ -23,8 +23,8 @@ Stand up Sweden as a Janus Global pipeline country — a local entity with a loc
 
 ## Key decisions
 
-- [[uniform-ten-percent-country-level-equity-raise]] — the 10% country-level equity raise standard Sweden would follow like every other market.
-- [[raise-through-individual-bankers-not-fund-managers]] — the capital-raising approach planned for Sweden, via Bonaventure's relationship banker Charles rather than a fund mandate.
+- uniform-ten-percent-country-level-equity-raise — the 10% country-level equity raise standard Sweden would follow like every other market.
+- raise-through-individual-bankers-not-fund-managers — the capital-raising approach planned for Sweden, via Bonaventure's relationship banker Charles rather than a fund mandate.
 
 ## Status
 

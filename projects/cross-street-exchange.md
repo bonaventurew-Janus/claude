@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 69021273071fd457
+stub_fill_body_sha: ba608a1ded6afb3e
 ---
 
 # Cross Street Exchange
@@ -23,8 +23,8 @@ No independent Janus initiative goal exists in the source material. Cross Street
 
 ## Key decisions
 
-- [[start-pag-engagement-with-singapore-portfolio]] — Start the PAG engagement with Singapore assets only; Cross Street Exchange is one of the two named Singapore assets inside that portfolio.
-- [[request-multiple-poc-candidate-buildings]] — Ask PAG for two or three candidate buildings or scenarios rather than one, so discovery is not skewed by a single property's benchmark; Cross Street Exchange is one candidate among at least two (the other being 60 Anson Road).
+- start-pag-engagement-with-singapore-portfolio — Start the PAG engagement with Singapore assets only; Cross Street Exchange is one of the two named Singapore assets inside that portfolio.
+- request-multiple-poc-candidate-buildings — Ask PAG for two or three candidate buildings or scenarios rather than one, so discovery is not skewed by a single property's benchmark; Cross Street Exchange is one candidate among at least two (the other being 60 Anson Road).
 
 ## Status
 

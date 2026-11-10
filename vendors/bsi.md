@@ -12,7 +12,7 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: a11ad9fa28b9401a
+stub_fill_body_sha: f71c0d6a570878c3
 ---
 
 # Bsi
@@ -23,7 +23,7 @@ BSI is named in the sources as the external certification body candidate Fawad M
 
 ## What Janus uses or wants them for
 
-Janus does not currently engage BSI. It surfaces only as the certification body referenced in a hiring interview, cited as evidence of the candidate's real-world ISO delivery experience. Janus's own stated ISO mandate — per [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]] and [[iso-programme-is-agent-embedded-not-certification-driven]] — is explicitly not certification-driven: Janus has no investor or capital requirement to be certified, and is instead building ISO 9001 as an internal process layer embedded into its AI agents (a continuous "audit 2.0" compliance model). BSI would only become relevant to Janus if it later chose to pursue formal external certification.
+Janus does not currently engage BSI. It surfaces only as the certification body referenced in a hiring interview, cited as evidence of the candidate's real-world ISO delivery experience. Janus's own stated ISO mandate — per iso-mandate-scoped-to-internal-process-and-agents-not-certification and iso-programme-is-agent-embedded-not-certification-driven — is explicitly not certification-driven: Janus has no investor or capital requirement to be certified, and is instead building ISO 9001 as an internal process layer embedded into its AI agents (a continuous "audit 2.0" compliance model). BSI would only become relevant to Janus if it later chose to pursue formal external certification.
 
 ## Status of the relationship
 

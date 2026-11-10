@@ -12,7 +12,7 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: e4df46c86ae2a347
+stub_fill_body_sha: 05933c08a4db3937
 ---
 
 # Jll
@@ -23,7 +23,7 @@ JLL appears in Janus's pitch and partnership conversations as a prospective tech
 
 ## Status
 
-As of 2026-04-20 (the latest of the reviewed sources), JLL is at the courtship stage as a prospective technology partner — no live deployment or signed terms appear in the sources reviewed. Two advisory sessions (with [[ahmed-tewfik]], and a 2026-04-08 incoming-CLO briefing) describe JLL's global, London-based CEO as actively courting Janus as a technology partner and requesting a meeting in London. A 2026-04-09 marketing-onboarding session names JLL as the "primary commercial subject" and a target technology-partner client in both the UK and Singapore. A 2026-04-13 go-to-market session frames JLL as an incumbent courting Janus, with the gap between JLL's static reporting and the manual actions operators still take described as the core wedge for the partnership pitch. Separately, a contact at [[rock-point]] — described as a former JLL Global advisory head — was cited as confirmation that the Janus message resonates with buyers.
+As of 2026-04-20 (the latest of the reviewed sources), JLL is at the courtship stage as a prospective technology partner — no live deployment or signed terms appear in the sources reviewed. Two advisory sessions (with ahmed-tewfik, and a 2026-04-08 incoming-CLO briefing) describe JLL's global, London-based CEO as actively courting Janus as a technology partner and requesting a meeting in London. A 2026-04-09 marketing-onboarding session names JLL as the "primary commercial subject" and a target technology-partner client in both the UK and Singapore. A 2026-04-13 go-to-market session frames JLL as an incumbent courting Janus, with the gap between JLL's static reporting and the manual actions operators still take described as the core wedge for the partnership pitch. Separately, a contact at [[rock-point]] — described as a former JLL Global advisory head — was cited as confirmation that the Janus message resonates with buyers.
 
 ## Notes
 

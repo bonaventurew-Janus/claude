@@ -14,7 +14,7 @@ audience: department
 captured_by: bonaventure-wong
 sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=unset"
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 07d420875485f49c
+stub_fill_body_sha: add01aa73efe5346
 ---
 
 # Wheel Of Time Game
@@ -25,7 +25,7 @@ This is an external game-development project, not a Janus product or initiative.
 
 ## Key decisions
 
-No decisions specific to this project are logged in the vault yet. ([[emphasize-singapore-uk-pause-uae]] and [[deploy-thailand-contingency]] were logged from the same 2026-06-04 meetings, but those concern Janus's own UAE/Singapore/UK market strategy, not this game.)
+No decisions specific to this project are logged in the vault yet. (emphasize-singapore-uk-pause-uae and [[deploy-thailand-contingency]] were logged from the same 2026-06-04 meetings, but those concern Janus's own UAE/Singapore/UK market strategy, not this game.)
 
 ## Status
 

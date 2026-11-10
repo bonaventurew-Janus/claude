@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 4e38efcf51741e87
+stub_fill_body_sha: ebe8459682bf94d9
 ---
 
 # Global Entity Expansion
@@ -23,7 +23,7 @@ Stand up new Janus Digital entities market by market on a repeatable, cookie-cut
 
 ## Key decisions
 
-- [[pause-uae-market]] — Pause UAE market entry (clients paused investment amid regional conflict) and redeploy that capital into UK, US and Singapore, disclosed in the same conversation as the wider expansion pacing.
+- pause-uae-market — Pause UAE market entry (clients paused investment amid regional conflict) and redeploy that capital into UK, US and Singapore, disclosed in the same conversation as the wider expansion pacing.
 
 ## Status
 

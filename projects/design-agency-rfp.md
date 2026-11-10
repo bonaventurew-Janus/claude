@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: a127cb0e204662e3
+stub_fill_body_sha: c5bf57e215ce706b
 ---
 
 # Design Agency Rfp
@@ -23,7 +23,7 @@ Run a request-for-quote process to select and pay Janus's brand-identity design 
 
 ## Key decisions
 
-- [[design-agency-rfq-three-quotes]] — proceed with the two shortlisted agencies operationally, but also document a third agency's itemized quote for governance purposes.
+- design-agency-rfq-three-quotes — proceed with the two shortlisted agencies operationally, but also document a third agency's itemized quote for governance purposes.
 
 ## Status
 

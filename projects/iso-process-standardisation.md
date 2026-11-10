@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 02611ad7cc410a46
+stub_fill_body_sha: 11a31b13dccc28ec
 ---
 
 # Iso Process Standardisation
@@ -23,7 +23,7 @@ Stand up a company-wide, ISO-compliant process documentation standard so every t
 
 ## Key decisions
 
-(No decisions page directly shaped this project yet. Related operating decisions from the same meeting: [[stay-on-claude-cowork-no-gemini-harness]], [[no-design-polish-on-internal-decks]].)
+(No decisions page directly shaped this project yet. Related operating decisions from the same meeting: stay-on-claude-cowork-no-gemini-harness, no-design-polish-on-internal-decks.)
 
 ## Status
 

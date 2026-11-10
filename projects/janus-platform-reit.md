@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 33bbe3b5d6b01bcd
+stub_fill_body_sha: ccfe1aa8df9039b6
 ---
 
 # Janus Platform Reit
@@ -23,8 +23,8 @@ Give Janus's platform a financial-reporting layer that speaks the language REIT 
 
 ## Key decisions
 
-- [[use-noi-dashboard-demo-in-client-proposals]] — use the offline NOI dashboard demo in live Starhill and Keppel proposals now, ahead of full productisation.
-- [[starhill-pitch-income-levers-not-energy-savings]] — lead REIT pitches with income-side levers rather than energy savings where a client's energy savings are already locked up by an incumbent contract.
+- use-noi-dashboard-demo-in-client-proposals — use the offline NOI dashboard demo in live Starhill and Keppel proposals now, ahead of full productisation.
+- starhill-pitch-income-levers-not-energy-savings — lead REIT pitches with income-side levers rather than energy savings where a client's energy savings are already locked up by an incumbent contract.
 
 ## Status
 

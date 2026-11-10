@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-11-09-ai-native-ceo-decision-layer-value-metrics]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

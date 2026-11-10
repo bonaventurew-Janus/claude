@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: 23f32c6a5c02e35e
+stub_fill_body_sha: 3400a83a647293d6
 ---
 
 # Jonathan Kuah
@@ -45,8 +45,8 @@ Jonathan Kuah was originally introduced to Janus by [[bonaventure-wong]], who br
 - [[joyce-woo]] — Janus principal he deals with
 - [[euclid-wong]] — Janus platform delivery co-head on the call
 - [[rosa-wu]] — Janus project delivery co-head on the call
-- [[reposition-starhill-pitch-from-energy-savings-to-data-value]] — decision prompted by the blocker he raised
-- [[engage-incumbent-chiller-contractor-jointly-at-starhill]] — decision on how Janus will approach the contractor he deals with
+- reposition-starhill-pitch-from-energy-savings-to-data-value — decision prompted by the blocker he raised
+- engage-incumbent-chiller-contractor-jointly-at-starhill — decision on how Janus will approach the contractor he deals with
 
 ## Sources
 

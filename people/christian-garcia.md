@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: []
+sources: [2026-10-07-long-harbour-uk-poc-follow-up]
 related: [long-harbour]
 audience: department
 captured_by: bonaventure-wong
@@ -47,6 +47,7 @@ External contact; first seen in [[2026-10-07-long-harbour-uk-poc-follow-up]] on 
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-10-07-long-harbour-uk-poc-follow-up]] — `sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md`
 
 ---
 

@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: c0e886d00513c088
+stub_fill_body_sha: 8862fc23bf3691b5
 ---
 
 # Kenneth
@@ -41,7 +41,7 @@ External counterparty contact on the PAG/[[wanda-commercial]] opportunity. Along
 - [[pag]] — Kenneth's employer and the private-equity counterparty
 - [[wanda-commercial]] — the portfolio company under discussion for the AI pilot
 - [[victor-chu]] — PAG counterpart who led the meeting and the Wanda introduction
-- [[wanda-single-mall-poc-before-portfolio-rollout]] — the decision reached in this briefing
+- wanda-single-mall-poc-before-portfolio-rollout — the decision reached in this briefing
 
 ## Sources
 

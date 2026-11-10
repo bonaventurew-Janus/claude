@@ -33,7 +33,7 @@ meeting_qa_blocked_count: 5
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_version: 1
 meeting_qa_score: 0.68
-digest_body_sha: e2e74629c26c8047
+digest_body_sha: 3e721e144bd012da
 ---
 
 # P to J Transition CEO Weekly Meeting
@@ -51,15 +51,15 @@ Bonaventure Wong ran the weekly CEO briefing with the Dubai delivery team (joine
 
 ## Decisions
 
-- [[adia-deprioritised-multi-channel-investor-outreach]] — Deprioritise ADIA and run multiple investor channels in parallel
-- [[pag-primary-investor-focus-over-morgan-stanley]] — Focus investor effort on PAG as the main GP
-- [[reit-value-proposition-margin-growth-not-energy-savings]] — Reframe the value proposition from energy savings to asset value and margin growth
-- [[keppel-frank-disclosure-of-full-persegi-decoupling]] — Disclose the full Persegi decoupling to Keppel rather than present a uniform joint front
-- [[janus-holds-global-contract-china-entity-executes]] — Global contracts sit with Janus; the China entity is the local executor
-- [[key-account-model-cco-with-country-ceos]] — Key accounts owned by the CCO with country CEOs, board level by the CEO
-- [[oue-indonesia-entry-deferred]] — Defer the OUE-led Indonesia entry
-- [[dubai-delivery-team-relocation-to-singapore-august]] — Target August for moving the Dubai delivery team to Singapore
-- [[uk-expansion-sequenced-after-singapore]] — Sequence UK expansion after Singapore is stable
+- adia-deprioritised-multi-channel-investor-outreach — Deprioritise ADIA and run multiple investor channels in parallel
+- pag-primary-investor-focus-over-morgan-stanley — Focus investor effort on PAG as the main GP
+- reit-value-proposition-margin-growth-not-energy-savings — Reframe the value proposition from energy savings to asset value and margin growth
+- keppel-frank-disclosure-of-full-persegi-decoupling — Disclose the full Persegi decoupling to Keppel rather than present a uniform joint front
+- janus-holds-global-contract-china-entity-executes — Global contracts sit with Janus; the China entity is the local executor
+- key-account-model-cco-with-country-ceos — Key accounts owned by the CCO with country CEOs, board level by the CEO
+- oue-indonesia-entry-deferred — Defer the OUE-led Indonesia entry
+- dubai-delivery-team-relocation-to-singapore-august — Target August for moving the Dubai delivery team to Singapore
+- uk-expansion-sequenced-after-singapore — Sequence UK expansion after Singapore is stable
 
 ## Action items
 
@@ -241,11 +241,11 @@ Bonaventure Wong ran the weekly CEO briefing with the Dubai delivery team (joine
 - Person: [[andrew-soane]] — owns the OUE deck, the Keppel equity-structure pack, Keppel positioning and Singapore REIT outreach; referred to only as 'Andrew' in the transcript
 - Person: [[joyce-woo]] — leads the Starhill Global and Bitdeer engineering follow-ups; referred to only as 'Joyce' in the transcript
 - Person: [[emma-mccall]] — new joiner whose onboarding the Dubai team is preparing for and who is intended for in-country Singapore experience; referred to only as 'Emma' in the transcript
-- Person: [[wong-learn-kit]] — Keppel Urban Solutions lead; target of the introductory video call and a July in-person meeting
+- Person: wong-learn-kit — Keppel Urban Solutions lead; target of the introductory video call and a July in-person meeting
 - Person: [[michael-redrey]] — Lippo family grandson who offered to introduce his cousin running the OUE REIT
-- Person: [[dr-zhang]] — execution party on the Wonder/ADIA arrangement, targeting a fixed amount with the upside belonging to Janus
+- Person: dr-zhang — execution party on the Wonder/ADIA arrangement, targeting a fixed amount with the upside belonging to Janus
 - Concept: [[p-to-j-transition]] — the Persegi-to-Janus separation, described as financial, legal and technological decoupling with the technology acquired by the new company
-- Concept: [[wonder-project]] — completed POC being presented to new PAG management as the template for the Keppel approach
+- Concept: wonder-project — completed POC being presented to new PAG management as the template for the Keppel approach
 - Concept candidate: Certification First Go To Market — proposed inversion of the POC-then-certification sequence so certified integrators run POCs independently
 
 ## Related meetings

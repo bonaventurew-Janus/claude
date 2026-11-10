@@ -37,7 +37,7 @@ meeting_qa_score: 0.88
 meeting_qa_blocked_on: ambiguous_source
 related: [korea-market-entry, endura]
 reparse_requested: people-labels
-digest_body_sha: 730628b7625740b1
+digest_body_sha: a1bb77868664d39f
 ---
 
 # Janus Digital Korea Market Entry Call — 29 Oct 2026
@@ -50,8 +50,8 @@ Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying
 
 ## Decisions and directions
 
-- **Approach Korean financial investors before building maintenance companies.** Janus Digital's Korea entry will start with introductions to financial investors and asset owners with real estate portfolios, parking the large Korean building-maintenance companies as a later route. Not fully settled: michael proposed maintenance companies and reversed within the same exchange, said "But I just don't know", and named no specific Korean investors, so the route is agreed in principle only. See [[korea-entry-approach-financial-investors-first]].
-- **Defer Endura's commercial participation until the Korea introductions convert.** Discussion of an economic share for Endura on multi-asset clients it helps Janus Digital land is deferred until the introductions have been made and the resulting meetings show whether anything will convert. Not fully settled: nothing was agreed on the shape or size of the economics, and Michael still has to square the time commitment with his own partners. See [[endura-korea-partner-economics-deferred-until-intros-convert]].
+- **Approach Korean financial investors before building maintenance companies.** Janus Digital's Korea entry will start with introductions to financial investors and asset owners with real estate portfolios, parking the large Korean building-maintenance companies as a later route. Not fully settled: michael proposed maintenance companies and reversed within the same exchange, said "But I just don't know", and named no specific Korean investors, so the route is agreed in principle only. See korea-entry-approach-financial-investors-first.
+- **Defer Endura's commercial participation until the Korea introductions convert.** Discussion of an economic share for Endura on multi-asset clients it helps Janus Digital land is deferred until the introductions have been made and the resulting meetings show whether anything will convert. Not fully settled: nothing was agreed on the shape or size of the economics, and Michael still has to square the time commitment with his own partners. See endura-korea-partner-economics-deferred-until-intros-convert.
 
 ## Action items
 

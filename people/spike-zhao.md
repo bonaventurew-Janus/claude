@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: cb13998aa4d42080
+stub_fill_body_sha: 8779e1c3566f7857
 ---
 
 # Spike Zhao
@@ -43,7 +43,7 @@ Spike shows up as an internal delivery/modelling specialist that [[lysander-liu]
 - [[lysander-liu]] — delivery lead who relies on Spike for modelling-standard answers
 - [[rosa-wu]] — recipient of the family-library requirements package, decides on third-party modeller training
 - [[bim-digital-twin]] — BIM build project he is named as owning
-- [[modelling-stays-inside-the-center-company-for-now]] — decision his input informed
+- modelling-stays-inside-the-center-company-for-now — decision his input informed
 - [[certification-programme]] — external training/certification effort modelled in part on the digitalization engineer role he holds
 - [[spike-z]] — likely duplicate person page flagged for merge (matching attendee email)
 - [[spike]] — likely duplicate person page flagged for merge

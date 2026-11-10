@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: efecc56125c73781
+stub_fill_body_sha: 98e446cde1098a12
 ---
 
 # Dubai Investor Event
@@ -25,7 +25,7 @@ Host an investor and client event in Dubai to reach high-net-worth and family-of
 
 ## Key decisions
 
-No decision page is specific to the event itself. Its timing is shaped by two adjacent decisions: [[close-three-million-safe-before-other-workstreams]] — the Singapore SAFE raise is the priority workstream the event sits behind — and [[defer-finexis-referral-fees-until-investor-interest-gauged]] — commercial terms with Finexis, the event's requesting party, remain open.
+No decision page is specific to the event itself. Its timing is shaped by two adjacent decisions: close-three-million-safe-before-other-workstreams — the Singapore SAFE raise is the priority workstream the event sits behind — and defer-finexis-referral-fees-until-investor-interest-gauged — commercial terms with Finexis, the event's requesting party, remain open.
 
 ## Status
 

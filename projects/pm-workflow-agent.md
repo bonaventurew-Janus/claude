@@ -12,7 +12,7 @@ status: active
 owner: bonaventure-wong
 updated: 2026-09-27
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 4d139334aad02947
+stub_fill_body_sha: 6fbb32579484998a
 ---
 
 # Pm Workflow Agent
@@ -23,8 +23,8 @@ Build an internal agent from Janus's finalised project-management workflow and r
 
 ## Key decisions
 
-- [[cross-check-workflow-agent-with-iso]] — gate the PM workflow agent on review by [[michael-bruck]] (AI Office) and [[simon-tarskih]] (ISO), to confirm the workflow conforms with ISO requirements before development proceeds (2026-04-27)
-- [[prioritise-translation-over-iso]] — prioritise English translation of process documents and training-module prep over ISO work in the near term (2026-04-27)
+- cross-check-workflow-agent-with-iso — gate the PM workflow agent on review by [[michael-bruck]] (AI Office) and [[simon-tarskih]] (ISO), to confirm the workflow conforms with ISO requirements before development proceeds (2026-04-27)
+- prioritise-translation-over-iso — prioritise English translation of process documents and training-module prep over ISO work in the near term (2026-04-27)
 
 ## Status
 

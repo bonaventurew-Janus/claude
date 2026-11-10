@@ -12,7 +12,7 @@ related: [building-generative-operation-simulator, multiphysics-time-series-fore
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: 777248e2254ba44e
+stub_fill_body_sha: 96ac4a6d2e126a08
 ---
 
 # World Model Evaluation
@@ -23,7 +23,7 @@ Stand up an independent, globally-judged benchmark panel for world models, devel
 
 ## Key decisions
 
-- [[adopt-data-rating-as-competitive-moat]] — Janus will run the world model and the AAA-style data rating as two parallel workstreams, leading commercially with the data rating rather than with model technology. Not fully settled as of 2026-06-05.
+- adopt-data-rating-as-competitive-moat — Janus will run the world model and the AAA-style data rating as two parallel workstreams, leading commercially with the data rating rather than with model technology. Not fully settled as of 2026-06-05.
 
 ## Status
 

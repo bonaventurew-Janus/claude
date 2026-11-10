@@ -31,7 +31,7 @@ Germaine Goh is external to Janus — a Citadel Corporate Services contact leadi
 - [[citadel-corporate-services]] — the firm she represents on Janus's Singapore entity-setup engagement.
 - [[gwendolin-lee]] — Citadel colleague, co-runs the CDD / entity-setup workstream.
 - [[daniel-huang]] — Citadel colleague on the same account.
-- [[reschedule-cdd-to-monday]] — decision she owned, rescheduling the aborted CDD session.
+- reschedule-cdd-to-monday — decision she owned, rescheduling the aborted CDD session.
 - [[bonaventure-wong]] — Janus contact she coordinated the reschedule with.
 
 ## Sources

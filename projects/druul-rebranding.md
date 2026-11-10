@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 264805da60dcf177
+stub_fill_body_sha: 2c832554dd4e18e7
 ---
 
 # Druul Rebranding
@@ -23,7 +23,7 @@ Deliver Janus Digital's brand identity — logo, design system, colour palette a
 
 ## Key decisions
 
-- [[druul-design-concept-one]] — select Concept 1 (inverted black-to-white approach) over Concept 2 for the Druul branding, on practical-replication and cost grounds (2026-06-12).
+- druul-design-concept-one — select Concept 1 (inverted black-to-white approach) over Concept 2 for the Druul branding, on practical-replication and cost grounds (2026-06-12).
 
 ## Status
 

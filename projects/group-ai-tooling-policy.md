@@ -12,7 +12,7 @@ related: [2026-01-05-group-ai-tooling-policy-keppel-transition]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 26451b81b68e6d1b
+stub_fill_body_sha: 15cd2cafb4c01c06
 ---
 
 # Group AI Tooling Policy
@@ -27,13 +27,13 @@ As of 2026-06-17, active. The framework was set at the 2025-12-11 Singapore offs
 
 ## Key decisions
 
-- [[reject-closed-ai-tools-that-block-audio-export]] — reject AI tools that lock in data; require exportable audio and transcripts.
-- [[dingtalk-approved-only-for-beijing-chinese-recordings]] — DingTalk approved narrowly for Beijing Chinese-language recording only.
+- reject-closed-ai-tools-that-block-audio-export — reject AI tools that lock in data; require exportable audio and transcripts.
+- dingtalk-approved-only-for-beijing-chinese-recordings — DingTalk approved narrowly for Beijing Chinese-language recording only.
 - [[defer-crm-selection]] — defer CRM adoption despite pressure from the AI Office.
-- [[ai-before-headcount-hiring-principle]] — exhaust AI before adding headcount, and hire for openness to AI.
-- [[ai-tool-proposals-through-ai-office-evaluation]] — route new AI tool proposals through the AI Office evaluation hub.
-- [[prime-radiant-as-knowledge-system-over-notebooklm]] — keep company knowledge in Prime Radiant rather than adopting NotebookLM.
-- [[prime-radiant-and-monday-system-of-record-split]] — Prime Radiant holds knowledge and decisions, Monday.com holds tasks.
+- ai-before-headcount-hiring-principle — exhaust AI before adding headcount, and hire for openness to AI.
+- ai-tool-proposals-through-ai-office-evaluation — route new AI tool proposals through the AI Office evaluation hub.
+- prime-radiant-as-knowledge-system-over-notebooklm — keep company knowledge in Prime Radiant rather than adopting NotebookLM.
+- prime-radiant-and-monday-system-of-record-split — Prime Radiant holds knowledge and decisions, Monday.com holds tasks.
 
 ## Open questions
 

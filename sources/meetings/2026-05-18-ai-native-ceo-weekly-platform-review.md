@@ -32,7 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_score: 0.68
 related: [ai-native]
-digest_body_sha: 22ce3d831cc247e4
+digest_body_sha: 352f9fd085492455
 ---
 
 # AI Native CEO Weekly Platform Review
@@ -50,8 +50,8 @@ Weekly AI-native review between Bonaventure Wong (Singapore) and Jehad Altoutou 
 
 ## Decisions
 
-- [[sync-prime-radiant-vault-via-github]] — Sync the Prime Radiant vault via GitHub instead of Google Drive
-- [[html-as-default-ai-deck-format]] — Use HTML, not PowerPoint, as the default AI-generated deck format
+- sync-prime-radiant-vault-via-github — Sync the Prime Radiant vault via GitHub instead of Google Drive
+- html-as-default-ai-deck-format — Use HTML, not PowerPoint, as the default AI-generated deck format
 
 ## Action items
 
@@ -101,7 +101,7 @@ Weekly AI-native review between Bonaventure Wong (Singapore) and Jehad Altoutou 
 - [[obsidian]] — database management front end over the markdown vault, with a community sync plugin
 - [[github]] — chosen sync and revision-management layer for the vault
 - [[google-drive]] — rejected as vault storage because the Shared Drive streams files rather than keeping them local
-- [[microsoft-powerpoint]] — rejected as the default AI deck output format on cost and speed grounds
+- microsoft-powerpoint — rejected as the default AI deck output format on cost and speed grounds
 - [[slack]] — source of the CEO input message that seeded the generated deck
 - [[wework]] — office Wi-Fi provider implicated in the Dubai-Singapore call quality problem
 

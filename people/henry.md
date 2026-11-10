@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 6a54a107eb2ad028
+stub_fill_body_sha: 85d38cb9ea516623
 ---
 
 # Henry
@@ -39,8 +39,8 @@ Henry is a handover-era point of institutional knowledge during the Persagy-to-J
 
 - [[rosa-wu]] — Janus infrastructure lead taking over the Gen 6 production environment from Henry
 - [[jon-austin]] — Janus CTO-side lead whose AWS remediation plan depends on Henry to execute fixes
-- [[janus-takes-over-gen6-production-environment]] — decision covering the handover Henry is exiting
-- [[remediate-aws-security-gaps-before-client-audit]] — remediation effort that depends on Henry and the PJ infrastructure team
+- janus-takes-over-gen6-production-environment — decision covering the handover Henry is exiting
+- remediate-aws-security-gaps-before-client-audit — remediation effort that depends on Henry and the PJ infrastructure team
 - [[aws-migration]] — broader AWS infrastructure workstream
 - [[p-to-j-transition]] — parent Persagy-to-Janus transition effort
 

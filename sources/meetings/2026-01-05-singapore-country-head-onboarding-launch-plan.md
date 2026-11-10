@@ -23,7 +23,7 @@ topics: [singapore-entity, country-head-onboarding, keppel, fundraising, pricing
 decisions: [contract-joyce-now-start-after-30-april, no-local-cfos-outsourced-market-accounting, market-ceo-is-local-liaison-and-co-signatory, keppel-connection-fee-pricing-features-free, key-account-revenue-books-where-it-sits, singapore-esop-fifteen-percent-one-year-cliff, delay-keppel-partnership-workshop-until-operations-land, lead-singapore-investor-deck-with-story-not-terms, drop-executive-centre-from-singapore-shortlist, internal-communication-moves-to-decks]
 action_items_count: 11
 confidence_overall: high
-related: [2026-01-26-keppel-operational-workshop]
+related: [2026-01-26-keppel-operational-workshop, l-wells]
 child_meetings: [2026-01-26-keppel-operational-workshop]
 people_review: pending
 speaker_resolution: inferred

@@ -12,7 +12,7 @@ related: [2026-10-16-cbre-building-operations-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 0679162880190216
+stub_fill_body_sha: 28cfea6a4d975414
 ---
 
 # Bim Digital Twin
@@ -23,7 +23,7 @@ Bridge the design-time building information model (BIM) into live building opera
 
 ## Key decisions
 
-No decision page in the vault is filed specifically for this workstream yet. The closest adjacent decision is [[architect-application-as-b2b-professional-product]] (2026-09-21): in the same session, building the architect application and a BIM-lite asset model were named together as the joint "front door" to market, and the group decided to ship the architect application as a paid B2B professional seat rather than a consumer LLM product.
+No decision page in the vault is filed specifically for this workstream yet. The closest adjacent decision is architect-application-as-b2b-professional-product (2026-09-21): in the same session, building the architect application and a BIM-lite asset model were named together as the joint "front door" to market, and the group decided to ship the architect application as a paid B2B professional seat rather than a consumer LLM product.
 
 ## Status
 

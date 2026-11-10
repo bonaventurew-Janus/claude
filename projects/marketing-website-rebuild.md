@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 76ea4ed1aeb608db
+stub_fill_body_sha: 1bb614db7f7eef7f
 ---
 
 # Marketing Website Rebuild
@@ -23,7 +23,7 @@ Rebuild the Janus marketing website — improving the depth of AI-model detail a
 
 ## Key decisions
 
-- [[cto-priority-keppel-delivery-over-website-overhaul]] — CTO effort goes to Keppel delivery and platform decoupling, not the website overhaul; the website work stays with marketing rather than pulling engineering resource (2026-08-11).
+- cto-priority-keppel-delivery-over-website-overhaul — CTO effort goes to Keppel delivery and platform decoupling, not the website overhaul; the website work stays with marketing rather than pulling engineering resource (2026-08-11).
 
 ## Status
 

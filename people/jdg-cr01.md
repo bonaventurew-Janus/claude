@@ -14,7 +14,7 @@ captured_by: bonaventure-wong
 person_status: unknown
 aliases: [jdg-cr01, jdg dxb office, jdg-dxb-office]
 stub_filled_at: 2026-11-05
-stub_fill_body_sha: f0acf129a664b41e
+stub_fill_body_sha: 9c2dba5df4bf054f
 ---
 
 # jdg-cr01@janusd.com
@@ -46,7 +46,7 @@ People whose voices or presence sources connect to this account (none confirmed 
 Recurring meeting series / projects this account's sources are concentrated in:
 
 - [[p-to-j-transition]] — several of this account's sources are P-to-J transition weekly and townhall meetings that this project page already tracks
-- [[engage-pag-for-investment-access]] / [[adopt-data-rating-as-competitive-moat]] — decisions formally "decided_by" this account but, per the vault's own review, unattributable to a specific person
+- engage-pag-for-investment-access / adopt-data-rating-as-competitive-moat — decisions formally "decided_by" this account but, per the vault's own review, unattributable to a specific person
 
 ## Sources
 

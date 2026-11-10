@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 04a75eb697d9d3c9
+stub_fill_body_sha: 7b647194f82f49d4
 ---
 
 # Delivery Analyst Program
@@ -23,7 +23,7 @@ Embed a junior, AI-fluent "delivery analyst" — an AI-execution / business-supp
 
 ## Key decisions
 
-- [[marketing-delivery-analyst-pilot]] — pilot the AI-fluent delivery analyst role in marketing before rolling it out company-wide.
+- marketing-delivery-analyst-pilot — pilot the AI-fluent delivery analyst role in marketing before rolling it out company-wide.
 
 ## Status
 

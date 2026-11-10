@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 8d8f9e9a2ebbf07b
+stub_fill_body_sha: e30080ad4a266b03
 ---
 
 # Li Dung
@@ -23,7 +23,7 @@ As of 2026-09-14, Li Dung is described across Janus meeting notes as Chief AI Of
 
 ## What they do
 
-- Introduced [[ahmed]] (MIT PhD) as a candidate fitting Janus's technical hiring bar (2025-11-17 group meeting).
+- Introduced ahmed (MIT PhD) as a candidate fitting Janus's technical hiring bar (2025-11-17 group meeting).
 - Was named, alongside Ahmed, as part of an intended "best-in-class R&D group" to be combined with the existing Persegi/Persagy team (2025-12-02 Singapore strategy meeting).
 - Ran a recruiting trip assessing Singapore's and China's AI talent pools, reporting Singapore's as weak even by local professors' own account (2026-04-08 Ahmed Tewfik advisory meeting).
 - Was the intended warm-introduction route for a senior Apple PhD candidate into Janus's model team — Bonaventure Wong states he sits on the board of Li Dung's employer and used that seat as the reason the approach would land rather than courting the candidate directly (2026-02-19 Sweden market-expansion meeting).
@@ -37,7 +37,7 @@ Bonaventure Wong is the only named Janus-side contact. As of 2026-09-14, Bonaven
 
 ## Related
 
-- [[ahmed]] - MIT PhD candidate introduced by Li Dung; later proposed to be combined with him into an R&D group
+- ahmed - MIT PhD candidate introduced by Li Dung; later proposed to be combined with him into an R&D group
 - [[bonaventure-wong]] - primary Janus-side contact; cites his own board seat at Li Dung's employer as his access point
 - [[vatic]] - Abu Dhabi AI platform where Li Dung is named chief AI officer
 - [[battic]] - same Abu Dhabi AI-for-financials company under an alternate transcription

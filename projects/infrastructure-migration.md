@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: d967cba6b34f3db0
+stub_fill_body_sha: 28022e67e6d6d8f7
 ---
 
 # Infrastructure Migration
@@ -27,12 +27,12 @@ As of 2026-07-10, planning. In his first working session as newly onboarded infr
 
 ## Key decisions
 
-- [[persagy-technology-decoupling-within-12-months]] — sever Janus technology from Persagy within 12 months.
-- [[persagy-clean-room-question-routing]] — route all Persagy-related architecture questions through the PJ department clean room.
-- [[per-market-forked-deployment-no-cross-border-operating-data]] — every market is a locally isolated fork; operating data never crosses borders.
-- [[china-portfolio-prime-contract-and-financial-data-ownership]] — Janus holds the prime contract in China and owns the financial data layer.
-- [[dubai-only-source-control-for-tax-substance]] — stand up source control for Dubai only, not a global solution.
-- [[singapore-poc-priority-over-ai-office-infrastructure]] — Singapore POC work takes priority over AI Office internal infrastructure.
+- persagy-technology-decoupling-within-12-months — sever Janus technology from Persagy within 12 months.
+- persagy-clean-room-question-routing — route all Persagy-related architecture questions through the PJ department clean room.
+- per-market-forked-deployment-no-cross-border-operating-data — every market is a locally isolated fork; operating data never crosses borders.
+- china-portfolio-prime-contract-and-financial-data-ownership — Janus holds the prime contract in China and owns the financial data layer.
+- dubai-only-source-control-for-tax-substance — stand up source control for Dubai only, not a global solution.
+- singapore-poc-priority-over-ai-office-infrastructure — Singapore POC work takes priority over AI Office internal infrastructure.
 
 ## Open questions
 

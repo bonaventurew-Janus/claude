@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 92f04e551c62ef33
+stub_fill_body_sha: 87d163570be31178
 ---
 
 # Iso Process Standardization
@@ -23,7 +23,7 @@ Stand up a company-wide, ISO-compliant process-documentation standard and hire a
 
 ## Key decisions
 
-- [[iso-process-documentation-pilot]] — Hire an ISO lead to run a process-documentation and standardization pilot.
+- iso-process-documentation-pilot — Hire an ISO lead to run a process-documentation and standardization pilot.
 
 ## Status
 

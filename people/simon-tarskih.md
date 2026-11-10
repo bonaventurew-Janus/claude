@@ -31,10 +31,10 @@ By mid-May 2026 the team recognized that routing everything through Simon for si
 
 ## Related
 
-- [[extend-offer-to-simon-tarskih]] — decision to offer him the role and relocate him to Dubai
-- [[defer-simon-iso-mapping]] — let Simon run an AI-native pass before drilling into ISO mapping with Rosa
-- [[iso-start-with-one-sample-flow]] — start ISO mapping with one simple sample flow via Simon
-- [[source-first-iso-rollout]] — source-first ISO documentation approach he piloted
+- extend-offer-to-simon-tarskih — decision to offer him the role and relocate him to Dubai
+- defer-simon-iso-mapping — let Simon run an AI-native pass before drilling into ISO mapping with Rosa
+- iso-start-with-one-sample-flow — start ISO mapping with one simple sample flow via Simon
+- source-first-iso-rollout — source-first ISO documentation approach he piloted
 - [[iso-documentation-top-priority]] / iso-certification / [[iso-compliance]] — the certification programme he led
 - [[keppel]] — key account whose ISO requirements drove urgency
 - [[draw-io]] — diagramming tool he recommended for process documentation

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: edb2a84fbf24f1ad
+stub_fill_body_sha: e2d0186212fe4b3d
 ---
 
 # Round Hill Proposal
@@ -23,11 +23,11 @@ Produce the written Manchester build-to-rent (Fairfax) proposal deck that Round 
 
 ## Key decisions
 
-- [[scope-savings-example-to-utilities]] — 2026-04-20: Model the OPEX saving as a utilities-only worked example rather than across Round Hill's full ~2.01M OPEX baseline, since lines like security cannot move 28-30%.
-- [[frame-unverified-claims-as-industry-benchmarks]] — 2026-04-20: Present unverified performance claims (void reduction, predictive maintenance, insurance) as directional, third-party-sourced industry benchmarks rather than Janus-asserted percentages.
-- [[remove-retrofit-cost-claim]] — 2026-04-20: Drop the avoided-retrofit-cost claim (Fairfax is new-build) in favour of a continuous-compliance message.
-- [[deliver-deck-live-not-in-advance]] — 2026-04-20: Present the deck live at the meeting and leave/send the package afterwards, rather than sending it in advance.
-- [[drop-asset-light-framing-for-round-hill-fairfax-pitch]] and [[position-janus-on-real-time-noi]] — 2026-06-05: The deck was substantially rebuilt for a later session, dropping "asset light" framing and repositioning around real-time, multi-source NOI.
+- scope-savings-example-to-utilities — 2026-04-20: Model the OPEX saving as a utilities-only worked example rather than across Round Hill's full ~2.01M OPEX baseline, since lines like security cannot move 28-30%.
+- frame-unverified-claims-as-industry-benchmarks — 2026-04-20: Present unverified performance claims (void reduction, predictive maintenance, insurance) as directional, third-party-sourced industry benchmarks rather than Janus-asserted percentages.
+- remove-retrofit-cost-claim — 2026-04-20: Drop the avoided-retrofit-cost claim (Fairfax is new-build) in favour of a continuous-compliance message.
+- deliver-deck-live-not-in-advance — 2026-04-20: Present the deck live at the meeting and leave/send the package afterwards, rather than sending it in advance.
+- drop-asset-light-framing-for-round-hill-fairfax-pitch and position-janus-on-real-time-noi — 2026-06-05: The deck was substantially rebuilt for a later session, dropping "asset light" framing and repositioning around real-time, multi-source NOI.
 
 ## Status
 

@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Andrew Soane]
 people_binding_sha: 8f4c4097de7b5ea2
-digest_body_sha: 02350a92cbe2f24b
+digest_body_sha: ac41943fe1b96688
 ---
 
 # Round Hill Fairfax Pitch Deck Review — 2 Jun 2026
@@ -43,10 +43,10 @@ Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / 
 
 ## Decisions and directions
 
-- **Lead the Fairfax deck with value Janus can deliver today.** The Round Hill Fairfax deck will be restructured to lead with capability Janus can deliver today - predictive maintenance, faster first-time fixes, tenant retention and renewal, and the rental premium these drive - and to move the platform-dependent upside (accelerated lease-up, occupancy acceleration, dynamic pricing) to the back of the deck as conditional 'if you already have a business platform' upside. See [[reposition-fairfax-deck-on-deliverable-today-value]].
-- **Cut the digital twin showcase from the Fairfax pitch.** Digital twin showcasing and 'enhanced in-person viewings' are removed from the Round Hill Fairfax deck, and the occupancy-acceleration claim that depended on them goes with them. Not fully settled. See [[drop-digital-twin-showcase-from-fairfax-pitch]].
-- **Position the Janus model as data-agnostic, not as a data provider.** Janus will pitch its model as working on any data the client brings, and will explicitly not offer to supply the data layer - no IoT devices, no sensors, no website. Not fully settled. See [[position-janus-model-as-data-agnostic-not-data-provider]].
-- **Integrate with an existing client platform at no extra setup cost.** If Round Hill already has a business platform or website, Janus will integrate with it as part of standard onboarding with no additional setup cost, on condition that Janus is not required to install sensors or other hardware. Not fully settled. See [[platform-integration-included-in-standard-onboarding]].
+- **Lead the Fairfax deck with value Janus can deliver today.** The Round Hill Fairfax deck will be restructured to lead with capability Janus can deliver today - predictive maintenance, faster first-time fixes, tenant retention and renewal, and the rental premium these drive - and to move the platform-dependent upside (accelerated lease-up, occupancy acceleration, dynamic pricing) to the back of the deck as conditional 'if you already have a business platform' upside. See reposition-fairfax-deck-on-deliverable-today-value.
+- **Cut the digital twin showcase from the Fairfax pitch.** Digital twin showcasing and 'enhanced in-person viewings' are removed from the Round Hill Fairfax deck, and the occupancy-acceleration claim that depended on them goes with them. Not fully settled. See drop-digital-twin-showcase-from-fairfax-pitch.
+- **Position the Janus model as data-agnostic, not as a data provider.** Janus will pitch its model as working on any data the client brings, and will explicitly not offer to supply the data layer - no IoT devices, no sensors, no website. Not fully settled. See position-janus-model-as-data-agnostic-not-data-provider.
+- **Integrate with an existing client platform at no extra setup cost.** If Round Hill already has a business platform or website, Janus will integrate with it as part of standard onboarding with no additional setup cost, on condition that Janus is not required to install sensors or other hardware. Not fully settled. See platform-integration-included-in-standard-onboarding.
 
 ## Action items
 
@@ -201,8 +201,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Concept: [[digital-twin]] — explicitly scoped as a maintenance product and cut from the retail leasing pitch
 - Concept: [[real-time-noi-reporting]] — adopted as the replacement narrative for the unquantifiable OPEX and NOI claims on slide C1
 - Concept: [[predictive-maintenance]] — the core deliverable-today capability the restructured deck now leads with
-- Decision: [[position-janus-on-real-time-noi]] — prior positioning decision reinforced by the C1 slide rework
-- Decision: [[frame-unverified-claims-as-industry-benchmarks]] — prior decision directly relevant to the unsourced 18.1% OPEX ratio challenged in this review
+- Decision: position-janus-on-real-time-noi — prior positioning decision reinforced by the C1 slide rework
+- Decision: frame-unverified-claims-as-industry-benchmarks — prior decision directly relevant to the unsourced 18.1% OPEX ratio challenged in this review
 
 ## Related meetings
 
@@ -212,9 +212,9 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[autocad]] — the only design data Round Hill supplied, in place of a BIM
+- autocad — the only design data Round Hill supplied, in place of a BIM
 - [[fireflies]] — used deliberately as the meeting record, with slide decisions narrated aloud for the transcript
-- [[airbnb]] — third-party booking channel still considered a useful data source for dynamic pricing
+- airbnb — third-party booking channel still considered a useful data source for dynamic pricing
 - [[whatsapp]] — proposed tenant messaging channel for maintenance scheduling and notifications
 
 ## People review

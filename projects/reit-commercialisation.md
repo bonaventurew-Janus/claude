@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 92eab1a097597b1d
+stub_fill_body_sha: 94f2301e95a87ece
 ---
 
 # Reit Commercialisation
@@ -23,7 +23,7 @@ Use REITs and real-estate asset managers as the lead commercial wedge for agents
 
 ## Key decisions
 
-(No decision page directly shaped this project yet. Related commercial framing came out of the same meeting: [[prime-radiant-vps-before-hyperscaler]], [[stay-on-claude-cowork-no-gemini-harness]].)
+(No decision page directly shaped this project yet. Related commercial framing came out of the same meeting: prime-radiant-vps-before-hyperscaler, stay-on-claude-cowork-no-gemini-harness.)
 
 ## Status
 

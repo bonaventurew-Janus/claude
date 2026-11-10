@@ -29,7 +29,7 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 51d70e9f3adf6ad2
-digest_body_sha: c62ff0f2ae34c183
+digest_body_sha: 4a45507b9f4079e3
 ---
 
 # P to J Transition CEO Weekly — 1 Sep 2026
@@ -42,11 +42,11 @@ Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu 
 
 ## Decisions and directions
 
-- **Hold UK POC engagement until the London funding closes.** Janus will deliberately delay engaging the UK counterparties on POCs until the London funding round is closed. See [[hold-uk-poc-until-london-funding-closes]].
-- **Cap the Singapore POC portfolio at four counterparties.** Janus will run only the four existing Singapore POCs (South Point, OUE, PHE, Keppel) for now, with at most one additional project. See [[cap-singapore-poc-portfolio-at-four]].
-- **Client-facing Singapore roles must be local; technical delivery may be fly-in.** Future Singapore client-facing commercial hires must be Singaporean nationals, while technical digital-delivery work may be covered by fly-in or hybrid resourcing from the UK or Dubai. Not fully settled. See [[singapore-client-facing-roles-hired-locally]].
-- **Outsource POC BIM modelling rather than build it in-house.** Janus will outsource building BIM modelling for the POCs directly to low-cost China modelling capacity instead of producing new models in-house. Not fully settled. See [[outsource-bim-modelling-for-pocs]].
-- **Close the current training version and rebuild training inside Prime Radiant.** The existing Emma-era training version is closed out and training content moves into Prime Radiant, where Michael Bruck will build a new training mode starting with the BIM section. Not fully settled. See [[move-training-material-into-prime-radiant]].
+- **Hold UK POC engagement until the London funding closes.** Janus will deliberately delay engaging the UK counterparties on POCs until the London funding round is closed. See hold-uk-poc-until-london-funding-closes.
+- **Cap the Singapore POC portfolio at four counterparties.** Janus will run only the four existing Singapore POCs (South Point, OUE, PHE, Keppel) for now, with at most one additional project. See cap-singapore-poc-portfolio-at-four.
+- **Client-facing Singapore roles must be local; technical delivery may be fly-in.** Future Singapore client-facing commercial hires must be Singaporean nationals, while technical digital-delivery work may be covered by fly-in or hybrid resourcing from the UK or Dubai. Not fully settled. See singapore-client-facing-roles-hired-locally.
+- **Outsource POC BIM modelling rather than build it in-house.** Janus will outsource building BIM modelling for the POCs directly to low-cost China modelling capacity instead of producing new models in-house. Not fully settled. See outsource-bim-modelling-for-pocs.
+- **Close the current training version and rebuild training inside Prime Radiant.** The existing Emma-era training version is closed out and training content moves into Prime Radiant, where Michael Bruck will build a new training mode starting with the BIM section. Not fully settled. See move-training-material-into-prime-radiant.
 
 ## Action items
 
@@ -171,7 +171,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[prime-radiant]] — training content moves in and a new training mode is to be built
 - [[slack]] — monitoring system alerts wired into Slack so no laptop needs to stay on
-- [[dtx]] — delivery software available only in Chinese; English version being pushed for
+- dtx — delivery software available only in Chinese; English version being pushed for
 
 ## People review
 

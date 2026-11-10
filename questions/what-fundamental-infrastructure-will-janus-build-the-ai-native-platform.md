@@ -9,7 +9,7 @@ captured_at: "2026-11-10T05:44:58.613287+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
-related: [ai-native-infrastructure]
+related: [ai-native-infrastructure, ai-native-transition]
 ---
 
 # What fundamental infrastructure will Janus build the AI-native platform on?

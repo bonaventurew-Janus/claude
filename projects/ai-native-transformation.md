@@ -23,10 +23,10 @@ stub_fill_body_sha: a9c2f5c5b23143f3
 
 ## Key decisions
 
-- [[markdown-llm-wiki-over-rag-for-institutional-memory]] — institutional memory built as a markdown LLM wiki, not RAG
-- [[reject-salesforce-for-marketing-crm]] — Salesforce ruled out for the marketing CRM
-- [[claude-generated-html-decks-replace-powerpoint]] — presentations generated as HTML by Claude, printed to PDF
-- [[guard-non-technical-access-behind-containerized-agent]] — non-technical staff reach the memory system through a guarded agent, not Claude Cowork directly
+- markdown-llm-wiki-over-rag-for-institutional-memory — institutional memory built as a markdown LLM wiki, not RAG
+- reject-salesforce-for-marketing-crm — Salesforce ruled out for the marketing CRM
+- claude-generated-html-decks-replace-powerpoint — presentations generated as HTML by Claude, printed to PDF
+- guard-non-technical-access-behind-containerized-agent — non-technical staff reach the memory system through a guarded agent, not Claude Cowork directly
 
 ## Status
 

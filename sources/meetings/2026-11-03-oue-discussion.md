@@ -40,7 +40,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
-digest_body_sha: 3a93a5c276fd9387
+digest_body_sha: 8656d98fdb907985
 ---
 
 # OUE Airport Hotel POC Strategy — 3 Nov 2026
@@ -53,11 +53,11 @@ An 84-minute internal working session between the Dubai office and the Singapore
 
 ## Decisions and directions
 
-- **Kickoff meeting is introductions and stakeholder mapping, not an ideas pitch.** The first meeting with the counterparties will cover introductions, who-is-who and role mapping only; the three POC ideas are held back and the only ask of the operator at kickoff is engineering and IT context. Not fully settled: stated by an unverified voice and hedged as 'my inkling'; no other attendee is recorded agreeing, and the kickoff date itself is still unset. See [[oue-kickoff-introductions-only]].
-- **Start the POC as a read-only integration with no write-back.** The POC will connect to the client's building systems in read-only mode first, with no write-back or autonomous control. Not fully settled: stated once, late, by an unverified voice with no explicit confirmation from the engineering side of the room. See [[oue-poc-read-only-integration-first]].
-- **POC scope stops at the district-cooling interface line.** Janus works only on the building side of the district-cooling interface and does not touch anything on the supplier's side of the line. Not fully settled: presented as existing company practice by a single unverified voice rather than agreed in the room; the property's own plant-versus-district-cooling decision is still open, which may move the line. See [[poc-scope-stops-at-district-cooling-interface]].
-- **Do not optimise the POC economics; treat it as benchmark-building.** The roughly twelve-thousand-dollar POC cost is explicitly set aside and the POC is treated as a benchmark and reference-building exercise rather than a commercial transaction. Not fully settled: one unverified voice; the figure itself was spoken loosely and nobody in the room confirmed the POC budget. See [[poc-economics-deprioritised-for-benchmark]].
-- **Position Janus as a neutral consultancy between asset owner and operator.** In this engagement Janus presents as a neutral consultancy advising on what is possible and leaving judgement to the client, rather than as a vendor selling bots or a platform. Not fully settled: A directional positioning statement from one unverified voice; the same speaker left open whether serving both sides needs a separate division, so the structure behind the posture is undecided. See [[janus-positions-as-neutral-consultancy]].
+- **Kickoff meeting is introductions and stakeholder mapping, not an ideas pitch.** The first meeting with the counterparties will cover introductions, who-is-who and role mapping only; the three POC ideas are held back and the only ask of the operator at kickoff is engineering and IT context. Not fully settled: stated by an unverified voice and hedged as 'my inkling'; no other attendee is recorded agreeing, and the kickoff date itself is still unset. See oue-kickoff-introductions-only.
+- **Start the POC as a read-only integration with no write-back.** The POC will connect to the client's building systems in read-only mode first, with no write-back or autonomous control. Not fully settled: stated once, late, by an unverified voice with no explicit confirmation from the engineering side of the room. See oue-poc-read-only-integration-first.
+- **POC scope stops at the district-cooling interface line.** Janus works only on the building side of the district-cooling interface and does not touch anything on the supplier's side of the line. Not fully settled: presented as existing company practice by a single unverified voice rather than agreed in the room; the property's own plant-versus-district-cooling decision is still open, which may move the line. See poc-scope-stops-at-district-cooling-interface.
+- **Do not optimise the POC economics; treat it as benchmark-building.** The roughly twelve-thousand-dollar POC cost is explicitly set aside and the POC is treated as a benchmark and reference-building exercise rather than a commercial transaction. Not fully settled: one unverified voice; the figure itself was spoken loosely and nobody in the room confirmed the POC budget. See poc-economics-deprioritised-for-benchmark.
+- **Position Janus as a neutral consultancy between asset owner and operator.** In this engagement Janus presents as a neutral consultancy advising on what is possible and leaving judgement to the client, rather than as a vendor selling bots or a platform. Not fully settled: A directional positioning statement from one unverified voice; the same speaker left open whether serving both sides needs a separate division, so the structure behind the posture is undecided. See janus-positions-as-neutral-consultancy.
 - **Defer the outcome-based commercial model until the POC proves value.** Discussion of outcome-based or share-of-savings revenue is parked until Janus has proved the value; for now the financial data is used only to win the contract. Not fully settled: answered in the moment to a question from another attendee; the same speaker admitted 'we haven't got that one', so no model exists to defer to. See [[defer-outcome-based-commercial-model]].
 
 ## Action items
@@ -216,7 +216,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[plaud]] — keeps the engagement canvas updated and identifies who should be in each meeting without manual input
+- plaud — keeps the engagement canvas updated and identifies who should be in each meeting without manual input
 - [[prime-radiant]] — cited as able to ingest the client's documents and surface insight the client's own people could not
 - [[jll]] — unconfirmed BMS vendor at the property; its global AI strategist reacted strongly to the Janus capability but routes decisions via London
 - [[slack]] — named as the target surface for the automated engagement workflow to post updates and documents into

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: e8ca12e28e4c10cc
+stub_fill_body_sha: 8b212dd9a898f937
 ---
 
 # Janus Global Expansion
@@ -23,9 +23,9 @@ Roll out Janus's outcome-based AI platform country-by-country, targeting roughly
 
 ## Key decisions
 
-- [[janus-leads-china-pe-mandate-sister-company-subcontracts]] — Janus fronts the China PE mandate covering a 500+-mall portfolio and subcontracts delivery execution to its China sister company.
-- [[partner-with-ex-morgan-stanley-apac-pe-team]] — Work with the newly-exited Morgan Stanley Asia-Pac private equity team as a new PE partner for expansion capital.
-- [[sell-client-owned-platform-powered-by-janus]] — Sell the client's own platform powered by Janus, not a Janus vendor product; this is the commercial template being repeated across new markets.
+- janus-leads-china-pe-mandate-sister-company-subcontracts — Janus fronts the China PE mandate covering a 500+-mall portfolio and subcontracts delivery execution to its China sister company.
+- partner-with-ex-morgan-stanley-apac-pe-team — Work with the newly-exited Morgan Stanley Asia-Pac private equity team as a new PE partner for expansion capital.
+- sell-client-owned-platform-powered-by-janus — Sell the client's own platform powered by Janus, not a Janus vendor product; this is the commercial template being repeated across new markets.
 
 ## Status
 

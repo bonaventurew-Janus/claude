@@ -49,7 +49,7 @@ No later developments involving him are recorded in the sources reviewed for thi
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
-- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+- 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
   - Evidence: peaker 2**\ They’re the largest private family in the real estate space. I’ve also seen Richard Livingstone and also the Duke of Westminster personally because they want to take us
 
 ---

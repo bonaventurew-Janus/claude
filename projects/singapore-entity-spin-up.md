@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: f7e478e27076deed
+stub_fill_body_sha: 0f6fcc31990dbc5c
 ---
 
 # Singapore Entity Spin Up
@@ -23,7 +23,7 @@ Use Singapore as the reference implementation for standing up a new Janus countr
 
 ## Key decisions
 
-- [[singapore-as-entity-spin-up-template]] — Singapore designated the template entity for all future country spin-ups.
+- singapore-as-entity-spin-up-template — Singapore designated the template entity for all future country spin-ups.
 
 ## Status
 

@@ -14,14 +14,14 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: e62372334068912c
+stub_fill_body_sha: 8baab5c2610a196d
 ---
 
 # Veron Financial Advisor
 
 ## Role
 
-Singapore-based financial adviser. Team lead is [[alex-financial-advisor]]. Exact title and firm name are not stated in the source.
+Singapore-based financial adviser. Team lead is alex-financial-advisor. Exact title and firm name are not stated in the source.
 
 ## Org / affiliation
 
@@ -33,16 +33,16 @@ As of 2026-07-27, Joyce Woo had already given Veron the latest Janus investor de
 
 ## Janus context
 
-External contact: prospective fundraising intermediary and client-referral source, reached through [[joyce-woo]]. Per the decision [[joyce-leads-first-adviser-meeting-alone]], Joyce was to take the first meeting with Veron and Alex alone to preserve negotiating room, with [[bonaventure-wong]] joining only afterward. As of 2026-07-27 the specific referral terms Janus would offer Veron and Alex were still an open question.
+External contact: prospective fundraising intermediary and client-referral source, reached through [[joyce-woo]]. Per the decision joyce-leads-first-adviser-meeting-alone, Joyce was to take the first meeting with Veron and Alex alone to preserve negotiating room, with [[bonaventure-wong]] joining only afterward. As of 2026-07-27 the specific referral terms Janus would offer Veron and Alex were still an open question.
 
 ## Related
 
 - [[joyce-woo]]
 - [[bonaventure-wong]]
-- [[alex-financial-advisor]]
+- alex-financial-advisor
 - [[lianhuat]]
 - [[janus-engineers-digital]]
-- [[joyce-leads-first-adviser-meeting-alone]]
+- joyce-leads-first-adviser-meeting-alone
 
 ## Sources
 

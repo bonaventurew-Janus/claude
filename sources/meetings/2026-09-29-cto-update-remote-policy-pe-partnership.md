@@ -30,7 +30,7 @@ meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge
 meeting_qa_blocked_count: 1
-digest_body_sha: d54888c31a0f31b4
+digest_body_sha: 70fb64905240f024
 ---
 
 # CTO Update: Remote Policy and PE Partnership
@@ -48,13 +48,13 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
 
 ## Decisions
 
-- [[it-function-moves-under-cto]] — IT function moves under the CTO's department
-- [[poc-scope-limited-to-partial-assets]] — Limit POC scope to partial assets and be selective on clients
+- it-function-moves-under-cto — IT function moves under the CTO's department
+- poc-scope-limited-to-partial-assets — Limit POC scope to partial assets and be selective on clients
 - [[delay-poc-for-delivery-readiness]] — Delay POC launch to complete delivery readiness
-- [[unbundle-offering-into-priced-components]] — Unbundle the offering into separately valued components
-- [[pe-partnership-twelve-month-roadmap]] — Run the PE partnership on a 12-month roadmap, not six
-- [[hire-commercial-lead-not-marketing-replacement]] — Replace the departed marketing lead with a commercial owner
-- [[remote-hires-must-have-prior-remote-experience]] — Require prior distributed-working experience in remote hires
+- unbundle-offering-into-priced-components — Unbundle the offering into separately valued components
+- pe-partnership-twelve-month-roadmap — Run the PE partnership on a 12-month roadmap, not six
+- hire-commercial-lead-not-marketing-replacement — Replace the departed marketing lead with a commercial owner
+- remote-hires-must-have-prior-remote-experience — Require prior distributed-working experience in remote hires
 
 ## Action items
 

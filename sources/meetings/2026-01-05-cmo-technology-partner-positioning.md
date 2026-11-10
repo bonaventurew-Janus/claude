@@ -34,7 +34,7 @@ meeting_qa_score: 0.95
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_status: pass
-digest_body_sha: cbfdfc43b5709cb7
+digest_body_sha: df33ba3b40010c1e
 ---
 
 # CMO Strategy: Technology Partner Positioning — 5 Jan 2026
@@ -99,7 +99,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related
 
-- Concept: [[b2b2b]] — the offering is named explicitly as the B2B2B partner model
+- Concept: b2b2b — the offering is named explicitly as the B2B2B partner model
 - Concept: [[delta-profit-model]] — operating profit sharing on the margin created for the partner is named as the real revenue model
 - Concept: [[digital-twin]] — named as the generic off-the-shelf capability the bespoke partner platform is meant to supersede
 - Project: [[white-label-programme]] — the proposed bespoke customised platform for partners is the white-label partner offering

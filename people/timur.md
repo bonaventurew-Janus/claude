@@ -39,7 +39,7 @@ Timur sits on the client/counterparty side of Janus's Rixos pilot, which the gro
 
 - [[rixos]] — the hospitality account/pilot Timur is the counterparty contact for
 - [[alpen]] — incoming hire earmarked to present the Janus platform to Timur
-- [[alpen]] — same hire (alternate spelling used in the later meeting) tasked with engaging Timur once his offer issued
+- alpen — same hire (alternate spelling used in the later meeting) tasked with engaging Timur once his offer issued
 
 ## Sources
 

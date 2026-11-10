@@ -36,6 +36,7 @@ meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
 reparse_requested: people-labels
 digest_body_sha: e0dbd221c92d6292
+related: [patrimium]
 ---
 
 # Patrimium Family-Office Partner Pitch — 5 Mar 2026

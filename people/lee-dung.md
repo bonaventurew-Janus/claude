@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: 4388b2ea62d3ecff
+stub_fill_body_sha: f5028880af3b8fb0
 ---
 
 # Lee Dung
@@ -40,7 +40,7 @@ Per the 2026-06-04 and 2026-07-10 sources, this person is described as "joining 
 - [[vadec]] — sister-company name used interchangeably with Vatic Labs in one source
 - [[howard-morgan]] — fellow Vatic Labs board member cited alongside this person
 - [[tsinghua]] — AI-research recruiting network cited by this person
-- [[ahmed]] — Janus AI leadership figure this person has briefed/advised on talent strategy
+- ahmed — Janus AI leadership figure this person has briefed/advised on talent strategy
 
 ## Sources
 

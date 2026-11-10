@@ -23,7 +23,7 @@ topics: [singapore-launch, uk-expansion, ai-tooling-policy, token-spend, setup-i
 decisions: [sell-singapore-and-uk-not-dubai, gemini-default-claude-for-external-output, tool-evaluation-gate-before-adoption, asana-only-for-singapore-setup-monday-going-forward, joyce-woo-owns-singapore-setup-in-a-box-receiving, edge-infrastructure-responsibility-sits-with-operator, internal-decks-content-over-polish, branded-html-deck-skill-replaces-claude-powerpoint]
 action_items_count: 4
 confidence_overall: medium
-related: [2026-05-25-pj-meeting]
+related: [2026-05-25-pj-meeting, singapore-launch]
 child_meetings: [2026-05-25-pj-meeting]
 people_review: pending
 speaker_resolution: unresolved

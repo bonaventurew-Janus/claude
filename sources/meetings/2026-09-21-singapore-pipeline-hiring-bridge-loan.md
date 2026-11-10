@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Joyce Woo]
 people_binding_sha: 4d87868e0885ecd0
-digest_body_sha: 27504369e5a321e5
+digest_body_sha: 39f1f0757b46b723
 ---
 
 # Singapore Pipeline, Hiring and Bridge Funding — 21 Sep 2026
@@ -43,10 +43,10 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 
 ## Decisions and directions
 
-- **Widen Singapore hiring to PRs and non-Singaporeans.** Singapore recruiting will no longer be restricted to Singaporean candidates; HR has been instructed to hire permanent residents and non-Singaporeans to build a deeper pool that can later be redeployed to other markets. See [[singapore-hiring-open-to-prs-and-non-singaporeans]].
-- **Target fund and asset managers as the primary go-to-market.** Janus's primary commercial motion will be fund managers and asset managers rather than individual asset owners, because their AUM growth compounds Janus's own growth. See [[fund-and-asset-managers-as-primary-gtm]].
-- **Limit CEO personal market coverage to Singapore and the UK.** Bonaventure will personally carry only the Singapore and UK markets; other markets, including any introductions Blackstone generates elsewhere, must run without him. Not fully settled. See [[ceo-market-coverage-limited-to-singapore-and-uk]].
-- **Fund the POC pipeline with a bridge from existing investors.** The POC pipeline will be funded by a bridge loan requested from the family investors already on the cap table, rather than by being more selective about which POCs to run. Not fully settled. See [[fund-poc-pipeline-via-existing-investor-bridge]].
+- **Widen Singapore hiring to PRs and non-Singaporeans.** Singapore recruiting will no longer be restricted to Singaporean candidates; HR has been instructed to hire permanent residents and non-Singaporeans to build a deeper pool that can later be redeployed to other markets. See singapore-hiring-open-to-prs-and-non-singaporeans.
+- **Target fund and asset managers as the primary go-to-market.** Janus's primary commercial motion will be fund managers and asset managers rather than individual asset owners, because their AUM growth compounds Janus's own growth. See fund-and-asset-managers-as-primary-gtm.
+- **Limit CEO personal market coverage to Singapore and the UK.** Bonaventure will personally carry only the Singapore and UK markets; other markets, including any introductions Blackstone generates elsewhere, must run without him. Not fully settled. See ceo-market-coverage-limited-to-singapore-and-uk.
+- **Fund the POC pipeline with a bridge from existing investors.** The POC pipeline will be funded by a bridge loan requested from the family investors already on the cap table, rather than by being more selective about which POCs to run. Not fully settled. See fund-poc-pipeline-via-existing-investor-bridge.
 
 ## Action items
 
@@ -163,7 +163,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 
 ## Blockers
 
-- **Janus has no last-mile delivery capacity.** Someone has to take the initial reports through to physical implementation, and Bonaventure stated explicitly that this is not Janus. Blocks [[singapore-sme-channel]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Janus has no last-mile delivery capacity.** Someone has to take the initial reports through to physical implementation, and Bonaventure stated explicitly that this is not Janus. Blocks singapore-sme-channel. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - The POCs are not funded, which is what forces the bridge-loan ask to existing family investors this week. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Singapore does not have enough available people to staff the market, which is what triggered opening hiring to PRs and non-Singaporeans. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Signature on Brian's agreement is gated on his internal legal team, who he is still chasing.** Owner: not confirmed.
@@ -226,8 +226,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[bim]] — BIM work and certification have progressed materially on the delivery side
-- [[large-language-models]] — benchmark target that the Janus physics model should be measured against in marketing
+- bim — BIM work and certification have progressed materially on the delivery side
+- large-language-models — benchmark target that the Janus physics model should be measured against in marketing
 
 ## People review
 

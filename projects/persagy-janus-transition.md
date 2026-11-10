@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 3f2a5fb0138cab3b
+stub_fill_body_sha: 90eb15e62396f8fa
 ---
 
 # Persagy Janus Transition
@@ -23,17 +23,17 @@ Transition Janus's technology, organisation and client contracts fully out from 
 
 ## Key decisions
 
-- [[persagy-sell-ai-digital-employees-not-software]] — Persagy's go-to-market pivots from software licences to AI digital employees (2026-01-01).
-- [[dubai-global-operations-base-not-headquarters]] — position Dubai as the global operations base rather than a headquarters (2026-01-01).
-- [[singapore-raise-target-five-million]] — set the Singapore raise at USD 5 million (2026-01-01).
-- [[cfo-first-hire-cto-delayed]] — CFO is the first executive hire; the CTO search is deliberately delayed (2026-01-01).
+- persagy-sell-ai-digital-employees-not-software — Persagy's go-to-market pivots from software licences to AI digital employees (2026-01-01).
+- dubai-global-operations-base-not-headquarters — position Dubai as the global operations base rather than a headquarters (2026-01-01).
+- singapore-raise-target-five-million — set the Singapore raise at USD 5 million (2026-01-01).
+- cfo-first-hire-cto-delayed — CFO is the first executive hire; the CTO search is deliberately delayed (2026-01-01).
 - [[route-keppel-contract-transfer-through-joyce-and-brian]] — route the Keppel contract transfer through Joyce Woo and Brian at Keppel, not lawyers (2026-08-03).
 - [[self-built-monitoring-instead-of-aws-cloudwatch]] — build monitoring in-house instead of enabling AWS CloudWatch, after a two-day trial proved too costly (2026-08-03).
 - [[steve-owns-customer-facing-platform-and-bim-funnel]] — Steve Gray owns the entire customer-facing platform and the BIM onboarding funnel once he joins (2026-08-03).
 - [[close-keppel-poc-separately-before-next-proposal]] — close the current Keppel POC as a self-contained engagement before opening the next proposal (2026-07-20).
-- [[no-work-with-steve-until-he-formally-joins]] — give Steve Gray no preparatory work until he has formally resigned and joined (2026-07-20).
-- [[janus-takes-over-gen-production-environment-from-persagy]] — Janus takes over the Gen digital production environment from Persagy entirely, locking Persagy engineers out (2026-07-20).
-- [[keppel-as-white-label-technology-partner]] — Keppel fronts its own platform, powered by Janus underneath (2026-07-20).
+- no-work-with-steve-until-he-formally-joins — give Steve Gray no preparatory work until he has formally resigned and joined (2026-07-20).
+- janus-takes-over-gen-production-environment-from-persagy — Janus takes over the Gen digital production environment from Persagy entirely, locking Persagy engineers out (2026-07-20).
+- keppel-as-white-label-technology-partner — Keppel fronts its own platform, powered by Janus underneath (2026-07-20).
 
 ## Status
 

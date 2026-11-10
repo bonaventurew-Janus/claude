@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 7ed04c09c86bebd1
+stub_fill_body_sha: 3436409f8330434f
 ---
 
 # Wheel Of Time
@@ -23,7 +23,7 @@ This is an external game-development project, not a Janus product or initiative 
 
 ## Key decisions
 
-No decisions specific to this project are logged in the vault. [[steve-gray-offer-with-early-august-start]] is a Janus hiring decision shaped in part by Steve Gray's availability after leaving this project — it is a decision about Janus's hire, not about this project.
+No decisions specific to this project are logged in the vault. steve-gray-offer-with-early-august-start is a Janus hiring decision shaped in part by Steve Gray's availability after leaving this project — it is a decision about Janus's hire, not about this project.
 
 ## Status
 

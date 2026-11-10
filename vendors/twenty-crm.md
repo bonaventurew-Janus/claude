@@ -12,7 +12,7 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: 5f8dbcecd8c20438
+stub_fill_body_sha: 2f336cb45f5df02e
 ---
 
 # Twenty Crm
@@ -23,7 +23,7 @@ stub_fill_body_sha: 5f8dbcecd8c20438
 
 ## Status
 
-- As of 2026-06-11, shortlisted alongside [[attio]] for the marketing CRM after [[salesforce]] was rejected outright (decision: [[reject-salesforce-for-marketing-crm]]). Not yet finalised — the Attio demo was still pending, with Michael Bruck tasked to run it and close out the Twenty-vs-Attio decision.
+- As of 2026-06-11, shortlisted alongside [[attio]] for the marketing CRM after [[salesforce]] was rejected outright (decision: reject-salesforce-for-marketing-crm). Not yet finalised — the Attio demo was still pending, with Michael Bruck tasked to run it and close out the Twenty-vs-Attio decision.
 
 ## Notes
 

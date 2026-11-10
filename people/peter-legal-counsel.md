@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 79c869db66a970b4
+stub_fill_body_sha: 84b3fcb80fcd96d7
 ---
 
 # Peter Legal Counsel
@@ -43,9 +43,9 @@ Note: the vault's own QA pass has flagged that several partial-name "Peter" stub
 ## Related
 
 - [[keppel-urban-solutions]] — the Keppel platform commercial arrangement Peter is drafting into contract form.
-- [[keppel-nda-executed-under-singapore-law]] — related Keppel NDA/legal-instrument decision.
+- keppel-nda-executed-under-singapore-law — related Keppel NDA/legal-instrument decision.
 - [[no-client-work-before-nda-signed]] — the NDA-gating rule his review work feeds.
-- [[partner-with-ex-morgan-stanley-apac-pe-team]] — the Morgan Stanley PE partnership whose Singapore launch he is supporting legally.
+- partner-with-ex-morgan-stanley-apac-pe-team — the Morgan Stanley PE partnership whose Singapore launch he is supporting legally.
 - [[singapore-market-launch]] — the market launch his legal engagement is finalized to support.
 - [[bonaventure-wong]] — CEO, the internal contact who engages and directs him.
 - [[andrey-timokhov]] — IT Ops contact asked to provision Peter's account access.

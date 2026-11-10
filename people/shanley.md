@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 38cf2860467762cd
+stub_fill_body_sha: 572b69169f563c61
 ---
 
 # Shanley
@@ -36,7 +36,7 @@ Shanley is one channel in Janus's multi-recruiter sourcing strategy for technica
 ## Related
 
 - [[michael-bruck]] — owns the AI-Native Office hiring relationship and met Shanley to open the sourcing channel
-- [[alastair-sinclair]] — CCO candidate interviewed in the 2026-04-30 session where a "shanley-lucasash" attendee appears (link unconfirmed)
+- alastair-sinclair — CCO candidate interviewed in the 2026-04-30 session where a "shanley-lucasash" attendee appears (link unconfirmed)
 
 ## Sources
 

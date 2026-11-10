@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 56e56db932e6d053
+stub_fill_body_sha: 37322e889a10a8a0
 ---
 
 # Wallenberg Family
@@ -33,13 +33,13 @@ No direct evidence beyond being named as a target. No contact, meeting, or respo
 
 ## Janus context
 
-As of 2026-02-19, during Bonaventure Wong's Sweden market-entry briefing with prospective country lead [[bjorn-niclas]], Bjorn supplied Swedish investor names — the H&M family and the Wallenberg family — as candidates for Sweden's country-level equity raise ([[uniform-ten-percent-country-level-equity-raise]]: a uniform 10% of the local entity per market). Bonaventure said he would approach the Wallenberg family through [[eqt]] (a private-equity route) rather than a direct fund-manager mandate, consistent with Janus's stated preference to raise through individual bankers rather than fund managers ([[raise-through-individual-bankers-not-fund-managers]]). Charles, a Dutch ex-Credit Suisse UHNW banker based in the UAE, was tasked with reaching out to large Swedish real-estate family offices, and Bonaventure committed to sharing the investor one-pager and target list — including this name — back with Bjorn to avoid two uncoordinated approaches into the same small set of Swedish families.
+As of 2026-02-19, during Bonaventure Wong's Sweden market-entry briefing with prospective country lead bjorn-niclas, Bjorn supplied Swedish investor names — the H&M family and the Wallenberg family — as candidates for Sweden's country-level equity raise (uniform-ten-percent-country-level-equity-raise: a uniform 10% of the local entity per market). Bonaventure said he would approach the Wallenberg family through [[eqt]] (a private-equity route) rather than a direct fund-manager mandate, consistent with Janus's stated preference to raise through individual bankers rather than fund managers (raise-through-individual-bankers-not-fund-managers). Charles, a Dutch ex-Credit Suisse UHNW banker based in the UAE, was tasked with reaching out to large Swedish real-estate family offices, and Bonaventure committed to sharing the investor one-pager and target list — including this name — back with Bjorn to avoid two uncoordinated approaches into the same small set of Swedish families.
 
 ## Related
 
-- [[bjorn-niclas]] — prospective Sweden country lead who surfaced the name
+- bjorn-niclas — prospective Sweden country lead who surfaced the name
 - [[eqt]] — the route Bonaventure proposed for reaching the family
-- [[uniform-ten-percent-country-level-equity-raise]] — the raise structure the family would be approached under
+- uniform-ten-percent-country-level-equity-raise — the raise structure the family would be approached under
 
 ## Sources
 

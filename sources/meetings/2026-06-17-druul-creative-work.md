@@ -31,7 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_score: 0.88
 related: [druul-creative]
-digest_body_sha: fe8334273c8f9b0f
+digest_body_sha: 58f8a34fd0d1b922
 ---
 
 # Druul Creative Brand Work Review
@@ -49,11 +49,11 @@ Bonaventure Wong (CEO, Janus Digital) and Andrew Soane (Marketing) walked throug
 
 ## Decisions
 
-- [[janus-digital-logo-lockup]] — Sign off the Janus Digital logo lockup subject to colour verification
-- [[two-master-brand-designs]] — Collapse brand artwork to one light and one dark master design
-- [[janus-brand-photography-standard]] — Brand photography must show action and must never show printed paper
-- [[it-in-loop-for-ai-office-tools]] — No department may commission AI-office tools without IT in the loop
-- [[proofread-before-ai-content-release]] — No AI-generated content is released without a proofread
+- janus-digital-logo-lockup — Sign off the Janus Digital logo lockup subject to colour verification
+- two-master-brand-designs — Collapse brand artwork to one light and one dark master design
+- janus-brand-photography-standard — Brand photography must show action and must never show printed paper
+- it-in-loop-for-ai-office-tools — No department may commission AI-office tools without IT in the loop
+- proofread-before-ai-content-release — No AI-generated content is released without a proofread
 
 ## Action items
 

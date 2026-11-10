@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 0705e8041ceed315
+stub_fill_body_sha: a6a3575cafbb1b69
 ---
 
 # Ai Native Transition
@@ -23,7 +23,7 @@ Become a fully AI-native company within 12–18 months by building a vendor-agno
 
 ## Key decisions
 
-- [[ai-native-buy-existing-models-not-build]] — buy and bridge existing AI models rather than build them in-house (2026-04-09).
+- ai-native-buy-existing-models-not-build — buy and bridge existing AI models rather than build them in-house (2026-04-09).
 
 ## Status
 

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 9a4a5408275e9ed7
+stub_fill_body_sha: 8e276aa021e6c252
 ---
 
 # Janus Website Rebuild
@@ -23,7 +23,7 @@ Rebuild and relaunch the Janus company website under a new headline, "Real Asset
 
 ## Key decisions
 
-- [[website-publish-at-seventy-percent]] — Publish the site at roughly 70% complete and iterate live rather than holding it back for perfection.
+- website-publish-at-seventy-percent — Publish the site at roughly 70% complete and iterate live rather than holding it back for perfection.
 
 ## Status
 

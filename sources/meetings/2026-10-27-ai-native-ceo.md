@@ -38,12 +38,12 @@ fact_checked_at: 2026-11-06
 fact_checked_claims: 12
 related: [ai-native, prime-radiant, data-sovereignty]
 reparse_requested: people-labels
-digest_body_sha: 744b946d23908cd2
+digest_body_sha: 9fc11694cd13a378
 ---
 
 # CEO AI-Native Review: Prime Radiant Cloud and Sovereignty — 27 Oct 2026
 
-**Source:** Fireflies recording, 102 minutes, with [[Bonaventure Wong|Bonaventure Wong]], [[jdg-cr02 DXB Office|Jdg Cr02 Dxb Office]], [[bonaventure-wong|Bonaventure Wong]], [[jdg-cr02|jdg-cr02 DXB Office]], [[michael-bruck|Michael Bruck]] and [[jehad-altoutou|Jehad Altoutou]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 102 minutes, with Bonaventure Wong, Jdg Cr02 Dxb Office, [[bonaventure-wong|Bonaventure Wong]], [[jdg-cr02|jdg-cr02 DXB Office]], [[michael-bruck|Michael Bruck]] and [[jehad-altoutou|Jehad Altoutou]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -53,12 +53,12 @@ The near-term work is the training handover. Emma gets the video pipeline in sta
 
 ## Decisions and directions
 
-- **The AI office stays in research and development, not product.** Bonaventure placed the Dubai AI office in research and development - improving the Prime Radiant core - and moved product definition, deployment, provisioning and administration to a separate team. Not fully settled: nobody has been named to take product and administration, and the room said plainly it is not clear who that is. See [[ai-office-stays-in-research-and-development]].
+- **The AI office stays in research and development, not product.** Bonaventure placed the Dubai AI office in research and development - improving the Prime Radiant core - and moved product definition, deployment, provisioning and administration to a separate team. Not fully settled: nobody has been named to take product and administration, and the room said plainly it is not clear who that is. See ai-office-stays-in-research-and-development.
 - **Build it, hand it over, and do not become its support team.** Anything the AI office builds for another department is transferred to that department to run, with the AI office showing them once rather than maintaining the application. See [[build-and-transfer-operating-model]].
-- **Move Prime Radiant off laptops and into the cloud.** Prime Radiant stops living on individual laptops and runs in the cloud, keeping the same per-person and per-department structure but always on, reachable from mobile and more secure. Not fully settled: the hosting geography and the sovereignty model were left unresolved, and the decision was stated by the unresolved Dubai room account. See [[prime-radiant-moves-to-the-cloud]].
-- **Users see the outcome, never the wiki or the departmental breakdown.** The file structure, document links and the fact that knowledge is compartmentalised by department are hidden from users, internally and in the product story. See [[hide-prime-radiant-internals-from-users]].
-- **Hand training-video production to Emma in three stages, script first.** Emma takes over video production in stages: first she supplies only the script and the AI renders the video, then she reviews pre-renders in the editing view, and last she receives the tools, skills and accounts to run it herself. Not fully settled: it had not yet been put to Emma - the call with her was scheduled for the same afternoon - and it was stated by the unresolved Dubai room account. See [[staged-handover-of-video-production-to-training]].
-- **Render training videos on Google Cloud, not on Emma's laptop.** Video rendering for training moves to Google Cloud because Emma has a standard-issue Windows machine that is not powerful enough. Not fully settled: it depends on a Google Cloud project, a billing account and card approval that are not in place, and it was stated by the unresolved Dubai room account. See [[render-training-videos-on-google-cloud]].
+- **Move Prime Radiant off laptops and into the cloud.** Prime Radiant stops living on individual laptops and runs in the cloud, keeping the same per-person and per-department structure but always on, reachable from mobile and more secure. Not fully settled: the hosting geography and the sovereignty model were left unresolved, and the decision was stated by the unresolved Dubai room account. See prime-radiant-moves-to-the-cloud.
+- **Users see the outcome, never the wiki or the departmental breakdown.** The file structure, document links and the fact that knowledge is compartmentalised by department are hidden from users, internally and in the product story. See hide-prime-radiant-internals-from-users.
+- **Hand training-video production to Emma in three stages, script first.** Emma takes over video production in stages: first she supplies only the script and the AI renders the video, then she reviews pre-renders in the editing view, and last she receives the tools, skills and accounts to run it herself. Not fully settled: it had not yet been put to Emma - the call with her was scheduled for the same afternoon - and it was stated by the unresolved Dubai room account. See staged-handover-of-video-production-to-training.
+- **Render training videos on Google Cloud, not on Emma's laptop.** Video rendering for training moves to Google Cloud because Emma has a standard-issue Windows machine that is not powerful enough. Not fully settled: it depends on a Google Cloud project, a billing account and card approval that are not in place, and it was stated by the unresolved Dubai room account. See render-training-videos-on-google-cloud.
 
 ## Action items
 
@@ -250,7 +250,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[google-cloud]] — render target for training videos, needs a project and billing account
 - [[hyperframes]] — animation and preview tool Claude drives to assemble videos
 - [[elevenlabs]] — narration, music and sound effects, currently on the janusd.io sandbox account
-- [[ffmpeg]] — final render to MPEG, partial re-renders and subtitling
+- ffmpeg — final render to MPEG, partial re-renders and subtitling
 - [[claude]] — orchestrates the video toolchain and is the interface to Prime Radiant
 - [[obsidian]] — how the two Dubai vaults sync today, cited as proof that syncing is easy
 - [[monday-com]] — source the meeting-briefing agent reads tasks and standups from

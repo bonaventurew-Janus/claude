@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1c1a31f1e0851217
 related: [funding-round, keppel-poc, finexis]
-digest_body_sha: f19f776ababe2815
+digest_body_sha: 961beda615a572aa
 ---
 
 # Singapore Funding Round and Keppel POC Transition — 31 Jul 2026
@@ -41,11 +41,11 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 
 ## Decisions and directions
 
-- **Keppel POC extension request must come from Keppel Singapore to Janus Digital Singapore.** The POC extension request will not be accepted from Sammy in Shanghai by email; it must be re-issued formally by Keppel Singapore to Janus Digital Singapore, with Brian as the countersigning party. See [[keppel-poc-extension-must-originate-from-keppel-singapore]].
-- **Consider the Keppel service-fee waiver only after the extended POC scope is defined and priced.** Janus will reply that it is happy to extend, but will only consider waiving service costs once a working session has defined what the extended POC covers and the waived value has been itemised. See [[keppel-fee-waiver-only-after-poc-scope-defined]].
-- **Close the USD 3 million SAFE before opening other workstreams.** The USD 3 million SAFE raise is the single priority to be nailed down by mid-August, with every other opportunity from the Finexis relationship set aside until it closes. See [[close-three-million-safe-before-other-workstreams]].
-- **Defer Finexis referral-fee terms until investor interest is gauged.** Referral fees for Finexis introductions are deliberately parked until the investor meetings have happened and the level of real interest is known. Not fully settled. See [[defer-finexis-referral-fees-until-investor-interest-gauged]].
-- **Joyce front-runs investor meetings, Bonaventure joins for the close.** Joyce will meet the prospective investors first to qualify genuine interest, and Bonaventure will come in afterwards, during his Singapore week from 17 August, to close. See [[joyce-front-runs-investor-meetings-before-bonaventure-closes]].
+- **Keppel POC extension request must come from Keppel Singapore to Janus Digital Singapore.** The POC extension request will not be accepted from Sammy in Shanghai by email; it must be re-issued formally by Keppel Singapore to Janus Digital Singapore, with Brian as the countersigning party. See keppel-poc-extension-must-originate-from-keppel-singapore.
+- **Consider the Keppel service-fee waiver only after the extended POC scope is defined and priced.** Janus will reply that it is happy to extend, but will only consider waiving service costs once a working session has defined what the extended POC covers and the waived value has been itemised. See keppel-fee-waiver-only-after-poc-scope-defined.
+- **Close the USD 3 million SAFE before opening other workstreams.** The USD 3 million SAFE raise is the single priority to be nailed down by mid-August, with every other opportunity from the Finexis relationship set aside until it closes. See close-three-million-safe-before-other-workstreams.
+- **Defer Finexis referral-fee terms until investor interest is gauged.** Referral fees for Finexis introductions are deliberately parked until the investor meetings have happened and the level of real interest is known. Not fully settled. See defer-finexis-referral-fees-until-investor-interest-gauged.
+- **Joyce front-runs investor meetings, Bonaventure joins for the close.** Joyce will meet the prospective investors first to qualify genuine interest, and Bonaventure will come in afterwards, during his Singapore week from 17 August, to close. See joyce-front-runs-investor-meetings-before-bonaventure-closes.
 
 ## Action items
 
@@ -204,7 +204,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[artemis-grill]] — venue green-lit for the Q4 Singapore event
 - Vendor: [[jls-digital]] — named as the entity Alex's clients could become clients of
 - Vendor: [[janus-digital-singapore]] — the Janus entity the Keppel relationship is transitioning to
-- Person: [[alex-finexis]] — Finexis principal considering a USD 500k ticket and offering client introductions
+- Person: alex-finexis — Finexis principal considering a USD 500k ticket and offering client introductions
 - Person: [[veron-finexis]] — Malaysian Finexis advisor arranging investor meetings and holding the Johor Bahru contact
 - Person: [[brian-keppel]] — the Keppel Singapore party who should issue and countersign the extension
 - Person: [[sammy-keppel]] — Shanghai-based legacy Keppel contact who requested the extension by email

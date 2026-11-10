@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-05
-stub_fill_body_sha: 7217d1bbdc05476c
+stub_fill_body_sha: 17f39cff94df4e29
 ---
 
 # Seymour
@@ -30,7 +30,7 @@ As of 2026-05-18, Seymour is named in the marketing/CEO meeting and the resultin
 - [[andrew-soane]] — Janus-side owner of the Dril SOW, working with Seymour on it
 - [[joyce-woo]] — requested the flexible exit clause that Seymour's involvement serves
 - [[dril]] — the branding vendor whose SOW Seymour is involved in
-- [[proceed-dril-branding-sow]] — the decision recording Seymour's role on this work
+- proceed-dril-branding-sow — the decision recording Seymour's role on this work
 
 ## Sources
 

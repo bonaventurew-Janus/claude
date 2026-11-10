@@ -12,7 +12,7 @@ related: [2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-21-singapore-
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 39d6293584f1ce45
+stub_fill_body_sha: b18e8e8365aa4104
 ---
 
 # Singapore Entity Setup
@@ -23,11 +23,11 @@ Stand up the Janus Digital Singapore legal entity — legal, finance, HR, IT, op
 
 ## Key decisions
 
-- [[wework-singapore-office]] — use WeWork for the Singapore office.
-- [[drop-singapore-ip-filing]] — do not pursue IP protection/filing for Singapore.
-- [[retail-laptops-over-enterprise]] — buy retail laptops rather than enterprise hardware.
-- [[singapore-ceo-physical-card]] — issue a physical Airwallex card to the Singapore CEO.
-- [[local-domain-for-compliance]] — use a local Singapore domain only where compliance requires it.
+- wework-singapore-office — use WeWork for the Singapore office.
+- drop-singapore-ip-filing — do not pursue IP protection/filing for Singapore.
+- retail-laptops-over-enterprise — buy retail laptops rather than enterprise hardware.
+- singapore-ceo-physical-card — issue a physical Airwallex card to the Singapore CEO.
+- local-domain-for-compliance — use a local Singapore domain only where compliance requires it.
 
 ## Status
 

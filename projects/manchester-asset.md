@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 9ae4e77e270e89c4
+stub_fill_body_sha: a2ff0ac97f44aca3
 ---
 
 # Manchester Asset
@@ -23,12 +23,12 @@ Assess and pitch Round Hill Capital's brand-new Manchester build-to-rent apartme
 
 ## Key decisions
 
-- [[round-hill-manchester-pre-poc-scope]] — scope the engagement as a pre-POC asset assessment, not a POC, at Round Hill's request (2026-04-08).
-- [[round-hill-manchester-data-questionnaire]] — request Manchester asset data from Round Hill via a structured questionnaire covering income, operating cost, energy and UK certifications (2026-04-08).
-- [[pause-middle-east-focus-uk-singapore]] — pause the Middle East market and double down on Singapore and the UK, the market posture under which this UK opportunity was pursued (2026-03-25).
-- [[fairfax-near-term-modelling-scoped-to-opex-and-energy]] — scope near-term Fairfax modelling to OPEX and energy rather than revenue growth, after Round Hill pushed back on the maturity of the case (2026-06-10).
-- [[drop-year-one-maintenance-savings-from-fairfax-case]] — drop year-one maintenance savings from the value case, since the M&E is still under warranty (2026-06-10).
-- [[fairfax-next-step-is-systems-data-discovery-not-workshops]] — replace further open-ended workshops with a targeted systems data-discovery session with Round Hill's systems owners (2026-06-10).
+- round-hill-manchester-pre-poc-scope — scope the engagement as a pre-POC asset assessment, not a POC, at Round Hill's request (2026-04-08).
+- round-hill-manchester-data-questionnaire — request Manchester asset data from Round Hill via a structured questionnaire covering income, operating cost, energy and UK certifications (2026-04-08).
+- pause-middle-east-focus-uk-singapore — pause the Middle East market and double down on Singapore and the UK, the market posture under which this UK opportunity was pursued (2026-03-25).
+- fairfax-near-term-modelling-scoped-to-opex-and-energy — scope near-term Fairfax modelling to OPEX and energy rather than revenue growth, after Round Hill pushed back on the maturity of the case (2026-06-10).
+- drop-year-one-maintenance-savings-from-fairfax-case — drop year-one maintenance savings from the value case, since the M&E is still under warranty (2026-06-10).
+- fairfax-next-step-is-systems-data-discovery-not-workshops — replace further open-ended workshops with a targeted systems data-discovery session with Round Hill's systems owners (2026-06-10).
 
 ## Status
 

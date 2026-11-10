@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: a4f8e830d2496e18
+stub_fill_body_sha: 84ce2c296dfd77d4
 ---
 
 # Three Million Safe Raise
@@ -23,13 +23,13 @@ Close a USD 3 million SAFE (Simple Agreement for Future Equity) raise, structure
 
 ## Key decisions
 
-- [[close-three-million-safe-before-other-workstreams]] — close the USD 3 million SAFE before opening other workstreams (e.g. the Keppel POC extension, Malaysia entity setup).
-- [[defer-finexis-referral-fees-until-investor-interest-gauged]] — defer referral-fee terms with Finexis until investor interest from their introductions is actually gauged.
-- [[joyce-front-runs-investor-meetings-before-bonaventure-closes]] — [[joyce-woo]] front-runs investor meetings; [[jdg-cr02]] joins only for the close.
+- close-three-million-safe-before-other-workstreams — close the USD 3 million SAFE before opening other workstreams (e.g. the Keppel POC extension, Malaysia entity setup).
+- defer-finexis-referral-fees-until-investor-interest-gauged — defer referral-fee terms with Finexis until investor interest from their introductions is actually gauged.
+- joyce-front-runs-investor-meetings-before-bonaventure-closes — [[joyce-woo]] front-runs investor meetings; [[jdg-cr02]] joins only for the close.
 
 ## Status
 
-As of 2026-07-31, active. [[finexis]] — a KKR-backed advisory group serving high- and ultra-high-net-worth and family-office clients — has engaged on the raise. [[alex-finexis]] is personally considering a USD 500k ticket, and he and [[veron-finexis]] immediately identified three mutually-acquainted prospective investors, with Veron arranging meetings from the following week. Separately, [[dr-fu]] is a previously-approached prospect who had not yet responded as of this meeting; [[joyce-woo]] committed to re-contacting her, and a call with another named prospect, Guang, was also being scheduled. Sequencing target discussed in the meeting: close by mid-August 2026 (after Singapore's National Day), with the account funded around 1 September 2026.
+As of 2026-07-31, active. [[finexis]] — a KKR-backed advisory group serving high- and ultra-high-net-worth and family-office clients — has engaged on the raise. alex-finexis is personally considering a USD 500k ticket, and he and [[veron-finexis]] immediately identified three mutually-acquainted prospective investors, with Veron arranging meetings from the following week. Separately, [[dr-fu]] is a previously-approached prospect who had not yet responded as of this meeting; [[joyce-woo]] committed to re-contacting her, and a call with another named prospect, Guang, was also being scheduled. Sequencing target discussed in the meeting: close by mid-August 2026 (after Singapore's National Day), with the account funded around 1 September 2026.
 
 ## Open questions
 

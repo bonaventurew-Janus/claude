@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 523a51fccf7a80a1
-digest_body_sha: 77430bc0a1f0178c
+digest_body_sha: b5032bab8745e242
 ---
 
 # CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026
@@ -41,11 +41,11 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 
 ## Decisions and directions
 
-- **Re-screen all marketing candidates through one unified process.** All ~120 marketing applicants will be put back through a single rebuilt screening process on one platform so every candidate is benchmarked on the same criteria. See [[single-unified-candidate-screening-process]].
-- **Rewrite the white paper case study away from the PAG-Wanda deal.** Section 5 of the investor white paper will be rewritten so it no longer rests on the identifiable PAG acquisition of Wanda, with the public-domain Blackstone-Hilton deal offered as the replacement illustration. Not fully settled. See [[white-paper-drop-pag-wanda-case-study]].
-- **Position Janus as a domain specialist, not a generalist platform.** The Janus narrative and collateral will lead with scale plus domain expertise in physical assets rather than being reframed as a generic M&A-and-AI or platform-building story. See [[position-as-domain-specialist-not-platform-builder]].
-- **Move Joyce Woo from CEO role to investor relations.** Bonaventure will move Joyce Woo off the CEO role into an investor-relations position and bring in a more technical person to lead client-facing articulation. See [[move-joyce-woo-to-investor-relations]].
-- **Pilot the certification programme in Singapore and make it mandatory.** The certification and training programme will be piloted with the Singapore team as the test bed, and everyone joining afterwards must go through the training or certification. Not fully settled. See [[certification-mandatory-singapore-pilot]].
+- **Re-screen all marketing candidates through one unified process.** All ~120 marketing applicants will be put back through a single rebuilt screening process on one platform so every candidate is benchmarked on the same criteria. See single-unified-candidate-screening-process.
+- **Rewrite the white paper case study away from the PAG-Wanda deal.** Section 5 of the investor white paper will be rewritten so it no longer rests on the identifiable PAG acquisition of Wanda, with the public-domain Blackstone-Hilton deal offered as the replacement illustration. Not fully settled. See white-paper-drop-pag-wanda-case-study.
+- **Position Janus as a domain specialist, not a generalist platform.** The Janus narrative and collateral will lead with scale plus domain expertise in physical assets rather than being reframed as a generic M&A-and-AI or platform-building story. See position-as-domain-specialist-not-platform-builder.
+- **Move Joyce Woo from CEO role to investor relations.** Bonaventure will move Joyce Woo off the CEO role into an investor-relations position and bring in a more technical person to lead client-facing articulation. See move-joyce-woo-to-investor-relations.
+- **Pilot the certification programme in Singapore and make it mandatory.** The certification and training programme will be piloted with the Singapore team as the test bed, and everyone joining afterwards must go through the training or certification. Not fully settled. See certification-mandatory-singapore-pilot.
 
 ## Action items
 

@@ -24,7 +24,7 @@ decisions: [stop-recording-meetings-on-the-room-account, move-prime-radiant-off-
 action_items_count: 1
 confidence_overall: medium
 original_title: Townhall
-related: [2026-10-19-townhall]
+related: [2026-10-19-townhall, prime-radiant]
 parent_meeting: 2026-10-19-townhall
 people_review: pending
 speaker_resolution: inferred

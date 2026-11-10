@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 related: [wanda-pilot, adia, persagy, wanda]
-digest_body_sha: 5730aa9714a89de1
+digest_body_sha: 70e9c29e117a7a43
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026
@@ -48,10 +48,10 @@ Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Pe
 
 ## Decisions and directions
 
-- **Approach the Wanda chairman only after Wanda's internal consensus.** The two sides will approach the Wanda chairman in early March, after Chinese New Year and only once Wanda's internal reporting to the new group CEO is done and the group has reached its own consensus on a business model it can afford. Not fully settled: the timing depends on Wanda completing its internal reporting and reaching a business-model consensus; no slot was booked and the date was given only as 'maybe early March'. See [[approach-wanda-chairman-after-internal-consensus]].
-- **Hand-deliver the documentation binder in person before the payment.** The Dubai side will assemble the full project documentation into a binder, plus a digitally signed copy, and hand-deliver it in person with a one-hour walkthrough rather than routing it through Stanley, with the 400k payment left to the counterparty's own timing after handover. Not fully settled: stated as a preference ('maybe it's best') and tied to an unscheduled meeting that itself waits on the Wanda chairman date being locked. See [[binder-handover-before-wanda-payment]].
+- **Approach the Wanda chairman only after Wanda's internal consensus.** The two sides will approach the Wanda chairman in early March, after Chinese New Year and only once Wanda's internal reporting to the new group CEO is done and the group has reached its own consensus on a business model it can afford. Not fully settled: the timing depends on Wanda completing its internal reporting and reaching a business-model consensus; no slot was booked and the date was given only as 'maybe early March'. See approach-wanda-chairman-after-internal-consensus.
+- **Hand-deliver the documentation binder in person before the payment.** The Dubai side will assemble the full project documentation into a binder, plus a digitally signed copy, and hand-deliver it in person with a one-hour walkthrough rather than routing it through Stanley, with the 400k payment left to the counterparty's own timing after handover. Not fully settled: stated as a preference ('maybe it's best') and tied to an unscheduled meeting that itself waits on the Wanda chairman date being locked. See binder-handover-before-wanda-payment.
 - **Push the Ahmed transition out by roughly six months.** The transition involving Ahmed will be pushed out by about six months, with Lee Dung briefing him on what Janus is building and how it is being approached in the meantime. Not fully settled: the phrasing is self-contradictory ('not delay, but push it down to six months'), no date was fixed, and the transcript does not make clear which Ahmed is meant.
-- **Hold the platform IP in common law and hire the incumbent Keppel team.** For the Singapore transition, the platform IP will be held in a common-law jurisdiction and the team already delivering the Keppel work will be hired into Janus so the client sees no change of face. Not fully settled: stated as a direction by one side with no jurisdiction named and no counterparty or legal adviser in the room to confirm it. See [[keppel-transition-hire-incumbent-team-common-law-ip]].
+- **Hold the platform IP in common law and hire the incumbent Keppel team.** For the Singapore transition, the platform IP will be held in a common-law jurisdiction and the team already delivering the Keppel work will be hired into Janus so the client sees no change of face. Not fully settled: stated as a direction by one side with no jurisdiction named and no counterparty or legal adviser in the room to confirm it. See keppel-transition-hire-incumbent-team-common-law-ip.
 
 ## Action items
 
@@ -210,7 +210,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Person: [[euclid-wong]] — named to support the early-March operations workshop
 - Person: [[rosa-wu]] — arriving in Dubai with further team members at the end of the week
 - Person: [[lee-dung]] — offering AI research recruiting introductions and briefing Ahmed; ex-Microsoft and Citadel, now with Vatic
-- Person: [[alpen]] — withdrew from a role at the last minute; lunch scheduled the same day to reverse the decision
+- Person: alpen — withdrew from a role at the last minute; lunch scheduled the same day to reverse the decision
 - Person: [[nigam]] — the technical reader the core technology explainer is being prepared for
 - Person: [[jamie-rubin]] — UK meeting booked for 8 March
 - Person: [[hamid]] — bringing the Omani delegation to the 4pm meeting on AI transformation and investment into Oman

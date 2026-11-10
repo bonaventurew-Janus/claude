@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 5c616b744d820222
+stub_fill_body_sha: e4a44cc971630b57
 ---
 
 # John Cto
@@ -45,7 +45,7 @@ In the 2026-07-10 finance/entity-structure review, he is separately confirmed as
 - [[bonaventure-wong]] — CEO-side sponsor who requires cloud-spend decisions to be checked with John
 - [[self-built-monitoring-instead-of-aws-cloudwatch]] — decision replacing the CloudWatch trial John proposed
 - [[no-upfront-payment-on-cloud-commitment-plans]] — savings-plan constraint John is to validate
-- [[janus-takes-over-gen6-production-environment]] — the infrastructure takeover his test-environment and hardening work depends on
+- janus-takes-over-gen6-production-environment — the infrastructure takeover his test-environment and hardening work depends on
 - [[p-to-j-transition]] — the wider Persagy-to-Janus transition programme in which all of the above sits
 
 ## Sources

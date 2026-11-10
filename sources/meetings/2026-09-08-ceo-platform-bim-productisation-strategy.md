@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steve]
 people_binding_sha: e16ad93b03d918cc
 reparse_requested: people-labels
-digest_body_sha: e8e7c2723d9953ba
+digest_body_sha: f61614ff398b6798
 ---
 
 # CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026
@@ -44,11 +44,11 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 
 ## Decisions and directions
 
-- **Build BIM accuracy first, dashboards second.** The first stage of the BIM programme is to build the BIM as accurately as possible and join the physical data to the digital twin; operating dashboards are built on top only after that. Not fully settled. See [[bim-accuracy-before-operating-dashboards]].
-- **Position the offering as a live BIM covering design, construction and upgrade.** Janus will pitch a "live BIM" that extends beyond design and construction into operations and upgrade, and will sell the bridge to the operating side rather than a static model. Not fully settled. See [[position-bim-as-live-bim-through-operations]].
-- **Position Janus as a data company, not proptech.** Janus is to be presented as a data and knowledge company that happens to do BIM, explicitly not as proptech. Not fully settled. See [[position-janus-as-data-company-not-proptech]].
-- **Own the component library and data dictionary, not the 3D modelling.** Janus's sellable asset is ownership of the component library and data dictionary inside Prime Radiant - the knowledge of how equipment fits and behaves - not 3D modelling capability. Not fully settled. See [[own-component-library-not-3d-modelling]].
-- **Give AI agents functional names, not human names.** Janus's AI agents will be named functionally rather than given human first names. Not fully settled. See [[functional-names-for-ai-agents]].
+- **Build BIM accuracy first, dashboards second.** The first stage of the BIM programme is to build the BIM as accurately as possible and join the physical data to the digital twin; operating dashboards are built on top only after that. Not fully settled. See bim-accuracy-before-operating-dashboards.
+- **Position the offering as a live BIM covering design, construction and upgrade.** Janus will pitch a "live BIM" that extends beyond design and construction into operations and upgrade, and will sell the bridge to the operating side rather than a static model. Not fully settled. See position-bim-as-live-bim-through-operations.
+- **Position Janus as a data company, not proptech.** Janus is to be presented as a data and knowledge company that happens to do BIM, explicitly not as proptech. Not fully settled. See position-janus-as-data-company-not-proptech.
+- **Own the component library and data dictionary, not the 3D modelling.** Janus's sellable asset is ownership of the component library and data dictionary inside Prime Radiant - the knowledge of how equipment fits and behaves - not 3D modelling capability. Not fully settled. See own-component-library-not-3d-modelling.
+- **Give AI agents functional names, not human names.** Janus's AI agents will be named functionally rather than given human first names. Not fully settled. See functional-names-for-ai-agents.
 
 ## Action items
 
@@ -128,8 +128,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Project: [[bim-model-engine]] — the from-documents BIM generation engine Steve is prototyping
 - Project: [[certification-programme]] — certifying third-party architects and engineers to prepare BIM inputs
 - Project: [[keppel-bim-certification]] — Keppel named as the counterparty the certification audit runs through
-- Decision: [[productise-bim-as-standalone-offering]] — extended in this meeting with the live-BIM and multi-revenue-stream framing
-- Decision: [[certification-not-training]] — restated - 'no more training, they already know', certification instead
+- Decision: productise-bim-as-standalone-offering — extended in this meeting with the live-BIM and multi-revenue-stream framing
+- Decision: certification-not-training — restated - 'no more training, they already know', certification instead
 - Person: [[rosa-wu]] — named to share the Brixos document package with Steve
 - Person: [[emma]] — the existing component library and certification programme work is attributed to her
 - Vendor: [[jll]] — cited as a large operator that does not use BIM because nobody bridged it to operations
@@ -142,9 +142,9 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[ifc]] — open-standard model format Steve built the prototype building in
+- ifc — open-standard model format Steve built the prototype building in
 - [[revit]] — dominant BIM format Janus must accept as input
-- [[autocad]] — owns the 3D modelling layer but not the parametric layer
+- autocad — owns the 3D modelling layer but not the parametric layer
 - [[monday-com]] — cited as the visible-progress surface the BIM portal should imitate
 - [[claude]] — agent runtime referenced for skills and agent naming
 - [[anthropic]] — model-opening precedent for a professional AI model for architects

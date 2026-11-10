@@ -35,7 +35,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.83
 meeting_qa_status: awaiting-curator
 reparse_requested: people-labels
-digest_body_sha: 18a7c7489c887b13
+digest_body_sha: e3e0d176ed0eb22d
 ---
 
 # PAG 60 Anson BMS AI Pitch — 6 Nov 2026
@@ -168,8 +168,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[pag]] — the counterparty; its Hong Kong office is running the RFP and its China office made the introduction
 - [[keppel]] — live reference POC demoed on screen as the proof of the live BIM digital twin
-- [[bacnet]] — named as one of the BMS protocols Janus reads from, alongside OPC and vendor APIs
-- [[opc]] — alternative BMS protocol Janus connects over
+- bacnet — named as one of the BMS protocols Janus reads from, alongside OPC and vendor APIs
+- opc — alternative BMS protocol Janus connects over
 - [[jll]] — named as an example of a third-party managing agent Janus would certify instead of client engineers
 - [[wanda]] — Beijing shopping-mall delivery cited as the China reference case behind the PAG introduction
 - [[adia]] — named as an LP behind the China mall portfolio Janus is waiting to roll out across

@@ -13,7 +13,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: c91f65f0e3219ee8
+stub_fill_body_sha: 08003d0f3bf656f3
 ---
 
 # Gwendolin Lee
@@ -36,7 +36,7 @@ As of 2026-03-05, she owned three outstanding items for Janus's Singapore entity
 - [[joyce-woo]]
 - [[janus-digital-singapore]]
 - [[singapore-entity-setup]]
-- [[corppass]]
+- corppass
 
 ## Sources
 

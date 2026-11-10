@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 7c92f2f268921827
+stub_fill_body_sha: c5941c18133dd17e
 ---
 
 # Round Hill Capital Pitch
@@ -23,9 +23,9 @@ Pitch Round Hill Capital at chairman level as a potential investor in Janus, usi
 
 ## Key decisions
 
-- [[round-hill-targeted-as-investor-not-client]] — 2026-04-27: Round Hill Capital is pursued as an investor, not as a client — the objective is to unlock the chairman's money, not to close a service deal.
-- [[position-product-as-portfolio-overlay-not-agent]] — 2026-04-27: Drop the word "agent" from the deck's language; reposition as a non-autonomous portfolio overlay layer above the operating layer.
-- [[usage-matrix-pricing-not-subscription]] — 2026-04-27: Monetisation set toward a usage matrix priced on data volume, latency and real-time delivery rather than a subscription.
+- round-hill-targeted-as-investor-not-client — 2026-04-27: Round Hill Capital is pursued as an investor, not as a client — the objective is to unlock the chairman's money, not to close a service deal.
+- position-product-as-portfolio-overlay-not-agent — 2026-04-27: Drop the word "agent" from the deck's language; reposition as a non-autonomous portfolio overlay layer above the operating layer.
+- usage-matrix-pricing-not-subscription — 2026-04-27: Monetisation set toward a usage matrix priced on data volume, latency and real-time delivery rather than a subscription.
 
 ## Status
 

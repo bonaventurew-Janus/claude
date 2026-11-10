@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 5a9cf1092ca12335
 reparse_requested: people-labels
-digest_body_sha: bc434366c65a2685
+digest_body_sha: 771e2fe8340beabf
 ---
 
 # Platform Delivery Team Role Definitions — 30 Jul 2026
@@ -44,14 +44,14 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 
 ## Decisions and directions
 
-- **Solution Architect role stays inside Janus Digital for now.** The Solution Architect role is not handed to partners or clients and remains a Janus Digital role until the partner model is better understood. See [[solution-architect-stays-in-house]].
-- **Solution Architect is positioned as a technical-sales role.** The Solution Architect is treated as a technical sales function owned by the commercial team rather than as a separate architecture discipline or a delivery-team role. Not fully settled. See [[solution-architect-sits-with-technical-sales]].
+- **Solution Architect role stays inside Janus Digital for now.** The Solution Architect role is not handed to partners or clients and remains a Janus Digital role until the partner model is better understood. See solution-architect-stays-in-house.
+- **Solution Architect is positioned as a technical-sales role.** The Solution Architect is treated as a technical sales function owned by the commercial team rather than as a separate architecture discipline or a delivery-team role. Not fully settled. See solution-architect-sits-with-technical-sales.
 - **Sister-company block folded into the Janus delivery support team.** The role map will no longer show R&D, hardware procurement and BIM modelling as a separate sister company; those functions are shown as part of the Janus delivery support team. See [[delivery-role-map-drops-sister-company-block]].
-- **Share the full Project Manager job description with Keppel unsimplified.** Janus will present the complete, detailed Project Manager job description to Keppel rather than trimming it to avoid intimidating candidates. See [[share-full-pm-job-description-with-keppel]].
-- **Keppel POC used as the test bed for the partner-staffed delivery model.** The Keppel proof of concept will be used to test whether a client can staff the delivery roles from its existing headcount, with Janus training those people rather than delivering directly. See [[keppel-poc-as-partner-staffing-test-bed]].
-- **Certification levels set per delivery role.** The Solution Delivery Consultant path carries three certification levels and the Digitalization Engineer path carries two, reflecting the split between people directing the work and people executing it. Not fully settled. See [[certification-depth-per-delivery-role]].
-- **Financial-data scope stays out of the Solution Architect job description.** The expansion of platform scope from mechanical systems into financial data will not be written into the Solution Architect job description; it is covered by a separate commercial-financial role. Not fully settled. See [[keep-financial-data-scope-out-of-solution-architect-jd]].
-- **Digitalization Engineer process stays unchanged until the in-house BIM engine matures.** The Digitalization Engineer continues the current third-party-supported modelling process, and the role definition and training are not rewritten until the in-house BIM server is better understood. Not fully settled. See [[de-process-unchanged-until-bim-server-matures]].
+- **Share the full Project Manager job description with Keppel unsimplified.** Janus will present the complete, detailed Project Manager job description to Keppel rather than trimming it to avoid intimidating candidates. See share-full-pm-job-description-with-keppel.
+- **Keppel POC used as the test bed for the partner-staffed delivery model.** The Keppel proof of concept will be used to test whether a client can staff the delivery roles from its existing headcount, with Janus training those people rather than delivering directly. See keppel-poc-as-partner-staffing-test-bed.
+- **Certification levels set per delivery role.** The Solution Delivery Consultant path carries three certification levels and the Digitalization Engineer path carries two, reflecting the split between people directing the work and people executing it. Not fully settled. See certification-depth-per-delivery-role.
+- **Financial-data scope stays out of the Solution Architect job description.** The expansion of platform scope from mechanical systems into financial data will not be written into the Solution Architect job description; it is covered by a separate commercial-financial role. Not fully settled. See keep-financial-data-scope-out-of-solution-architect-jd.
+- **Digitalization Engineer process stays unchanged until the in-house BIM engine matures.** The Digitalization Engineer continues the current third-party-supported modelling process, and the role definition and training are not rewritten until the in-house BIM server is better understood. Not fully settled. See de-process-unchanged-until-bim-server-matures.
 
 ## Action items
 
@@ -181,15 +181,15 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- related: [[2026-07-28-digitalization-engineer-role-review]] — Emma refers to a Tuesday meeting where Spike's Digitalization Engineer material was reviewed and found aligned with the SDC and PM format
-- related: [[2026-07-27-company-town-hall]] — Emma references what Bonaventure said on Monday at the town hall as the trigger for her question about third-party modelling
-- dedicated-follow-up: [[2026-07-30-digitalization-engineer-finalisation]] — a further session the same afternoon was scheduled to finalise the Digitalization Engineer material with Spike
+- related: 2026-07-28-digitalization-engineer-role-review — Emma refers to a Tuesday meeting where Spike's Digitalization Engineer material was reviewed and found aligned with the SDC and PM format
+- related: 2026-07-27-company-town-hall — Emma references what Bonaventure said on Monday at the town hall as the trigger for her question about third-party modelling
+- dedicated-follow-up: 2026-07-30-digitalization-engineer-finalisation — a further session the same afternoon was scheduled to finalise the Digitalization Engineer material with Spike
 
 ## Tool mentions
 
 - [[prime-radiant]] — target system for the role and training data, already holding source code and technical specifications
 - [[revit]] — BIM modelling tool used by the current third-party modelling team
-- [[autocad]] — named alongside Revit as part of the current modelling toolchain
+- autocad — named alongside Revit as part of the current modelling toolchain
 - [[johnson-controls]] — cited as an example of sensor vendors whose devices share a basic chip that a licensed IP partner can reconfigure on the fly
 
 ## People review

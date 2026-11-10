@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: e9977c042c25cf10
+stub_fill_body_sha: 3098aec9a11a042b
 ---
 
 # Russia Market Entry
@@ -23,8 +23,8 @@ Bring the Janus physics-tokenised platform into the Russian market via a value-s
 
 ## Key decisions
 
-- [[russia-entry-via-three-building-discovery]] — enter Russia through a discovery on three client-nominated buildings before any commercial commitment, not a direct commercial rollout.
-- [[per-market-local-model-and-entity]] — run a localised model instance and a local legal entity in every market, including Russia if the engagement proceeds.
+- russia-entry-via-three-building-discovery — enter Russia through a discovery on three client-nominated buildings before any commercial commitment, not a direct commercial rollout.
+- per-market-local-model-and-entity — run a localised model instance and a local legal entity in every market, including Russia if the engagement proceeds.
 
 ## Status
 

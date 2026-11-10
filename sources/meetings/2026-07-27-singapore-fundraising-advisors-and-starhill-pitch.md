@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
 related: [starhill]
-digest_body_sha: 7b7ce0475d4cd172
+digest_body_sha: a28bf09958d884a8
 ---
 
 # Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026
@@ -41,9 +41,9 @@ Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the
 
 ## Decisions and directions
 
-- **Joyce runs the first Veron and Alex meeting without Bonaventure.** Joyce Woo will hold the first commercial meeting with financial advisers Veron and Alex alone, with Bonaventure Wong joining only after she has gauged their approach. See [[joyce-leads-first-adviser-meeting-alone]].
-- **Pitch Starhill as a platform layer with a free ingestion pilot, not as a vendor.** Janus will approach Starhill and similar asset owners as the building operating system - offering free monitoring and data ingestion alongside the incumbent chiller vendor for up to three months - rather than selling itself as another vendor service. See [[starhill-platform-not-vendor-positioning]].
-- **Open the raise at the current price and double the price for later tranches.** The UK tranche is priced at the current level and subsequent tranches will be priced at roughly double, framed to early investors as a one-time ground-floor entry. Not fully settled. See [[raise-price-ladder-uk-first-then-double]].
+- **Joyce runs the first Veron and Alex meeting without Bonaventure.** Joyce Woo will hold the first commercial meeting with financial advisers Veron and Alex alone, with Bonaventure Wong joining only after she has gauged their approach. See joyce-leads-first-adviser-meeting-alone.
+- **Pitch Starhill as a platform layer with a free ingestion pilot, not as a vendor.** Janus will approach Starhill and similar asset owners as the building operating system - offering free monitoring and data ingestion alongside the incumbent chiller vendor for up to three months - rather than selling itself as another vendor service. See starhill-platform-not-vendor-positioning.
+- **Open the raise at the current price and double the price for later tranches.** The UK tranche is priced at the current level and subsequent tranches will be priced at roughly double, framed to early investors as a one-time ground-floor entry. Not fully settled. See raise-price-ladder-uk-first-then-double.
 - **Defer hiring modelling and engineering capacity until capital is in.** Bonaventure Wong will keep deferring the hire of modelling and engineering staff until the raise closes, accepting POC delivery bottlenecks in the meantime. Not fully settled. See [[defer-modelling-and-engineering-hiring]].
 
 ## Action items
@@ -193,11 +193,11 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[lianhuat]] — Veron knows the founder; named as a referral route
 - Vendor: [[oue]] — named as a follow-on target if Starhill lands
 - Person: [[veron-financial-advisor]] — Singapore financial adviser running the investor and referral conversation
-- Person: [[alex-financial-advisor]] — Veron's team lead, may take a personal stake and has Malaysia contacts
+- Person: alex-financial-advisor — Veron's team lead, may take a personal stake and has Malaysia contacts
 - Person: [[matthew]] — to be added to the Keppel NDA thread and named as the first Prime Radiant programme guinea pig
 - Person: [[steve-grey]] — building the BIM model engine
 - Person: [[john-austin]] — cleaned up the Singapore server for MAS and is tasked with knowledge retention
-- Person: [[bernard]] — introducer to Frasers Property and CapitaLand
+- Person: bernard — introducer to Frasers Property and CapitaLand
 - Person: [[jonathan]] — contact Joyce will pitch the free ingestion pilot to
 - Person: [[brian]] — Keppel counterpart Joyce wants a regular cadence with
 - Person: [[dr-fu]] — prospective building owner and foundation client, currently unresponsive
@@ -209,5 +209,5 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[monday-com]] — being set up as the company's task and project system
-- [[binance]] — cited as an example of how deeply AI has been embedded into a consumer product experience
-- [[remarkable]] — Bonaventure's daily planning surface, cited in his argument that he does not need an EA
+- binance — cited as an example of how deeply AI has been embedded into a consumer product experience
+- remarkable — Bonaventure's daily planning surface, cited in his argument that he does not need an EA

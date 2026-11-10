@@ -29,7 +29,7 @@ child_meetings: [2026-10-21-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9a99eb6bca7b714c
-digest_body_sha: c5ba4bdb218f8f07
+digest_body_sha: 926394f3279dc020
 ---
 
 # CEO-CTO Update: Prime Radiant Cloud and IT Spend — 28 Oct 2026
@@ -44,13 +44,13 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
 
 ## Decisions and directions
 
-- **Infrastructure and deployment decisions sit with the CTO's team, not the AI Office.** Jon's team leads how Prime Radiant's infrastructure and deployment look, while the janusd.io AI Office group stays research and development on the product itself. See [[infrastructure-decisions-sit-with-the-cto-team]].
-- **Phase the Prime Radiant cloud rollout, starting with cloud access from Singapore.** The first phase is to make Prime Radiant work on the cloud and prove access from each location, rather than designing the full multi-jurisdiction federation up front. Not fully settled: the federation and data-sovereignty design behind later phases is still open, and the hosting jurisdiction depends on legal, tax and finance advice that has not been taken. See [[phase-the-prime-radiant-cloud-rollout]].
-- **Close the Prime Radiant wiki so users see outputs, not editable internals.** The wiki layer must not be left open for people to read and change; users should only see the output the product produces. Not fully settled: bonaventure said he had told 'them' without naming who implements the change, so no owner was confirmed in the meeting. See [[close-the-prime-radiant-wiki-to-output-only]].
-- **Buy subscriptions month to month, never on annual prepaid plans.** Company policy is that no subscription or plan is bought annually or prepaid, even when the monthly price is higher. See [[no-annual-subscriptions-month-to-month-only]].
-- **Stop deploying Huawei all-in-one meeting screens and standardise on the building's screens.** No further Huawei meeting-room screens will be deployed to any market, and the Dubai room reverts to the WeWork screen connected the WeWork way. See [[stop-deploying-huawei-meeting-room-screens]].
+- **Infrastructure and deployment decisions sit with the CTO's team, not the AI Office.** Jon's team leads how Prime Radiant's infrastructure and deployment look, while the janusd.io AI Office group stays research and development on the product itself. See infrastructure-decisions-sit-with-the-cto-team.
+- **Phase the Prime Radiant cloud rollout, starting with cloud access from Singapore.** The first phase is to make Prime Radiant work on the cloud and prove access from each location, rather than designing the full multi-jurisdiction federation up front. Not fully settled: the federation and data-sovereignty design behind later phases is still open, and the hosting jurisdiction depends on legal, tax and finance advice that has not been taken. See phase-the-prime-radiant-cloud-rollout.
+- **Close the Prime Radiant wiki so users see outputs, not editable internals.** The wiki layer must not be left open for people to read and change; users should only see the output the product produces. Not fully settled: bonaventure said he had told 'them' without naming who implements the change, so no owner was confirmed in the meeting. See close-the-prime-radiant-wiki-to-output-only.
+- **Buy subscriptions month to month, never on annual prepaid plans.** Company policy is that no subscription or plan is bought annually or prepaid, even when the monthly price is higher. See no-annual-subscriptions-month-to-month-only.
+- **Stop deploying Huawei all-in-one meeting screens and standardise on the building's screens.** No further Huawei meeting-room screens will be deployed to any market, and the Dubai room reverts to the WeWork screen connected the WeWork way. See stop-deploying-huawei-meeting-room-screens.
 - **Cover mobile plans for the on-call IT staff only.** The base mobile plan is reimbursed for the two IT engineers who are expected to be on call, and for nobody else. See [[cover-mobile-plans-for-on-call-it-staff-only]].
-- **Keep the country-level domains for IP protection and operate only on .com and .io.** Country-code domains such as the Netherlands one are renewed as brand and IP protection, while day-to-day operations stay on the .com and .io domains. See [[keep-country-level-domains-for-ip-protection]].
+- **Keep the country-level domains for IP protection and operate only on .com and .io.** Country-code domains such as the Netherlands one are renewed as brand and IP protection, while day-to-day operations stay on the .com and .io domains. See keep-country-level-domains-for-ip-protection.
 
 ## Action items
 
@@ -246,13 +246,13 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- follow-up: [[2026-10-21-cto-update]] — Jon refers to the spend request having been pushed off for a week at the previous CTO update
+- follow-up: 2026-10-21-cto-update — Jon refers to the spend request having been pushed off for a week at the previous CTO update
 - related: 2026-10-27-client-roundtable — Jon refers to the roundtable call the day before, where he nearly raised short-term execution versus long-term vision
 
 ## Tool mentions
 
 - [[logitech]] — proposed AUD 13,500 meeting-room device purchase, deferred pending a retest
 - [[wework]] — building wifi, meeting rooms and the standard screen the company will revert to
-- [[huawei]] — all-in-one meeting screen at close to AED 20,000 that will no longer be deployed
+- huawei — all-in-one meeting screen at close to AED 20,000 that will no longer be deployed
 - [[godaddy]] — domain renewal invoice that finance queried
 - [[claude]] — named as the tool used to build and update the certification programme

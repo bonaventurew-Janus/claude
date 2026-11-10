@@ -31,7 +31,7 @@ meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_version: 1
 meeting_qa_score: 0.9
 meeting_qa_status: pass
-digest_body_sha: f4fb43f35fc35459
+digest_body_sha: 87f72c376cc1fb24
 ---
 
 # Delivery Team Ecosystem Role Map — 22 Jul 2026
@@ -44,10 +44,10 @@ Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is buildi
 
 ## Decisions and directions
 
-- **Delivery layer is one Platform Delivery Team defined by function, not employer.** The middle layer of the ecosystem map is a single Platform Delivery Team made up of PM, Digitalization Engineer, SDC and a training team, regardless of whether those people are employed by the customer or a third party. See [[platform-delivery-team-defined-by-function]].
-- **PPRE moves to its own row and keeps the PPRE label.** PPRE is separated out of the Global Delivery expert block onto its own row in the map, and keeps the name 'PPRE' rather than being renamed 'infrastructure'. See [[ppre-on-its-own-row-keep-the-name]].
-- **Modelling stays inside the center/sister company for now, marked optional.** The modelling function is kept inside the center/sister-company block as a dotted, optional item for now instead of being moved to outsourcing or the third-party block. See [[modelling-stays-inside-the-center-company-for-now]].
-- **The 'third party' block is renamed 'Vendor'.** The block covering equipment and system suppliers that interface with the platform is renamed from 'third party' to 'Vendor'. See [[rename-third-party-block-to-vendor]].
+- **Delivery layer is one Platform Delivery Team defined by function, not employer.** The middle layer of the ecosystem map is a single Platform Delivery Team made up of PM, Digitalization Engineer, SDC and a training team, regardless of whether those people are employed by the customer or a third party. See platform-delivery-team-defined-by-function.
+- **PPRE moves to its own row and keeps the PPRE label.** PPRE is separated out of the Global Delivery expert block onto its own row in the map, and keeps the name 'PPRE' rather than being renamed 'infrastructure'. See ppre-on-its-own-row-keep-the-name.
+- **Modelling stays inside the center/sister company for now, marked optional.** The modelling function is kept inside the center/sister-company block as a dotted, optional item for now instead of being moved to outsourcing or the third-party block. See modelling-stays-inside-the-center-company-for-now.
+- **The 'third party' block is renamed 'Vendor'.** The block covering equipment and system suppliers that interface with the platform is renamed from 'third party' to 'Vendor'. See rename-third-party-block-to-vendor.
 
 ## Action items
 

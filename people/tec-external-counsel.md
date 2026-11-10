@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-11-05
-stub_fill_body_sha: 5c6c4790819e9344
+stub_fill_body_sha: b0afae2910c93827
 ---
 
 # Speaker 1 (external counsel for The Executive Centre)
@@ -34,7 +34,7 @@ As of 2026-08-12, this counsel led the landlord's side of an in-person meeting a
 
 ## Janus context
 
-An external counterparty's counsel, not a Janus contact. Encountered only in the [[dubai-office-lease-exit]] negotiation, which carries out the cooperative, non-default exit posture set the day before ([[dubai-office-lease-exit-posture]]) and works toward settling the earlier decision to terminate the Executive Centre UAE contract ([[terminate-executive-centre-contract]]). The meeting's usable recording breaks off partway through (roughly minutes 27-56 are missing from the transcript) before any settlement figure, payment plan, or deposit treatment was agreed, so what this counsel ultimately negotiated is not recorded. No other source in the vault mentions this person.
+An external counterparty's counsel, not a Janus contact. Encountered only in the [[dubai-office-lease-exit]] negotiation, which carries out the cooperative, non-default exit posture set the day before (dubai-office-lease-exit-posture) and works toward settling the earlier decision to terminate the Executive Centre UAE contract (terminate-executive-centre-contract). The meeting's usable recording breaks off partway through (roughly minutes 27-56 are missing from the transcript) before any settlement figure, payment plan, or deposit treatment was agreed, so what this counsel ultimately negotiated is not recorded. No other source in the vault mentions this person.
 
 ## Related
 
@@ -42,8 +42,8 @@ An external counterparty's counsel, not a Janus contact. Encountered only in the
 - [[dubai-office-lease-exit]]
 - [[ann-greed]]
 - [[hamad]]
-- [[dubai-office-lease-exit-posture]]
-- [[terminate-executive-centre-contract]]
+- dubai-office-lease-exit-posture
+- terminate-executive-centre-contract
 
 ## Sources
 

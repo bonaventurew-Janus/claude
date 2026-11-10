@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 738e93a1b3f478c7
+stub_fill_body_sha: b6415ff7b520eaaf
 ---
 
 # Christian Ulbrich
@@ -33,7 +33,7 @@ According to David Brueckmann (Permira services-deals partner) on a first introd
 
 ## Janus context
 
-External contact — not yet engaged. As of 2026-08-10, he was offered as one of two introductions David Brueckmann committed to make (the other being [[ben-rogers]], Permira's AI expert), arising from Janus's (Bonaventure Wong and William Aitken of [[acrs-capital]]) intro call with Permira about European market entry. No direct contact between Janus and this person is recorded in the sources reviewed; the introduction was offered, not confirmed as made.
+External contact — not yet engaged. As of 2026-08-10, he was offered as one of two introductions David Brueckmann committed to make (the other being ben-rogers, Permira's AI expert), arising from Janus's (Bonaventure Wong and William Aitken of [[acrs-capital]]) intro call with Permira about European market entry. No direct contact between Janus and this person is recorded in the sources reviewed; the introduction was offered, not confirmed as made.
 
 ## Related
 
@@ -41,7 +41,7 @@ External contact — not yet engaged. As of 2026-08-10, he was offered as one of
 - [[jones-lang-lasalle]]
 - [[permira]]
 - [[david-brueckmann]]
-- [[ben-rogers]]
+- ben-rogers
 - [[acrs-capital]]
 
 ## Sources

@@ -35,7 +35,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
-digest_body_sha: 8bb2eefa4a4aa255
+digest_body_sha: b61da66c0d397010
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026
@@ -48,9 +48,9 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 
 ## Decisions and directions
 
-- **Position Singapore as a temporary remote bridge for candidates.** Janus will present Singapore to nervous candidates and staff as a temporary remote bridge during the Middle East crisis, with a return to Dubai once it is safe. Not fully settled. See [[singapore-as-temporary-remote-bridge]].
-- **Size the first Singapore office for 10-15 people with hot desks.** The Singapore office search is scoped to roughly 10-15 people, topped up with hot desks as needed, rather than a larger dedicated space. Not fully settled. See [[singapore-office-sized-for-ten-to-fifteen-with-hot-desks]].
-- **Make in-house training facilities a Singapore office selection criterion.** Any Singapore office Janus takes must include usable in-house training rooms rather than relying on external venues. Not fully settled. See [[singapore-office-must-include-training-facilities]].
+- **Position Singapore as a temporary remote bridge for candidates.** Janus will present Singapore to nervous candidates and staff as a temporary remote bridge during the Middle East crisis, with a return to Dubai once it is safe. Not fully settled. See singapore-as-temporary-remote-bridge.
+- **Size the first Singapore office for 10-15 people with hot desks.** The Singapore office search is scoped to roughly 10-15 people, topped up with hot desks as needed, rather than a larger dedicated space. Not fully settled. See singapore-office-sized-for-ten-to-fifteen-with-hot-desks.
+- **Make in-house training facilities a Singapore office selection criterion.** Any Singapore office Janus takes must include usable in-house training rooms rather than relying on external venues. Not fully settled. See singapore-office-must-include-training-facilities.
 
 ## Action items
 
@@ -201,9 +201,9 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[keppel]] — on-premises Central Park server data synced to AWS Singapore; asked Rosa for the SG certificate of incorporation
 - Vendor: [[adia]] — Bonaventure's family-office capital contact is an ex-ADIA portfolio manager
 - Person: [[gwendolin-lee]] — Citadel contact responsible for the outstanding CorpPass setup and quotations
-- Person: [[adnan]] — Cary Consulting contact Joyce will approach for Singapore recruitment
+- Person: adnan — Cary Consulting contact Joyce will approach for Singapore recruitment
 - Person: [[rosa-wu]] — referred to as 'Rosa'; asked Joyce for the Singapore certificate of incorporation to share with Keppel
-- Decision: [[singapore-as-temporary-remote-bridge]] — the remote-bridge framing for candidates was stated in this meeting
+- Decision: singapore-as-temporary-remote-bridge — the remote-bridge framing for candidates was stated in this meeting
 
 ## Related meetings
 
@@ -214,8 +214,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[wework]] — Singapore office option — 71 Robinson (dated) and the newer 21 Collier Quay, at 90-95% occupancy
 - [[the-executive-centre]] — Singapore office option at IOI Boulevard and 1 Raffles Quay, leading on training-room capacity
-- [[corppass]] — Singapore corporate digital identity required to open the bank account, still outstanding at Citadel
-- [[singpass]] — Individual Singapore digital identity Bonaventure tried and failed to use for the company
+- corppass — Singapore corporate digital identity required to open the bank account, still outstanding at Citadel
+- singpass — Individual Singapore digital identity Bonaventure tried and failed to use for the company
 - [[aws]] — Singapore region now live and hosting the platform rebuild with synced on-premises data
 - [[citadel-corporate-services]] — Corporate-services provider for the Singapore entity — CorpPass, audit-firm introduction, quotations
 - [[cary-consulting]] — Recruitment firm active in the AI-driven space, proposed for Singapore hiring

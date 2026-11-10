@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
 related: [iso-compliance]
-digest_body_sha: cc74ebf670400999
+digest_body_sha: a65c05cef4c07ea6
 ---
 
 # Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026
@@ -47,8 +47,8 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 
 ## Decisions and directions
 
-- **Move all proof-of-concept work from the UAE to Singapore.** All proof-of-concept deployments have been moved out of the UAE into Singapore accounts - Shangri-La, CapitaLand, Ascott and Frasers, plus theme parks and casinos - because the return on every dollar invested in the UAE is currently unpredictable. See [[move-all-poc-work-from-uae-to-singapore]].
-- **Structure the ISO advisory engagement as a phased hybrid, not a relocation.** Both parties agreed the ISO and compliance advisory engagement will be a phased hybrid arrangement - a block of onsite time plus remote delivery - rather than requiring relocation to Dubai. Not fully settled. See [[engage-external-iso-advisor-on-hybrid-basis]].
+- **Move all proof-of-concept work from the UAE to Singapore.** All proof-of-concept deployments have been moved out of the UAE into Singapore accounts - Shangri-La, CapitaLand, Ascott and Frasers, plus theme parks and casinos - because the return on every dollar invested in the UAE is currently unpredictable. See move-all-poc-work-from-uae-to-singapore.
+- **Structure the ISO advisory engagement as a phased hybrid, not a relocation.** Both parties agreed the ISO and compliance advisory engagement will be a phased hybrid arrangement - a block of onsite time plus remote delivery - rather than requiring relocation to Dubai. Not fully settled. See engage-external-iso-advisor-on-hybrid-basis.
 
 ## Action items
 
@@ -131,7 +131,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - Person: [[michael-bruck]] — named as head of the AI office and the person Bonaventure will put in front of Christophe; mentioned in the third person, not a participant in this call
 - Concept: [[data-rating]] — proposed as the data equivalent of a credit rating, with AAA-grade data as the basis for financial decisions on managed assets
-- Concept: [[agent-as-a-service]] — the 12-month product direction: serve clients from the cloud instead of transforming their legacy systems
+- Concept: agent-as-a-service — the 12-month product direction: serve clients from the cloud instead of transforming their legacy systems
 - Concept: [[data-sovereignty]] — per-market local models and operator-controlled ingestion described as the company's moat
 - Vendor: [[monetary-authority-of-singapore]] — Singapore central bank named as wanting verifiable data to detect carbon-credit greenwashing
 - Vendor: [[shangri-la]] — named as a Singapore proof-of-concept target after the move out of the UAE

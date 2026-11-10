@@ -23,7 +23,7 @@ Select and adopt an open-source CRM for Janus marketing that can also serve as t
 
 ## Key decisions
 
-- [[reject-salesforce-for-marketing-crm]] — Salesforce ruled out for the marketing CRM
+- reject-salesforce-for-marketing-crm — Salesforce ruled out for the marketing CRM
 
 ## Status
 

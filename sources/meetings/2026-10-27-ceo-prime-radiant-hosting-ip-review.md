@@ -37,7 +37,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.78
-digest_body_sha: 6685bc74f3d63743
+digest_body_sha: 7c14275ce769d984
 ---
 
 # CEO Prime Radiant Hosting and IP Review — 27 Oct 2026
@@ -53,9 +53,9 @@ Around that, Bonaventure set three directions: Janus builds and hands over rathe
 ## Decisions and directions
 
 - **Janus builds and transfers applications rather than maintaining them.** Delivery teams hand finished applications over to the people who will run them and drop back to support, so Janus staff are not consumed maintaining applications after launch. Not fully settled: the principle was agreed without pushback, but who handles post-handover updates was explicitly left as something to think about. See [[build-and-transfer-not-maintain]].
-- **Start the multi-market Prime Radiant architecture now, ahead of any client delivery.** Design work on how Prime Radiant is hosted and connected across markets begins immediately rather than waiting for the Endura engagement or the Korea opening. Not fully settled: stated as a CEO direction over an objection; the Dubai side never explicitly accepted it and no owner or date was attached. See [[multi-market-architecture-starts-now]].
-- **The moat is the IP in the knowledge bank, not the integrations around it.** The go-to-market is to build and protect the value of the knowledge as an IP asset class, treating integrations into whatever tools a client already runs as easy, necessary, and not a differentiator. Not fully settled: stated as settled CEO strategy but not tested or confirmed by anyone else in the meeting, and no mechanism for protecting or valuing the IP was agreed. See [[ip-value-is-the-moat-not-integrations]].
-- **Stand the internal Prime Radiant up on AWS, Singapore first, UK next.** The internal cloud deployment of Prime Radiant goes on AWS starting with the Singapore region, with the UK following and other regions added where Janus has a presence. Not fully settled: the region choice stands, but whether UAE staff may lawfully be served from Singapore is going to legal and the wider mirror-versus-single-instance model was still being argued when the call ended. See [[internal-prime-radiant-on-aws-singapore-first]].
+- **Start the multi-market Prime Radiant architecture now, ahead of any client delivery.** Design work on how Prime Radiant is hosted and connected across markets begins immediately rather than waiting for the Endura engagement or the Korea opening. Not fully settled: stated as a CEO direction over an objection; the Dubai side never explicitly accepted it and no owner or date was attached. See multi-market-architecture-starts-now.
+- **The moat is the IP in the knowledge bank, not the integrations around it.** The go-to-market is to build and protect the value of the knowledge as an IP asset class, treating integrations into whatever tools a client already runs as easy, necessary, and not a differentiator. Not fully settled: stated as settled CEO strategy but not tested or confirmed by anyone else in the meeting, and no mechanism for protecting or valuing the IP was agreed. See ip-value-is-the-moat-not-integrations.
+- **Stand the internal Prime Radiant up on AWS, Singapore first, UK next.** The internal cloud deployment of Prime Radiant goes on AWS starting with the Singapore region, with the UK following and other regions added where Janus has a presence. Not fully settled: the region choice stands, but whether UAE staff may lawfully be served from Singapore is going to legal and the wider mirror-versus-single-instance model was still being argued when the call ended. See internal-prime-radiant-on-aws-singapore-first.
 
 ## Action items
 

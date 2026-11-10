@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: eeca343028edf567
+stub_fill_body_sha: e734d8ea07d9e6b5
 ---
 
 # Fairfax Proposal
@@ -27,10 +27,10 @@ As of 2026-09-26, stalled at the data-discovery stage. Tom France (Round Hill, h
 
 ## Key decisions
 
-- [[pause-middle-east-focus-uk-singapore]] — Janus paused Middle East expansion and prioritised the UK (Round Hill/Fairfax) and Singapore, the strategic backdrop for this proposal.
-- [[fairfax-next-step-is-systems-data-discovery-not-workshops]] — Next step is a systems data-discovery session with Round Hill/Allsop's systems owners, not further workshops.
-- [[fairfax-near-term-modelling-scoped-to-opex-and-energy]] — Near-term modelling scoped to OPEX and energy only, not revenue growth.
-- [[drop-year-one-maintenance-savings-from-fairfax-case]] — Year-one maintenance savings dropped from the value case because the M&E is still under warranty.
+- pause-middle-east-focus-uk-singapore — Janus paused Middle East expansion and prioritised the UK (Round Hill/Fairfax) and Singapore, the strategic backdrop for this proposal.
+- fairfax-next-step-is-systems-data-discovery-not-workshops — Next step is a systems data-discovery session with Round Hill/Allsop's systems owners, not further workshops.
+- fairfax-near-term-modelling-scoped-to-opex-and-energy — Near-term modelling scoped to OPEX and energy only, not revenue growth.
+- drop-year-one-maintenance-savings-from-fairfax-case — Year-one maintenance savings dropped from the value case because the M&E is still under warranty.
 
 ## Open questions
 

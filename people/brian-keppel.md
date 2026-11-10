@@ -14,7 +14,7 @@ related: [2026-10-26-singapore-update]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: 33b518e479da9bcc
+stub_fill_body_sha: 2fbbd20ff05bf93f
 ---
 
 # Brian Keppel
@@ -31,13 +31,13 @@ Keppel — he is a client-side counterpart, not a Janus employee. "Keppel" in th
 
 As of 2026-09-21, Brian was the Keppel-side contact Joyce Woo dealt with directly to get the long-delayed Keppel NDA (in legal review roughly two months) signed; he agreed to chase his own lawyers. By 2026-09-28, he had returned Keppel legal's redline comments on the NDA the same day as that meeting — Joyce WhatsApped him for the update and read his reply aloud to the CEO roundtable — and the group decided to put both legal teams on one joint call rather than keep trading redlines, which was otherwise estimated to cost two more weeks. That same meeting describes Keppel overall as a highly receptive client ("a sponge wanting more and more"), flagged as needing active scope management; Keppel South is being used as the delivery lab, Keppel holds roughly 30 buildings in Singapore, and Mapletree and CapitaLand are named as the next targets once Keppel is the reference account.
 
-Earlier sources describe him leading a small team at Keppel building its own internal digital tool and looking for an ecosystem partner beyond the proof-of-concept, unable to show that work to Janus until the NDA was executed (2026-07-02). He is also the counterpart Janus routed the Persagy-to-Janus contract-transfer conversation through rather than escalating to lawyers (2026-08-03; see [[route-keppel-contract-transfer-through-joyce-and-brian]]), and the person expected to issue and countersign the Keppel POC extension request from Keppel Singapore to Janus Digital Singapore (2026-07-31; see [[keppel-poc-extension-must-originate-from-keppel-singapore]]). A 2026-07-20 source names him as the second Keppel-side session (after a contact named Wan Ling, not otherwise documented as an entity in this vault) that Bonaventure Wong intended to hold face to face. A 2026-08-24 source describes him as having "spoken openly" ahead of the NDA and expected to share more once it was signed.
+Earlier sources describe him leading a small team at Keppel building its own internal digital tool and looking for an ecosystem partner beyond the proof-of-concept, unable to show that work to Janus until the NDA was executed (2026-07-02). He is also the counterpart Janus routed the Persagy-to-Janus contract-transfer conversation through rather than escalating to lawyers (2026-08-03; see [[route-keppel-contract-transfer-through-joyce-and-brian]]), and the person expected to issue and countersign the Keppel POC extension request from Keppel Singapore to Janus Digital Singapore (2026-07-31; see keppel-poc-extension-must-originate-from-keppel-singapore). A 2026-07-20 source names him as the second Keppel-side session (after a contact named Wan Ling, not otherwise documented as an entity in this vault) that Bonaventure Wong intended to hold face to face. A 2026-08-24 source describes him as having "spoken openly" ahead of the NDA and expected to share more once it was signed.
 
 As of 2026-10-26, the picture has shifted from NDA-signature to internal-authorization risk: Keppel now has a live POC and still cannot close it, because Brian has suggestions but needs Wong Liang Kit's blessing first, and Liang Kit is away. This is listed as one of several Singapore threads stuck on the counterparty's own clock (alongside OUE and the Guang capital raise), and is cited as a reason the board is pushing Janus to decouple from reliance on any single stalled relationship.
 
 ## Janus context
 
-External Keppel counterpart on Janus's largest Singapore account. [[joyce-woo]] owns the day-to-day relationship with him (NDA chasing via WhatsApp, contract-transfer routing, POC extension email, and reading his updates into the CEO roundtable); [[bonaventure-wong]] has met him in person in Singapore as part of moving the relationship from relationship-building to defined commercial terms, and as of 2026-10-26 is taking personal ownership of the Singapore effort partly because deals like Keppel's remain stuck on the counterparty's own internal clock. He recurs across the Keppel NDA workstream, the Persagy-to-Janus contract novation, the Keppel POC extension, and — per the 2026-09-28 decision [[keppel-poc-delivered-by-janus-team-not-client-trainers]] — the decision that Janus's own delivery team, not client-side trainers, stands up the Keppel POC (client-side trainer enablement, planned to draw from Keppel's own workforce, is deferred to the following quarter). He touches [[keppel-poc]], [[keppel-poc-extension]], and [[keppel-key-account]], and as of 2026-10-26 is explicitly named as the open item blocking [[keppel-poc]] from closing pending [[wong-liang-kit]]'s return. [[sammy-keppel]], a Shanghai-based legacy Keppel contact, is a separate person who wrongly initiated the POC extension request that should instead come from Brian's side in Singapore.
+External Keppel counterpart on Janus's largest Singapore account. [[joyce-woo]] owns the day-to-day relationship with him (NDA chasing via WhatsApp, contract-transfer routing, POC extension email, and reading his updates into the CEO roundtable); [[bonaventure-wong]] has met him in person in Singapore as part of moving the relationship from relationship-building to defined commercial terms, and as of 2026-10-26 is taking personal ownership of the Singapore effort partly because deals like Keppel's remain stuck on the counterparty's own internal clock. He recurs across the Keppel NDA workstream, the Persagy-to-Janus contract novation, the Keppel POC extension, and — per the 2026-09-28 decision keppel-poc-delivered-by-janus-team-not-client-trainers — the decision that Janus's own delivery team, not client-side trainers, stands up the Keppel POC (client-side trainer enablement, planned to draw from Keppel's own workforce, is deferred to the following quarter). He touches [[keppel-poc]], [[keppel-poc-extension]], and [[keppel-key-account]], and as of 2026-10-26 is explicitly named as the open item blocking [[keppel-poc]] from closing pending [[wong-liang-kit]]'s return. [[sammy-keppel]], a Shanghai-based legacy Keppel contact, is a separate person who wrongly initiated the POC extension request that should instead come from Brian's side in Singapore.
 
 ## Related
 
@@ -50,8 +50,8 @@ External Keppel counterpart on Janus's largest Singapore account. [[joyce-woo]] 
 - [[keppel-poc-extension]]
 - [[keppel-key-account]]
 - [[route-keppel-contract-transfer-through-joyce-and-brian]]
-- [[keppel-poc-extension-must-originate-from-keppel-singapore]]
-- [[keppel-poc-delivered-by-janus-team-not-client-trainers]]
+- keppel-poc-extension-must-originate-from-keppel-singapore
+- keppel-poc-delivered-by-janus-team-not-client-trainers
 - [[mapletree]]
 - [[capitaland]]
 - [[janus-digital-singapore]]

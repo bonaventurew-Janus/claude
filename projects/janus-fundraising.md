@@ -12,7 +12,7 @@ related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: f3de93d924526408
+stub_fill_body_sha: a57ac997ddf50ac6
 ---
 
 # Janus Fundraising
@@ -25,15 +25,15 @@ Raise the capital Janus needs market by market rather than through a single glob
 
 ## Key decisions
 
-- [[uk-becomes-primary-market-over-singapore]] — UK replaces Singapore as the priority market because decisions sit with one or two people there versus a committee-driven Singapore process.
-- [[bridge-the-gap-with-debt-not-equity]] — Bonaventure committed to raising USD 1-2M of bridge debt (possibly a convertible around 20% upside) rather than waiting on equity to close.
-- [[one-week-deadline-on-guang-investment]] — Give the prospective Singapore investor one more week (around his 26 September return) before ceasing to count on him.
-- [[limit-new-singapore-pocs-to-one]] and [[sell-paid-discovery-consultancy-instead-of-free-pocs]] — Singapore's near-term economics were reset around a paid discovery consultancy instead of self-funding further free POCs, since self-funding runs past a million dollars against the candidate set.
-- [[singapore-hiring-onboards-from-january]] — Singapore hiring stays on hold at interview stage regardless of the funding outcome.
-- [[singapore-raise-funds-ring-fenced-to-singapore]] — Singapore raise proceeds are ring-fenced to the Singapore market; the UK will be funded separately by its own future raise.
-- [[no-holdco-level-entry-for-singapore-investors-now]] — Holding-company-level entry is closed to Singapore investors for now; capital is needed in-market.
-- [[singapore-round-held-at-ten-percent-with-structural-concessions]] — Singapore round terms held near 10% with concessions offered on structure (discounted convertible, holdco advisory shares, smaller initial ticket topped up later, first right of refusal) rather than on valuation.
-- [[endura-family-pool-over-large-raise]] — Preference for a small family-investor pool (via Endura) over chasing one large raise.
+- uk-becomes-primary-market-over-singapore — UK replaces Singapore as the priority market because decisions sit with one or two people there versus a committee-driven Singapore process.
+- bridge-the-gap-with-debt-not-equity — Bonaventure committed to raising USD 1-2M of bridge debt (possibly a convertible around 20% upside) rather than waiting on equity to close.
+- one-week-deadline-on-guang-investment — Give the prospective Singapore investor one more week (around his 26 September return) before ceasing to count on him.
+- limit-new-singapore-pocs-to-one and sell-paid-discovery-consultancy-instead-of-free-pocs — Singapore's near-term economics were reset around a paid discovery consultancy instead of self-funding further free POCs, since self-funding runs past a million dollars against the candidate set.
+- singapore-hiring-onboards-from-january — Singapore hiring stays on hold at interview stage regardless of the funding outcome.
+- singapore-raise-funds-ring-fenced-to-singapore — Singapore raise proceeds are ring-fenced to the Singapore market; the UK will be funded separately by its own future raise.
+- no-holdco-level-entry-for-singapore-investors-now — Holding-company-level entry is closed to Singapore investors for now; capital is needed in-market.
+- singapore-round-held-at-ten-percent-with-structural-concessions — Singapore round terms held near 10% with concessions offered on structure (discounted convertible, holdco advisory shares, smaller initial ticket topped up later, first right of refusal) rather than on valuation.
+- endura-family-pool-over-large-raise — Preference for a small family-investor pool (via Endura) over chasing one large raise.
 
 ## Status
 

@@ -12,7 +12,7 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-10-02
-stub_fill_body_sha: 0e7b61bdd69df6c2
+stub_fill_body_sha: e84ed5a5e9b0875a
 ---
 
 # Hong Leong
@@ -37,7 +37,7 @@ Because Hong Leong has holdings across multiple markets, Janus's own "one partne
 
 ## Related
 
-- [[one-partner-per-market-no-multi-market-partners]] — the decision that names Hong Leong as part of the reason the policy exists
+- one-partner-per-market-no-multi-market-partners — the decision that names Hong Leong as part of the reason the policy exists
 - [[frasers-property]], [[capitaland]] — other REIT-manager leads in the same Singapore pipeline
 - [[joyce-woo]] — owns the Singapore pipeline that includes this lead
 - [[keppel]] — named in the same meeting as the pipeline's likely first reference client

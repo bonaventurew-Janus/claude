@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, person_merge, topic_merge"
 meeting_qa_version: 1
 related: [lippo, lippo-group, starhill-global-capital, ytl-corporation, bitdeer]
-digest_body_sha: 344673c9d0503fe8
+digest_body_sha: b4e935f094f77338
 ---
 
 # Lippo and Singapore REIT Pipeline Review — 10 Jun 2026
@@ -47,8 +47,8 @@ Bonaventure (in Singapore) walked Andrew through the live institutional pipeline
 
 ## Decisions and directions
 
-- **Lead with the financial-data layer before the operating layer.** Janus will open and run prospect conversations on the financial/capital-level data proposition first and hold back the operating-data story until the counterparty routes Janus to its technical team. See [[lead-commercial-conversations-at-financial-layer]].
-- **Be selective about which markets get a POC.** Janus will only run proofs of concept in selected markets rather than accepting every prospect, because delivery headcount is deliberately kept small. Not fully settled. See [[selective-poc-markets-given-finite-headcount]].
+- **Lead with the financial-data layer before the operating layer.** Janus will open and run prospect conversations on the financial/capital-level data proposition first and hold back the operating-data story until the counterparty routes Janus to its technical team. See lead-commercial-conversations-at-financial-layer.
+- **Be selective about which markets get a POC.** Janus will only run proofs of concept in selected markets rather than accepting every prospect, because delivery headcount is deliberately kept small. Not fully settled. See selective-poc-markets-given-finite-headcount.
 
 ## Action items
 
@@ -164,4 +164,4 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[honeywell]] — named as the benchmark competitor that is absent from the financial-data layer
-- [[dev-connect]] — raised as a fast on-the-fly deployment approach relevant to the IoT agent prototype
+- dev-connect — raised as a fast on-the-fly deployment approach relevant to the IoT agent prototype

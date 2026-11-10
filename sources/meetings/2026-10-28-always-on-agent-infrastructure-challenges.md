@@ -37,7 +37,7 @@ meeting_qa_blocked_on: "ambiguous_source, missing_transcript, person_merge"
 fact_checked_at: 2026-11-04
 fact_checked_claims: 12
 related: [cursor]
-digest_body_sha: f9c8c4d03a790a93
+digest_body_sha: 0500e5485fb26fdd
 ---
 
 # Always-On Agent Architecture Lecture — 28 Oct 2026
@@ -133,8 +133,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[temporal]] — open-source durable-workflow engine used instead of rebuilding retry logic
-- [[firecracker]] — microVM used for the agent's own Linux machine so it can be snapshotted and resumed
-- [[grokbot]] — the always-on bot product whose harness the whole talk dissects
+- firecracker — microVM used for the agent's own Linux machine so it can be snapshotted and resumed
+- grokbot — the always-on bot product whose harness the whole talk dissects
 - [[openclaw]] — cited as the January usage pattern that exposed widespread prompt-cache misses
 - [[cursor]] — named as where the speaker previously worked and where the delete-the-product principle came from
 

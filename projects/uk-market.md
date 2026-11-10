@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 33ecd159392bf05b
+stub_fill_body_sha: a36585986ed10c9c
 ---
 
 # Uk Market
@@ -23,11 +23,11 @@ Based on the single grounded source (the 2026-04-01 call between [[bonaventure-w
 
 ## Key decisions
 
-- [[uk-second-standalone-market]] — UK confirmed as the second standalone market, with a third market needed purely for continuity so Janus is not running on two.
-- [[uk-one-model-not-firewalled]] — UK sells the full Janus model, not a building-management carve-out.
-- [[no-uk-exclusivity]] — No exclusivity granted to any single UK property owner.
-- [[free-certification-in-year-one]] — Certification free in year one to seed an advocacy ecosystem, before being charged.
-- [[per-market-head-of-training-global-programme]] — Dubai builds one global training programme, but each market (including the UK) appoints its own head of training.
+- uk-second-standalone-market — UK confirmed as the second standalone market, with a third market needed purely for continuity so Janus is not running on two.
+- uk-one-model-not-firewalled — UK sells the full Janus model, not a building-management carve-out.
+- no-uk-exclusivity — No exclusivity granted to any single UK property owner.
+- free-certification-in-year-one — Certification free in year one to seed an advocacy ecosystem, before being charged.
+- per-market-head-of-training-global-programme — Dubai builds one global training programme, but each market (including the UK) appoints its own head of training.
 
 ## Status
 

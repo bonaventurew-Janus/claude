@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: eb0e04328a6e8b31
+stub_fill_body_sha: b8cb0f9ac3cba0ba
 ---
 
 # Xero Finance Setup
@@ -23,7 +23,7 @@ Stand up Janus's Xero accounting structure and bring Airwallex online for outbou
 
 ## Key decisions
 
-- [[hold-ai-office-help-on-xero-one-week]] — the AI Office will hold off helping with the Xero/finance setup for one week so finance can finish the core structure, revenue booking and tax setup without interference.
+- hold-ai-office-help-on-xero-one-week — the AI Office will hold off helping with the Xero/finance setup for one week so finance can finish the core structure, revenue booking and tax setup without interference.
 
 ## Status
 

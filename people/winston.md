@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-28-singapore-market-entry-capital-update, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy]
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-28-singapore-market-entry-capital-update, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-09-ai-native-ceo-decision-layer-value-metrics, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,5 @@ External contact; not a Janus employee. Joyce Woo owns the relationship end-to-e
 - [[2026-10-19-singapore-pipeline-country-role-review]] — `sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md`
   - Evidence: is is the warmest route in that Joyce holds. Owner: [[joyce-woo|Joyce Woo]]. - [ ] **Send Winston the Singapore one-pager and book the Resorts World introduction.** Resorts World i
 - [[2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
+- [[2026-11-09-ai-native-ceo-decision-layer-value-metrics]] — `sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics.md`
+- [[2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]] — `sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff.md`

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 179b9afbdb0bc56b
+stub_fill_body_sha: ec064e2b29ce4182
 ---
 
 # Aws Migration
@@ -23,10 +23,10 @@ Move Janus's production infrastructure fully onto AWS and out of Chinese-hosted 
 
 ## Key decisions
 
-- [[janus-takes-over-gen6-production-environment]] — Janus takes over the Gen 6 production environment and locks the China side out of AWS.
-- [[aws-developer-backdoor-treated-as-housekeeping]] — A back door opened for China-based developer access to AWS is treated as housekeeping requiring verified end-of-day closure, not an architecture failure.
-- [[tencent-cloud-assets-consolidate-into-aws]] — Remaining Tencent Cloud assets (BIM family library, test environment, source code repository, image storage) are to be rebuilt inside AWS within roughly three months.
-- [[single-communication-channel-through-pj]] — All cross-party infrastructure communication is routed through PJ so Janus keeps the knowledge trail.
+- janus-takes-over-gen6-production-environment — Janus takes over the Gen 6 production environment and locks the China side out of AWS.
+- aws-developer-backdoor-treated-as-housekeeping — A back door opened for China-based developer access to AWS is treated as housekeeping requiring verified end-of-day closure, not an architecture failure.
+- tencent-cloud-assets-consolidate-into-aws — Remaining Tencent Cloud assets (BIM family library, test environment, source code repository, image storage) are to be rebuilt inside AWS within roughly three months.
+- single-communication-channel-through-pj — All cross-party infrastructure communication is routed through PJ so Janus keeps the knowledge trail.
 
 ## Status
 

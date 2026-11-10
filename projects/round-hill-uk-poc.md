@@ -12,7 +12,7 @@ status: active
 owner: bonaventure-wong
 updated: 2026-09-30
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: c6a7c1f16265fcfa
+stub_fill_body_sha: f78ec4ec4c08765f
 ---
 
 # Round Hill Uk Poc
@@ -23,9 +23,9 @@ Stand up a UK proof-of-concept for [[round-hill-capital]] — initially framed b
 
 ## Key decisions
 
-- [[pause-middle-east-focus-uk-singapore]] — 2026-03-25: Janus paused Middle East expansion to double down on Singapore and the UK, positioning Round Hill as a UK entry vehicle.
-- [[singapore-first-market]] — 2026-05-11: Singapore designated as the first market; UK expansion explicitly sequenced after it, contingent on funding and a local UK presence.
-- [[uk-delivery-sequenced-behind-singapore-until-q4]] — 2026-06-05: UK delivery confirmed to stay sequenced behind Singapore, Q4 at the earliest.
+- pause-middle-east-focus-uk-singapore — 2026-03-25: Janus paused Middle East expansion to double down on Singapore and the UK, positioning Round Hill as a UK entry vehicle.
+- singapore-first-market — 2026-05-11: Singapore designated as the first market; UK expansion explicitly sequenced after it, contingent on funding and a local UK presence.
+- uk-delivery-sequenced-behind-singapore-until-q4 — 2026-06-05: UK delivery confirmed to stay sequenced behind Singapore, Q4 at the earliest.
 
 ## Status
 

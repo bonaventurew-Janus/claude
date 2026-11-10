@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 095c52a8dd7a86f2
+stub_fill_body_sha: ef266fba923f3723
 ---
 
 # Website Redesign
@@ -23,7 +23,7 @@ Rebuild the Janus company website from static HTML to a TypeScript/React site vi
 
 ## Key decisions
 
-- [[redesign-janus-website]] — redesign the website (static HTML to TypeScript/React via Claude Code) rather than just add a landing page (2026-05-18).
+- redesign-janus-website — redesign the website (static HTML to TypeScript/React via Claude Code) rather than just add a landing page (2026-05-18).
 
 ## Status
 

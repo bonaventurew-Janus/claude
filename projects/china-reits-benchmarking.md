@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: eddae82d5f818952
+stub_fill_body_sha: 3446bfab49c5e642
 ---
 
 # China Reits Benchmarking
@@ -23,7 +23,7 @@ Develop a project-level sustainable-score benchmark for China REITs, built with 
 
 ## Key decisions
 
-No decision page has been captured for this project specifically. The closest related decision from the same meeting is [[adopt-data-rating-as-competitive-moat]] — Janus pursuing an auditable, AAA-style data-rating system as a commercial differentiator alongside its own world-model work, discussed by the group as the mirror-image of Stanley Wang's China REIT benchmark.
+No decision page has been captured for this project specifically. The closest related decision from the same meeting is adopt-data-rating-as-competitive-moat — Janus pursuing an auditable, AAA-style data-rating system as a commercial differentiator alongside its own world-model work, discussed by the group as the mirror-image of Stanley Wang's China REIT benchmark.
 
 ## Status
 

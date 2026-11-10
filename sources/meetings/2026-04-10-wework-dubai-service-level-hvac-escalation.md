@@ -34,7 +34,7 @@ meeting_qa_blocked_on: ambiguous_source
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 related: [wework]
-digest_body_sha: bf0ab576629003a0
+digest_body_sha: f256eb8b5c3dfa17
 ---
 
 # WeWork Dubai Service Level and HVAC Escalation — 10 Apr 2026
@@ -47,8 +47,8 @@ Bonaventure Wong, dialling in from the Dubai office room account just back from 
 
 ## Decisions and directions
 
-- **WeWork waives meeting-room credit overages for two months.** WeWork will waive all charges for meeting-room bookings above Janus's allocated monthly credits for two months, to roughly 2026-06-10, as compensation while the conference-room door vibration is fixed. See [[wework-meeting-room-credit-waiver]].
-- **Janus stays and pays full rent, seeking service compensation not rent relief.** Bonaventure confirmed Janus will continue operating from and paying full rent for the WeWork Dubai suite, and framed the ask as service-level compensation such as credits rather than any rent reduction. See [[janus-wework-service-compensation-not-rent-reduction]].
+- **WeWork waives meeting-room credit overages for two months.** WeWork will waive all charges for meeting-room bookings above Janus's allocated monthly credits for two months, to roughly 2026-06-10, as compensation while the conference-room door vibration is fixed. See wework-meeting-room-credit-waiver.
+- **Janus stays and pays full rent, seeking service compensation not rent relief.** Bonaventure confirmed Janus will continue operating from and paying full rent for the WeWork Dubai suite, and framed the ask as service-level compensation such as credits rather than any rent reduction. See janus-wework-service-compensation-not-rent-reduction.
 
 ## Action items
 

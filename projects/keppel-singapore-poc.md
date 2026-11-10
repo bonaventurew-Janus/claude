@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: ab50fc109c301c78
+stub_fill_body_sha: 57de1501ac9581e5
 ---
 
 # Keppel Singapore Poc
@@ -23,13 +23,13 @@ Deliver and expand the Singapore proof-of-concept with Keppel (Urban Solutions),
 
 ## Key decisions
 
-- [[singapore-first-certification-market]] — design the first certification cohort for the English-language Singapore market, with Keppel as the pilot client (2026-06-29).
-- [[certification-not-training-terminology]] — brand the programme as certification, never as training (2026-06-29).
-- [[start-certification-build-with-pre-sales-stage]] — build the pre-sales and data-handover certification module first (2026-06-29).
-- [[singapore-deployment-gated-on-keppel-certification]] — gate the Dubai team's Singapore deployment on Keppel agreeing to be the certification pilot (2026-07-10).
-- [[no-on-prem-or-single-tenant-offering]] — drop single-tenant/on-premise deployment; Keppel's real concern turned out to be data sovereignty (Singapore-entity contracting, in-country data), not owning infrastructure (2026-07-28).
-- [[phased-separation-from-offshore-dev-partner]] — migrate platform ownership now while leaving development offshore short-term behind a clean room, as the Singapore/Keppel environment is untangled from the offshore partner's specs (2026-07-28).
-- [[cto-priority-keppel-delivery-over-website-overhaul]] — CTO effort goes to Keppel delivery and platform decoupling ahead of any website work (2026-08-11).
+- singapore-first-certification-market — design the first certification cohort for the English-language Singapore market, with Keppel as the pilot client (2026-06-29).
+- certification-not-training-terminology — brand the programme as certification, never as training (2026-06-29).
+- start-certification-build-with-pre-sales-stage — build the pre-sales and data-handover certification module first (2026-06-29).
+- singapore-deployment-gated-on-keppel-certification — gate the Dubai team's Singapore deployment on Keppel agreeing to be the certification pilot (2026-07-10).
+- no-on-prem-or-single-tenant-offering — drop single-tenant/on-premise deployment; Keppel's real concern turned out to be data sovereignty (Singapore-entity contracting, in-country data), not owning infrastructure (2026-07-28).
+- phased-separation-from-offshore-dev-partner — migrate platform ownership now while leaving development offshore short-term behind a clean room, as the Singapore/Keppel environment is untangled from the offshore partner's specs (2026-07-28).
+- cto-priority-keppel-delivery-over-website-overhaul — CTO effort goes to Keppel delivery and platform decoupling ahead of any website work (2026-08-11).
 
 ## Status
 

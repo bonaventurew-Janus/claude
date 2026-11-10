@@ -28,7 +28,7 @@ related: [2026-10-12-townhall]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
-digest_body_sha: 7f7f84af7c9eb2fa
+digest_body_sha: 3c361bb699d579e7
 ---
 
 # Singapore Update: Oman Deal and Investor Pipeline — 12 Oct 2026
@@ -179,7 +179,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[bitdeer]] — the chairman heard as 'big deal chairman' and the counterparty heard as 'a bit dear' most likely refer to Bitdeer, the Oman bitcoin mining counterparty; not confirmed in the transcript
 - Person: [[guang]] — investor Joyce was asked to call the same day for closure
 - Person: [[elton]] — the contact Joyce will call to reopen the stalled private equity relationship
-- Person: [[andy]] — named as the alternative contact at the same firm
+- Person: andy — named as the alternative contact at the same firm
 - Person: [[george-taylor]] — arranged the small group meeting with the Omani ministers
 - Person: [[brian]] — the Keppel commercial contact a face-to-face or call is needed with
 - Person: andrew — named as the person who will open doors in Thailand, Taiwan, Korea, Japan and Malaysia; surname never spoken

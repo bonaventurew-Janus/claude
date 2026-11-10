@@ -10,7 +10,7 @@ departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm,
 status: observed
 stated_by:
 sources: [2026-10-15-interview-head-of-marketing-janus-digital]
-related: [uk-market-entry, head-of-marketing-hire, brand-pillars-message-house]
+related: [uk-market-entry, head-of-marketing-hire, brand-pillars-message-house, outcome-based-pricing]
 confidence: high
 ---
 

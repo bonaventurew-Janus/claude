@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 435bf75022686446
 related: [keppel, keppel-partnership]
-digest_body_sha: f7ef19a9724df7fe
+digest_body_sha: 8f5c951e0ca1b5a3
 ---
 
 # Emma Sync: Persona-Led Certification and Keppel White-Label Model — 15 Jul 2026
@@ -42,13 +42,13 @@ Bonaventure Wong's first proper catch-up with Emma since she joined, covering ho
 
 ## Decisions and directions
 
-- **Invert the connection model: certify partner engineers to connect to Janus.** Janus will certify the partner's or client's own engineers to connect their estate to Janus on their account, rather than Janus going out to connect to each client's IoT itself. See [[certify-partner-engineers-to-connect-to-janus]].
-- **Build the certification persona-led rather than as generic modules.** The certification and training programme will be constructed around role personas - Project Manager, IT, Digitalization Engineer and Solution Delivery Consultant - with a shared foundation layer, rather than as a library of generic modules. See [[persona-led-certification-not-generic-modules]].
-- **The programme will not teach domain knowledge, only supply current references.** Janus will not build domain training into the certification; instead it will provide curated, up-to-date references, cases and current thinking to refresh people who already hold the domain role. Not fully settled. See [[no-domain-training-curated-references-instead]].
+- **Invert the connection model: certify partner engineers to connect to Janus.** Janus will certify the partner's or client's own engineers to connect their estate to Janus on their account, rather than Janus going out to connect to each client's IoT itself. See certify-partner-engineers-to-connect-to-janus.
+- **Build the certification persona-led rather than as generic modules.** The certification and training programme will be constructed around role personas - Project Manager, IT, Digitalization Engineer and Solution Delivery Consultant - with a shared foundation layer, rather than as a library of generic modules. See persona-led-certification-not-generic-modules.
+- **The programme will not teach domain knowledge, only supply current references.** Janus will not build domain training into the certification; instead it will provide curated, up-to-date references, cases and current thinking to refresh people who already hold the domain role. Not fully settled. See no-domain-training-curated-references-instead.
 - **Future-state delivery roles sit with customers and third parties, not inside Janus Digital.** The delivery roles that currently reside inside Janus Digital will in the future state be held by customer, partner or third-party staff who receive the same level of training and certification. Not fully settled. See [[delivery-roles-move-to-customers-and-third-parties]].
-- **Treat the sister company's training material as unproven reference, not a template.** Emma will lean on the sister company's existing training frameworks and documentation as reference material but must not treat any of it as a proven, successful model. See [[treat-sister-company-training-material-as-unproven-reference]].
-- **Use the Keppel Singapore building as the feature lab.** Keppel has agreed to transition to Janus and to make one Singapore building the lab in which all platform features are built out. See [[keppel-singapore-building-as-feature-lab]].
-- **Give Keppel the role personas and job descriptions to staff from its own organisation.** Janus will hand Keppel the ready-made role personas and job descriptions so Keppel can identify people inside its own organisation who fit them, rather than Janus supplying or specifying the people. Not fully settled. See [[share-role-personas-and-job-descriptions-with-keppel]].
+- **Treat the sister company's training material as unproven reference, not a template.** Emma will lean on the sister company's existing training frameworks and documentation as reference material but must not treat any of it as a proven, successful model. See treat-sister-company-training-material-as-unproven-reference.
+- **Use the Keppel Singapore building as the feature lab.** Keppel has agreed to transition to Janus and to make one Singapore building the lab in which all platform features are built out. See keppel-singapore-building-as-feature-lab.
+- **Give Keppel the role personas and job descriptions to staff from its own organisation.** Janus will hand Keppel the ready-made role personas and job descriptions so Keppel can identify people inside its own organisation who fit them, rather than Janus supplying or specifying the people. Not fully settled. See share-role-personas-and-job-descriptions-with-keppel.
 
 ## Action items
 

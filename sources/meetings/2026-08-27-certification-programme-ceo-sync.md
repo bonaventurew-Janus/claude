@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c22fcf5f700416a6
 reparse_requested: people-labels
-digest_body_sha: 19b948e768243164
+digest_body_sha: f2d87853b6919c52
 ---
 
 # Certification Programme CEO Sync — 27 Aug 2026
@@ -43,10 +43,10 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 
 ## Decisions and directions
 
-- **Learning and Certification Delivered Through the Single Janus Portal.** The learning and certification experience will be delivered inside the existing single Janus portal entryway rather than as a separate standalone learning portal. See [[learning-delivered-through-single-janus-portal]].
-- **AI Office Prioritises Certification Training Ahead of HR Work.** Bonaventure set certification and training as the AI Office's current priority ahead of its HR workstream, so the team can move on to Steve's BIM work afterwards. See [[prioritise-certification-training-over-hr-workstream]].
-- **Joint Venture Agreed with Endora.** Janus will enter a joint venture with Endora, the private-equity team that has just spun out of Morgan Stanley, as a route to introduce and commercialise the knowledge side of the business. See [[endora-joint-venture]].
-- **Module Design and Delivery Platform Progress in Parallel.** Certification and module design will proceed in parallel with selecting and building the delivery platform, rather than waiting for the platform to exist first. Not fully settled. See [[run-module-design-and-platform-selection-in-parallel]].
+- **Learning and Certification Delivered Through the Single Janus Portal.** The learning and certification experience will be delivered inside the existing single Janus portal entryway rather than as a separate standalone learning portal. See learning-delivered-through-single-janus-portal.
+- **AI Office Prioritises Certification Training Ahead of HR Work.** Bonaventure set certification and training as the AI Office's current priority ahead of its HR workstream, so the team can move on to Steve's BIM work afterwards. See prioritise-certification-training-over-hr-workstream.
+- **Joint Venture Agreed with Endora.** Janus will enter a joint venture with Endora, the private-equity team that has just spun out of Morgan Stanley, as a route to introduce and commercialise the knowledge side of the business. See endora-joint-venture.
+- **Module Design and Delivery Platform Progress in Parallel.** Certification and module design will proceed in parallel with selecting and building the delivery platform, rather than waiting for the platform to exist first. Not fully settled. See run-module-design-and-platform-selection-in-parallel.
 
 ## Action items
 
@@ -170,14 +170,14 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- related: [[2026-08-26-sme-knowledge-map-introduction]] — Emma reports on the first session held the previous day with Euclid, Rosa, Lysander, Spike, Michael and Jehad; slug derived from date and topic because no vault page exists for it yet
+- related: 2026-08-26-sme-knowledge-map-introduction — Emma reports on the first session held the previous day with Euclid, Rosa, Lysander, Spike, Michael and Jehad; slug derived from date and topic because no vault page exists for it yet
 - follow-up: [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — continuation of the Emma-to-CEO learning-tracks sync series; Emma refers back to the internal knowledge map she had shared with Bonaventure previously
 
 ## Tool mentions
 
 - [[prime-radiant]] — the knowledge base all SME raw data, learning parameters and frameworks are uploaded into, and the source the certification modules will be generated from
 - [[aws]] — backend cloud provider whose partitioning is intended to deliver per-country data sovereignty, privacy and governance for the single portal
-- [[accessibly]] — named by Emma as the reference point for the kind of learner-access platform Janus lacks; vendor name is uncertain as transcribed
+- accessibly — named by Emma as the reference point for the kind of learner-access platform Janus lacks; vendor name is uncertain as transcribed
 
 ## People review
 

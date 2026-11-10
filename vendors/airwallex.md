@@ -12,7 +12,7 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: c0c57df5bbf88281
+stub_fill_body_sha: 89e3ee3c22afa614
 ---
 
 # Airwallex
@@ -27,7 +27,7 @@ stub_fill_body_sha: c0c57df5bbf88281
 
 ## Status
 
-- As of 2026-04-06, Airwallex began handling outbound payments that week once the Xero structure was populated; [[bonaventure-wong]] asked the AI Office to hold off helping with the Xero/finance setup for one week while this happened ([[hold-ai-office-help-on-xero-one-week]], [[2026-04-06-ai-native-ceo]]).
+- As of 2026-04-06, Airwallex began handling outbound payments that week once the Xero structure was populated; [[bonaventure-wong]] asked the AI Office to hold off helping with the Xero/finance setup for one week while this happened (hold-ai-office-help-on-xero-one-week, [[2026-04-06-ai-native-ceo]]).
 - As of 2026-04-07, [[bonaventure-wong]] and [[ann-greed]] held a dedicated finance session to set up Xero and connect the Airwallex bank feed and expense integration; decisions from that session gave [[ann-greed]] finance role access and ownership of the Xero connection ([[2026-04-07-finance-airwallex-xero-bank-feed-setup]]).
 - As of 2025-12-11, the Airwallex corporate card was blocked, which was in turn blocking [[michael-bruck]]'s plan to move [[fireflies]] to an enterprise account for lack of a working corporate payment method ([[2025-12-11-singapore-offsite-entity-investors-ai-policy]]).
 - As of 2026-09-15, open items include submitting three outstanding card expenses, raising the card spend limit, and resolving a failing OpenAI ChatGPT subscription payment ([[to-do-tuesday-15-september-2026]]).

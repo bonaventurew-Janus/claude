@@ -37,6 +37,7 @@ meeting_qa_blocked_on: other
 meeting_qa_blocked_count: 2
 reparse_requested: people-labels
 digest_body_sha: f873079830f7e8a5
+related: [group-ai-tooling-policy, keppel]
 ---
 
 # Group AI Tooling Policy and Keppel Transition — 5 Jan 2026

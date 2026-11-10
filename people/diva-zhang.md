@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: f90dca70e13cd9de
+stub_fill_body_sha: 3c6cb6d7befebe70
 ---
 
 # Diva Zhang
@@ -34,14 +34,14 @@ No statement, quote, or finding in the source is attributed to Diva Zhang indivi
 
 ## Janus context
 
-External contact. She attended the 2026-06-25 first full introduction meeting between Janus Digital leadership ([[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]]) and Keppel's senior real-estate/urban-solutions team, in which Keppel proposed converting the [[keppel-south-central-poc]] into an outcome-based pilot ([[keppel-south-central-as-outcome-based-pilot]]) and both sides agreed to execute an NDA under Singapore law. No action item, decision, or finding in this source is assigned to her individually.
+External contact. She attended the 2026-06-25 first full introduction meeting between Janus Digital leadership ([[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]]) and Keppel's senior real-estate/urban-solutions team, in which Keppel proposed converting the [[keppel-south-central-poc]] into an outcome-based pilot (keppel-south-central-as-outcome-based-pilot) and both sides agreed to execute an NDA under Singapore law. No action item, decision, or finding in this source is assigned to her individually.
 
 ## Related
 
 - [[keppel]]
 - [[keppel-key-account]]
 - [[keppel-south-central-poc]]
-- [[keppel-south-central-as-outcome-based-pilot]]
+- keppel-south-central-as-outcome-based-pilot
 - [[wong-liang]]
 
 ## Sources

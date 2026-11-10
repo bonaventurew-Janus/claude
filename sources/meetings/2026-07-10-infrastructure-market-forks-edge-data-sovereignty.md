@@ -29,7 +29,7 @@ speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
 related: [data-sovereignty]
 reparse_requested: people-labels
-digest_body_sha: edf54930d5c1f005
+digest_body_sha: 9eadf50f9cfcaade
 ---
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty — 10 Jul 2026
@@ -42,12 +42,12 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 
 ## Decisions and directions
 
-- **Sever Janus technology from Persagy within 12 months.** Janus will fully decouple its technology stack from sister company Persagy within the next 12 months, continuing to take patches, features and bug fixes from Persagy until the cut-over. See [[persagy-technology-decoupling-within-12-months]].
-- **Route all Persagy questions through the PJ department clean room.** All architecture and application questions to Persagy go through the Dubai PJ department, which acts as the compliance filter, and PJ is kept out of the new infrastructure Slack channel. See [[persagy-clean-room-question-routing]].
-- **Every market is a locally isolated fork with no cross-border operating data.** Each market gets its own fork of the platform with local nuances and features, no operating data leaves the country, and only financial data may move and only with approval. See [[per-market-forked-deployment-no-cross-border-operating-data]].
-- **Janus holds the prime contract in China and owns the financial data layer.** In the China shopping-mall portfolio Janus holds the head contract and subcontracts operations to Persagy, keeping ownership of the financial data that flows up, and delivers as a product rather than on an outcome basis. Not fully settled. See [[china-portfolio-prime-contract-and-financial-data-ownership]].
-- **Stand up source control for Dubai only, not a global solution.** The new GitHub-based source-code and release-management setup is scoped to the Dubai engineering entity rather than built as a global platform. See [[dubai-only-source-control-for-tax-substance]].
-- **Singapore POC work takes priority over AI Office internal infrastructure.** Hosting and release-gating the AI Office's internally built tools on Janus infrastructure is deferred; Jon Austin's capacity goes to the Singapore POC infrastructure first. Not fully settled. See [[singapore-poc-priority-over-ai-office-infrastructure]].
+- **Sever Janus technology from Persagy within 12 months.** Janus will fully decouple its technology stack from sister company Persagy within the next 12 months, continuing to take patches, features and bug fixes from Persagy until the cut-over. See persagy-technology-decoupling-within-12-months.
+- **Route all Persagy questions through the PJ department clean room.** All architecture and application questions to Persagy go through the Dubai PJ department, which acts as the compliance filter, and PJ is kept out of the new infrastructure Slack channel. See persagy-clean-room-question-routing.
+- **Every market is a locally isolated fork with no cross-border operating data.** Each market gets its own fork of the platform with local nuances and features, no operating data leaves the country, and only financial data may move and only with approval. See per-market-forked-deployment-no-cross-border-operating-data.
+- **Janus holds the prime contract in China and owns the financial data layer.** In the China shopping-mall portfolio Janus holds the head contract and subcontracts operations to Persagy, keeping ownership of the financial data that flows up, and delivers as a product rather than on an outcome basis. Not fully settled. See china-portfolio-prime-contract-and-financial-data-ownership.
+- **Stand up source control for Dubai only, not a global solution.** The new GitHub-based source-code and release-management setup is scoped to the Dubai engineering entity rather than built as a global platform. See dubai-only-source-control-for-tax-substance.
+- **Singapore POC work takes priority over AI Office internal infrastructure.** Hosting and release-gating the AI Office's internally built tools on Janus infrastructure is deferred; Jon Austin's capacity goes to the Singapore POC infrastructure first. Not fully settled. See singapore-poc-priority-over-ai-office-infrastructure.
 
 ## Action items
 

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 13ed342c150a45de
+stub_fill_body_sha: ead9c2816e848d22
 ---
 
 # Ai For Gp White Paper
@@ -23,7 +23,7 @@ No source directly states this project's own scope, but the strongest available 
 
 ## Key decisions
 
-No decision page is sourced to this project specifically. If this is the same document as [[singapore-white-paper]], its underlying positioning call was [[target-capital-owners-not-operators]] — pitch at the capital/board level (LPs, GPs, REITs, family offices) rather than at operators — noted here as a probable link, not a confirmed one.
+No decision page is sourced to this project specifically. If this is the same document as [[singapore-white-paper]], its underlying positioning call was target-capital-owners-not-operators — pitch at the capital/board level (LPs, GPs, REITs, family offices) rather than at operators — noted here as a probable link, not a confirmed one.
 
 ## Status
 

@@ -39,12 +39,12 @@ fact_checked_at: 2026-11-06
 fact_checked_claims: 12
 related: [certification-programme]
 reparse_requested: people-labels
-digest_body_sha: 8c65086dfecf1133
+digest_body_sha: cffa5e0527822788
 ---
 
 # CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026
 
-**Source:** Fireflies recording, 114 minutes, with [[jdg-cr02 DXB Office|Jdg Cr02 Dxb Office]], [[Bonaventure Wong|Bonaventure Wong]], [[bonaventure-wong|Bonaventure Wong]], [[jdg-cr02|jdg-cr02 DXB Office]], [[michael-bruck|Michael Bruck]], [[emma-mccall|Emma McCall]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]] and [[ann-greed|Ann Greed]]. Some speakers are not yet confirmed. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 114 minutes, with Jdg Cr02 Dxb Office, Bonaventure Wong, [[bonaventure-wong|Bonaventure Wong]], [[jdg-cr02|jdg-cr02 DXB Office]], [[michael-bruck|Michael Bruck]], [[emma-mccall|Emma McCall]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]] and [[ann-greed|Ann Greed]]. Some speakers are not yet confirmed. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -54,11 +54,11 @@ The unresolved thread is instrumentation and context. The platform captures buil
 
 ## Decisions and directions
 
-- **Near-term BIM work converts blueprints faster, it does not query or hunt discrepancies.** BIM delivery stays focused on reproducing the existing manual blueprint-to-model conversion much faster and feeding the MEOS platform and DTX, with conversational query and discrepancy detection deferred to the roadmap. See [[bim-near-term-scope-is-blueprint-conversion]].
-- **Build the platform usage instrumentation in-house rather than outsource or buy it.** Usage capture for the platform will be built by Janus Digital itself rather than handed to the China development team or served by Google Analytics, with the specific tooling and any UI rebuild to come back as a proposal on the development roadmap. Not fully settled: the build-versus-buy call was made, but the tooling choice and whether a new UI is needed were explicitly taken offline for Michael to come back on, so scope, cost and owner of the build itself are still open. See [[build-platform-usage-instrumentation-in-house]].
-- **In-person support for the certification modules comes before the Dubai team ships to Singapore.** The delivery team supporting module production in Dubai stays in person until that work is covered, and anything that can be done remotely yields to it, with the move to Singapore expected around mid-November and driven by client POC timing. See [[in-person-module-support-before-singapore-move]].
-- **Certification is free for POC partner engineers during the POC phase.** Engineers from POC clients and partners go through the certification tracks at no charge for now, so the programme earns data points and feedback before it is ever priced. Not fully settled: said in passing and hedged with 'for now'; no end date, no pricing model and no agreement on what happens when the POC converts to a contract. See [[free-certification-for-poc-partner-engineers]].
-- **Design the context layer as a separable product while the architecture is still a blank sheet.** The knowledge and context layer - every decision, strategy and outcome a connected building generates - is to be architecturally decoupled from the platform now, quietly and without being named to clients, rather than retrofitted after the POCs scale. Not fully settled: direction was set but nothing was costed or scheduled - Bonaventure asked Michael, Rosa and John to work out what it would take and come back, and said explicitly it does not have to be built now. See [[decouple-context-layer-in-the-architecture-now]].
+- **Near-term BIM work converts blueprints faster, it does not query or hunt discrepancies.** BIM delivery stays focused on reproducing the existing manual blueprint-to-model conversion much faster and feeding the MEOS platform and DTX, with conversational query and discrepancy detection deferred to the roadmap. See bim-near-term-scope-is-blueprint-conversion.
+- **Build the platform usage instrumentation in-house rather than outsource or buy it.** Usage capture for the platform will be built by Janus Digital itself rather than handed to the China development team or served by Google Analytics, with the specific tooling and any UI rebuild to come back as a proposal on the development roadmap. Not fully settled: the build-versus-buy call was made, but the tooling choice and whether a new UI is needed were explicitly taken offline for Michael to come back on, so scope, cost and owner of the build itself are still open. See build-platform-usage-instrumentation-in-house.
+- **In-person support for the certification modules comes before the Dubai team ships to Singapore.** The delivery team supporting module production in Dubai stays in person until that work is covered, and anything that can be done remotely yields to it, with the move to Singapore expected around mid-November and driven by client POC timing. See in-person-module-support-before-singapore-move.
+- **Certification is free for POC partner engineers during the POC phase.** Engineers from POC clients and partners go through the certification tracks at no charge for now, so the programme earns data points and feedback before it is ever priced. Not fully settled: said in passing and hedged with 'for now'; no end date, no pricing model and no agreement on what happens when the POC converts to a contract. See free-certification-for-poc-partner-engineers.
+- **Design the context layer as a separable product while the architecture is still a blank sheet.** The knowledge and context layer - every decision, strategy and outcome a connected building generates - is to be architecturally decoupled from the platform now, quietly and without being named to clients, rather than retrofitted after the POCs scale. Not fully settled: direction was set but nothing was costed or scheduled - Bonaventure asked Michael, Rosa and John to work out what it would take and come back, and said explicitly it does not have to be built now. See decouple-context-layer-in-the-architecture-now.
 
 ## Action items
 

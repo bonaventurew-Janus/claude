@@ -35,7 +35,7 @@ meeting_qa_blocked_on: person_merge
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 related: [microsoft]
-digest_body_sha: 883301bf2cb2de2c
+digest_body_sha: a36dea7886b67463
 ---
 
 # Dubai Office Microsoft License Purchase Approval — 9 Apr 2026
@@ -48,8 +48,8 @@ A short IT-Ops procurement approval call between Bonaventure Wong (joining remot
 
 ## Decisions and directions
 
-- **Approve the Dubai office Microsoft license payment as a one-off.** Bonaventure Wong approved payment for the quoted Microsoft license order for the Dubai office (about 15 licenses at roughly AED 600 each, around AED 10,000 total, via an official Microsoft reseller assigned to the company Microsoft account) as a one-time approval rather than an endorsement of the channel. See [[approve-dubai-microsoft-license-payment]].
-- **Freeze further license and laptop procurement until a three-RFQ review.** Bonaventure Wong put the wider license and laptop purchase on hold until a face-to-face review the following day, and required the standing three-RFQ rule to be satisfied (two additional quotes) for both the Microsoft licenses and the laptops before anything further is committed. See [[hold-further-it-procurement-pending-three-rfq-review]].
+- **Approve the Dubai office Microsoft license payment as a one-off.** Bonaventure Wong approved payment for the quoted Microsoft license order for the Dubai office (about 15 licenses at roughly AED 600 each, around AED 10,000 total, via an official Microsoft reseller assigned to the company Microsoft account) as a one-time approval rather than an endorsement of the channel. See approve-dubai-microsoft-license-payment.
+- **Freeze further license and laptop procurement until a three-RFQ review.** Bonaventure Wong put the wider license and laptop purchase on hold until a face-to-face review the following day, and required the standing three-RFQ rule to be satisfied (two additional quotes) for both the Microsoft licenses and the laptops before anything further is committed. See hold-further-it-procurement-pending-three-rfq-review.
 
 ## Action items
 
@@ -160,7 +160,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[microsoft]] — license vendor; bulk order placed via an official reseller and assigned to the company Microsoft account
 - [[microsoft-store]] — direct per-machine purchase channel compared against the reseller bulk price
 - [[windows-pro]] — OS bundled by default on business-grade laptops; OEM preload explored to avoid separate license spend
-- [[fireflies-ai]] — in-room assistant queried live during the call about attendance, and its summaries and action items described as feeding downstream work
+- fireflies-ai — in-room assistant queried live during the call about attendance, and its summaries and action items described as feeding downstream work
 
 ## People review
 

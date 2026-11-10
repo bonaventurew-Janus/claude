@@ -23,9 +23,9 @@ Run a CRM vendor evaluation — HubSpot, Pipedrive, Salesforce and Monday.com am
 
 ## Key decisions
 
-- [[hold-crm-vendor-process-pending-ceo-marketing-session]] — the vendor process was held for a week, to be resolved in a two-person Dubai sit-down between [[bonaventure-wong]] and [[andrew-soane]] the following Monday, deliberately excluding [[michael-bruck]].
+- hold-crm-vendor-process-pending-ceo-marketing-session — the vendor process was held for a week, to be resolved in a two-person Dubai sit-down between [[bonaventure-wong]] and [[andrew-soane]] the following Monday, deliberately excluding [[michael-bruck]].
 - Earlier context: [[defer-crm-selection]] (2025-12-11) — Janus had previously decided not to onboard any CRM until the certification and ecosystem-partner funnels existed; this April evaluation is the reopening of that question.
-- Likely continuation: [[reject-salesforce-for-marketing-crm]] (2026-06-11) — Salesforce was later ruled out and the shortlist narrowed to Twenty and Attio under the separate [[marketing-crm-selection]] project stub. No source directly confirms this is the same thread as the six-vendor list evaluated here, but the timing, ownership and subject match closely.
+- Likely continuation: reject-salesforce-for-marketing-crm (2026-06-11) — Salesforce was later ruled out and the shortlist narrowed to Twenty and Attio under the separate [[marketing-crm-selection]] project stub. No source directly confirms this is the same thread as the six-vendor list evaluated here, but the timing, ownership and subject match closely.
 
 ## Status
 

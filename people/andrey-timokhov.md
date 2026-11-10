@@ -30,7 +30,7 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Related
 
-- Decision: [[self-host-signature-images]] — owns the migration away from Signature Hound
+- Decision: self-host-signature-images — owns the migration away from Signature Hound
 
 ## Sources
 

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 93303c3baca1e5c2
+stub_fill_body_sha: 9372d1f73fc61146
 ---
 
 # Ai Native Infrastructure
@@ -23,10 +23,10 @@ Build Janus's AI-native, cloud-agnostic infrastructure — a per-market "forked"
 
 ## Key decisions
 
-- [[persagy-technology-decoupling-within-12-months]] — sever Janus technology from Persagy within 12 months (2026-07-10).
-- [[per-market-forked-deployment-no-cross-border-operating-data]] — every market is a locally isolated fork; operating data never crosses borders (2026-07-10).
-- [[design-platform-to-regulated-financial-institution-bar]] — design data sovereignty to a regulated-financial-institution standard, since model-generated insights amount to MNPI (2026-08-04).
-- [[no-on-premise-deployment-red-line]] — on-premise deployment reaffirmed as ruled out on cost grounds (2026-08-04).
+- persagy-technology-decoupling-within-12-months — sever Janus technology from Persagy within 12 months (2026-07-10).
+- per-market-forked-deployment-no-cross-border-operating-data — every market is a locally isolated fork; operating data never crosses borders (2026-07-10).
+- design-platform-to-regulated-financial-institution-bar — design data sovereignty to a regulated-financial-institution standard, since model-generated insights amount to MNPI (2026-08-04).
+- no-on-premise-deployment-red-line — on-premise deployment reaffirmed as ruled out on cost grounds (2026-08-04).
 - [[self-built-monitoring-instead-of-aws-cloudwatch]] — build monitoring in-house instead of enabling AWS CloudWatch (2026-08-03).
 
 ## Status

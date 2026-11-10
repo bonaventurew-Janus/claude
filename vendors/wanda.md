@@ -12,14 +12,14 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: ec32de202abc4f7c
+stub_fill_body_sha: 6fd8d034397c86ab
 ---
 
 # Wanda
 
 ## Use cases
 
-Wanda is both a live platform pilot site and a strategic global key account. Janus's platform has been running in live trial operation at Beijing Tongzhou Wanda Plaza (220,000 m²) since 28 November 2025, layered on top of Wanda's incumbent building systems with no rip-and-replace. Separately, partner [[persagy]] has piloted its AI "digital employee" product at Beijing Wanda Plaza: about 47% of assessed tasks replaced across 40,000 equipment models and 23,000 IoT points, installed in 60 days, for a roughly RMB 300-400k pilot price against an estimated RMB 2M in annual savings. Commercially, Janus is converting the Wanda relationship from a perpetual-purchase/technology-sale model to white-label recurring ARR ([[wanda-white-label-arr-over-technology-sale]]), consistent with Janus's broader "no licence fee, no capex, paid only on verified savings" commercial model.
+Wanda is both a live platform pilot site and a strategic global key account. Janus's platform has been running in live trial operation at Beijing Tongzhou Wanda Plaza (220,000 m²) since 28 November 2025, layered on top of Wanda's incumbent building systems with no rip-and-replace. Separately, partner [[persagy]] has piloted its AI "digital employee" product at Beijing Wanda Plaza: about 47% of assessed tasks replaced across 40,000 equipment models and 23,000 IoT points, installed in 60 days, for a roughly RMB 300-400k pilot price against an estimated RMB 2M in annual savings. Commercially, Janus is converting the Wanda relationship from a perpetual-purchase/technology-sale model to white-label recurring ARR (wanda-white-label-arr-over-technology-sale), consistent with Janus's broader "no licence fee, no capex, paid only on verified savings" commercial model.
 
 ## Status
 

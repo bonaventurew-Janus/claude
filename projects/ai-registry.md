@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: fbeb5351846e4be7
+stub_fill_body_sha: 1e48947d1ab21d47
 ---
 
 # Ai Registry
@@ -23,7 +23,7 @@ The AI Registry is Janus's system of record for tracking which AI tools are in u
 
 ## Key decisions
 
-- [[asana-not-ai-tool-excluded-from-registry]] — Asana is project-management software, not an AI tool, so it is kept out of the registry.
+- asana-not-ai-tool-excluded-from-registry — Asana is project-management software, not an AI tool, so it is kept out of the registry.
 
 ## Status
 

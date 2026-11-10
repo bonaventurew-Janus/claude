@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 562d713918fc4092
+stub_fill_body_sha: af949e808b921c24
 ---
 
 # Samer Geissah
@@ -47,9 +47,9 @@ Open action items from the meeting: Bonaventure to share the Janus roadmap and e
 - [[du]] — former employer (13 years) in the UAE
 - [[bonaventure-wong]] — 21-year personal contact; held the 2026-09-08 exploratory meeting with him
 - [[prime-radiant]] — Samer's personal Obsidian knowledge graph was discussed alongside Janus's enterprise-level compartmentalized version
-- [[pause-uae-launch-focus-singapore]] — strategy decision discussed in this meeting
-- [[cap-local-market-equity-dilution-at-ten-percent]] — strategy decision discussed in this meeting
-- [[jll-operating-layer-over-jll-investment]] — strategy decision discussed in this meeting
+- pause-uae-launch-focus-singapore — strategy decision discussed in this meeting
+- cap-local-market-equity-dilution-at-ten-percent — strategy decision discussed in this meeting
+- jll-operating-layer-over-jll-investment — strategy decision discussed in this meeting
 
 ## Sources
 

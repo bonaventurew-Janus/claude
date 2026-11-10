@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: d9fc44efe276edcc
+stub_fill_body_sha: 1e2ec9ce5a7cf954
 ---
 
 # Nikolai (Nico)
@@ -34,12 +34,12 @@ As of 2026-09-21, in the [[russia-market-entry]] discussion, Nico asked the part
 
 ## Janus context
 
-External counterparty for Janus's [[russia-market-entry]] effort, tied to the [[russia-entry-via-three-building-discovery]] decision. [[bonaventure-wong]] is the internal owner coordinating deliverables with him (translating and sending the POC/case-study pack, then following up on the building nominations and site contact).
+External counterparty for Janus's [[russia-market-entry]] effort, tied to the russia-entry-via-three-building-discovery decision. [[bonaventure-wong]] is the internal owner coordinating deliverables with him (translating and sending the POC/case-study pack, then following up on the building nominations and site contact).
 
 ## Related
 
 - [[russia-market-entry]]
-- [[russia-entry-via-three-building-discovery]]
+- russia-entry-via-three-building-discovery
 - [[bonaventure-wong]]
 
 ## Sources

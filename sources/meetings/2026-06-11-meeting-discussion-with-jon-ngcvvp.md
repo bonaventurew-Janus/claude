@@ -28,7 +28,7 @@ related: [2026-06-11-meeting-discussion-with-jon, ai-native]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: da191995ff515269
-digest_body_sha: 20fe32c09581d961
+digest_body_sha: e67ba32b51d0b626
 ---
 
 # AI-Native Architecture Intro with Jono Austin — 11 Jun 2026
@@ -41,10 +41,10 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 
 ## Decisions and directions
 
-- **Institutional memory is built as a markdown LLM wiki, not RAG.** Janus's institutional memory runs as a git-synced markdown wiki with front matter, an index, a CLAUDE.md rulebook and grep-based progressive discovery, rather than a RAG or vector-search stack. See [[markdown-llm-wiki-over-rag-for-institutional-memory]].
-- **Non-technical staff reach the memory system through a guarded agent, not Claude Cowork.** Non-technical staff will not be put directly in front of Claude Cowork; access goes through a containerised agent front end with Slack as the UI, and Open Claw was ruled out as too dangerous for that role. Not fully settled. See [[guard-non-technical-access-behind-containerized-agent]].
-- **Presentations are generated as HTML by Claude and printed to PDF.** Janus presentations are produced by a Claude skill that writes styled HTML which is printed to PDF, instead of generating PowerPoint files. Not fully settled. See [[claude-generated-html-decks-replace-powerpoint]].
-- **Salesforce and HubSpot ruled out for the marketing CRM.** Salesforce and HubSpot are out of the marketing CRM selection, leaving open-source Twenty and Attio as the shortlist. See [[reject-salesforce-for-marketing-crm]].
+- **Institutional memory is built as a markdown LLM wiki, not RAG.** Janus's institutional memory runs as a git-synced markdown wiki with front matter, an index, a CLAUDE.md rulebook and grep-based progressive discovery, rather than a RAG or vector-search stack. See markdown-llm-wiki-over-rag-for-institutional-memory.
+- **Non-technical staff reach the memory system through a guarded agent, not Claude Cowork.** Non-technical staff will not be put directly in front of Claude Cowork; access goes through a containerised agent front end with Slack as the UI, and Open Claw was ruled out as too dangerous for that role. Not fully settled. See guard-non-technical-access-behind-containerized-agent.
+- **Presentations are generated as HTML by Claude and printed to PDF.** Janus presentations are produced by a Claude skill that writes styled HTML which is printed to PDF, instead of generating PowerPoint files. Not fully settled. See claude-generated-html-decks-replace-powerpoint.
+- **Salesforce and HubSpot ruled out for the marketing CRM.** Salesforce and HubSpot are out of the marketing CRM selection, leaving open-source Twenty and Attio as the shortlist. See reject-salesforce-for-marketing-crm.
 
 ## Action items
 
@@ -171,8 +171,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[attio]] — second CRM candidate, demo pending
 - Vendor: [[cloudflare]] — recommended hosting platform for agent-built sites
 - Vendor: [[vacuum-labs]] — Michael's alumni network being mined for the AI Office engineering hire
-- Concept: [[continual-learning-llm]] — the distillation loop Michael and Jono both described as the core of the system
-- Concept: [[claude-agent-sdk]] — the intended harness under a Hermes or Nanobot front end
+- Concept: continual-learning-llm — the distillation loop Michael and Jono both described as the core of the system
+- Concept: claude-agent-sdk — the intended harness under a Hermes or Nanobot front end
 
 ## Related meetings
 
@@ -185,8 +185,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[openclaw]] — evaluated and rejected as too dangerous for non-technical access
 - [[claude-cowork]] — judged unsafe to expose directly to non-technical staff
 - [[claude]] — the model behind the memory system, the HTML deck skill and the failed infrastructure provisioning attempts
-- [[fable]] — released 48 hours earlier and cited as another step change in the build-versus-buy argument
-- [[mythos]] — AI vulnerability tooling a major bank ran across its estate, surfacing about 9,000 findings
+- fable — released 48 hours earlier and cited as another step change in the build-versus-buy argument
+- mythos — AI vulnerability tooling a major bank ran across its estate, surfacing about 9,000 findings
 - [[linear]] — project tracker feeding the memory system, chosen over Jira
 - [[twenty-crm]] — open-source CRM shortlisted, repository reviewed by Jehad
 - [[attio]] — second CRM shortlist candidate, demo pending

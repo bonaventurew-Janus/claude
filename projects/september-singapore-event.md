@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 651617faf2c54497
+stub_fill_body_sha: b288027513631afa
 ---
 
 # September Singapore Event
@@ -23,9 +23,9 @@ Run Janus's first Singapore client event — a curated, small-room fireside chat
 
 ## Key decisions
 
-- [[roundtable-topic-broadened-beyond-m-and-a]] — topic broadened from an M&A frame to "where is AI taking asset management in the next five years"
-- [[roundtable-format-fireside-chat]] — run as a fireside chat of no more than four speakers including Bonaventure, not a keynote
-- [[roundtable-invite-engaged-and-60-day-pipeline-clients]] — invite list capped at twelve guests, limited to clients already engaged or expected to engage within 60 days
+- roundtable-topic-broadened-beyond-m-and-a — topic broadened from an M&A frame to "where is AI taking asset management in the next five years"
+- roundtable-format-fireside-chat — run as a fireside chat of no more than four speakers including Bonaventure, not a keynote
+- roundtable-invite-engaged-and-60-day-pipeline-clients — invite list capped at twelve guests, limited to clients already engaged or expected to engage within 60 days
 
 ## Status
 

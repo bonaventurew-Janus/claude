@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 96a78af72ba578c3
+stub_fill_body_sha: ea13b03b49f11f39
 ---
 
 # Henry M
@@ -30,7 +30,7 @@ As of 2026-11-05, Henry works on Janus's AWS-hosted platform infrastructure, pai
 
 ## How Janus interacts with them
 
-Henry sits inside the platform-engineering/infrastructure function, working operationally under [[jon-austin]] (who assessed his role fit and briefs him on review findings) and in direct day-to-day pairing with [[rosa-wu]] on AWS operations, reliability and cost work. Because he previously built the sister company's parallel knowledge-base platform, he is treated as a bridge between Janus and the China-based sister company on platform matters. His inherited familiarity with the Persagy build pipeline has also made him central to the technology in-housing/decoupling programme, specifically the [[rebuild-persagy-platform-from-source-under-janusd]] effort agreed in the 2026-11-04 CTO update. His concentrated domain knowledge is explicitly flagged as an organisational risk that [[emma-mccall]]'s certification/knowledge-transfer programme is meant to address through a buddy system.
+Henry sits inside the platform-engineering/infrastructure function, working operationally under [[jon-austin]] (who assessed his role fit and briefs him on review findings) and in direct day-to-day pairing with [[rosa-wu]] on AWS operations, reliability and cost work. Because he previously built the sister company's parallel knowledge-base platform, he is treated as a bridge between Janus and the China-based sister company on platform matters. His inherited familiarity with the Persagy build pipeline has also made him central to the technology in-housing/decoupling programme, specifically the rebuild-persagy-platform-from-source-under-janusd effort agreed in the 2026-11-04 CTO update. His concentrated domain knowledge is explicitly flagged as an organisational risk that [[emma-mccall]]'s certification/knowledge-transfer programme is meant to address through a buddy system.
 
 ## Related
 

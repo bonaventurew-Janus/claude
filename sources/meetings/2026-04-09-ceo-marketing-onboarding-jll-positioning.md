@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "privacy, topic_merge"
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
-digest_body_sha: e02724a8d23ba734
+digest_body_sha: b1d775f87e6c1273
 ---
 
 # CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026
@@ -47,12 +47,12 @@ Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of And
 
 ## Decisions and directions
 
-- **Build marketing assets on the company Claude account, not a personal one.** Andrew will build all marketing assets inside the company Claude workspace via a shared marketing@janusd.com account rather than continuing in his personal Claude projects. See [[build-marketing-assets-on-company-claude-account]].
-- **UK and Singapore are the focus markets, plus global-level material.** Janus will concentrate its go-to-market effort on the UK and Singapore, supported by general global who-we-are material and an active social media presence, rather than opening further markets in parallel. See [[focus-markets-uk-and-singapore]].
-- **Re-title Andrew's visa contract to marketing executive to avoid degree attestation.** Andrew's UAE residency application will be submitted under the job title marketing executive on a separate, earlier-dated visa contract, leaving the signed employment contract as the operative agreement. See [[retitle-visa-contract-to-marketing-executive]].
-- **Keep the current logo for now and explore alternatives before the website locks.** No logo redesign will be commissioned now; the existing mark stays while Andrew generates alternative concepts, and any change must land before the website and LinkedIn presence are finalised. Not fully settled. See [[defer-janus-logo-redesign-pending-exploration]].
-- **Marketing scope sits centrally with Andrew; country CEOs are ambassadors, not marketing owners.** Marketing direction is owned centrally by Andrew, and country CEOs are defined as Bonaventure's ambassadors in market covering the local office, regulatory matters and key accounts rather than marketing. Not fully settled. See [[marketing-runs-centrally-country-ceos-are-ambassadors]].
-- **Escalate the Keppel May workshop presenter to the CEO or Andrew.** The Keppel workshop planned for May will be presented by either Bonaventure or Andrew rather than by the PJ office's current presenter, with the final choice depending on the seniority of the audience. Not fully settled. See [[keppel-may-workshop-presented-by-ceo-or-marketing-lead]].
+- **Build marketing assets on the company Claude account, not a personal one.** Andrew will build all marketing assets inside the company Claude workspace via a shared marketing@janusd.com account rather than continuing in his personal Claude projects. See build-marketing-assets-on-company-claude-account.
+- **UK and Singapore are the focus markets, plus global-level material.** Janus will concentrate its go-to-market effort on the UK and Singapore, supported by general global who-we-are material and an active social media presence, rather than opening further markets in parallel. See focus-markets-uk-and-singapore.
+- **Re-title Andrew's visa contract to marketing executive to avoid degree attestation.** Andrew's UAE residency application will be submitted under the job title marketing executive on a separate, earlier-dated visa contract, leaving the signed employment contract as the operative agreement. See retitle-visa-contract-to-marketing-executive.
+- **Keep the current logo for now and explore alternatives before the website locks.** No logo redesign will be commissioned now; the existing mark stays while Andrew generates alternative concepts, and any change must land before the website and LinkedIn presence are finalised. Not fully settled. See defer-janus-logo-redesign-pending-exploration.
+- **Marketing scope sits centrally with Andrew; country CEOs are ambassadors, not marketing owners.** Marketing direction is owned centrally by Andrew, and country CEOs are defined as Bonaventure's ambassadors in market covering the local office, regulatory matters and key accounts rather than marketing. Not fully settled. See marketing-runs-centrally-country-ceos-are-ambassadors.
+- **Escalate the Keppel May workshop presenter to the CEO or Andrew.** The Keppel workshop planned for May will be presented by either Bonaventure or Andrew rather than by the PJ office's current presenter, with the final choice depending on the seniority of the audience. Not fully settled. See keppel-may-workshop-presented-by-ceo-or-marketing-lead.
 
 ## Action items
 

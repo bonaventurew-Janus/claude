@@ -34,7 +34,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: person_merge
 meeting_qa_status: awaiting-curator
-digest_body_sha: f87bdece04582535
+digest_body_sha: dfcffd929feb7d68
 ---
 
 # Russia Market Pitch and CEO AI Office Sync — 21 Sep 2026
@@ -47,10 +47,10 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 
 ## Decisions and directions
 
-- **Enter Russia through a three-building discovery, not a commercial rollout.** Janus will start in Russia by running its standard discovery on three client-nominated buildings before any contractual or commercial commitment. See [[russia-entry-via-three-building-discovery]].
-- **Run a localised model instance and a local legal entity in every market.** Each market, including Russia, gets its own in-country model instance with local data residency and a local operating company, rather than a single global cloud deployment. Not fully settled. See [[per-market-local-model-and-entity]].
-- **Certify client engineers by role rather than run generic training.** The certification programme will certify client, partner and customer delivery teams role by role, with a specific learning path and multiple certification levels per role, instead of a single generic training course. Not fully settled. See [[role-based-certification-over-generic-training]].
-- **Run scheduled and simple AI jobs on the cheapest capable model.** Scheduled and low-complexity Claude jobs will be downgraded to the cheapest capable model, reserving the top model for work that genuinely needs it. Not fully settled. See [[cheapest-capable-model-for-scheduled-runs]].
+- **Enter Russia through a three-building discovery, not a commercial rollout.** Janus will start in Russia by running its standard discovery on three client-nominated buildings before any contractual or commercial commitment. See russia-entry-via-three-building-discovery.
+- **Run a localised model instance and a local legal entity in every market.** Each market, including Russia, gets its own in-country model instance with local data residency and a local operating company, rather than a single global cloud deployment. Not fully settled. See per-market-local-model-and-entity.
+- **Certify client engineers by role rather than run generic training.** The certification programme will certify client, partner and customer delivery teams role by role, with a specific learning path and multiple certification levels per role, instead of a single generic training course. Not fully settled. See role-based-certification-over-generic-training.
+- **Run scheduled and simple AI jobs on the cheapest capable model.** Scheduled and low-complexity Claude jobs will be downgraded to the cheapest capable model, reserving the top model for work that genuinely needs it. Not fully settled. See cheapest-capable-model-for-scheduled-runs.
 
 ## Action items
 
@@ -210,7 +210,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[claude]] — CEO's weekly allowance exhausted by scheduled jobs; agreed to downgrade routine runs to a cheaper model tier
 - [[anthropic]] — named as the reference point for what a no-training data posture has to look like in the IP bank terms of service
-- [[cortex]] — competitor product launching in Dubai that hides model selection behind an automatic routing layer and self-hosts
+- cortex — competitor product launching in Dubai that hides model selection behind an automatic routing layer and self-hosts
 - [[chatgpt]] — used as the worked example of an egress destination that client knowledge must be blocked from reaching
 - [[fireflies]] — relied on as the record of candidate interviews, so a quiet candidate produces a thin transcript
 - [[github]] — unexplained branch and merge divergence appearing in the CEO's repository view

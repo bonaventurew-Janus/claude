@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 392c2d00f104b851
+stub_fill_body_sha: 311cba06d587ecb5
 ---
 
 # Iso Workflow
@@ -23,7 +23,7 @@ Design the ISO process-mapping workflow structure itself — the input/output/ac
 
 ## Key decisions
 
-- [[defer-simon-iso-mapping]] — Let Simon Tarskih run an AI-native first pass on the workflow design before drilling down further with [[rosa-wu]].
+- defer-simon-iso-mapping — Let Simon Tarskih run an AI-native first pass on the workflow design before drilling down further with [[rosa-wu]].
 
 ## Status
 

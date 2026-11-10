@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.72
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 related: [p-to-j-transition, persagy]
-digest_body_sha: 65218a29410e9669
+digest_body_sha: 2525529bf9dd663f
 ---
 
 # P to J Transition CEO Weekly — 28 Oct 2026
@@ -48,11 +48,11 @@ The weekly Persagy-to-Janus transition call between the CEO and two colleagues c
 
 ## Decisions and directions
 
-- **Drop the MEOS name and call the product the Janus platform.** The MEOS platform name is retired and the product is referred to as the Janus platform from now on. See [[drop-meos-name-for-janus-platform]].
-- **Build client AI reporting on Prime Radiant, not on the inherited platform product.** The AI reporting and knowledge capability offered to clients will be built on Prime Radiant, combining industry research with the client's own operational data, rather than on the inherited AI report product the Beijing client rejected. Not fully settled: both sides agreed in principle but the design depends on a discussion with Michael's AI group that had not happened yet, and no owner or date was set. See [[client-ai-reporting-on-prime-radiant]].
-- **Phase the platform chatbot behind dynamic dashboard generation.** The chatbot programme is phased: phase one delivers dynamic dashboard and UI/UX generation that can be demonstrated live, and the product-knowledge and change-request logic is built behind it in later phases. See [[chatbot-dashboard-ui-first-phasing]].
-- **Give Steve until end of November to wire BIM into DTX, keep recruiting a BIM modeller.** Steve has until the end of November to demonstrate the BIM pipeline fully wired and importing automatically into DTX, and recruitment of a BIM modeller continues in parallel. See [[steve-bim-dtx-end-november-checkpoint]].
-- **Client-deployed Prime Radiant instances stay closed to the client.** A Prime Radiant instance deployed for a client exposes file names only; the underlying knowledge wiki is not readable by the client and remains internal. Not fully settled: stated as the intended posture while the surrounding architecture - edge versus cloud, one instance or many - was explicitly handed to Jono's team and left open. See [[client-prime-radiant-closed-to-clients]].
+- **Drop the MEOS name and call the product the Janus platform.** The MEOS platform name is retired and the product is referred to as the Janus platform from now on. See drop-meos-name-for-janus-platform.
+- **Build client AI reporting on Prime Radiant, not on the inherited platform product.** The AI reporting and knowledge capability offered to clients will be built on Prime Radiant, combining industry research with the client's own operational data, rather than on the inherited AI report product the Beijing client rejected. Not fully settled: both sides agreed in principle but the design depends on a discussion with Michael's AI group that had not happened yet, and no owner or date was set. See client-ai-reporting-on-prime-radiant.
+- **Phase the platform chatbot behind dynamic dashboard generation.** The chatbot programme is phased: phase one delivers dynamic dashboard and UI/UX generation that can be demonstrated live, and the product-knowledge and change-request logic is built behind it in later phases. See chatbot-dashboard-ui-first-phasing.
+- **Give Steve until end of November to wire BIM into DTX, keep recruiting a BIM modeller.** Steve has until the end of November to demonstrate the BIM pipeline fully wired and importing automatically into DTX, and recruitment of a BIM modeller continues in parallel. See steve-bim-dtx-end-november-checkpoint.
+- **Client-deployed Prime Radiant instances stay closed to the client.** A Prime Radiant instance deployed for a client exposes file names only; the underlying knowledge wiki is not readable by the client and remains internal. Not fully settled: stated as the intended posture while the surrounding architecture - edge versus cloud, one instance or many - was explicitly handed to Jono's team and left open. See client-prime-radiant-closed-to-clients.
 
 ## Action items
 

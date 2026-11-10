@@ -15,7 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 25a6bef5624f65f3
+stub_fill_body_sha: 6afdeaeead862374
 ---
 
 # David Brueckmann
@@ -30,7 +30,7 @@ Frankfurt-based services-deals partner at [[permira]], the private equity firm. 
 
 ## What they do
 
-Brueckmann works Permira's services-deals side and acts as a connector between Permira's portfolio and prospective partners. On the 2026-08-10 introduction call he mapped the commercial overlap between Janus and two Permira portfolio companies — Westbridge and Envy — on the basis that both serve the same large European commercial real-estate owners Janus targets. He supplied substantive pushback on Janus's European readiness: many German and wider European buildings have no smart meters, so there is no machine-readable consumption interface for Janus's AI to use; European owners have weak incentive to cut energy consumption because 100% of the energy bill is passed through to tenants; and demand for green/sustainability advisory has stalled since the "Trump situation," with only very large, stakeholder-complex accounts still engaged. He also acted as a gatekeeper, offering to introduce Janus to [[ben-rogers]] (Permira's in-house AI expert, close to Westbridge and Envy) and to [[christian-ulbrich]] (Westbridge's chairman and formerly acting CEO of [[jones-lang-lasalle]]).
+Brueckmann works Permira's services-deals side and acts as a connector between Permira's portfolio and prospective partners. On the 2026-08-10 introduction call he mapped the commercial overlap between Janus and two Permira portfolio companies — Westbridge and Envy — on the basis that both serve the same large European commercial real-estate owners Janus targets. He supplied substantive pushback on Janus's European readiness: many German and wider European buildings have no smart meters, so there is no machine-readable consumption interface for Janus's AI to use; European owners have weak incentive to cut energy consumption because 100% of the energy bill is passed through to tenants; and demand for green/sustainability advisory has stalled since the "Trump situation," with only very large, stakeholder-complex accounts still engaged. He also acted as a gatekeeper, offering to introduce Janus to ben-rogers (Permira's in-house AI expert, close to Westbridge and Envy) and to [[christian-ulbrich]] (Westbridge's chairman and formerly acting CEO of [[jones-lang-lasalle]]).
 
 ## Janus context
 
@@ -41,7 +41,7 @@ External contact and a potential capital/partnership path for Janus's Europe mar
 - [[permira]]
 - [[westbridge]]
 - [[envy]]
-- [[ben-rogers]]
+- ben-rogers
 - [[christian-ulbrich]]
 - [[philip-permira]]
 - [[william-aitken]]

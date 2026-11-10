@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: ffbaa69a7c9ab9d0
+stub_fill_body_sha: 81f02b48d78c6e0f
 ---
 
 # Wonder Board Data Package
@@ -23,10 +23,10 @@ Build a board-level data package for ADIA (Abu Dhabi Investment Authority) built
 
 ## Key decisions
 
-- [[do-not-alter-persegi-deck]] — Leave Persegi's operator-level deck unchanged.
-- [[summarize-persegi-and-layer-janus]] — Summarize Persegi material and layer a Janus narrative on top rather than replacing it outright.
-- [[send-wonder-package-defer-strategic]] — Send the Wonder package now; defer the broader ADIA strategic conversation.
-- [[send-package-monday-not-friday]] — Send the completed package Monday morning, not Friday.
+- do-not-alter-persegi-deck — Leave Persegi's operator-level deck unchanged.
+- summarize-persegi-and-layer-janus — Summarize Persegi material and layer a Janus narrative on top rather than replacing it outright.
+- send-wonder-package-defer-strategic — Send the Wonder package now; defer the broader ADIA strategic conversation.
+- send-package-monday-not-friday — Send the completed package Monday morning, not Friday.
 
 ## Status
 

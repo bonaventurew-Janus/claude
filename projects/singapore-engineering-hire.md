@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 9ae5aa66c3db1ad4
+stub_fill_body_sha: 22bd5104a2c990b7
 ---
 
 # Singapore Engineering Hire
@@ -23,7 +23,7 @@ Hire engineering capacity into the Singapore operation — building toward the A
 
 ## Key decisions
 
-- [[ai-assisted-written-tests-verified-by-live-walkthrough]] — AI-assisted written tests are allowed, but comprehension must be proven in a recorded live walkthrough before any offer
+- ai-assisted-written-tests-verified-by-live-walkthrough — AI-assisted written tests are allowed, but comprehension must be proven in a recorded live walkthrough before any offer
 
 ## Status
 

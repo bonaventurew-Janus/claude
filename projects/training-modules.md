@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 36037f8f155086bc
+stub_fill_body_sha: 32b6fbc61ec14bd1
 ---
 
 # Training Modules
@@ -23,10 +23,10 @@ Build structured training content for Janus's processes and platform so staff an
 
 ## Key decisions
 
-- [[pj-team-prioritises-translation-and-training-over-iso]] — the PJ team prioritizes finishing English translation and training-module prep over ISO work (2026-04-27)
-- [[withhold-obsidian-vault-until-private-channel]] — share training files directly with the Singapore pilot user rather than the Obsidian vault, until a private, permissioned channel exists (2026-08-11)
-- [[learning-delivered-through-single-janus-portal]] — learning and certification content is delivered through the single Janus portal rather than a separate LMS (2026-08-27)
-- [[run-module-design-and-platform-selection-in-parallel]] — module design and delivery-platform selection proceed in parallel (2026-08-27)
+- pj-team-prioritises-translation-and-training-over-iso — the PJ team prioritizes finishing English translation and training-module prep over ISO work (2026-04-27)
+- withhold-obsidian-vault-until-private-channel — share training files directly with the Singapore pilot user rather than the Obsidian vault, until a private, permissioned channel exists (2026-08-11)
+- learning-delivered-through-single-janus-portal — learning and certification content is delivered through the single Janus portal rather than a separate LMS (2026-08-27)
+- run-module-design-and-platform-selection-in-parallel — module design and delivery-platform selection proceed in parallel (2026-08-27)
 
 ## Status
 

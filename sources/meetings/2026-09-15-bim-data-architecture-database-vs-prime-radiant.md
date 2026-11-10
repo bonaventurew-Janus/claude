@@ -29,7 +29,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Steve Gray, Steve Gray]
 people_binding_sha: 106368c7254a521a
-digest_body_sha: c5ca06a48433c246
+digest_body_sha: c72fe74c0e1e4312
 ---
 
 # BIM Data Architecture: Database vs Prime Radiant — 15 Sep 2026
@@ -42,8 +42,8 @@ Steve Gray reported back after working through the BIM source-file package he wa
 
 ## Decisions and directions
 
-- **Test Prime Radiant as the BIM linkage layer before building a database.** Janus will first test whether Prime Radiant's existing linking can carry the BIM relationship graph, and will only design a dedicated relational store if that test fails. Not fully settled. See [[test-prime-radiant-before-building-a-bim-database]].
-- **Build the static BIM before modelling time and operations.** Phase one is a static BIM - a 3D, itemised inventory of hardware, wiring, labelling, provenance and data flows - with time-varying state and operational behaviour deferred to phase two. Not fully settled. See [[build-static-bim-before-modelling-time-and-operations]].
+- **Test Prime Radiant as the BIM linkage layer before building a database.** Janus will first test whether Prime Radiant's existing linking can carry the BIM relationship graph, and will only design a dedicated relational store if that test fails. Not fully settled. See test-prime-radiant-before-building-a-bim-database.
+- **Build the static BIM before modelling time and operations.** Phase one is a static BIM - a 3D, itemised inventory of hardware, wiring, labelling, provenance and data flows - with time-varying state and operational behaviour deferred to phase two. Not fully settled. See build-static-bim-before-modelling-time-and-operations.
 
 ## Action items
 

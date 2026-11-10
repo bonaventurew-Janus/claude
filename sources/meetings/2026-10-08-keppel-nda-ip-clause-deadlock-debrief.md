@@ -24,7 +24,7 @@ decisions: [pause-keppel-weekly-calls-until-nda-resolved, ideas-from-discussions
 action_items_count: 3
 confidence_overall: medium
 original_title: Quick call about NDA with Keppel
-related: [2026-10-08-mutual-nda-discussions-janus-digital]
+related: [2026-10-08-mutual-nda-discussions-janus-digital, keppel]
 parent_meeting: 2026-10-08-mutual-nda-discussions-janus-digital
 people_review: pending
 speaker_resolution: unresolved

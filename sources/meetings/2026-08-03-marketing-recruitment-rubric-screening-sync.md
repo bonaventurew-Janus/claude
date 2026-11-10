@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8d76b13400eaea06
 related: [claude]
-digest_body_sha: a3f0a1035590407b
+digest_body_sha: 0392825f38fd42eb
 ---
 
 # Marketing Recruitment Rubric Screening Sync — 3 Aug 2026
@@ -41,8 +41,8 @@ Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have
 
 ## Decisions and directions
 
-- **Score all marketing candidates against Andrew's rubric inside Workable as the interim screen.** Until the in-house rubric engine is ready, every marketing candidate is assessed in Workable against Andrew Soane's rubric so each applicant gets the same review basis and a percentage match ratio. See [[workable-rubric-as-interim-candidate-screening]].
-- **Validate the in-house rubric engine by parallel-scoring the top five Workable candidates.** Michael and Matthews will hand over the job description and their top five Workable-rated candidates so Bonaventure can score the same five with his own engine and compare weightings before the team builds anything further around it. See [[benchmark-in-house-rubric-engine-against-workable-top-five]].
+- **Score all marketing candidates against Andrew's rubric inside Workable as the interim screen.** Until the in-house rubric engine is ready, every marketing candidate is assessed in Workable against Andrew Soane's rubric so each applicant gets the same review basis and a percentage match ratio. See workable-rubric-as-interim-candidate-screening.
+- **Validate the in-house rubric engine by parallel-scoring the top five Workable candidates.** Michael and Matthews will hand over the job description and their top five Workable-rated candidates so Bonaventure can score the same five with his own engine and compare weightings before the team builds anything further around it. See benchmark-in-house-rubric-engine-against-workable-top-five.
 
 ## Action items
 

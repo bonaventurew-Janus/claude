@@ -24,18 +24,18 @@ decisions: [janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]
 action_items_count: 2
 confidence_overall: high
 original_title: "[Confirmed]Mutual NDA Discussions - Janus Digital"
-related: [2026-08-20-keppel-janus-partnership-nda-poc]
+related: [2026-08-20-keppel-janus-partnership-nda-poc, keppel]
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-speaker, unidentified-peter]
 people_binding_sha: 15a416c9baf81406
 reparse_requested: people-labels
-digest_body_sha: 546af3303cd52f05
+digest_body_sha: ed2d74369b7806fa
 ---
 
 # Keppel Mutual NDA — Confidentiality Carve-Out Deadlock — 8 Oct 2026
 
-**Source:** Fireflies recording, 45 minutes, with [[joyce-woo|Joyce Woo]], Unidentified speaker (unconfirmed), [[ng-wai-hong-legal|Ng Wai Hong]], Unidentified speaker (unconfirmed: Peter), [[bonaventure-wong|Bonaventure Wong]] and [[ming-chao|Ming Chao]]. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 45 minutes, with [[joyce-woo|Joyce Woo]], Unidentified speaker (unconfirmed), [[ng-wai-hong-legal|Ng Wai Hong]], Unidentified speaker (unconfirmed: Peter), [[bonaventure-wong|Bonaventure Wong]] and Ming Chao. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -149,7 +149,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[mus-platform]] — Keppel's core IoT and energy-efficiency engine, with Keppel's own automation layered on top
+- mus-platform — Keppel's core IoT and energy-efficiency engine, with Keppel's own automation layered on top
 - [[fireflies]] — the AI notetaker on the call, queried by Keppel's legal counsel at the close
 
 ## People review

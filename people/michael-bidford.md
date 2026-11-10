@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 6d424fa9f93b6464
+stub_fill_body_sha: bcf90e56843cc3da
 ---
 
 # Michael Bidford
@@ -33,7 +33,7 @@ The only documented fact is that anchoring the Round Hill relationship at his (c
 
 ## Janus context
 
-As of 2026-04-27, Round Hill Capital is explicitly pursued as an investor for Janus, not a client ([[round-hill-targeted-as-investor-not-client]]). Bonaventure Wong committed to emailing Bidford directly to clarify the relationship and confirm the Manchester and utility focus shaping the pitch. The product-vision deck prepared for this chairman-level audience was directed to drop the word "agent," carry Janus branding via [[andrew-soane]], and reposition Janus as a non-autonomous portfolio overlay rather than an operating agent ([[position-product-as-portfolio-overlay-not-agent]]), priced on a usage matrix rather than subscription ([[usage-matrix-pricing-not-subscription]]). Bonaventure's stated interest in Round Hill is that it manages other people's money (cited at roughly USD 50 billion) with an ambition to grow toward roughly USD 400 billion, where Janus data and platform quality would play a part.
+As of 2026-04-27, Round Hill Capital is explicitly pursued as an investor for Janus, not a client (round-hill-targeted-as-investor-not-client). Bonaventure Wong committed to emailing Bidford directly to clarify the relationship and confirm the Manchester and utility focus shaping the pitch. The product-vision deck prepared for this chairman-level audience was directed to drop the word "agent," carry Janus branding via [[andrew-soane]], and reposition Janus as a non-autonomous portfolio overlay rather than an operating agent (position-product-as-portfolio-overlay-not-agent), priced on a usage matrix rather than subscription (usage-matrix-pricing-not-subscription). Bonaventure's stated interest in Round Hill is that it manages other people's money (cited at roughly USD 50 billion) with an ambition to grow toward roughly USD 400 billion, where Janus data and platform quality would play a part.
 
 ## Related
 
@@ -41,9 +41,9 @@ As of 2026-04-27, Round Hill Capital is explicitly pursued as an investor for Ja
 - [[round-hill-capital]]
 - [[tom]]
 - [[andrew-soane]]
-- [[round-hill-targeted-as-investor-not-client]]
-- [[position-product-as-portfolio-overlay-not-agent]]
-- [[usage-matrix-pricing-not-subscription]]
+- round-hill-targeted-as-investor-not-client
+- position-product-as-portfolio-overlay-not-agent
+- usage-matrix-pricing-not-subscription
 - [[michael-bickford]]
 
 ## Sources

@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: 8e77dcc79d748aae
-digest_body_sha: d80eb399f46543bc
+digest_body_sha: 2b471e6944485bbf
 ---
 
 # P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026
@@ -43,13 +43,13 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 
 ## Decisions and directions
 
-- **Run the Keppel workshop with or without Wong Liang Kit's sponsorship.** Janus will fix a Keppel workshop date for end of June or early July and run it after the POC closes, whether or not Wong Liang Kit supports or attends it. See [[run-keppel-workshop-regardless-of-sponsor-support]].
-- **AI-native programme starts with certification, marketing second.** The AI-native programme will focus first on the certification track, beginning with the BIM client-onboarding and data-verification phase, with marketing as the next workstream after it. See [[sequence-ai-native-rollout-certification-then-marketing]].
-- **Scope the BIM programme as certification, not training.** The BIM onboarding programme is scoped as a certification for people who already hold domain knowledge, not as introductory training. See [[scope-bim-programme-as-certification-not-training]].
-- **Fix naming conventions before submitting the ISO application.** Janus will not submit the ISO certification application yet; naming conventions and other documentation fundamentals must be sorted out first. See [[fix-naming-conventions-before-iso-application]].
-- **Persagy owns the China operating layer, Janus owns the IC layer.** In Mainland China, Hong Kong and Macau, Persagy delivers the operating data layer and Janus adds the investment-committee financial intelligence layer on top; in the rest of the world Janus delivers both layers. See [[china-operating-layer-persagy-ic-layer-janus]].
-- **Frame pilot data as jointly verified and audited, not Janus-verified.** The IC deck will describe operating data as verified by Janus together with the operator and confirmed by an external accounting firm, and will use 'audited' rather than 'verified' in the acquirer-facing bullets. See [[present-operating-data-as-audited-not-self-reported]].
-- **Remove named institutions and the first-mover claim from the IC deck.** The IC deck will stop naming specific institutions as actively building AI-enabled real estate intelligence and will drop the first-mover-advantage framing. See [[drop-named-institutions-and-first-mover-claim-from-ic-deck]].
+- **Run the Keppel workshop with or without Wong Liang Kit's sponsorship.** Janus will fix a Keppel workshop date for end of June or early July and run it after the POC closes, whether or not Wong Liang Kit supports or attends it. See run-keppel-workshop-regardless-of-sponsor-support.
+- **AI-native programme starts with certification, marketing second.** The AI-native programme will focus first on the certification track, beginning with the BIM client-onboarding and data-verification phase, with marketing as the next workstream after it. See sequence-ai-native-rollout-certification-then-marketing.
+- **Scope the BIM programme as certification, not training.** The BIM onboarding programme is scoped as a certification for people who already hold domain knowledge, not as introductory training. See scope-bim-programme-as-certification-not-training.
+- **Fix naming conventions before submitting the ISO application.** Janus will not submit the ISO certification application yet; naming conventions and other documentation fundamentals must be sorted out first. See fix-naming-conventions-before-iso-application.
+- **Persagy owns the China operating layer, Janus owns the IC layer.** In Mainland China, Hong Kong and Macau, Persagy delivers the operating data layer and Janus adds the investment-committee financial intelligence layer on top; in the rest of the world Janus delivers both layers. See china-operating-layer-persagy-ic-layer-janus.
+- **Frame pilot data as jointly verified and audited, not Janus-verified.** The IC deck will describe operating data as verified by Janus together with the operator and confirmed by an external accounting firm, and will use 'audited' rather than 'verified' in the acquirer-facing bullets. See present-operating-data-as-audited-not-self-reported.
+- **Remove named institutions and the first-mover claim from the IC deck.** The IC deck will stop naming specific institutions as actively building AI-enabled real estate intelligence and will drop the first-mover-advantage framing. See drop-named-institutions-and-first-mover-claim-from-ic-deck.
 
 ## Action items
 
@@ -190,7 +190,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Person: [[stanley-wang]] — expected to drive the group to Friday's site visit; referenced by first name only
 - Person: [[joyce-woo]] — staying at the Renaissance hotel with the Dubai party ahead of Friday's visit
 - Person: [[simon]] — reviewed the ISO documentation and judged it sufficient; referenced by first name only and not disambiguated between the several Simons in the vault
-- Decision: [[china-portfolio-prime-contract-and-financial-data-ownership]] — the territorial split agreed here restates and extends the existing position on China financial-data ownership
+- Decision: china-portfolio-prime-contract-and-financial-data-ownership — the territorial split agreed here restates and extends the existing position on China financial-data ownership
 - Concept candidate: Ontology First Platform Architecture — defined on the call as three layers of definition plus a fourth layer of real-world entities and data, with features generated from data connections and agents trained on the structure
 
 ## Related meetings

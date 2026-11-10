@@ -34,7 +34,7 @@ meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 related: [demandlogic, uk-market-entry, uk-market]
-digest_body_sha: be9bfeec690dfab8
+digest_body_sha: e112b37b81e1c3c9
 ---
 
 # DemandLogic UK Market Entry Intro — 22 Oct 2026
@@ -50,7 +50,7 @@ William put an indicative price of around 25 million pounds on DemandLogic, with
 ## Decisions and directions
 
 - **Any DemandLogic deal has to work across every market, not the UK alone.** The Janus side will only evaluate an acquisition of or partnership with DemandLogic on whether the data set and capability deploy across all of Janus Digital's markets, not on UK merits alone. Not fully settled: stated as a firm personal condition by the Janus speaker, but that speaker is recorded only under the jdg-cr02 room account, and no other Janus participant spoke to confirm it as a company position. See [[demandlogic-deal-must-work-across-all-markets]].
-- **Start the DemandLogic relationship as an integration project, before any deal terms.** Rather than negotiate an acquisition, the two sides will first scope how DemandLogic's existing deployment and the Janus model integrate with each other, and use that to establish where the value is. Not fully settled: proposed and accepted in principle, but the acquisition track stayed open in the same breath and no owner, scope or date was attached to the integration work. See [[start-demandlogic-relationship-as-integration-project]].
+- **Start the DemandLogic relationship as an integration project, before any deal terms.** Rather than negotiate an acquisition, the two sides will first scope how DemandLogic's existing deployment and the Janus model integrate with each other, and use that to establish where the value is. Not fully settled: proposed and accepted in principle, but the acquisition track stayed open in the same breath and no owner, scope or date was attached to the integration work. See start-demandlogic-relationship-as-integration-project.
 
 ## Action items
 

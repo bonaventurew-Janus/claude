@@ -30,7 +30,7 @@ unresolved_speakers: [unidentified-emmam]
 people_binding_sha: 5da7adbdfe46133f
 related: [certification-programme]
 reparse_requested: people-labels
-digest_body_sha: f3a7d133b5f24d13
+digest_body_sha: a7da300c6d2a1042
 ---
 
 # Emma Sync: Learning Tracks and UK Investor Readout — 13 Aug 2026
@@ -43,10 +43,10 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 
 ## Decisions and directions
 
-- **Present Janus as a standalone national entity in every market, independently audited.** Janus will go to market in each country as its own entity (Janus UK, Janus Singapore) with an independent auditor per market and no visible operational linkage to the sister company. See [[market-facing-entity-separation-with-independent-audit]].
-- **Take no dilution in the current investment round.** Bonaventure will only accept investor terms that avoid dilution, using the competing smaller tickets as leverage against the two lead prospects. Not fully settled. See [[hold-no-dilution-stance-in-current-round]].
-- **Keep POC delivery domestic to Singapore and the UK.** POCs will be run and staffed inside the client's own market (Singapore and the UK) rather than centrally, even when the counterparty is headquartered elsewhere. Not fully settled. See [[keep-poc-delivery-domestic-per-market]].
-- **Build persona-led learning programmes generically rather than Keppel-specific.** The persona-led learning and certification programmes will be built to a generic, reusable shape that suits Keppel without being locked to it, so they can be re-pointed at the UK market. Not fully settled. See [[build-generic-persona-programmes-not-keppel-specific]].
+- **Present Janus as a standalone national entity in every market, independently audited.** Janus will go to market in each country as its own entity (Janus UK, Janus Singapore) with an independent auditor per market and no visible operational linkage to the sister company. See market-facing-entity-separation-with-independent-audit.
+- **Take no dilution in the current investment round.** Bonaventure will only accept investor terms that avoid dilution, using the competing smaller tickets as leverage against the two lead prospects. Not fully settled. See hold-no-dilution-stance-in-current-round.
+- **Keep POC delivery domestic to Singapore and the UK.** POCs will be run and staffed inside the client's own market (Singapore and the UK) rather than centrally, even when the counterparty is headquartered elsewhere. Not fully settled. See keep-poc-delivery-domestic-per-market.
+- **Build persona-led learning programmes generically rather than Keppel-specific.** The persona-led learning and certification programmes will be built to a generic, reusable shape that suits Keppel without being locked to it, so they can be re-pointed at the UK market. Not fully settled. See build-generic-persona-programmes-not-keppel-specific.
 
 ## Action items
 

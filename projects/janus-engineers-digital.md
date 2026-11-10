@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: d0ee6947c9f9fcdb
+stub_fill_body_sha: 785d6bf309f7590e
 ---
 
 # Janus Engineers Digital
@@ -23,8 +23,8 @@ Raise external investment for a stake in the "Janus Engineers Digital" entity th
 
 ## Key decisions
 
-- [[joyce-leads-first-adviser-meeting-alone]] — [[joyce-woo]] runs the first meeting with the advisers alone, without [[bonaventure-wong]], to preserve negotiating room.
-- [[raise-price-ladder-uk-first-then-double]] — the raise opens at the current price for the earlier tranche, with later tranches priced roughly double.
+- joyce-leads-first-adviser-meeting-alone — [[joyce-woo]] runs the first meeting with the advisers alone, without [[bonaventure-wong]], to preserve negotiating room.
+- raise-price-ladder-uk-first-then-double — the raise opens at the current price for the earlier tranche, with later tranches priced roughly double.
 
 ## Status
 

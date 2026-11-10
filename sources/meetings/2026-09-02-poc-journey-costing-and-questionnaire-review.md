@@ -29,7 +29,7 @@ parent_meeting: 2026-09-01-south-point-poc-collateral-review
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 6140f8dd1bd84f7f
-digest_body_sha: cd4eed4b8b9500c8
+digest_body_sha: d728cd0f6dc327f5
 ---
 
 # POC Journey, Costing and Questionnaire Review — 2 Sep 2026
@@ -42,12 +42,12 @@ Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, cos
 
 ## Decisions and directions
 
-- **Janus recommends retrofit but does not deliver it inside the POC.** The POC commercial proposal will include retrofit recommendations where needed, but Janus Digital will not perform retrofit work as part of the POC; delivery is outsourced to third parties or quoted separately at cost. See [[retrofit-delivery-outside-poc-scope]].
-- **Janus gets input into which asset is selected for a free POC.** Asset selection for a free POC becomes an explicit two-way gate early in the journey, so Janus has a say in which building or asset the client nominates rather than accepting whatever is offered. See [[janus-input-on-poc-asset-selection]].
-- **POC proposals must carry quantified success KPIs.** The post-audit commercial proposal must state clear, quantified KPIs or target metrics that Janus will deliver during the POC, agreed with the client up front as the success test. See [[poc-success-criteria-quantified-in-proposal]].
-- **POCs are time-boxed to between three and six months.** A POC should run no less than three months and no more than six, with the length fixed in the proposal rather than left open. See [[poc-duration-capped-three-to-six-months]].
-- **Allocate AWS cost across an assumed five Singapore POCs.** For POC costing, the flat ~US$10,000 per month AWS bill is divided across an assumed five concurrent Singapore POCs at roughly US$2,000 each rather than charged in full to any single POC. Not fully settled. See [[allocate-aws-cost-across-five-singapore-pocs]].
-- **Collateral says as little as 14 days, typically a month.** Client-facing collateral will describe deployment as 'as little as 14 days, but typically a month for a modern building', with an explicit caveat that a legacy building with no existing BIM model takes longer. Not fully settled. See [[poc-deployment-timeline-language]].
+- **Janus recommends retrofit but does not deliver it inside the POC.** The POC commercial proposal will include retrofit recommendations where needed, but Janus Digital will not perform retrofit work as part of the POC; delivery is outsourced to third parties or quoted separately at cost. See retrofit-delivery-outside-poc-scope.
+- **Janus gets input into which asset is selected for a free POC.** Asset selection for a free POC becomes an explicit two-way gate early in the journey, so Janus has a say in which building or asset the client nominates rather than accepting whatever is offered. See janus-input-on-poc-asset-selection.
+- **POC proposals must carry quantified success KPIs.** The post-audit commercial proposal must state clear, quantified KPIs or target metrics that Janus will deliver during the POC, agreed with the client up front as the success test. See poc-success-criteria-quantified-in-proposal.
+- **POCs are time-boxed to between three and six months.** A POC should run no less than three months and no more than six, with the length fixed in the proposal rather than left open. See poc-duration-capped-three-to-six-months.
+- **Allocate AWS cost across an assumed five Singapore POCs.** For POC costing, the flat ~US$10,000 per month AWS bill is divided across an assumed five concurrent Singapore POCs at roughly US$2,000 each rather than charged in full to any single POC. Not fully settled. See allocate-aws-cost-across-five-singapore-pocs.
+- **Collateral says as little as 14 days, typically a month.** Client-facing collateral will describe deployment as 'as little as 14 days, but typically a month for a modern building', with an explicit caveat that a legacy building with no existing BIM model takes longer. Not fully settled. See poc-deployment-timeline-language.
 
 ## Action items
 
@@ -170,8 +170,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[fireflies]] — recorded the session and blamed for the fragmented jdg-cr01@janusd.com identities
 - Person: [[bonaventure-wong]] — commissioned the POC one-pager and POC Journey document, owns the 14-day claim and the free-POC approach, not present
 - Person: [[euclid-wong]] — agreed the assumption of five Singapore POCs for allocating AWS cost
-- Decision: [[janus-funds-poc-not-billed-to-client]] — the free-POC posture this meeting was costing out
-- Decision: [[outsource-bim-modelling-for-pocs]] — BIM modelling cost and lead time were priced as an outsourced line
+- Decision: janus-funds-poc-not-billed-to-client — the free-POC posture this meeting was costing out
+- Decision: outsource-bim-modelling-for-pocs — BIM modelling cost and lead time were priced as an outsourced line
 
 ## Related meetings
 

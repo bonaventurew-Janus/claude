@@ -34,7 +34,7 @@ meeting_qa_blocked_count: 5
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
 meeting_qa_version: 1
 meeting_qa_score: 0.6
-digest_body_sha: 385f8749abe1f32e
+digest_body_sha: bc2dd9aa88103e29
 ---
 
 # P to J Transition CEO Weekly
@@ -52,10 +52,10 @@ Bonaventure Wong briefed the Dubai delivery team on the Southeast Asia pipeline 
 
 ## Decisions
 
-- [[multi-channel-investor-outreach-pag-primary]] — Run investor outreach through multiple parallel channels with PAG as the primary GP
-- [[reit-first-go-to-market-singapore]] — Make REITs the primary go-to-market segment for Singapore and Southeast Asia
-- [[keppel-disclose-decoupled-entity-structure]] — Disclose the decoupled entity structure to Keppel instead of presenting as one company
-- [[cross-border-key-accounts-owned-by-janus]] — Janus owns every cross-border key account; local partners execute
+- multi-channel-investor-outreach-pag-primary — Run investor outreach through multiple parallel channels with PAG as the primary GP
+- reit-first-go-to-market-singapore — Make REITs the primary go-to-market segment for Singapore and Southeast Asia
+- keppel-disclose-decoupled-entity-structure — Disclose the decoupled entity structure to Keppel instead of presenting as one company
+- cross-border-key-accounts-owned-by-janus — Janus owns every cross-border key account; local partners execute
 
 ## Action items
 
@@ -183,19 +183,19 @@ Bonaventure Wong briefed the Dubai delivery team on the Southeast Asia pipeline 
 - Person: [[andrew-soane]] — preparing the Keppel equity-structure pack and the OUE deck; owns REIT marketing focus
 - Person: [[joyce-woo]] — holds the Bitdeer and Star Hill engineering introductions
 - Person: [[emma-mccall]] — joining the team; Bonaventure is staying in Dubai until she is onboarded and will place her in Singapore for training
-- Person: [[wong-lin-kit]] — Keppel chairman with the Urban Solutions mandate; target of the introductory video call
+- Person: wong-lin-kit — Keppel chairman with the Urban Solutions mandate; target of the introductory video call
 - Person: [[jonathan]] — Star Hill Global corporate planner who framed tax-driven margin erosion as the REIT's core problem
-- Person: [[michael-redray]] — OUE board member's grandson who will introduce the cousin running the REIT
+- Person: michael-redray — OUE board member's grandson who will introduce the cousin running the REIT
 - Person: [[matthew]] — delivery team member playing a dual delivery and certification role; wants to return to Malaysia
-- Person: [[eric]] — head of Morgan Stanley Private Equity brokering the Phe introduction
-- Person: [[dr-zhang]] — precedent for the local-executor commercial model used with Adia and Wanda
+- Person: eric — head of Morgan Stanley Private Equity brokering the Phe introduction
+- Person: dr-zhang — precedent for the local-executor commercial model used with Adia and Wanda
 - Concept candidate: Key Account Management — the operating model under which cross-border accounts are owned by Janus and run by the CCO with market CEOs
 - Concept candidate: Certification First Delivery — proposed inversion of the current POC-first model so integrators run POCs at scale
 
 ## Related meetings
 
 - related: [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — a second Fireflies recording (01KV7D8ZMEM5K2S1HNE70SFDCD) of this same session; the two transcripts cover the same agenda, speakers and content with only minor transcription differences
-- dedicated-follow-up: [[2026-06-22-keppel-key-account-meeting]] — Bonaventure referenced an in-person Keppel meeting set up for the 22nd to discuss extending the completed POC
+- dedicated-follow-up: 2026-06-22-keppel-key-account-meeting — Bonaventure referenced an in-person Keppel meeting set up for the 22nd to discuss extending the completed POC
 
 ## People review
 

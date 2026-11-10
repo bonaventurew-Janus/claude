@@ -9,7 +9,7 @@ captured_at: "2026-11-10T05:42:49.106201+00:00"
 captured_by: bonaventure-wong
 raised_by: euclid-wong
 sources: [2026-01-05-group-ai-tooling-policy-keppel-transition]
-related: [fireflies]
+related: [fireflies, group-ai-tooling-policy]
 ---
 
 # May the person running the group tool sandbox share his findings with the offices at all, and under what conditions?

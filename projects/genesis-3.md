@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: daf88dd4b6b2f308
+stub_fill_body_sha: 137d95540d087590
 ---
 
 # Genesis 3
@@ -27,7 +27,7 @@ No decision page has been captured for this project specifically.
 
 ## Status
 
-As of 2026-07-27, the Dubai delivery team has taken over responsibility for the Genesis 3 production environment from the sister company, which now only intervenes for major version updates; a large new version was due to launch in mid-August 2026, during the holiday season. [[aws-migration]] separately lists this as a "related production environment handed over to the Dubai team alongside the Gen 6/AWS takeover." Caution: this vault has a documented Fireflies transcription issue in which the sister company's name (Persagy/Persegi) is sometimes rendered as "Genesis" — [[keppel-full-decoupling-frank-disclosure]] uses "Persegi/Genesis" interchangeably for the sister company in a related P-to-J meeting. It is therefore not certain from this source alone whether "Genesis 3" names a distinct, versioned software product, or is a transcription artifact of the sister-company name. This ambiguity is also logged in [[project-duplication-2026-09-27]] pending human review against the raw transcript.
+As of 2026-07-27, the Dubai delivery team has taken over responsibility for the Genesis 3 production environment from the sister company, which now only intervenes for major version updates; a large new version was due to launch in mid-August 2026, during the holiday season. [[aws-migration]] separately lists this as a "related production environment handed over to the Dubai team alongside the Gen 6/AWS takeover." Caution: this vault has a documented Fireflies transcription issue in which the sister company's name (Persagy/Persegi) is sometimes rendered as "Genesis" — keppel-full-decoupling-frank-disclosure uses "Persegi/Genesis" interchangeably for the sister company in a related P-to-J meeting. It is therefore not certain from this source alone whether "Genesis 3" names a distinct, versioned software product, or is a transcription artifact of the sister-company name. This ambiguity is also logged in [[project-duplication-2026-09-27]] pending human review against the raw transcript.
 
 ## Open questions
 

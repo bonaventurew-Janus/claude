@@ -12,14 +12,14 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-05
-stub_fill_body_sha: 8c1a7894481e9fe3
+stub_fill_body_sha: 539c0601fcd6e8df
 ---
 
 # Vincent
 
 ## Role
 
-External to Janus Digital. Co-founder/business partner, alongside [[bjorn-niclas]], of an unnamed San Francisco-based startup. No surname, title, or company name is given in the source.
+External to Janus Digital. Co-founder/business partner, alongside bjorn-niclas, of an unnamed San Francisco-based startup. No surname, title, or company name is given in the source.
 
 ## Context
 
@@ -27,7 +27,7 @@ Vincent appears only once, in the 2026-02-19 Sweden market entry call between Bo
 
 ## Related
 
-- [[bjorn-niclas]] — startup co-founder/partner; separately, prospective Janus Sweden country lead
+- bjorn-niclas — startup co-founder/partner; separately, prospective Janus Sweden country lead
 - [[sweden-market]] — the Janus opportunity under discussion in the meeting where Vincent was mentioned
 
 ## Sources

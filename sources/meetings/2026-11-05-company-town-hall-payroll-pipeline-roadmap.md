@@ -37,7 +37,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.74
 reparse_requested: people-labels
-digest_body_sha: 7a7df75b6fa75c61
+digest_body_sha: e8d53181dd2e45ce
 ---
 
 # Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026
@@ -53,7 +53,7 @@ The town hall also played an AI-made roadmap video setting out the decoupling of
 ## Decisions and directions
 
 - **Decouple the Janus Digital stack so every part earns on its own.** Janus Digital is splitting its single building-technology stack into separately priced parts - design, construction and operations applications sitting on a shared platform with Prime Radiant underneath - instead of selling one bundled stack. Not fully settled: presented as a finished roadmap in a recorded video rather than argued in the room, and every voice in this recording sits under one unverified shared room label, so no owner can be bound. See [[decouple-janus-digital-stack-into-standalone-products]].
-- **Thailand is the fallback base for staff if the regional situation worsens.** If geopolitical conditions in the current region deteriorate, staff will be relocated to Thailand, which was already on the plan as a startup location. Not fully settled: stated as a contingency with no trigger, date, owner or legal check behind it, and the speaker could not be identified. See [[thailand-as-fallback-base-for-staff]].
+- **Thailand is the fallback base for staff if the regional situation worsens.** If geopolitical conditions in the current region deteriorate, staff will be relocated to Thailand, which was already on the plan as a startup location. Not fully settled: stated as a contingency with no trigger, date, owner or legal check behind it, and the speaker could not be identified. See thailand-as-fallback-base-for-staff.
 
 ## Action items
 

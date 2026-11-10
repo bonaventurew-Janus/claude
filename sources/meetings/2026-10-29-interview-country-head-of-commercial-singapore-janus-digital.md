@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.86
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 reparse_requested: people-labels
-digest_body_sha: 7e25ae7564f038ac
+digest_body_sha: 27bd124e1e9da4f1
 ---
 
 # Singapore Country Head of Commercial Interview — 29 Oct 2026
@@ -127,7 +127,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[mapletree]] — the candidate's prior REIT employer, Korea and Singapore assets
 - Vendor: [[capitaland]] — the candidate's prior REIT employer across the UK, Australia and Singapore
 - Vendor: [[nus]] — named as a curriculum and certification partner alongside SIT
-- Person: [[stuart-gibson]] — named as ESR co-founder and a director on the group board, and as a target of a Janus Digital pitch in Beijing
+- Person: stuart-gibson — named as ESR co-founder and a director on the group board, and as a target of a Janus Digital pitch in Beijing
 - Person: [[george-taylor]] — named as the Morgan Stanley contact arranging the Beijing meeting with ESR's co-founder
 - Concept candidate: Operating Bim — defined in the meeting as taking a static design-and-construction BIM live into real-time operations, which Bonaventure claimed no other operator does
 - Concept candidate: Brown Discount — defined by the candidate as the valuation cut applied to buildings without green credentials, in the absence of an observable green premium

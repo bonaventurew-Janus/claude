@@ -34,7 +34,7 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 1
 related: [druul-creative, janus-digital-rebrand]
-digest_body_sha: 3c54343b72403a78
+digest_body_sha: 496652e102a6acd6
 ---
 
 # Druul Creative Brand Concept Presentation — 10 Jun 2026
@@ -47,7 +47,7 @@ Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand str
 
 ## Decisions and directions
 
-- **Adopt 'Real Asset Intelligence' as the Janus Digital brand promise.** Janus Digital will lead with 'Real Asset Intelligence' as its brand promise and tagline, choosing 'intelligence' over 'foresight'. Not fully settled. See [[real-asset-intelligence-tagline]].
+- **Adopt 'Real Asset Intelligence' as the Janus Digital brand promise.** Janus Digital will lead with 'Real Asset Intelligence' as its brand promise and tagline, choosing 'intelligence' over 'foresight'. Not fully settled. See real-asset-intelligence-tagline.
 
 ## Action items
 
@@ -155,8 +155,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Tool mentions
 
-- [[brand-gap]] — Druul's own AI competitive-analysis product, demonstrated live and used as the strategic foundation for both concepts
-- [[miro]] — board hosting the full presentation; Janus to be given access with comment rights for offline review
+- brand-gap — Druul's own AI competitive-analysis product, demonstrated live and used as the strategic foundation for both concepts
+- miro — board hosting the full presentation; Janus to be given access with comment rights for offline review
 - [[bloomberg]] — deliberately added to the competitive set as a premium-enterprise financial-authority reference point
 - [[brainbox-ai]] — direct competitor in the Brand Gap set; Bonaventure characterised it as a big-box player limited to HVAC
 - [[passive-logic]] — named as one of the direct competitors Janus chose to benchmark against
@@ -165,4 +165,4 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[facilio]] — included in the Brand Gap competitive analysis set
 - [[honeywell]] — excluded from the competitive set as partly an ecosystem partner; Bonaventure questioned the omission
 - [[johnson-controls]] — excluded from the competitive set alongside Honeywell as partly an ecosystem partner
-- [[google-fonts]] — both routes constrained to free Google fonts so regional teams do not hit substitution failures
+- google-fonts — both routes constrained to free Google fonts so regional teams do not hit substitution failures

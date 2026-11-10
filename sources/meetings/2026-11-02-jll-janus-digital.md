@@ -38,12 +38,12 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 reparse_requested: people-labels
-digest_body_sha: 31391683183ade6e
+digest_body_sha: 6fd406575db68be0
 ---
 
 # JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026
 
-**Source:** Fireflies recording, 45 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], [[jdg-cr02|jdg-cr02@janusd.com]], [[fitchett-james|James Fitchett]], [[zhang-avril-non-pg|Avril Zhang]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), [[fitchett-james-voice-1|Fitchett James Voice 1]] and [[fitchett-james-voice-2|Fitchett James Voice 2]]. Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 45 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], [[jdg-cr02|jdg-cr02@janusd.com]], James Fitchett, [[zhang-avril-non-pg|Avril Zhang]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Fitchett James Voice 1 and Fitchett James Voice 2. Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -51,7 +51,7 @@ First introduction between Janus Digital and JLL's global technology function, b
 
 ## Decisions and directions
 
-- **Janus Digital funds the proof of concept at a client-selected building.** Janus Digital will pay for a proof of concept, with the client choosing which building, running the full nine-step discovery, and Janus Digital walking away if the agreed KPIs are not met. Not fully settled: stated unilaterally by the Janus Digital side as a standing offer and never accepted in the meeting: JLL called it alluring but committed to no site, scope, KPI set or date, and the speaker binding is unverified because two voices share one Fireflies label. See [[janus-funds-client-selected-poc]].
+- **Janus Digital funds the proof of concept at a client-selected building.** Janus Digital will pay for a proof of concept, with the client choosing which building, running the full nine-step discovery, and Janus Digital walking away if the agreed KPIs are not met. Not fully settled: stated unilaterally by the Janus Digital side as a standing offer and never accepted in the meeting: JLL called it alluring but committed to no site, scope, KPI set or date, and the speaker binding is unverified because two voices share one Fireflies label. See janus-funds-client-selected-poc.
 
 ## Action items
 
@@ -193,7 +193,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[clockworks]] — named by the JLL side as a comparison benchmark for building analytics
-- [[siemens-navigator]] — named as a comparison benchmark; Janus Digital said it connects to and optimises across such systems rather than replacing them
+- siemens-navigator — named as a comparison benchmark; Janus Digital said it connects to and optimises across such systems rather than replacing them
 
 ## People review
 

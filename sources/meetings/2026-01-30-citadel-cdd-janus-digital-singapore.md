@@ -35,7 +35,7 @@ meeting_qa_blocked_on: missing_transcript
 fact_checked_at: 2026-11-06
 fact_checked_claims: 2
 related: [citadel, janus-digital-singapore, citadel-corporate-services]
-digest_body_sha: cdf115666e1adb77
+digest_body_sha: 5876100ae6ba7dce
 ---
 
 # Citadel CDD Session - Janus Digital Singapore — 30 Jan 2026
@@ -133,4 +133,4 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[fireflies]] — the auto-joining note-taker Citadel mistook for its invited participant, then agreed to leave in the call
 - [[microsoft-teams]] — platform the CDD session was hosted on, and the one Citadel blamed for the unexplained participant
-- [[zoom]] — Gwendolin Lee's usual conferencing tool, which is why the Teams behaviour was unfamiliar to her
+- zoom — Gwendolin Lee's usual conferencing tool, which is why the Teams behaviour was unfamiliar to her

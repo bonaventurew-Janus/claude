@@ -27,7 +27,7 @@ original_title: Recruitment UK
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: b5630e808ae43fb5
-digest_body_sha: 42c58cfaa6bb5b3f
+digest_body_sha: 34b7e09c053523db
 ---
 
 # UK Recruitment and Senior Marketing Hire — 15 Sep 2026
@@ -40,11 +40,11 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 
 ## Decisions and directions
 
-- **Recruit a senior marketing leader, not a marketing analyst.** The open marketing role will be filled with a senior, global-calibre marketing leader with number-two succession potential rather than an analyst or the regionally focused candidate Andrew Soane was pushing for. See [[hire-senior-marketing-leader-not-analyst]].
-- **Re-open the marketing search fully remote, hold hybrid in reserve.** The marketing search will be re-cast as a fully remote role first to test the quality of candidates it attracts, with the hybrid option kept on the sideline until that pool is seen. See [[marketing-search-remote-first-hybrid-reserve]].
-- **Screen the marketing hire on English articulation and global experience.** Head-hunting for the senior marketing role will prioritise English-language articulation and candidates who have lived and worked across several regions, with Europe as the primary sourcing geography. See [[marketing-hire-english-articulation-global-experience]].
-- **Base the UK POC team in London, not the regional cities.** The three UK POC roles will be based in London or within roughly a 40-60 minute commuter radius, rejecting the proposal to also source from Manchester and other major cities. See [[uk-poc-team-based-in-london]].
-- **Stay based in Dubai this year and pursue a tech hub as the fallback.** The company will not decouple from Dubai this year and will instead pursue a tech hub built around the Vacuum Labs engagement, giving both an offshore delivery base and a destination if the team ever has to relocate. Not fully settled. See [[stay-in-dubai-pursue-tech-hub-compromise]].
+- **Recruit a senior marketing leader, not a marketing analyst.** The open marketing role will be filled with a senior, global-calibre marketing leader with number-two succession potential rather than an analyst or the regionally focused candidate Andrew Soane was pushing for. See hire-senior-marketing-leader-not-analyst.
+- **Re-open the marketing search fully remote, hold hybrid in reserve.** The marketing search will be re-cast as a fully remote role first to test the quality of candidates it attracts, with the hybrid option kept on the sideline until that pool is seen. See marketing-search-remote-first-hybrid-reserve.
+- **Screen the marketing hire on English articulation and global experience.** Head-hunting for the senior marketing role will prioritise English-language articulation and candidates who have lived and worked across several regions, with Europe as the primary sourcing geography. See marketing-hire-english-articulation-global-experience.
+- **Base the UK POC team in London, not the regional cities.** The three UK POC roles will be based in London or within roughly a 40-60 minute commuter radius, rejecting the proposal to also source from Manchester and other major cities. See uk-poc-team-based-in-london.
+- **Stay based in Dubai this year and pursue a tech hub as the fallback.** The company will not decouple from Dubai this year and will instead pursue a tech hub built around the Vacuum Labs engagement, giving both an offshore delivery base and a destination if the team ever has to relocate. Not fully settled. See stay-in-dubai-pursue-tech-hub-compromise.
 
 ## Action items
 
@@ -151,8 +151,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[prime-radiant]] — positioned as the bottom knowledge and context layer of the product stack
-- [[ssify]] — target system for automating the comp and grading model
+- ssify — target system for automating the comp and grading model
 - [[wework]] — London working base for the incoming UK POC team
 - [[anthropic]] — named as a frontier-model competitor the physics-based model would compete against
-- [[openai-chatgpt]] — routing target in the proposed orchestration layer for image work
-- [[google-gemini]] — routing target in the proposed orchestration layer for research work
+- openai-chatgpt — routing target in the proposed orchestration layer for image work
+- google-gemini — routing target in the proposed orchestration layer for research work

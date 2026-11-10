@@ -34,7 +34,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
-digest_body_sha: 236891332f6efdad
+digest_body_sha: 8749c9b503b43ed5
 ---
 
 # Regional Crisis Business Continuity Call — 1 Mar 2026
@@ -47,9 +47,9 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 ## Decisions and directions
 
-- **Singapore is the single continuity base if the UAE deteriorates.** If the UAE situation worsens or overseas recruitment stalls further, Janus will relocate the C-suite and delivery to Singapore rather than any other market, while keeping the UAE entities, HR team and UK pursuit running. See [[singapore-as-crisis-continuity-base]].
-- **Wonder first, Keppel second; drop time spent on the single-hotel deal.** Wonder is the top-priority client and Keppel second, and the team will stop spending time on the single-hotel opportunity worth at most $150-200K. See [[prioritise-wonder-and-keppel-over-single-hotel-deal]].
-- **Hold the UAE client at consultancy-only until a local CEO is in place.** Janus will keep the UAE engagement contracted to the UAE company and stay consultancy-only, deliberately delaying direct service until a UAE-based CEO is hired. Not fully settled. See [[keep-uae-client-engagement-offshore-until-local-ceo-hired]].
+- **Singapore is the single continuity base if the UAE deteriorates.** If the UAE situation worsens or overseas recruitment stalls further, Janus will relocate the C-suite and delivery to Singapore rather than any other market, while keeping the UAE entities, HR team and UK pursuit running. See singapore-as-crisis-continuity-base.
+- **Wonder first, Keppel second; drop time spent on the single-hotel deal.** Wonder is the top-priority client and Keppel second, and the team will stop spending time on the single-hotel opportunity worth at most $150-200K. See prioritise-wonder-and-keppel-over-single-hotel-deal.
+- **Hold the UAE client at consultancy-only until a local CEO is in place.** Janus will keep the UAE engagement contracted to the UAE company and stay consultancy-only, deliberately delaying direct service until a UAE-based CEO is hired. Not fully settled. See keep-uae-client-engagement-offshore-until-local-ceo-hired.
 
 ## Action items
 
@@ -146,7 +146,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[keppel]] — second-priority client, good ARR
 - Person: [[euclid-wong]] — named as owner of IT security and code access for remote work; did not speak
 - Concept candidate: Uae Onshore Offshore Restriction — defined in the transcript as the rule preventing Janus from serving the UAE client directly without a UAE-based CEO
-- Decision: [[retain-uae-entity-and-revisit-in-a-year]] — UAE legal entities explicitly kept operating under the continuity plan
+- Decision: retain-uae-entity-and-revisit-in-a-year — UAE legal entities explicitly kept operating under the continuity plan
 
 ## People review
 

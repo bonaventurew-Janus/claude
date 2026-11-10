@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
-related: []
+related: [green-mark]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
