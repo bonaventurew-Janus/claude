@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:20:56Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital is pausing all weekly working sessions with Keppel until the mutual NDA is settled, because Keppel wants ideas arising from general discussions excluded from confidential information and the two sides' lawyers ended the day agreeing to disagree"
 topics: [keppel, mutual-nda, ip-ownership, confidentiality-clause, consulting-agreement, poc-extension, partner-negotiation, escalation]
 decisions: [pause-keppel-weekly-calls-until-nda-resolved, ideas-from-discussions-stay-confidential-in-keppel-nda]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2]
 people_binding_sha: 6eb721c4effec6b4
-digest_body_sha: 4ea72d0e382807c9
+digest_body_sha: c14e4bd1537bedff
 ---
 
 # Keppel NDA IP Clause Deadlock Debrief — 8 Oct 2026
@@ -135,9 +135,9 @@ The company's position is that ideas generated in joint discussions must be cove
   - Speaker 1 (speaker unconfirmed): Agreed to the pause but wanted Keppel given a heads-up first, explaining that the unresolved NDA for the PoC extension is the reason conversations stop, and offered to carry that message to Brian personally. (13:06, 13:24, 13:38)
   - Agreed: The Monday call and the PoC-extension discussions stop, but Keppel receives written notice and a precise statement of the concerns first, so the pause reads as diplomatic rather than as a walk-out.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4DKCBQ1A924XZA4N2PG2KFM).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -174,3 +174,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 2: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4DKCBQ1A924XZA4N2PG2KFM).

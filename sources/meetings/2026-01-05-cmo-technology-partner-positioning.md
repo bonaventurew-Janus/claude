@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:46Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A three-minute solo dictation sets out one marketing strategy for the chief marketing officer: build a programme that showcases Janus as a technology partner that builds bespoke platforms, rather than a vendor of generic off-the-shelf features"
 topics: [marketing-strategy, technology-partner-positioning, b2b2b, bespoke-platform, operating-profit-sharing, saas-connection-fee, property-hotel-mall-operators, cmo-programme]
 decisions: []
@@ -34,7 +34,7 @@ meeting_qa_score: 0.95
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_status: pass
-digest_body_sha: df33ba3b40010c1e
+digest_body_sha: 4bddc887bb6c8747
 ---
 
 # CMO Strategy: Technology Partner Positioning — 5 Jan 2026
@@ -82,10 +82,6 @@ Claims from the meeting and the open questions it raised, checked against primar
 |---|---|
 | A technology supplier can take a share of the operating margin that a property, hotel or mall manager earns from its own clients, rather than charging a software fee? (Speaker 1, unconfirmed) | Partly answered. Yes in principle: sharing in a client's savings or financial performance instead of a fixed fee is an established contract structure, known as gainshare or outcome-based pricing, and a June 2026 law-firm note describes it as normal practice in technology contracts, subject to agreeing the baseline, how the gain is calculated and how it is verified. The full answer depends on facts the question does not give, including the country, the entities and whether the client is regulated; in England and Wales, section 2(3) of the Partnership Act 1890 makes receipt of a share of profits prima facie evidence of partnership unless it falls within a listed exception, so how the share is drafted matters. This is not legal advice. ([Partnership Act 1890, section 2](https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/2), [Gainshare clauses can incentivise AI-related savings in financial services](https://www.pinsentmasons.com/out-law/news/gainshare-clauses-incentivise-ai-related-savings-financial-services)) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE7EYZRW3GDN08KK2ANNNEJD).
-
 ## Topics
 
 - marketing-strategy
@@ -112,3 +108,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 1: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE7EYZRW3GDN08KK2ANNNEJD).

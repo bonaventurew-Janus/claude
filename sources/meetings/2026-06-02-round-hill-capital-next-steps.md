@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:55Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client presentation to Tom France, the Fairfax portfolio manager, who had offered next Monday or next Wednesday"
 topics: [round-hill-capital, fairfax, pitch-deck, rental-premium, predictive-maintenance, dynamic-pricing, energy-arbitrage, uk-proptech]
 decisions: [reposition-fairfax-deck-on-deliverable-today-value, drop-digital-twin-showcase-from-fairfax-pitch, position-janus-model-as-data-agnostic-not-data-provider, platform-integration-included-in-standard-onboarding]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Andrew Soane]
 people_binding_sha: 8f4c4097de7b5ea2
-digest_body_sha: ac41943fe1b96688
+digest_body_sha: ca82efb2b5f13a82
 ---
 
 # Round Hill Fairfax Pitch Deck Review — 2 Jun 2026
@@ -177,10 +177,6 @@ Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / 
 - What device estate already exists at Fairfax - smart locks or physical keys, cameras, sensors and metering - that Janus could integrate with without supplying hardware? (speaker not confirmed)
 - Who were the additional Janus participants speaking in the room, whose contributions Fireflies recorded under the single 'Andrew Soane' speaker label?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KT3B7X5EWCWMJ8DKX3C321Q5).
-
 ## Topics
 
 - round-hill-capital
@@ -225,3 +221,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 15 in action items, 6 in decisions, 3 in findings, 1 in long horizon, 3 in open questions, 3 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KT3B7X5EWCWMJ8DKX3C321Q5).

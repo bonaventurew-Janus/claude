@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:36Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda plaza pilot passed its final project acceptance"
 topics: [wanda-pilot-acceptance, wanda-retrofit-economics, saas-business-model, adia-positioning, wanda-ipo, documentation-handover, oman-market-entry, ai-research-recruiting]
 decisions: [approach-wanda-chairman-after-internal-consensus, binder-handover-before-wanda-payment, keppel-transition-hire-incumbent-team-common-law-ip]
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 related: [wanda-pilot, adia, persagy, wanda]
-digest_body_sha: 70e9c29e117a7a43
+digest_body_sha: edb3bf9cfc89386b
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026
@@ -169,9 +169,9 @@ Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Pe
   - jdg-cr02 DXB Office (speaker unconfirmed): Argued the stake size does not matter: a minority holder still wants its investment to grow and still wants the exit multiple, so the NOI and valuation argument lands the same way at 5 percent as at 100 percent, and these investors may be willing to fund the retrofit themselves ahead of the IPO. (17:02, 17:08, 15:34)
   - Not settled: Ended on the Dubai side's position that stake size is irrelevant because any holder wants the multiple on exit, and that the investors might fund the retrofit if the ROI improves the IPO story. The Beijing side did not push back, but nobody tested whether a minority holder can actually move Wanda's capex decision, so this is unresolved rather than agreed.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669KSYJ65).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -229,3 +229,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669KSYJ65).

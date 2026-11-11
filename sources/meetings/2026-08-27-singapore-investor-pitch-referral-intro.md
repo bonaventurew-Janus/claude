@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-10T05:43:39Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser through the Janus platform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask"
 topics: [investor-pitch, capital-raising, keppel-poc, green-mark-benchmark, singapore-market-entry, referral-pipeline, malaysia-expansion, verified-building-data]
 decisions: [lead-referrals-with-service-engagement-then-equity]
@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-alex]
 people_binding_sha: a401e71d7a67ca62
-digest_body_sha: 47efb59173703500
+digest_body_sha: 06bccb20e9efa316
 ---
 
 # Singapore Investor Pitch and Referral Intro — 27 Aug 2026
@@ -116,10 +116,6 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 - Will the JLL Global proof of concept run in London or Singapore? (Bonaventure Wong)
 - When will the Keppel POC building reach the 65% occupancy required for Green Mark certification, and are the last two anchor leases signed? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B).
-
 ## Topics
 
 - investor-pitch
@@ -165,3 +161,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Alex: not identified. First name only (Alex); no page, and a first name is not enough to create one.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B).

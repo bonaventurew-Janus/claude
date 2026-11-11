@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:22:44Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations
 topics: [beijing-poc, prime-radiant-architecture, platform-chatbot, platform-naming, bim-dtx, data-residency-and-tax, singapore-expansion, fundraising]
 decisions: [drop-meos-name-for-janus-platform, client-ai-reporting-on-prime-radiant, chatbot-dashboard-ui-first-phasing, steve-bim-dtx-end-november-checkpoint, client-prime-radiant-closed-to-clients]
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.72
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 related: [p-to-j-transition, persagy]
-digest_body_sha: 2525529bf9dd663f
+digest_body_sha: c5f55dc4ce297e2e
 ---
 
 # P to J Transition CEO Weekly — 28 Oct 2026
@@ -211,9 +211,9 @@ The weekly Persagy-to-Janus transition call between the CEO and two colleagues c
   - Speaker 3 (speaker unconfirmed): The team can help Steve with programming and the repetitive work, and several joint meetings have already been held so the intent is understood - but whether he gets there still depends on him. (38:01, 40:01, 41:29)
   - Agreed: Keep going with Steve to an end-of-November checkpoint - everything wired and importing automatically into DTX - while continuing to recruit a BIM modeller in parallel, so neither path is foreclosed.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M60QBQV12BW0AEENHFQ6S7J2).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -264,3 +264,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 1: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M60QBQV12BW0AEENHFQ6S7J2).

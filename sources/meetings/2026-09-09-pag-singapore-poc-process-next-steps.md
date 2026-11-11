@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:24Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues sharing one room account) and Joyce Woo in Singapore"
 topics: [pag, poc process, discovery stage, singapore real assets, sales collateral, nda sequencing, client onboarding, deal qualification]
 decisions: [send-pag-the-nine-step-poc-process, request-multiple-poc-candidate-buildings, share-poc-process-material-before-nda, stop-marketing-the-poc-as-free, one-page-limit-for-client-collateral]
@@ -29,7 +29,7 @@ parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e3c9d9916ff05689
-digest_body_sha: 601ad20882586be0
+digest_body_sha: fe7e0772b36b9eb4
 ---
 
 # PAG Singapore POC Process Next Steps — 9 Sep 2026
@@ -98,10 +98,6 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 - What is JLL's and CBRE's actual scope across PAG's estate, and does PAG's stated 5,000-person facility-management headcount sit in-house or with those outsourced providers? (Bonaventure Wong)
 - Who in the Dubai room actually said what, given that every in-room participant is recorded under the shared jdg-cr01 DXB Office account? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M22CZS5CGV9S52HKS3VA0R5V).
-
 ## Topics
 
 - pag
@@ -139,3 +135,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[jll]] — named as PAG's incumbent manager at 60 Anson and as a service provider whose scope is unclear
 - [[cbre]] — named alongside JLL as a firm PAG works with across its estate
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M22CZS5CGV9S52HKS3VA0R5V).

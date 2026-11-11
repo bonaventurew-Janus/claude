@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:53Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call
 topics: [keppel-poc, persagy transition, ai-native ontology, iso certification, ic pitch deck, wanda pilot, certification programme, cap rate research]
 decisions: [run-keppel-workshop-regardless-of-sponsor-support, sequence-ai-native-rollout-certification-then-marketing, scope-bim-programme-as-certification-not-training, fix-naming-conventions-before-iso-application, china-operating-layer-persagy-ic-layer-janus, present-operating-data-as-audited-not-self-reported, drop-named-institutions-and-first-mover-claim-from-ic-deck]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: 8e77dcc79d748aae
-digest_body_sha: 2b471e6944485bbf
+digest_body_sha: 093d5f78e200d903
 ---
 
 # P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026
@@ -149,10 +149,6 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 - Which tools, models and licences is Dr. Jiang's team actually using to build the AI-native platform, and can Janus match or better them from Dubai?
 - Who are the individual speakers behind the shared 'jdg-cr02 DXB Office' room account, and which of them made each of this meeting's calls?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KSFG2FDZZB4DE9SQM43V1T9K).
-
 ## Topics
 
 - keppel-poc
@@ -211,3 +207,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KSFG2FDZZB4DE9SQM43V1T9K).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:26Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group) and his headline conclusion is that BIM is as much a database-management problem as an AI problem: the datasets contain millions of interrelated records, and AI "
 topics: [bim-data-architecture, database-vs-knowledge-graph, postgresql, prime-radiant, scale, static-bim, poc-programme, data-sovereignty]
 decisions: [test-prime-radiant-before-building-a-bim-database, build-static-bim-before-modelling-time-and-operations]
@@ -29,7 +29,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Steve Gray, Steve Gray]
 people_binding_sha: 106368c7254a521a
-digest_body_sha: c72fe74c0e1e4312
+digest_body_sha: ac50c093db9956b7
 ---
 
 # BIM Data Architecture: Database vs Prime Radiant — 15 Sep 2026
@@ -94,10 +94,6 @@ Steve Gray reported back after working through the BIM source-file package he wa
 - Where will the BIM data layer live once it outgrows a laptop - locally, hosted, or federated - and what data-sovereignty and access-hierarchy constraints apply? (Bonaventure Wong)
 - Can Fireflies speaker diarization be trusted for calls where participants join from accounts registered under similar or identical names, and what check should run before a transcript is used as evidence? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2J2VJY1NHQPFEVY7ZSVAN5N).
-
 ## Topics
 
 - bim-data-architecture
@@ -146,3 +142,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 2 in action items, 2 in decisions, 3 in findings, 1 in long horizon, 1 in open questions, 2 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2J2VJY1NHQPFEVY7ZSVAN5N).

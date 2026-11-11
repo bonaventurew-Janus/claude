@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:30Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
 topics: [uk-pipeline, keppel-nda, fund-manager-gtm, poc-economics, bim-digital-twin, prime-radiant, certification-programme, reit-and-pe-opportunities]
 decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-kpi-gated-pocs, round-hill-pilot-on-london-asset-not-manchester, architect-application-as-b2b-professional-product]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
 people_binding_sha: cd19e49484c8a33f
 reparse_requested: people-labels
-digest_body_sha: a6f74c2b54d51b56
+digest_body_sha: 6279a5ace6dce122
 ---
 
 # CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026
@@ -155,10 +155,6 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 - Can Fireflies speaker labels be corrected so that contributions from the Dubai office are attributed to individual speakers rather than collapsed into the jdg-cr03 room account?
 - Which 'Matthew' is the external recruiter handling the engineering shortlist, and is the 'Michael' who declined the Round Hill investment confirmed as distinct from Michael? (Joyce Woo)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2EKRAG6F7RTR0G0AQPWMYN8).
-
 ## Topics
 
 - uk-pipeline
@@ -220,3 +216,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Jona: could be more than one person; candidates: `john-austin`, `jon-austin`. Inferred from context; 2 people are called Jona.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2EKRAG6F7RTR0G0AQPWMYN8).

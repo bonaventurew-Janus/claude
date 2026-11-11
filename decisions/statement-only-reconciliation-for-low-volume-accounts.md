@@ -3,13 +3,13 @@ type: decision
 title: "Reconcile low-volume bank and CPF accounts from statements, not bank feeds"
 slug: statement-only-reconciliation-for-low-volume-accounts
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
-related: []
+related: [ann-greed, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

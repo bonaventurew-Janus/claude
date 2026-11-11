@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:33Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "An external technical lecture, recorded by Michael Bruck, on how \"always-on\" proactive agents are built — delivered by a speaker who introduces himself only as Lee and who says he previously worked at Cursor and now works on this architecture at what the transcript renders as SpaceX"
 topics: [always-on agents, agent harness architecture, context engineering, durable workflows, prompt caching, computer use, agent security, sub-agents]
 decisions: []
@@ -37,7 +37,7 @@ meeting_qa_blocked_on: "ambiguous_source, missing_transcript, person_merge"
 fact_checked_at: 2026-11-04
 fact_checked_claims: 12
 related: [cursor]
-digest_body_sha: 0500e5485fb26fdd
+digest_body_sha: 72ded1c80710d91c
 ---
 
 # Always-On Agent Architecture Lecture — 28 Oct 2026
@@ -96,7 +96,7 @@ Claims from the meeting and the open questions it raised, checked against primar
 | A current frontier model's context window is on the order of 200,000 tokens, which is what forces compaction on long-running agents (Speaker 1, unconfirmed) | Wrong. Out of date as of 2026-11-04: the common frontier figure is now about 1 million tokens, not 200,000. Anthropic's models overview lists a 1M token context window for every current model (Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5), and Google's model documentation lists Gemini 4 Argon at 1M tokens. 200,000 was the typical figure in the 2024-2025 generations and now appears mainly as a comparison point. ([Models overview](https://platform.claude.com/docs/en/docs/about-claude/models/overview), [Gemini models](https://aistudio.google.com/docs/models)) |
 | A separate model reviewing every shell command — "auto-review" — catches more problems than a human approving each command, because humans suffer approval fatigue (Speaker 1, unconfirmed) | Partly right. The automated side is measured; the comparison is not. A published report on auto-review of agent shell commands gives detection rates of 90.3% for unintended agent overreach, 99.3% for prompt injection and 96.1% for covert malicious tasks, while stopping for human approval roughly 200x less often than manual mode. No source opened here measures what share of unsafe commands a human approving each one actually catches, and the same report warns auto-review "should not be treated as a guarantee of security" because red-teaming found ways to mislead it. ([Auto-review of agent actions without synchronous human oversight](https://alignment.openai.com/auto-review/), [Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human](https://arxiv.org/abs/2606.08919)) |
 | Tool-call hallucination, which made early models unreliable at calling tools, is now largely a solved problem (Speaker 1, unconfirmed) | Wrong. The published benchmarks say otherwise. A 2026 evaluation of tool use on realistic multi-turn tasks found that across 57 models "no model achieves an accuracy of more than 15%, indicating a substantial gap in the robustness of LLMs' agentic ability". A re-run of package-hallucination testing on the 2026 frontier cohort measured rates of 4.62% to 6.10% and called this "not a retirement of the threat". Rates have fallen sharply since 2024, but the problem is not solved. ([Benchmarking LLM Tool-Use in the Wild](https://arxiv.org/abs/2604.06185), [The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations](https://arxiv.org/abs/2605.17062)) |
-| Popular harnesses now use dynamic tool discovery — sometimes called the tool search tool — putting only tool names in context and loading full schemas on demand (Speaker 1, unconfirmed) | Unverified. No source was cited for the finding. ([Tool search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool)) |
+| Popular harnesses now use dynamic tool discovery — sometimes called the tool search tool — putting only tool names in context and loading full schemas on demand (Speaker 1, unconfirmed) | Unverified. No explanation was given for the finding. ([Tool search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool)) |
 | When OpenClaw became popular in January, its usage pattern was new to model providers and produced widespread prompt-cache misses that had to be fixed with harness changes (Speaker 1, unconfirmed) | Partly right. The popularity-to-cache-miss link is documented, but the subscription-plan part comes from different reports. An issue opened on 2026-02-22 argues that "now that OpenClaw has many users, the total API volume from all users is too large for a single machine", so the shared prefix is cached separately per server and costs run "~5x higher than necessary"; that is framed as API billing, and it was closed the next day as a duplicate. Separate reports do tie cache misses to subscription limits, attributing them to specific harness behaviours (isolated cron runs, heartbeat and non-owner turns) rather than to popularity; one such fix was merged on 2026-10-17. ([Issue 23715: 5x API costs due to ineffective prompt caching](https://github.com/openclaw/openclaw/issues/23715), [PR 175309: fix prompt cache misses on completion, heartbeat and non-owner turns](https://github.com/openclaw/openclaw/pull/175309), [Prompt caching reference](https://docs.openclaw.ai/reference/prompt-caching)) |
 
 ### Open questions researched
@@ -104,10 +104,6 @@ Claims from the meeting and the open questions it raised, checked against primar
 | Question | Finding |
 |---|---|
 | How can an agent that runs for a month be evaluated when new model versions ship every month? (Speaker 2, unconfirmed) | Partly answered. The working answer is that nobody runs the month-long trial: evaluations use human task-completion time as a proxy and extrapolate. METR measures the task length a model completes with 50% reliability and fits a trend, reporting that "the time taken by human experts is strongly predictive of model success" and that this horizon has doubled roughly every 7 months, which is how month-long autonomy gets projected rather than tested. What the sources do not settle is how to validate a specific month-long agent against a model that will be superseded before the run finishes; that depends on facts the question does not give, such as whether the agent is pinned to one model version. ([Measuring AI Ability to Complete Long Tasks](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/), [Benchmarking LLM Tool-Use in the Wild](https://arxiv.org/abs/2604.06185)) |
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M60XN79M91E8M2PACWSB8V3X).
 
 ## Topics
 
@@ -147,3 +143,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 2 (Lee): could be more than one person; candidates: `lee-dung`, `lee-dunn`, `lee-howe`. Inferred from context; 3 people are called Lee.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M60XN79M91E8M2PACWSB8V3X).

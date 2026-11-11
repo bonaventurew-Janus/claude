@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:06Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong's first proper catch-up with Emma since she joined, covering how the certification and training programme should be built and how it plugs into the Keppel partnership"
 topics: [certification-programme, persona-led-learning, keppel-partnership, white-label-certification, prime-radiant-corpus, poc-capacity, ai-skills-framework, singapore-delivery-team]
 decisions: [certify-partner-engineers-to-connect-to-janus, persona-led-certification-not-generic-modules, no-domain-training-curated-references-instead, delivery-roles-move-to-customers-and-third-parties, treat-sister-company-training-material-as-unproven-reference, keppel-singapore-building-as-feature-lab, share-role-personas-and-job-descriptions-with-keppel]
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 435bf75022686446
 related: [keppel, keppel-partnership]
-digest_body_sha: 8f5c951e0ca1b5a3
+digest_body_sha: 8aa9f83593f73a1b
 ---
 
 # Emma Sync: Persona-Led Certification and Keppel White-Label Model — 15 Jul 2026
@@ -136,10 +136,6 @@ Bonaventure Wong's first proper catch-up with Emma since she joined, covering ho
 - How is the data being fed into Prime Radiant validated as correct before it is used as the source for certification content? (Bonaventure Wong)
 - What are the commercial terms for the Keppel lab building and the certification that runs alongside it? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KXJKX41PZNAECRJ8QM4P2PAV).
-
 ## Topics
 
 - certification-programme
@@ -181,3 +177,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 5 in action items, 10 in decisions, 3 in findings, 1 in open questions, 4 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KXJKX41PZNAECRJ8QM4P2PAV).

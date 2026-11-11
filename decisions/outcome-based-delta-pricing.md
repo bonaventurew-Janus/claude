@@ -3,18 +3,17 @@ type: decision
 title: "Price on cost recovery plus a share of the savings delta, not on features"
 slug: outcome-based-delta-pricing
 created: 2026-01-08
-updated: 2026-01-08
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Price on cost recovery plus a share of the savings delta, not on features
 
 ## Decision

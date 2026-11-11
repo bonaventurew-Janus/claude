@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:31Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client portfolios in universities, student accommodation and build-to-rent, where one client alone holds around 160 buildings and Greystar is named as a client"
 topics: [physics-based-ai, uk-market-entry, ecosystem-partnership, outcome-based-pricing, fundraising, building-retrofit, asset-management, competitive-intelligence]
 decisions: []
@@ -36,7 +36,7 @@ meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
 related: [dwek, greystar]
 reparse_requested: people-labels
-digest_body_sha: 168015ab40e36b1d
+digest_body_sha: 951a2457d98df46a
 ---
 
 # Dwek Partnership and UK Investment Pitch — 25 Sep 2026
@@ -98,10 +98,6 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 - How is the outcome benchmark defined for a new build, where there is no historical consumption reference point to measure savings against? (speaker not confirmed)
 - How should Janus serve the SME and independent-owner segment when it does not have the headcount to cover it? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG).
-
 ## Topics
 
 - physics-based-ai
@@ -151,3 +147,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 1 in findings, 2 in open questions
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG).

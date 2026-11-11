@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:28Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's optimisation layer on top of Hummingbird's energy-savings hardware at large retail and high-consumption sites"
 topics: [energy-savings-validation, big-box-retail, ipmvp-measurement, partner-software-layer, uk-pilot, hvac-refrigeration, channel-partnership, nda]
 decisions: [benchmark-against-incumbent-energy-software-first, nda-before-partner-technical-disclosure, route-partner-dtu-telemetry-to-janus]
@@ -29,7 +29,7 @@ speaker_resolution: inferred
 people_binding_sha: d2cefb0caf4bf3eb
 related: [hummingbird-capital, acrs-capital]
 reparse_requested: people-labels
-digest_body_sha: 0ef6848fac7e92f2
+digest_body_sha: 7bde4acb8595ba2d
 ---
 
 # Hummingbird Big-Box Energy Savings Benchmark — 16 Sep 2026
@@ -126,10 +126,6 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 - Would deploying into the US market require Janus people on the ground, or can Hummingbird's own engineers and installer network be trained and certified to deploy without Janus presence? (Bonaventure Wong)
 - Should the joint offer include wholesale energy supply alongside efficiency savings? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2JGRS53SR20BHCMKTZE1DX1).
-
 ## Topics
 
 - energy-savings-validation
@@ -169,3 +165,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Minette: inferred from context; currently `minette`. Email minette@acrscapital.com is on no person page; minette is the parser's choice.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2JGRS53SR20BHCMKTZE1DX1).

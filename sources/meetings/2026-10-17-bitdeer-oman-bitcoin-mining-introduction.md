@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:21:06Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong introduced Bitdeer's bitcoin mining and AI data centre model to William Aitken and the Omani principal Shahab, and closed with a concrete next step: he speaks to Bitdeer on Monday and has their office issue a letter of interest for 25 megawatts, addressed to Shahab's company once Wi"
 topics: [Bitdeer, Oman, bitcoin mining, AI data centre, power licence, Blue City, hash rate upside, energy arbitrage]
 decisions: [oman-side-contributes-licence-and-power-no-capital]
@@ -33,8 +33,8 @@ meeting_qa_score: 0.8
 meeting_qa_version: 1
 meeting_qa_status: revise
 reparse_requested: people-labels
-digest_body_sha: 8033bf8a83fabcd1
 related: [bitdeer]
+digest_body_sha: 15441518b2045183
 ---
 
 # Bitdeer Oman Bitcoin Mining Introduction — 17 Oct 2026
@@ -139,9 +139,9 @@ The headline number moved on the call. Bonaventure opened on 50 MW; Shahab corre
   - Bonaventure Wong: Hyperscale and AI data centres can be built but still need the business to come and use them, which takes time. Bitdeer's 40-foot container plugs in and starts producing hash rate immediately against the 25 MW already acquired, then transitions to AI data centre use. VNET and the others are hyperscale operators and have not moved into AI data centres, so the capability is different rather than directly competing. (14:10, 14:27, 15:05)
   - Agreed: Resolved in favour of mining first. Hyperscale builds have to wait for tenants, while a containerised mine monetises the power allowance immediately and converts to AI data centre use when the market arrives. William's follow-up question — whether the containers can be moved to a new site once land is developed — was not answered.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M51KN2XV24ZESXXW26DFSCDE).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -181,3 +181,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - S: not identified. First name only (S); no page, and a first name is not enough to create one.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M51KN2XV24ZESXXW26DFSCDE).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:27Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks
 topics: [recruitment, senior marketing hire, remote vs hybrid, uk team location, compensation grading, go-to-market strategy, revenue stream decoupling, dubai tech hub]
 decisions: [hire-senior-marketing-leader-not-analyst, marketing-search-remote-first-hybrid-reserve, marketing-hire-english-articulation-global-experience, uk-poc-team-based-in-london, stay-in-dubai-pursue-tech-hub-compromise]
@@ -27,7 +27,7 @@ original_title: Recruitment UK
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: b5630e808ae43fb5
-digest_body_sha: 34b7e09c053523db
+digest_body_sha: 698247412248be14
 ---
 
 # UK Recruitment and Senior Marketing Hire — 15 Sep 2026
@@ -121,10 +121,6 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 - Should the offshore engineering and delivery team be hosted in a dedicated tech hub, and where should it be? (Bonaventure Wong)
 - Which of the two Dubai attendees, Matt or Mike L, owns the UK and marketing head-hunting actions agreed in this meeting?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2JD52W75BMF5ST99BBXD2NP).
-
 ## Topics
 
 - recruitment
@@ -156,3 +152,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[anthropic]] — named as a frontier-model competitor the physics-based model would compete against
 - openai-chatgpt — routing target in the proposed orchestration layer for image work
 - google-gemini — routing target in the proposed orchestration layer for research work
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2JD52W75BMF5ST99BBXD2NP).

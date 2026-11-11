@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T05:33:35Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Jon Austin has a rough architecture for a cloud-hosted Prime Radiant but is holding it until Naz has spent a week inside the product and can check his work, and Bonaventure Wong confirmed that infrastructure and deployment decisions sit with Jon's team while the AI Office group on janusd.io stays re"
 topics: [prime-radiant, cloud architecture, data sovereignty, pj decoupling, certification, budget, it spend, meeting-room hardware]
 decisions: [infrastructure-decisions-sit-with-the-cto-team, phase-the-prime-radiant-cloud-rollout, close-the-prime-radiant-wiki-to-output-only, no-annual-subscriptions-month-to-month-only, stop-deploying-huawei-meeting-room-screens, cover-mobile-plans-for-on-call-it-staff-only, keep-country-level-domains-for-ip-protection]
@@ -29,7 +29,7 @@ child_meetings: [2026-10-21-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9a99eb6bca7b714c
-digest_body_sha: 926394f3279dc020
+digest_body_sha: 9dcc671dc651b2bf
 ---
 
 # CEO-CTO Update: Prime Radiant Cloud and IT Spend — 28 Oct 2026
@@ -204,9 +204,9 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Bonaventure Wong: Thinks the risk is overstated for this POC: changes should be batched and made when agreed, and the Keppel asks are mostly front-end UI/UX rather than hard changes. The Keppel experience so far has been controlled without major changes. (56:19, 58:30, 59:16)
   - Not settled: Jon will check with Rosa and split the Keppel requests into UI/UX versus core changes; batching is the agreed mitigation but the two-week target is not yet achievable.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5CKJHFAM4SRCVQSMXA3P52G).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -256,3 +256,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - huawei — all-in-one meeting screen at close to AED 20,000 that will no longer be deployed
 - [[godaddy]] — domain renewal invoice that finance queried
 - [[claude]] — named as the tool used to build and update the certification programme
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5CKJHFAM4SRCVQSMXA3P52G).

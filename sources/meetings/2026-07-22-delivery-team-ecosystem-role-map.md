@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:08Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is building, layer by layer, with Spike Zhao joining to answer modelling questions"
 topics: [delivery role ecosystem map, platform delivery team, global delivery experts, ppre placement, sister company boundary, bim modelling outsourcing, revit family library standard, vendor terminology]
 decisions: [platform-delivery-team-defined-by-function, ppre-on-its-own-row-keep-the-name, modelling-stays-inside-the-center-company-for-now, rename-third-party-block-to-vendor]
@@ -31,7 +31,7 @@ meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_version: 1
 meeting_qa_score: 0.9
 meeting_qa_status: pass
-digest_body_sha: 87f72c376cc1fb24
+digest_body_sha: 5c0f9d605a634383
 ---
 
 # Delivery Team Ecosystem Role Map — 22 Jul 2026
@@ -102,10 +102,6 @@ Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is buildi
 - Where should the modelling function permanently sit - inside the center/sister company, as an outsourcing line, or in the third-party (Vendor) block? (Lysander Liu)
 - Will the PPRE role report under the CTO rather than inside the delivery organisation, and does that move it off the delivery role map? (Rosa Wu)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KY4MMAX2HPC7VD80X4Y6B0KR).
-
 ## Topics
 
 - delivery role ecosystem map
@@ -127,3 +123,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[revit]] — BIM tool external modellers use; they must build with the Janus family library inside the Janus plugin rather than their own objects
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KY4MMAX2HPC7VD80X4Y6B0KR).

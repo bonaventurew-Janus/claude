@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:44Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with external candidate Brian Mort, who is Dubai-based at the DIFC AI campus"
 topics: [cco-hiring, candidate-assessment, outcome-based-pricing, market-by-market-spv, digital-twin-bim, capital-structure, partner-strategy, ai-native-operating-model]
 decisions: [no-revenue-share-with-large-technology-partners, fund-market-expansion-through-local-spvs-not-vc-rounds, citizen-only-staffing-in-every-market, retire-per-project-delivery-team-and-poc-model, outcome-based-thirty-percent-delta-pricing]
@@ -30,7 +30,7 @@ unresolved_speakers: [unidentified-emmanuel]
 people_binding_sha: 4906648643ece88d
 reparse_requested: people-labels
 related: [difc]
-digest_body_sha: b31d13255d99a806
+digest_body_sha: da90f75b4a6716b2
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026
@@ -102,10 +102,6 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 - What should the Chief Commercial Officer role and the global support model for the regional operating companies concretely consist of? (Brian Mort)
 - How will Janus govern dozens of separate market boards and investors as it scales, and which growth figure is the plan - roughly 30 countries by year two or 60 countries by year three? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNQ7JZP2H40S5MQ6SJNHAT7).
-
 ## Topics
 
 - cco-hiring
@@ -152,3 +148,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Emmanuel: could be more than one person; candidates: `emmanuel-ignite`, `emmanuel-ignite-selection`. Inferred from context; 2 people are called Emmanuel.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNQ7JZP2H40S5MQ6SJNHAT7).

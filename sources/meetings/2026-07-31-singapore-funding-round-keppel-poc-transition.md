@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:12Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed advisory group serving high- and ultra-high-net-worth clients) have engaged, Alex himself is considering a USD 500k ticket, and the pair immediately identified three mu"
 topics: [safe-fundraising, finexis, keppel-poc, entity-transition, malaysia-expansion, dubai-investor-event, singapore-climate-adaptation, hiring-and-migration]
 decisions: [keppel-poc-extension-must-originate-from-keppel-singapore, keppel-fee-waiver-only-after-poc-scope-defined, close-three-million-safe-before-other-workstreams, defer-finexis-referral-fees-until-investor-interest-gauged, joyce-front-runs-investor-meetings-before-bonaventure-closes]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1c1a31f1e0851217
 related: [funding-round, keppel-poc, finexis]
-digest_body_sha: 961beda615a572aa
+digest_body_sha: 8efe60a8286a7a36
 ---
 
 # Singapore Funding Round and Keppel POC Transition — 31 Jul 2026
@@ -171,10 +171,6 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 - What referral fee, if any, will Finexis receive for investor and client introductions to Janus? (Joyce Woo)
 - What mix of attendees should the September Singapore event target across investors, prospective clients and government bodies? (Joyce Woo)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYVR0GTGMQ3WAWW8S1HMWYM0).
-
 ## Topics
 
 - safe-fundraising
@@ -216,3 +212,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Person: [[dr-fu]] — prospective investor who has not responded to the first approach
 - Concept candidate: Just In Time Port Arrival — described as helping Singapore's port bring ships in just in time instead of wide waiting windows that waste fuel and pollute the water
 - Concept candidate: Singapore Climate Adaptation Consultation — public consultation on Singapore's adaptation approach proposed as a positioning and event hook
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYVR0GTGMQ3WAWW8S1HMWYM0).

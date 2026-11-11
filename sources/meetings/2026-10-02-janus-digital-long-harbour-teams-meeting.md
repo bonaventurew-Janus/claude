@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:33Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched the Janus Digital platform to Long Harbour's group technology officer at the firm's Piccadilly office, in a meeting brokered by Will Aitken of ACRS Capital"
 topics: [long-harbour, uk-real-estate, outcome-based-pricing, live-bim, predictive-maintenance, capex-constraints, asset-management-routing, pilot-building]
 decisions: [route-long-harbour-through-asset-management, offer-janus-funded-single-building-pilot]
@@ -37,7 +37,7 @@ meeting_qa_blocked_count: 4
 related: [long-harbour, acrs-capital]
 non_person_attendees: [meeting-room-1-piccadilly]
 reparse_requested: people-labels
-digest_body_sha: df46b484972bc076
+digest_body_sha: e5a39fad7d00d3f9
 ---
 
 # Long Harbour AI Platform Pitch — 2 Oct 2026
@@ -110,10 +110,6 @@ Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched t
 - Does the Janus Digital value case hold on lower-complexity multifamily and residential assets, or is the platform only compelling on complex commercial buildings?
 - Who is the Long Harbour executive behind the 'Meeting Room 1 Piccadilly' voice, and is he the holder of rgc@longharbour.co.uk? (Bonaventure)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3C7FDNGRE7SZEARFHQDKCER).
-
 ## Topics
 
 - long-harbour
@@ -150,3 +146,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Euclid: could be more than one person; candidates: `euclid`, `euclid-wong`. Inferred from context; 2 people are called Euclid.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3C7FDNGRE7SZEARFHQDKCER).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-05T08:20:57Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong has re-cut the Janus Digital raise from market-by-market rounds into regional tranches, and priced the Asia (ex-China) first round at a 250 million dollar valuation he intends to hold, giving discounts rather than dropping the headline"
 topics: [capital raising, regional tranches, valuation, uk investor pipeline, london poc, oman china corridor, morgan stanley, entity domicile]
 decisions: [raise-regionally-in-tranches-not-market-by-market, sequence-the-raise-asia-then-europe-middle-east-later, hold-the-asia-regional-valuation-and-discount-instead, anchor-each-region-with-a-marquee-walkable-poc, decouple-the-tech-stack-into-independent-revenue-lines]
@@ -28,7 +28,7 @@ related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4968dd32be63582
-digest_body_sha: dfe34e3cbc5da95a
+digest_body_sha: 5ce0bf8e992742bc
 ---
 
 # ACRS Regional Capital Raise and Europe Pipeline — 5 Nov 2026
@@ -144,6 +144,10 @@ Still open is where the regional entity sits (UAE, Cayman or Singapore) and whet
   - William Aitken: Start by asking whether Morgan Stanley does this kind of blind-pool book-running and what the fee structure is, because George's inclination will be to help; the firm will refuse success-only terms. He has been looking for the exit door for years, so the personal route opens up anyway. (54:23, 55:17, 56:13, 56:48)
   - Not settled: Depends on whether Morgan Stanley will act on a success-only basis, what the fee structure costs, and whether George can take an advisory role without a conflict while still employed.
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## External / other-department follow-ups
 
 - [ ] **Confirm the Muscat meeting dates with the Oman and Rothschild side.** Owner: [[william-aitken|William Aitken]].
@@ -186,10 +190,6 @@ Still open is where the regional entity sits (UAE, Cayman or Singapore) and whet
   - Parent task: Asia regional capital raise
   - Search terms: George Taylor, Morgan Stanley, blind pool, book-run, mandate
   - Evidence: William Aitken: Maybe we can have the chat with him saying, look, our plan is to do this. Is this something that Morgan Stanley do?
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6N5XZ8E783H0WCB6K5VVZT3).
 
 ## Topics
 
@@ -243,3 +243,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[bangkok-bank]] — route to the Thai market through Andrew's relationship
 - [[brookfield]] — named as the kind of capital Oman would need for the investment park
 - dcp-capital — its founder is a data-minded Rangers shareholder and a possible way into George Taylor
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6N5XZ8E783H0WCB6K5VVZT3).

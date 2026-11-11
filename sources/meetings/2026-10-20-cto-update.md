@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:00Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Jon Austin is putting application security at the top of the next sister-company delivery
 topics: [application-security, cloud-cost, sister-company-decoupling, poc-strategy, bim-productisation, hiring, uk-market-entry, singapore-market]
 decisions: [decoupling-work-is-the-only-sister-company-backlog-priority, application-security-fixes-top-the-delivery-backlog, hold-uk-environment-until-january-poc-migration, singapore-poc-ownership-moves-to-the-ceo, bim-product-led-by-domain-expert-with-project-engineer, redirect-bim-hire-away-from-development-background-candidate, singapore-and-london-as-regional-poc-hubs, thailand-as-engineering-hiring-hub]
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
-digest_body_sha: 7efef137a3b30130
+digest_body_sha: e57031aff5c8b174
 ---
 
 # CTO Update: Security Backlog, POC Hubs and BIM Hire — 20 Oct 2026
@@ -197,9 +197,9 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
   - Bonaventure Wong: Questions whether a software developer is needed at all. The scarce ingredient is someone who has done BIM modelling manually and can now drive it with AI; engineering support can come part-time from the existing team. The previous candidate had the development background but not the BIM expertise, and lost the thread. (27:26, 28:28, 29:21, 30:19)
   - Agreed: Resolved: a senior BIM modeller with domain expertise leads and defines the feature set; an engineer supports on a project basis rather than full time, drawn from the existing internal team or hired cheaply for about three months.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4TA7F4XF4CE0M2PR0AXRBDP).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -256,3 +256,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[prime-radiant]] — where deferred product ideas are parked until the POCs are won
 - [[mission-plus]] — suggested as a reference source on the Singapore country-CEO candidate
 - [[passive-logic]] — the company the incoming marketing hire is joining from, described as two generations behind on data and context
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4TA7F4XF4CE0M2PR0AXRBDP).

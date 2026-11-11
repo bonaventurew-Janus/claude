@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:05Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital walked William Hulls of DemandLogic through its AI model for building operations and ended the call with two live tracks and neither of them closed: a possible acquisition of DemandLogic as the route into the UK, and William as a candidate to lead the UK market"
 topics: [uk-market-entry, demandlogic, acquisition, outcome-based-pricing, live-bim, data-sovereignty, investor-network, bms-integration]
 decisions: [demandlogic-deal-must-work-across-all-markets, start-demandlogic-relationship-as-integration-project]
@@ -34,7 +34,7 @@ meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 related: [demandlogic, uk-market-entry, uk-market]
-digest_body_sha: e112b37b81e1c3c9
+digest_body_sha: 7b1172acfa608d9f
 ---
 
 # DemandLogic UK Market Entry Intro — 22 Oct 2026
@@ -129,9 +129,9 @@ William put an indicative price of around 25 million pounds on DemandLogic, with
   - jdg-cr02 DXB Office (speaker unconfirmed): Open to it, but it cannot be a UK-only rationale - the interest is in the data set and the speed into market, not the go-to-market. A technology partnership is the acceptable floor, and the consideration could be equity and integration rather than cash. (54:15, 55:33, 57:18, 58:14)
   - Not settled: Both options stayed live, with the Janus speaker naming a technology partnership as the 'worst scenario' floor and an equity-for-integration structure as an alternative to a cash purchase. Depends on how the asset deploys across all markets, what the existing client contracts permit on data access, and a price the DemandLogic founders would accept.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5AGA2S7TYR8VW1A2PSXY59Y).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -179,3 +179,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[honeywell]] — used as the counter-example to the agnostic positioning - a vendor that will always recommend its own equipment
 - [[codelabs]] — competitor assessed and dismissed - had a roadmap but did not deliver on AI, and has no write-back
 - [[tencent]] — invested around 300 million dollars in a competing build before closing it, then became a shareholder in the sister company instead
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5AGA2S7TYR8VW1A2PSXY59Y).

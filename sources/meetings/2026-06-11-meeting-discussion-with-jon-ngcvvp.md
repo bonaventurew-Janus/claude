@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:01Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal architect, to open a standing advisory line on Janus's AI-native build-out; Bonaventure framed the commercial thesis as getting large institutions' data in order fr"
 topics: [institutional-memory, llm-wiki, agent-harnesses, build-vs-buy, crm-selection, cloud-infrastructure, ai-security, global-expansion]
 decisions: [markdown-llm-wiki-over-rag-for-institutional-memory, guard-non-technical-access-behind-containerized-agent, claude-generated-html-decks-replace-powerpoint, reject-salesforce-for-marketing-crm]
@@ -28,7 +28,7 @@ related: [2026-06-11-meeting-discussion-with-jon, ai-native]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: da191995ff515269
-digest_body_sha: e67ba32b51d0b626
+digest_body_sha: 4c65b675fdb051d0
 ---
 
 # AI-Native Architecture Intro with Jono Austin — 11 Jun 2026
@@ -142,10 +142,6 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - Should Janus standardise on Twenty or Attio for the CRM? (jdg-cr02 DXB Office)
 - Which agent front end should sit between non-technical staff and the institutional memory system? (jdg-cr02 DXB Office)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTTQ3BMPBDZD60A1AZNGCVVP).
-
 ## Topics
 
 - institutional-memory
@@ -200,3 +196,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[notion]] — initially used for standup task output before the team moved it into the wiki
 - [[github]] — the push and pull sync mechanism for the shared vault, and the source of the locking problem
 - [[temporal]] — cited as the commercial open-source success case at a USD 5.5bn valuation
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTTQ3BMPBDZD60A1AZNGCVVP).

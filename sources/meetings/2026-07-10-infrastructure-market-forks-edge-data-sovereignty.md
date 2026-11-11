@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:04Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff, translating Janus commercial strategy into an infrastructure mandate"
 topics: [infrastructure architecture, data sovereignty, persagy decoupling, edge computing, aws multi-market, keppel singapore poc, clean room governance, connectivity pricing]
 decisions: [persagy-technology-decoupling-within-12-months, persagy-clean-room-question-routing, per-market-forked-deployment-no-cross-border-operating-data, china-portfolio-prime-contract-and-financial-data-ownership, dubai-only-source-control-for-tax-substance, singapore-poc-priority-over-ai-office-infrastructure]
@@ -29,7 +29,7 @@ speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
 related: [data-sovereignty]
 reparse_requested: people-labels
-digest_body_sha: 9eadf50f9cfcaade
+digest_body_sha: d0e26269bd696a2a
 ---
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty — 10 Jul 2026
@@ -154,10 +154,6 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 - Who pays the edge-to-cloud connectivity fee - the client, the partner, or the operator - and how much data actually has to traverse from edge to AWS? (Bonaventure Wong)
 - Should the financial data layer run on separate infrastructure from the building operating layer? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KWX221V31XD9QXA0NGEX83PE).
-
 ## Topics
 
 - infrastructure architecture
@@ -203,3 +199,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Jona: inferred from context; currently `jon-austin`. Email jona@janusd.com is on no person page; jon-austin is the parser's choice.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KWX221V31XD9QXA0NGEX83PE).

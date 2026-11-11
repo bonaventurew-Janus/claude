@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:19Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Bonaventure and Emma ran their CEO-to-training sync on the certification programme
 topics: [certification programme, learning modules, lms platform, keppel, prime radiant, knowledge map, resource prioritisation, endora joint venture]
 decisions: [learning-delivered-through-single-janus-portal, prioritise-certification-training-over-hr-workstream, endora-joint-venture, run-module-design-and-platform-selection-in-parallel]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c22fcf5f700416a6
 reparse_requested: people-labels
-digest_body_sha: f2d87853b6919c52
+digest_body_sha: 4d3a8911523d0527
 ---
 
 # Certification Programme CEO Sync — 27 Aug 2026
@@ -129,10 +129,6 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
   - Search terms: company introduction module, brand asset repurposing, Andrew Soane, knowledge map company level
   - Evidence: Emma McCall: I met with Andrew this week and he's going to be working on something for that.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M10CA4AVA5TEWW2FK6NYM7E8).
-
 ## Topics
 
 - certification programme
@@ -186,3 +182,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M10CA4AVA5TEWW2FK6NYM7E8).

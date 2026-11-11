@@ -6,7 +6,7 @@ created: 2026-10-01
 updated: 2026-10-02
 status: active
 confidence: low
-sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-03-oue-discussion]
+sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-03-oue-discussion, 2026-11-10-finance-cash-runway-bridge-financing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,6 +48,7 @@ The two Changi references may describe different things entirely (an OUE-owned a
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
 - [[sources/meetings/2026-11-03-oue-discussion|2026-11-03-oue-discussion]] — `sources/meetings/2026-11-03-oue-discussion.md`
+- [[sources/meetings/2026-11-10-finance-cash-runway-bridge-financing|2026-11-10-finance-cash-runway-bridge-financing]] — `sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md`
 
 ---
 

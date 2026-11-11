@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:09Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions"
 topics: [prime-radiant-rollout, monday-com-automation, keppel-poc, hr-operations, uk-entity-setup, website-launch, cloud-migration, partnership-economics]
 decisions: [monday-boards-by-department-not-person, prime-radiant-canonical-store-of-reasoning, slack-as-inter-department-agent-bus, no-free-pocs, keppel-commercial-joint-venture-70-30, singapore-roundtable-september, no-low-cost-outsourcing-of-modelling, linkedin-pilot-hiring-package, website-publish-at-seventy-percent, steve-kramer-start-september-singapore, hr-exit-end-of-month-with-notice-in-lieu]
@@ -35,7 +35,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
 meeting_qa_blocked_count: 5
 meeting_qa_at: 2026-11-07T08:32:11Z
-digest_body_sha: d4468e6461a99bab
+digest_body_sha: 91ea69825c8bc57e
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website — 27 Jul 2026
@@ -247,10 +247,6 @@ A four-hour rolling recording of Bonaventure Wong's working day, covering four b
   - Search terms: peter legal counsel, legal email account, google drive provisioning, onboarding access
   - Evidence: Speaker 2 [211:53]: Andre I sent you guys email cc'd to Peter and he's coming on as illegal.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHM0MTN1PS9H0RC1NX6W67R).
-
 ## Topics
 
 - prime-radiant-rollout
@@ -322,3 +318,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 12 in action items, 4 in blockers, 8 in decisions, 8 in findings, 4 in long horizon, 2 in open questions, 4 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHM0MTN1PS9H0RC1NX6W67R).

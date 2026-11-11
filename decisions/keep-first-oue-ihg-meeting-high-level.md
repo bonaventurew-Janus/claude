@@ -3,18 +3,17 @@ type: decision
 title: Keep the first OUE and IHG meeting high level and lead with the video
 slug: keep-first-oue-ihg-meeting-high-level
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep the first OUE and IHG meeting high level and lead with the video
 
 ## Decision

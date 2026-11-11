@@ -18,7 +18,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-05T08:20:51Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Jon Austin has a pathway agreed with Rosa Wu, Euclid Wong, Henry and Andrey Timokhov to move code ownership into the janusd.com entity and, more importantly, to rebuild the Persagy platform from source rather than deploy the compiled Docker images Persagy has always supplied"
 topics: [persagy transition, build pipeline, engineering insourcing, budget and headcount, oue ihg, poc payments, uk rollout, europe fundraising]
 decisions: [rebuild-persagy-platform-from-source-under-janusd, joyce-woo-owns-the-oue-client-relationship, charge-recurring-poc-fees-to-a-client-credit-card, fold-engineering-headcount-into-the-finance-budget, raise-for-europe-in-stages-not-london-alone]
@@ -31,7 +31,7 @@ child_meetings: [2026-11-02-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: eb189a0598b1613a
-digest_body_sha: 2a6222580decfa65
+digest_body_sha: 17aa147b97a33885
 ---
 
 # CTO Update: Persagy Source Handover and Engineering Budget — 4 Nov 2026
@@ -157,6 +157,10 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - Jon Austin: Agrees card is the way: with SaaS and cloud now normal, enterprises have an internal solution for it and will accept it as long as they are given a spend ceiling. Stripe is the default alternative but brings a lot of onboarding, so short term Airwallex is probably the route. He has seen invoice terms of 90 days stretch to six months and a previous firm left carrying over 650k USD of receivables. (49:15, 49:40, 49:52, 50:50, 51:15, 52:00)
   - Not settled: Monthly credit-card billing is agreed as the requirement; the gateway is not decided. Airwallex is preferred short term but is not a licensed bank, Stripe is the fallback with heavy onboarding, and Bonaventure wants exposure spread rather than concentrated.
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## External / other-department follow-ups
 
 - [ ] **Set company-level GitHub defaults and tighten access management.** Owner: [[andrey-timokhov|Andrey Timokhov]] (not certain). Raised by [[jon-austin|Jon Austin]].
@@ -168,10 +172,6 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - Related existing tasks: GitHub access management, Persagy to Janus platform transition
   - Search terms: github defaults, access management, organisation permissions, andrey
   - Evidence: Jon Austin: GitHub is actually quite open and permissive by default.
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6FSD5BSHZHBMZZXDR9SN8TV).
 
 ## Topics
 
@@ -230,3 +230,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[google-cloud]] — senior account manager met at the alumni lunch, a possible source of introductions in Australia
 - [[jll]] — its head of AI validated the platform and framed the relationship as collaborative
 - [[ihg]] — holds the group sustainability mandate but not the capital budget; the platform-level prize behind the OUE engagement
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6FSD5BSHZHBMZZXDR9SN8TV).

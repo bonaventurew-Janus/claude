@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:27Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI s"
 topics: [uk-market-entry, fundraising, outcome-based-pricing, digital-twin, energy-savings-benchmarks, portfolio-company-introductions, client-references, investor-targeting]
 decisions: [janus-uk-pe-engagement-starts-with-portfolio-screening]
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [speaker-2, unidentified-max]
 people_binding_sha: 6d664c581c6c732e
 related: [reuben-brothers, fireflies]
-digest_body_sha: d7f1bd744b3203f2
+digest_body_sha: d7558f0b62ee41e4
 ---
 
 # Janus UK Intro Pitch to PE AI Transformation Lead — 16 Sep 2026
@@ -101,10 +101,6 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 - What is the full name of the external participant recorded only as 'Max', and what is the correct legal name of the counterparty firm that Fireflies transcribed as 'Sinburn'?
 - Should the speaker labels on this Fireflies recording be corrected and the meeting reingested before the digest is relied on for attribution?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2MYTAQ656RAKGJG1TPKK18T).
-
 ## Topics
 
 - uk-market-entry
@@ -146,3 +142,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Max: not identified. First name only (Max); no page, and a first name is not enough to create one.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2MYTAQ656RAKGJG1TPKK18T).

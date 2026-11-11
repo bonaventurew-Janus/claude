@@ -7,7 +7,7 @@ updated: 2026-06-10
 status: active
 confidence: low
 sources: []
-related: []
+related: ["2026-06-10-strategic-planning-marketing-recruitment"]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

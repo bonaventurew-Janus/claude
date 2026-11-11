@@ -3,18 +3,17 @@ type: decision
 title: "Lead the first Singapore investor deck with the story, not the terms"
 slug: lead-singapore-investor-deck-with-story-not-terms
 created: 2026-01-05
-updated: 2026-01-05
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-05-singapore-country-head-onboarding-launch-plan]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Lead the first Singapore investor deck with the story, not the terms
 
 ## Decision

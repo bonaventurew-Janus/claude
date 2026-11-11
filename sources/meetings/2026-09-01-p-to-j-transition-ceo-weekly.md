@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:21Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J handover and delivery capacity"
 topics: [singapore-poc-pipeline, p-to-j-transition, poc-commercial-model, prime-radiant-training, delivery-capacity, bim-outsourcing, uk-funding-sequencing, reit-clients]
 decisions: [hold-uk-poc-until-london-funding-closes, cap-singapore-poc-portfolio-at-four, singapore-client-facing-roles-hired-locally, outsource-bim-modelling-for-pocs, move-training-material-into-prime-radiant]
@@ -29,7 +29,7 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 51d70e9f3adf6ad2
-digest_body_sha: 4a45507b9f4079e3
+digest_body_sha: 2dd915cc24dfbfde
 ---
 
 # P to J Transition CEO Weekly — 1 Sep 2026
@@ -122,10 +122,6 @@ Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu 
   - Search terms: POC pricing, Singapore pricing, BIM modelling cost, balance sheet value, Andrew Soane
   - Evidence: Bonaventure Wong: What is the cost of a poc but with Singapore pricing.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M0TQ39C5DWYGEHKYXE2D18KY).
-
 ## Topics
 
 - singapore-poc-pipeline
@@ -179,3 +175,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M0TQ39C5DWYGEHKYXE2D18KY).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T13:22:35Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure is putting a firm, numbered offer to Guang instead of another month of back-and-forth: a 30 percent discount plus 1 percent advisory on the next round, structured as a SAFE note and emailed directly"
 topics: [singapore, capital raising, guang, poc pipeline, board pressure, jll, oue, investor relations]
 decisions: [put-a-numbered-offer-to-guang-instead-of-more-dialogue, give-joyce-leeway-to-open-price-with-a-same-day-answer, bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev, keep-prime-radiant-out-of-the-poc-capital-raise, win-a-poc-before-pitching-for-a-development-role]
@@ -34,7 +34,7 @@ meeting_qa_score: 0.88
 meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge
-digest_body_sha: 2bb7139ce3bdc23a
+digest_body_sha: 82f435001488f36c
 ---
 
 # Singapore Update: Closing Guang and POC Pipeline — 26 Oct 2026
@@ -177,9 +177,9 @@ Underneath that, every live thread is stuck on someone else's clock. Keppel has 
   - Bonaventure Wong: Pushing is exactly what has to happen, because nobody is driving these conversations. The vendor list is the right opener, the video follows up, and the real point is to get feedback on what the prospects are going through so marketing can be sharpened against it. (33:00, 35:02, 35:07, 35:40)
   - Agreed: Chase, but with substance. Joyce's discomfort was accepted as real and answered by form rather than by waiting: the new protocol-free vendor list plus the video go out as a periodic update, which also harvests feedback for marketing.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5AGA2SD434PX01THBJ1RSPT).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -233,3 +233,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[cbre]] — named alongside JLL as a property manager Janus wants on board
 - [[resorts-world-sentosa]] — funded further-development programme and an informal CEO meeting on the 10th
 - [[nus]] — floated as a source of advisory board candidates alongside SIT
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5AGA2SD434PX01THBJ1RSPT).

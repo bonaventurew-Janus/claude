@@ -3,18 +3,17 @@ type: decision
 title: Keep Rosa on transition oversight rather than day-to-day execution
 slug: transition-oversight-not-day-to-day-execution
 created: 2026-02-17
-updated: 2026-02-17
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: bonaventure-wong
 sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [bonaventure-wong, rosa-wu]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Keep Rosa on transition oversight rather than day-to-day execution
 
 ## Decision

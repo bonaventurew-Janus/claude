@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:40Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior"
 topics: [business-continuity, regional-crisis, singapore-fallback, overseas-hiring, remote-work-security, client-prioritisation, onshore-offshore-compliance, cash-runway]
 decisions: [singapore-as-crisis-continuity-base, prioritise-wonder-and-keppel-over-single-hotel-deal, keep-uae-client-engagement-offshore-until-local-ceo-hired]
@@ -34,7 +34,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
-digest_body_sha: 8749c9b503b43ed5
+digest_body_sha: 4c7163baf5c848b5
 ---
 
 # Regional Crisis Business Continuity Call — 1 Mar 2026
@@ -119,10 +119,6 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
   - Search terms: code access, remote access security, Euclid, business systems, business continuity
   - Evidence: jdg-cr02 DXB Office (Bonaventure Wong): Which means from Euclid and the IT to make sure we're secure
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KJM2HE8M9TM2NYMD8R2TR4VE).
-
 ## Topics
 
 - business-continuity
@@ -156,3 +152,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 1 in action items, 1 in open questions, 2 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KJM2HE8M9TM2NYMD8R2TR4VE).

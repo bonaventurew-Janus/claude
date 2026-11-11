@@ -165,6 +165,10 @@ The second block was tooling cost. Claude spend was called out as running into t
   - Rosa Wu: Pointed out that the paid tier has an advanced version available, implying it could be used for better output. This was overruled for anything internal. (58:40)
   - Agreed: Internal decks are judged on content and action, not appearance or spelling, and more than about two hours of formatting effort is overspend. Internal work goes through Gemini, Claude is reserved for material that leaves the office, and branded decks come from the refined HTML skill.
 
+## Fact-check
+
+Waiting for the fact-check: 12 claims are queued.
+
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KSEVE2J8Z4SXMJH648ECSM0B).

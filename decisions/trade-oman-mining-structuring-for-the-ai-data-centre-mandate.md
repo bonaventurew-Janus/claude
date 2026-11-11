@@ -3,18 +3,17 @@ type: decision
 title: Take the AI data centre and bitcoin mining build as the return on structuring their Oman mining
 slug: trade-oman-mining-structuring-for-the-ai-data-centre-mandate
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-12-singapore-update-oman-deal-investor-pipeline]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Take the AI data centre and bitcoin mining build as the return on structuring their Oman mining
 
 ## Decision

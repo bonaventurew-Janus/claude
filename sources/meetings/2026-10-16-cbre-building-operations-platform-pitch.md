@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:19:37Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital pitched its physics-based building-operations platform to CBRE, and the call ended with CBRE's Ricky Bartlett committing to introduce Janus to Sarah Shaw, CBRE's UK head of ESG and head of smart buildings, who curates the third-party technology ecosystem the business buys through"
 topics: [CBRE, UK market entry, smart buildings, digital twin, outcome-based pricing, facilities management, partner routing, Keppel South Central]
 decisions: [cbre-opportunity-sits-with-the-smart-buildings-function]
@@ -37,7 +37,7 @@ meeting_qa_score: 0.84
 fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
-digest_body_sha: 6dedd67e7dbceea7
+digest_body_sha: e68cc1abc8ae9dce
 ---
 
 # CBRE Building Operations Platform Pitch — 16 Oct 2026
@@ -146,10 +146,6 @@ Claims from the meeting, checked against primary sources and the vault on 7 Nov 
 | The business leans heavily on third-party technology companies for the delivery of smart building technology, inside an ecosystem curated by one person (Ricky Bartlett [voice 2 of 2, shared name, unverified], unconfirmed) | Unverified. No source quantifies the split, and what the sources describe is mixed rather than one-sided. Industry analysis of commercial real estate firms records them simultaneously developing their own in-house platforms, investing in start-ups and partnering with specialist IoT providers, with named examples on each side. Without a published breakdown of delivery by channel, "most" can be neither confirmed nor refuted. ([Commercial Real Estate Firms Embrace PropTech with IoT Platforms & Apps](https://www.automatedbuildings.com/news/jul18/articles/memoori2/180620114404memoori.html)) |
 | Disposal and acquisition sit with the advisory part of the business; the building operations division comes in after the acquisition has been made, to operate the building (Ricky Bartlett [voice 2 of 2, shared name, unverified], unconfirmed) | Partly right. Partly. The first half is supported by the filings: sales work sits in the advisory segment, which reports an "Advisory Sales" revenue line, while facilities and property management sit in the separate Building Operations & Experience segment created on 1 January 2025. The second half, that the operations division is engaged only once an acquisition completes, is an internal commercial practice that no public source documents; it would vary by firm, by client mandate, and by whether operations people are brought into due diligence. ([Form 10-Q for the quarter ended 30 September 2025](https://www.sec.gov/Archives/edgar/data/1138118/000113811825000025/cbre-20250930.htm), [Announcement creating the new Building Operations & Experience segment, 14 January 2025](https://ir.cbre.com/press-releases/detail/245/cbre-group-to-acquire-industrious-create-new-business)) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4B0E0PKCMZ1734X4RN8RJV3).
-
 ## Topics
 
 - CBRE
@@ -189,3 +185,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email ricky.bartlett@cbre.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4B0E0PKCMZ1734X4RN8RJV3).

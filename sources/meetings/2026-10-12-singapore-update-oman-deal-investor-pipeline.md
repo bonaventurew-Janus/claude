@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:22:40Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure has traded structuring work for a mandate in Oman: he structured a 50 megawatt bitcoin mining project for a counterparty and asked, in return, that Janus build their AI data centres and their mining, which they accepted on the spot"
 topics: [oman, bitcoin mining, ai data centres, singapore poc pipeline, family office fundraising, keppel, oue, ip and royalties]
 decisions: [trade-oman-mining-structuring-for-the-ai-data-centre-mandate, stop-describing-janus-deliverables-as-automation, open-other-asian-markets-through-andrew]
@@ -28,7 +28,7 @@ related: [2026-10-12-townhall]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
-digest_body_sha: 3c361bb699d579e7
+digest_body_sha: 5dda2311815218e9
 ---
 
 # Singapore Update: Oman Deal and Investor Pipeline — 12 Oct 2026
@@ -151,9 +151,9 @@ The Singapore side is thin and nothing closed in this call. OUE is the strongest
   - Joyce Woo: Allocators decide where next year's money goes around this time of year, so Janus has to be positioned in front of them now for the cheque to be written on 1 January. Reaching out in January is already too late. (25:30, 25:37, 25:45)
   - Agreed: Bonaventure accepted Joyce's point. Janus gets in front of investors now, before new-year allocations are set, while still pushing to get POCs off the ground in Singapore and London.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M44VE8GQD0A72TRB1T42BRES).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -189,3 +189,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Related meetings
 
 - related: [[2026-10-12-townhall]] — Bonaventure said a town hall and a separate CEO roundtable were both happening the same day as this call
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M44VE8GQD0A72TRB1T42BRES).

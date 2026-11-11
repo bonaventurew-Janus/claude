@@ -18,7 +18,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T01:23:05Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "An 84-minute internal working session between the Dubai office and the Singapore team on how Janus should approach the OUE proof-of-concept at the Changi airport hotel complex, where OUE is the newly-installed asset owner and IHG (heard variously as ISG/IHD/IHC) is the operating brand"
 topics: [oue-poc, ihg-operator-relationship, airport-hotel, green-financing, carbon-targets, stakeholder-mapping, ai-research-workflow, commercial-model]
 decisions: [oue-kickoff-introductions-only, oue-poc-read-only-integration-first, poc-scope-stops-at-district-cooling-interface, poc-economics-deprioritised-for-benchmark, janus-positions-as-neutral-consultancy, defer-outcome-based-commercial-model]
@@ -40,7 +40,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
-digest_body_sha: 8656d98fdb907985
+digest_body_sha: 7bf1c715acc54eb1
 ---
 
 # OUE Airport Hotel POC Strategy — 3 Nov 2026
@@ -167,24 +167,20 @@ Claims from the meeting and the open questions it raised, checked against primar
 | Claim | Finding |
 |---|---|
 | A 2023 Berkeley field study of Singapore offices found that running at 26 degrees Celsius with fans cut cooling energy by 32 percent with no loss of thermal comfort (jdg-cr02 DXB Office, unconfirmed) | Partly right. The 32 percent figure and the comfort finding are real, but the setpoint is not quite right. The UC Berkeley Center for the Built Environment's fans guidebook records a Singapore zero-energy office study in which ceiling and desk fans allowed the setpoint to rise from 24C to 26.5C for a 32 percent cut in energy use, with fans using only 3.5 percent of total energy and comfort maintained. A separate, earlier Singapore office study found about 32 percent HVAC savings moving from 23C to 26C. ([Fans guidebook: case studies for researchers](https://cbe-berkeley.gitbook.io/fans-guidebook/full-guidebook/case-studies-for-researchers)) |
-| The Hotel Indigo brand is part of the International Hotels Group (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([Hotel Indigo](https://en.wikipedia.org/wiki/Hotel_Indigo)) |
-| Tokyo Century owns the ANA hotels (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([Form 6-K: ANA and IHG joint venture announcement](https://www.sec.gov/Archives/edgar/data/858446/000119163806002541/ihg200610236k.htm), [Subsidiaries and affiliates in Japan](https://www.tokyocentury.co.jp/en/company/info/domestic/), [ANA Hotels](https://en.wikipedia.org/wiki/ANA_Hotels)) |
-| The hotel brand group has a 2030 carbon target it cannot hit unless the owners of its managed hotels act on energy (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([Carbon and energy](https://www.ihgplc.com/en/responsible-business/carbon-and-energy), [IHG to review climate target after emissions rise](https://skift.com/2026/03/10/ihg-climate-target-review-emissions-rise/)) |
+| The Hotel Indigo brand is part of the International Hotels Group (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([Hotel Indigo](https://en.wikipedia.org/wiki/Hotel_Indigo)) |
+| Tokyo Century owns the ANA hotels (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([Form 6-K: ANA and IHG joint venture announcement](https://www.sec.gov/Archives/edgar/data/858446/000119163806002541/ihg200610236k.htm), [Subsidiaries and affiliates in Japan](https://www.tokyocentury.co.jp/en/company/info/domestic/), [ANA Hotels](https://en.wikipedia.org/wiki/ANA_Hotels)) |
+| The hotel brand group has a 2030 carbon target it cannot hit unless the owners of its managed hotels act on energy (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([Carbon and energy](https://www.ihgplc.com/en/responsible-business/carbon-and-energy), [IHG to review climate target after emissions rise](https://skift.com/2026/03/10/ihg-climate-target-review-emissions-rise/)) |
 | Green-certified buildings sell at a 15 to 20 percent premium in certain markets, with smaller premiums in Asia, though Singapore does carry a premium (jdg-cr02 DXB Office, unconfirmed) | Partly right. Premiums of that order existed, but not in Singapore today. Research published 16 September 2026 finds green-certified Singapore offices sold at an estimated 13 to 28 percent premium between 2005 and 2014, when only 9 percent of transacted offices were certified; after 2014 the premium was no longer statistically detectable, and for 2023 to 2025 it was about 1 percent and not significant. Rental premiums are a different measure, reported as high as 18 percent for Grade A green space. ([The changing value of green certification in Singapore's office market](https://www.savills.co.th/blog/article/234495/singapore-articles/the-changing-value-of-green-certification-in-singapore-s-office-market.aspx), [Green Mark certification: transforming Singapore's commercial real estate](https://www.savills.com.sg/blog/article/215622/singapore-articles/green-mark-certification--transforming-singapore-s-commercial-real-estate.aspx)) |
-| A green-certified asset can be refinanced at a lower interest rate, and eco-rated buildings attract long-lease multinational tenants (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([DBS Green Home Loan](https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan), [BOC Green Mortgage Programme](https://www.bankofchina.com/sg/bocinfo/bi2/202209/t20220901_21716182.html), [Grant scheme to support green and sustainability-linked loans](https://www.mas.gov.sg/news/media-releases/2020/mas-launches-worlds-first-grant-scheme-to-support-green-and-sustainability-linked-loans), [Green Mark certification: transforming Singapore's commercial real estate](https://www.savills.com.sg/blog/article/215622/singapore-articles/green-mark-certification--transforming-singapore-s-commercial-real-estate.aspx)) |
+| A green-certified asset can be refinanced at a lower interest rate, and eco-rated buildings attract long-lease multinational tenants (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([DBS Green Home Loan](https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan), [BOC Green Mortgage Programme](https://www.bankofchina.com/sg/bocinfo/bi2/202209/t20220901_21716182.html), [Grant scheme to support green and sustainability-linked loans](https://www.mas.gov.sg/news/media-releases/2020/mas-launches-worlds-first-grant-scheme-to-support-green-and-sustainability-linked-loans), [Green Mark certification: transforming Singapore's commercial real estate](https://www.savills.com.sg/blog/article/215622/singapore-articles/green-mark-certification--transforming-singapore-s-commercial-real-estate.aspx)) |
 | Because the operating entity is incorporated in Singapore it follows only Singapore compliance and governance, and no other government can compel it to hand over data (jdg-cr02 DXB Office, unconfirmed) | Wrong. Place of incorporation fixes neither which rules apply nor who can demand data. GDPR Article 3(2) binds controllers outside the EU that offer goods or services to, or monitor the behaviour of, people in the EU. The US CLOUD Act reaches data held by providers within US jurisdiction wherever it is stored, and supports direct cross-border demands, with mutual legal assistance as the route otherwise. What bites depends on where the company operates and whose data it holds. Not legal advice. ([Article 3 GDPR: Territorial scope](https://gdpr-info.eu/art-3-gdpr/), [CLOUD Act resources](https://www.justice.gov/criminal/cloud-act-resources)) |
 
 ### Open questions researched
 
 | Question | Finding |
 |---|---|
-| If a building certification is only re-audited every five years, is there any obligation to verify performance in between? (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([All LEED certified buildings eligible for recertification](https://www.gbci.org/usgbc-announces-all-leed-certified-green-buildings-eligible-leed-recertification), [Green Mark certification scheme](https://www1.bca.gov.sg/sustainability/greenmark/), [LEED v5 O+M recertification: what you need to know](https://www.cagbc.org/news-resources/cagbc-news/leed-v5-om-recertification-what-you-need-to-know/)) |
+| If a building certification is only re-audited every five years, is there any obligation to verify performance in between? (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([All LEED certified buildings eligible for recertification](https://www.gbci.org/usgbc-announces-all-leed-certified-green-buildings-eligible-leed-recertification), [Green Mark certification scheme](https://www1.bca.gov.sg/sustainability/greenmark/), [LEED v5 O+M recertification: what you need to know](https://www.cagbc.org/news-resources/cagbc-news/leed-v5-om-recertification-what-you-need-to-know/)) |
 
 _1 further claim stayed on this machine, unchecked._
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6FP4YRS10400Q6T33F0NCD3).
 
 ## Topics
 
@@ -231,3 +227,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6FP4YRS10400Q6T33F0NCD3).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:19:41Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong is pulling the Singapore market back under his own control and proposing that Joyce Woo move to Asia-Pac investor relations and corporate development, but he closed the topic by asking her to think about it rather than deciding it on the call"
 topics: [Keppel, Singapore pipeline, NDA, Airwallex, fundraising, role split, Malaysia, investor relations]
 decisions: [widen-the-singapore-pipeline-and-put-fundraising-first, pursue-resorts-world-for-relationship-not-poc, thailand-office-for-the-tech-team-only]
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: "ambiguous_source, privacy"
 meeting_qa_score: 0.86
 meeting_qa_at: 2026-11-07T13:26:13Z
 meeting_qa_status: awaiting-curator
-digest_body_sha: 63fb839a3bf6f64d
+digest_body_sha: a3721083f421db67
 ---
 
 # Singapore Pipeline and Country Role Review — 19 Oct 2026
@@ -186,9 +186,9 @@ The constraint underneath all of it is cash and concentration. The bridge money 
   - Joyce Woo: The jurisdictions are regulated differently and an automated rule set is auto-denying certain applications; it is not about being an AI company. She rejected the nominee director theory as something that should not matter, and was surprised the application failed within seconds. (39:01, 40:20, 40:36, 41:39)
   - Not settled: Both agreed the next step is a face-to-face with Airwallex in Singapore to find out, with Michael's relationship with their CTO as a second route; the cause is still unknown.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M598DBSNPWR2E1CEDDBTXT01).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -240,3 +240,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[citadel-corporate-services]] — provides the nominee director whose single-director status Bonaventure suspected in the Airwallex rejection
 - [[slack]] — external legal counsel has no Slack access, so NDA correspondence has to go by email
 - [[prime-radiant]] — the subject of the town hall Bonaventure went to straight after the call and content for the quarterly newsletter
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M598DBSNPWR2E1CEDDBTXT01).

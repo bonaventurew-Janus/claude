@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:38Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "First introduction between Janus Digital and JLL's global technology function, brokered through an existing relationship, with JLL China and several Procter & Gamble (P&G) accounts also on the call"
 topics: [jll-partnership, building-ai, proof-of-concept, bms-write-back, data-sovereignty, shared-savings-pricing, procter-and-gamble-account, uk-market-entry]
 decisions: [janus-funds-client-selected-poc]
@@ -38,7 +38,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 reparse_requested: people-labels
-digest_body_sha: 6fd406575db68be0
+digest_body_sha: 8c351b5eaf25d70c
 ---
 
 # JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026
@@ -161,10 +161,6 @@ Claims from the meeting and the open questions it raised, checked against primar
 |---|---|---|
 | Whether large multinationals now permit a cloud-hosted optimisation service to write back into on-site building management systems, and under what conditions? (Fitchett, James [voice 2 of 2, shared name, unverified], unconfirmed, 32:54) | Joint OT connectivity guidance | **Partly answered.** Yes, it is allowed where it is mediated, but the answer also depends on facts the question does not give. Joint guidance from eight national cyber agencies (January 2026) says all connections should be initiated outbound from inside the OT environment and that outside systems must reach OT assets through a brokered connection via a hardened gateway in a DMZ, with just-in-time access, privileged access workstations, segmentation and full logging. For assurance it points to the ISO/IEC 27000 series and ISA/IEC 62443 (62443-3-2 for risk assessment, 62443-4-1 for supplier development practices) rather than one certification. What any individual enterprise permits turns on its sector, risk appetite and contract terms. [Secure connectivity principles for Operational Technology (OT)](https://www.ic3.gov/CSA/2026/260114.pdf) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5YMWB3MWGW9TF31XW5ABK15).
-
 ## Topics
 
 - jll-partnership
@@ -205,3 +201,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email zhang.az.2@pg.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5YMWB3MWGW9TF31XW5ABK15).

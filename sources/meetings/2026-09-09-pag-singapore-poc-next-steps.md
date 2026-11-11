@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:25Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Internal debrief of the previous day's PAG intro call, held before Bonaventure travelled that night"
 topics: [pag, poc process, singapore real assets, sales collateral, nda sequencing, client onboarding, domain strategy, deal qualification]
 decisions: [send-pag-the-nine-step-poc-process, request-multiple-poc-candidate-buildings, share-poc-process-material-before-nda, stop-marketing-the-poc-as-free, one-page-limit-for-client-collateral, default-client-deployments-to-janusd-subdomains]
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
-digest_body_sha: f62fdbe0ee79916d
+digest_body_sha: 550731ea96bd94f9
 ---
 
 # PAG Singapore POC Next Steps — 9 Sep 2026
@@ -108,10 +108,6 @@ Internal debrief of the previous day's PAG intro call, held before Bonaventure t
 - What is JLL's and CBRE's actual scope on PAG's properties - full facility management or only selected services? (Bonaventure Wong)
 - Who on the PAG side is the person the transcript renders as 'andrews', and how should Fireflies speaker and name substitution be corrected so this meeting's attributions are trustworthy?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M22820D7HX8DEQ4HQMZM27YA).
-
 ## Topics
 
 - pag
@@ -149,3 +145,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M22820D7HX8DEQ4HQMZM27YA).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:41Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground, held their weekly Singapore market-entry call while the Middle East crisis had Dubai airspace only just reopening"
 topics: [singapore-market-entry, office-selection, investor-collateral, entity-setup, recruitment, capital-raising, geopolitical-risk, business-continuity]
 decisions: [singapore-as-temporary-remote-bridge, singapore-office-sized-for-ten-to-fifteen-with-hot-desks, singapore-office-must-include-training-facilities]
@@ -35,7 +35,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
-digest_body_sha: b61da66c0d397010
+digest_body_sha: 6b461588ccd3e976
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026
@@ -169,10 +169,6 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 - Will Singapore hires travel to Dubai for training, or will Janus have to send trainers to Singapore? (Bonaventure Wong)
 - Should Janus take WeWork or The Executive Centre for its first Singapore office? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J).
-
 ## Topics
 
 - singapore-market-entry
@@ -219,3 +215,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[aws]] — Singapore region now live and hosting the platform rebuild with synced on-premises data
 - [[citadel-corporate-services]] — Corporate-services provider for the Singapore entity — CorpPass, audit-firm introduction, quotations
 - [[cary-consulting]] — Recruitment firm active in the AI-driven space, proposed for Singapore hiring
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J).

@@ -3,19 +3,18 @@ type: decision
 title: Training and certification runs on its own Prime Radiant instance
 slug: separate-prime-radiant-instance-for-training-certification
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: []
 sources: [2026-10-19-townhall]
-related: []
+related: [emma-mccall]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Training and certification runs on its own Prime Radiant instance
 
 ## Decision

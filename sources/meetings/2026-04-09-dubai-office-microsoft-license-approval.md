@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:46Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room"
 topics: [microsoft-licensing, procurement-approval, three-rfq-rule, cross-border-tax, oem-laptops, budget-control, dubai-office-setup, it-provisioning]
 decisions: [approve-dubai-microsoft-license-payment, hold-further-it-procurement-pending-three-rfq-review]
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: person_merge
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 related: [microsoft]
-digest_body_sha: a36dea7886b67463
+digest_body_sha: f03b1f70b742d7d7
 ---
 
 # Dubai Office Microsoft License Purchase Approval — 9 Apr 2026
@@ -133,10 +133,6 @@ A short IT-Ops procurement approval call between Bonaventure Wong (joining remot
 - How many Microsoft license seats does the Dubai office actually need, given fifteen were ordered against roughly ten expected people? (Bonaventure Wong)
 - Which named IT-Ops person requested and owns this license purchase, given Fireflies recorded the entire requesting side as the Dubai conference-room account?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNRPH10THK24MG9G5TYP00F4).
-
 ## Topics
 
 - microsoft-licensing
@@ -169,3 +165,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNRPH10THK24MG9G5TYP00F4).

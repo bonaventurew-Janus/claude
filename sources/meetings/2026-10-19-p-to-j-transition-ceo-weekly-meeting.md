@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:19:39Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: The weekly Persagy-to-Janus transition call paused the China technical connection and settled how Janus opens a client POC
 topics: [p-to-j transition, source code handover, entity restructuring, kyc, poc discovery, client questionnaire, platform chatbot, singapore]
 decisions: [hold-china-source-code-connection-until-restructuring, lead-poc-onboarding-with-a-yes-no-checklist, run-poc-discovery-as-a-recorded-working-session]
@@ -33,7 +33,7 @@ meeting_qa_score: 0.83
 meeting_qa_version: 1
 meeting_qa_status: revise
 related: [p-to-j-transition, persagy]
-digest_body_sha: bb5c6f16a742f50b
+digest_body_sha: 1a64da5c33c5c151
 ---
 
 # P to J Transition CEO Weekly — 19 Oct 2026
@@ -144,9 +144,9 @@ Underneath both sits the entity work. Hamid is being removed because he wants to
   - jdg-cr02 DXB Office (voice directing the transition — unidentified) (speaker unconfirmed): Wait. There is no rush and no agreement yet; the restructuring is two to three weeks from done, after which the companies can be connected properly. He will sort out the structure, go to Beijing at the end of the month and meet them in person. In the meantime, tell them the link will be rebuilt, talk to Stanley, and do not push too hard. (01:21, 01:29, 01:43, 04:04)
   - Agreed: Resolved in favour of waiting. The connection is left alone for two to three weeks until the restructuring and the new entity are complete, with a Beijing meeting at the end of the month and an explicit instruction not to push the counterparty's team in the meantime.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5A0MR5D3ZC9ASS9RSGCY37R).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -185,3 +185,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5A0MR5D3ZC9ASS9RSGCY37R).

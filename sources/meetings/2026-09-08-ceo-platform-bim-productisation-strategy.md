@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:24Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream ahead of the October POC wave"
 topics: [bim-productisation, live-bim, digital-twin, self-serve-pipeline, engineer-certification, data-dictionary, revenue-streams, poc-pipeline]
 decisions: [bim-accuracy-before-operating-dashboards, position-bim-as-live-bim-through-operations, position-janus-as-data-company-not-proptech, own-component-library-not-3d-modelling, functional-names-for-ai-agents]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steve]
 people_binding_sha: e16ad93b03d918cc
 reparse_requested: people-labels
-digest_body_sha: f61614ff398b6798
+digest_body_sha: 1294dc4b4b86fc80
 ---
 
 # CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026
@@ -107,10 +107,6 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
   - Search terms: Brixos, Abu Dhabi, BIM source documents, case study, Steve
   - Evidence: Okay, let's share that with him.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2032S4ZK8VZXEHW0G45XFP9).
-
 ## Topics
 
 - bim-productisation
@@ -158,3 +154,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred from context; 7 people are called Steve.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2032S4ZK8VZXEHW0G45XFP9).

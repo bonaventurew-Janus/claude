@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:23Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday slot, tied to the Monday-based COO/CEO office tracking that is about to come online"
 topics: [poc-strategy, knowledge-bank, keppel, oue, singapore-launch, bim-saas, ai-positioning, leadership-cadence]
 decisions: [monday-forum-monthly-town-hall-weekly-c-suite, janus-funds-poc-not-billed-to-client, five-pocs-per-market-conversion-playbook]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michaelb, unidentified-steveg, unidentified-jona]
 people_binding_sha: 059943fe25c8dc8f
 reparse_requested: people-labels
-digest_body_sha: 9230d1014f41b162
+digest_body_sha: b452cf1627f67bf1
 ---
 
 # CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026
@@ -147,10 +147,6 @@ Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthl
 - Which OUE asset should become the proof of concept - Mandarin Gallery, Hilton Orchard, OUE Downtown or Crowne Plaza Changi? (Bonaventurew)
 - How will Janus staff five simultaneous POCs per market without adding headcount ahead of revenue? (speaker not confirmed)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1QXDANVN4GME4VVYG8BT554).
-
 ## Topics
 
 - poc-strategy
@@ -207,3 +203,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 2 in action items, 1 in blockers, 1 in findings, 1 in long horizon, 1 in open questions
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1QXDANVN4GME4VVYG8BT554).

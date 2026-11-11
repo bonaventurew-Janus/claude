@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:18Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A business-development call between the Janus Digital side (unlabelled Speaker 1) and an external principal addressed as Michael (Speaker 2) who controls hotels, hospitals and a new private equity fund"
 topics: [business development, physical-world ai, singapore market entry, indonesia expansion, proof of concept, real estate and reits, private equity, outcome-based pricing]
 decisions: []
@@ -33,7 +33,7 @@ meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.55
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
-digest_body_sha: 893d84cfb23478a0
+digest_body_sha: b0285f5605317e7b
 ---
 
 # Asset Owner BD Call: Singapore and Indonesia Expansion — 25 Aug 2026
@@ -93,10 +93,6 @@ A business-development call between the Janus Digital side (unlabelled Speaker 1
 - Will the counterparty open the introduction to his Singapore team, and on what basis - as a sponsor, as an operator-side referral, or not at all?
 - Which specific asset would anchor an Indonesian proof of concept, and how would the local investors participate?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M0VW1JTRTC8X9DMDWJE1SVNH).
-
 ## Topics
 
 - business development
@@ -116,3 +112,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Concept candidate: Outcome Based Ai Pricing — defined in the call as no payment without performance plus a 30% share of measured upside
 - Concept candidate: Physics Based World Model — defined as tokenising thermodynamics rather than language or patterns, disallowing physically impossible states
 - Concept candidate: Real Time Net Operating Income — described as replacing at-best-quarterly REIT reporting with real-time operating visibility and risk response
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M0VW1JTRTC8X9DMDWJE1SVNH).

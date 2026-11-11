@@ -135,6 +135,10 @@ Bonaventure also reset the BIM work. After walking through the build with Steve 
 - What is the mechanism for feeding learner and platform feedback back into the certification content — what gets captured, what updates automatically, and what needs a human check? (Emma McCall)
 - How much should Janus educate clients and investors about its approach before the education itself gives away protectable IP? (Bonaventure Wong)
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## External / other-department follow-ups
 
 - [ ] **Build one clean learning module to baseline production time.** The trial module is prototyping, so its elapsed time cannot be used to plan the rest of the programme. Without a clean baseline every timeline, including the end-of-January target, is guesswork. Owner: [[emma-mccall|Emma McCall]].

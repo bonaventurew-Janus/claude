@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:23Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all sharing one Dubai room device)"
 topics: [recruitment, hiring-collateral, marketing-hire, ai-literacy-assessment, candidate-funnel, commercial-leadership-hiring, interview-process, employer-branding]
 decisions: [marketing-number-two-commercial-collateral-profile, continue-marketing-candidate-pipeline-despite-respec, live-ai-tool-assessment-final-interview-stage, ceo-one-pager-as-recruitment-collateral-source, ceo-final-interview-for-marketing-number-two, domain-knowledge-over-ai-literacy-for-now]
@@ -27,7 +27,7 @@ original_title: HR meeting
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 2ab927e54dc4c7ca
-digest_body_sha: 13f060deb117e97c
+digest_body_sha: 9a0cafcda80ab401
 ---
 
 # HR Recruitment Collateral and Hiring Bar Review — 2 Sep 2026
@@ -140,10 +140,6 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
   - Search terms: recruitment SLA, policy review, deliverables control sheet, theresa wong, recruitment process
   - Evidence: jdg-cr02 DXB Office: So she's having a review on all of the policies, not just recruitment.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1G0CNM0B0G057B52NWAJ67J).
-
 ## Topics
 
 - recruitment
@@ -187,3 +183,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1G0CNM0B0G057B52NWAJ67J).

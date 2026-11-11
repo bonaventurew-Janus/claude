@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T05:33:31Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong pressed the Dubai office to settle how Prime Radiant will be hosted once it leaves people's laptops, and the meeting ended without an answer"
 topics: [prime-radiant, data-sovereignty, aws-hosting, ip-ownership, go-to-market, build-and-transfer, training-content, onboarding]
 decisions: [build-and-transfer-not-maintain, multi-market-architecture-starts-now, ip-value-is-the-moat-not-integrations, internal-prime-radiant-on-aws-singapore-first]
@@ -37,7 +37,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.78
-digest_body_sha: 7c14275ce769d984
+digest_body_sha: 12b99a72e5c824af
 ---
 
 # CEO Prime Radiant Hosting and IP Review — 27 Oct 2026
@@ -145,11 +145,11 @@ Claims from the meeting and the open questions it raised, checked against primar
 
 | Claim | Finding |
 |---|---|
-| Cloud workloads cannot be hosted in the UAE because the AWS presence there is broken and not working (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([AWS service endpoints (Region names and codes)](https://docs.aws.amazon.com/general/latest/gr/rande.html)) |
+| Cloud workloads cannot be hosted in the UAE because the AWS presence there is broken and not working (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([AWS service endpoints (Region names and codes)](https://docs.aws.amazon.com/general/latest/gr/rande.html)) |
 | Germany is the only country that does not allow its data to leave the country (jdg-cr02 DXB Office, unconfirmed) | Wrong. Germany is neither the only country with localisation rules nor a country with a blanket ban. India's central bank directive of 6 April 2018 requires that "the entire data relating to payment systems operated by them are stored in a system only in India". Inside the EU, GDPR Article 1(3) says free movement of personal data within the Union "shall be neither restricted nor prohibited", so Germany cannot impose a general export ban; its restrictions are sector-specific. ([Storage of Payment System Data (6 April 2018)](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11244), [Art. 1 GDPR - Subject-matter and objectives](https://gdpr-info.eu/art-1-gdpr/)) |
 | Latency from the Gulf to a Singapore cloud region is low enough not to be a problem for users (jdg-cr02 DXB Office, unconfirmed) | Partly right. It depends on how chatty the application is. Microsoft's published median (P50) round-trip latency between its UAE North and Southeast Asia (Singapore) regions is 83 ms, measured on the provider backbone and published mid-2026. That is well under the 1-second limit for keeping a user in flow, but above the ~0.1 second at which a response feels instantaneous, and it counts network time only: an interaction needing several round trips plus server processing will be noticeable. ([Azure network round-trip latency statistics](https://learn.microsoft.com/en-us/azure/networking/azure-network-latency), [Response Times: The 3 Important Limits](https://www.nngroup.com/articles/response-times-3-important-limits/)) |
-| A cloud zone can be spun up in whatever country is needed, because that is what the platform is architected for (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([AWS service endpoints (Region names and codes)](https://docs.aws.amazon.com/general/latest/gr/rande.html), [AWS Global Infrastructure - Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)) |
-| Any technical services contract carries a clause allowing a server in another country to take over as backup when services in the contracted country are damaged (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([Data Privacy FAQ](https://aws.amazon.com/compliance/data-privacy-faq/), [Microsoft 365 services data locations](https://learn.microsoft.com/en-us/microsoft-365/enterprise/o365-data-locations), [Recovery strategies to meet data residency requirements](https://aws.amazon.com/blogs/architecture/recovery-strategies-to-meet-data-residency-requirements/)) |
+| A cloud zone can be spun up in whatever country is needed, because that is what the platform is architected for (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([AWS service endpoints (Region names and codes)](https://docs.aws.amazon.com/general/latest/gr/rande.html), [AWS Global Infrastructure - Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)) |
+| Any technical services contract carries a clause allowing a server in another country to take over as backup when services in the contracted country are damaged (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([Data Privacy FAQ](https://aws.amazon.com/compliance/data-privacy-faq/), [Microsoft 365 services data locations](https://learn.microsoft.com/en-us/microsoft-365/enterprise/o365-data-locations), [Recovery strategies to meet data residency requirements](https://aws.amazon.com/blogs/architecture/recovery-strategies-to-meet-data-residency-requirements/)) |
 | A user in the UK accessing Claude is not necessarily talking to a model running on a UK server (jdg-cr02 DXB Office, unconfirmed) | Confirmed. Correct as of 2026-11-06. Anthropic's data residency documentation offers only two inference geographies, "us" (US infrastructure only) and "global" (any available geography), and workspace geo is currently limited to "us". There is no UK or EU option, so a UK user has no guarantee the serving infrastructure sits in the UK; the nearest available controls are US-only inference or running Claude through a cloud partner's regional endpoint. ([Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency)) |
 | Some countries have privacy regulations covering the capture of people's meetings (jdg-cr02 DXB Office, unconfirmed) | Confirmed. Both recording and retention are restricted in places. Across the EU and EEA, GDPR Article 5(1)(e) requires personal data to be kept in identifiable form "no longer than is necessary", and Article 5(1)(a) requires a lawful, fair and transparent basis for recording in the first place. Some jurisdictions go further on consent: California Penal Code 632 makes recording a confidential communication without every party's consent an offence, with fines up to $2,500 per violation. ([Art. 5 GDPR - Principles relating to processing of personal data](https://gdpr-info.eu/art-5-gdpr/), [California Penal Code Section 632](https://california.public.law/codes/ca_penal_code_section_632)) |
 | Data sovereignty is not about data moving across borders, it is about where the data being accessed is accessed from (Bonaventure) | Wrong. Access location is one factor, not the determining one. GDPR Article 3 ties application to whether the controller or processor has an establishment in the Union and whether the data subjects are in the Union, "regardless of whether the processing takes place in the Union or not" - not to where a user logs in from. Storage location and border crossing matter independently: India's central bank requires payment system data to be stored only in India, and the GDPR separately restricts transfers out of the EEA. ([Art. 3 GDPR - Territorial scope](https://gdpr-info.eu/art-3-gdpr/), [Storage of Payment System Data (6 April 2018)](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11244)) |
@@ -159,11 +159,7 @@ Claims from the meeting and the open questions it raised, checked against primar
 
 | Question | Finding |
 |---|---|
-| Is an employer whose staff are based in one country allowed to run their working knowledge system on a cloud server in another country? (jdg-cr02 DXB Office, unconfirmed) | Unverified. No source was cited for the finding. ([Doing Business in the Middle East: Data Transfers in the UAE and the KSA](https://www.cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2025/03/doing-business-in-the-middle-east--data-transfers-in-the-uae-and-ksa.html), [Data Protection & Privacy 2026 - UAE, Trends and Developments](https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/uae/trends-and-developments/O24528)) |
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5Y8K94XCVC99YQVRSDBMXYR).
+| Is an employer whose staff are based in one country allowed to run their working knowledge system on a cloud server in another country? (jdg-cr02 DXB Office, unconfirmed) | Unverified. No explanation was given for the finding. ([Doing Business in the Middle East: Data Transfers in the UAE and the KSA](https://www.cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2025/03/doing-business-in-the-middle-east--data-transfers-in-the-uae-and-ksa.html), [Data Protection & Privacy 2026 - UAE, Trends and Developments](https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/uae/trends-and-developments/O24528)) |
 
 ## Topics
 
@@ -203,3 +199,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5Y8K94XCVC99YQVRSDBMXYR).

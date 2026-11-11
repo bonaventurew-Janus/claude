@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:22Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn into a one-page POC brochure and a 'POC Journey' document within hours, ahead of Bonaventure Wong's next-day meetings with OUE and Kuo International (the Foo fa"
 topics: [poc-journey, south-point-poc, poc-costing, client-questionnaire, bim-modelling, deployment-timeline, singapore-mcst, free-poc]
 decisions: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-selection, poc-success-criteria-quantified-in-proposal, poc-duration-capped-three-to-six-months, allocate-aws-cost-across-five-singapore-pocs, poc-deployment-timeline-language]
@@ -29,7 +29,7 @@ parent_meeting: 2026-09-01-south-point-poc-collateral-review
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 6140f8dd1bd84f7f
-digest_body_sha: d728cd0f6dc327f5
+digest_body_sha: fbcd8590893faa41
 ---
 
 # POC Journey, Costing and Questionnaire Review — 2 Sep 2026
@@ -142,10 +142,6 @@ Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, cos
   - Search terms: salary basis, labour days, POC cost model, employment cost
   - Evidence: jdg-cr01@janusd.com [20:14]: Yeah, no, no, I'll ask Mike to do that.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43).
-
 ## Topics
 
 - poc-journey
@@ -185,3 +181,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[fireflies]] — recording this session, and blamed for the mis-transcribed name variants in the Prime Radiant
 - [[aws]] — flat monthly platform cost being allocated across the assumed Singapore POCs
 - [[cbre]] — named as the asset operator managing South Point for the owners
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43).

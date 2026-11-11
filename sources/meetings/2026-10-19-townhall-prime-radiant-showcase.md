@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:21:13Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Prime Radiant was shown to the whole company for the first time, and the next step is to lift it off people's laptops onto AWS once a new engineer joins in about twelve days"
 topics: [prime-radiant, ai-native-transition, knowledge-graph, aws-migration, recording-hygiene, agentic-automation, blooms-taxonomy, sit-partnership]
 decisions: [stop-recording-meetings-on-the-room-account, move-prime-radiant-off-laptops-to-aws, sequence-prime-radiant-rollout-behind-the-cloud-version]
@@ -31,7 +31,7 @@ speaker_resolution: inferred
 merged_speaker_ids: [Jona, jdg-cr03 DXB Office (jdg-cr03@janusd.com)]
 people_binding_sha: 0ab9764bd5d099f0
 reparse_requested: people-labels
-digest_body_sha: 1d298428dadd3f0b
+digest_body_sha: 61a04e82024a135f
 ---
 
 # Townhall: Prime Radiant Company Showcase — 19 Oct 2026
@@ -109,9 +109,9 @@ Two working rules came out of it. Stop recording meetings on the JDG-CR03 room a
   - jdg-cr03 DXB Office [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Argued that announcing names does not help, because a room recording stamps every utterance with the room account identity regardless of what is said; the system can only guess, and a guess is marked low confidence. High confidence requires a human to tag the speakers. (41:42, 42:17, 43:03)
   - Agreed: Tagging won. A single room account stamps every person in the room with the same identity and cannot be split afterwards, so the agreed practice is to record on a personal device and tag each speaker in Fireflies after the meeting.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M59C1RQ95RY9X9PEYJEAGF6Y).
+Not checked: the check was tried three times without a result.
 
 ## Topics
 
@@ -172,3 +172,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 1 in action items, 1 in blockers
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M59C1RQ95RY9X9PEYJEAGF6Y).

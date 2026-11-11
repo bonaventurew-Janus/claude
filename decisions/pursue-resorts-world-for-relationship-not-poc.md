@@ -3,18 +3,17 @@ type: decision
 title: "Pursue Resorts World for relationship and Malaysia access, not a POC"
 slug: pursue-resorts-world-for-relationship-not-poc
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-10-19-singapore-pipeline-country-role-review]
-related: []
+related: [bonaventure-wong, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Pursue Resorts World for relationship and Malaysia access, not a POC
 
 ## Decision

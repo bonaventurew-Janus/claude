@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T01:23:02Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account and two unidentified voices on the Dubai room line"
 topics: [singapore-market-entry, keppel-poc, regional-holdco-fundraising, uk-delivery-hiring, prime-radiant, private-equity-knowledge-bank, ip-ownership, certification-and-training]
 decisions: [regional-holding-company-for-fundraising, concentrate-pocs-in-singapore-and-london, hire-for-domain-depth-in-uk-delivery-roles, endura-closed-knowledge-bank-mvp-scope, drop-oman-bitcoin-mining-opportunity]
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steveg, unidentified-jona]
 people_binding_sha: 746fc8d6eaa9ffe2
 reparse_requested: people-labels
-digest_body_sha: 22f05a26eef653f5
+digest_body_sha: c6953ee12185721c
 ---
 
 # CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026
@@ -150,6 +150,10 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
   - Euclid Wong: Suggested the reverse approach - introduce Rosa and the delivery side as consultants who would work the situation with the client's team and give them more information, engaging at a different management level. (46:31, 46:55)
   - Agreed: Joyce Woo goes to Isaac directly on a friendly basis to get his blessing, rather than approaching his reports or sending the delivery team in as consultants. Joyce will email him, copying Jordan and Bonaventure, and ask for coffee while she is in town.
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## External / other-department follow-ups
 
 - [ ] **Scope with Naz and John what Prime Radiant capability can be stood up for Endura.** Owner: [[michael-bruck|Michael Bruck]].
@@ -170,10 +174,6 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
   - Related existing tasks: JLL technology partnership
   - Search terms: JLL, MEOS, financials, AI strategy, call
   - Evidence: **Bonaventure Wong** [83:06]: Can you just take over the, you know, the meos and all those things.
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5TR7FJ5MNM4YBT2ZV4HBQ5Z).
 
 ## Topics
 
@@ -226,3 +226,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email jona@janusd.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5TR7FJ5MNM4YBT2ZV4HBQ5Z).

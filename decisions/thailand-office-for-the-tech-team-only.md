@@ -3,18 +3,17 @@ type: decision
 title: "Thailand is the tech team's office and nobody relocates there"
 slug: thailand-office-for-the-tech-team-only
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-19-singapore-pipeline-country-role-review]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Thailand is the tech team's office and nobody relocates there
 
 ## Decision

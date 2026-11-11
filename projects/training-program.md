@@ -3,7 +3,7 @@ type: project
 title: Training Program
 slug: training-program
 created: 2026-07-27
-updated: 2026-11-04
+updated: 2026-11-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,15 +11,15 @@ sources: [2026-07-27-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-04
-stub_fill_body_sha: a58a0d4dd041fb36
+stub_filled_at: 2026-11-11
+stub_fill_body_sha: db4747983bb10b83
 ---
 
 # Training Program
 
 ## Goal
 
-Build the document list and detail pages that regional delivery teams will use to run client engagements. The training structure itself was settled across several meetings not captured in the available sources; the one grounded data point is that the document list is the artefact delivery teams will actually use day to day.
+Build the document list and detail pages that regional delivery teams will use to run client engagements. The training structure itself was settled across several meetings not captured in the available source; the one grounded data point is that the document list is the artefact delivery teams will actually use day to day.
 
 ## Key decisions
 

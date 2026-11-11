@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:00Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A short, exploratory two-person conversation about turning Rosa's tacit solution-architecture expertise into a reusable, AI-delivered knowledge asset"
 topics: [tacit-knowledge-capture, solution-architecture, context-engineering, knowledge-management, ai-augmented-delivery, tree-search, mobile-field-capture, keppel]
 decisions: []
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 4
-digest_body_sha: a01a0defd280daab
+digest_body_sha: c2a4298f1e4d1687
 ---
 
 # From Tacit Expertise to Scalable Knowledge — 10 Jun 2026
@@ -80,10 +80,6 @@ A short, exploratory two-person conversation about turning Rosa's tacit solution
 - How much research is enough - what tells the system it has gathered sufficient context to stop and answer?
 - In the Keppel model, does the senior solution architect stay in an oversight and training role while the AI performs assessments directly, or is the expert's direct involvement replaced?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9NDR4PFQAS6AMK8EW6CXX).
-
 ## Topics
 
 - tacit-knowledge-capture
@@ -111,3 +107,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 2: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9NDR4PFQAS6AMK8EW6CXX).

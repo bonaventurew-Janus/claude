@@ -3,18 +3,17 @@ type: decision
 title: "The Singapore head of commercial is an asset manager, not a salesperson"
 slug: head-of-commercial-profile-is-an-asset-manager
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # The Singapore head of commercial is an asset manager, not a salesperson
 
 ## Decision

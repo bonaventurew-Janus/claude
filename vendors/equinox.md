@@ -6,8 +6,8 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-14-ceo-roundtable, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
-related: []
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-14-ceo-roundtable, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-10-cto-update-funding-and-platform-moves, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md, sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md]
+related: [2026-11-10-finance-cash-runway-bridge-financing, 2026-11-10-cto-update-funding-and-platform-moves]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -37,3 +37,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
+- [[sources/meetings/2026-11-10-cto-update-funding-and-platform-moves|2026-11-10-cto-update-funding-and-platform-moves]] — `sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md`
+- [[sources/meetings/2026-11-10-finance-cash-runway-bridge-financing|2026-11-10-finance-cash-runway-bridge-financing]] — `sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md`

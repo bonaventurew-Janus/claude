@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T13:22:32Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Almost none of this meeting was recorded, and that is the most important thing on the page: Fireflies captured ten short utterances out of a 19.8-minute in-room session at the Janus Dubai office, and stamped every one of them with the shared conference-room device account 'jdg-cr02 DXB Office', so n"
 topics: [approval-request, it-support-specialist-hiring, standardised-technical-assessment, it-ops, dxb-room-recording, transcript-degradation]
 decisions: []
@@ -34,7 +34,7 @@ meeting_qa_score: 0.95
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
 related: [fireflies]
-digest_body_sha: c8b536e4cd1c3e65
+digest_body_sha: afd4f8a00a72e020
 ---
 
 # IT Ops Approval Request and Candidate Assessment — 8 Apr 2026
@@ -61,9 +61,9 @@ No option was closed, no owner was named, no task was assigned and no date was s
 - **In-house IT support assessment.** Described as active work and nothing more. Development of a standardised in-house technical assessment for IT support specialist candidates is said to be under way, with no owner, scope or date following it.
 - **Recording quality.** One room device, ten utterances captured. Every line carries the shared 'jdg-cr02 DXB Office' label, so the session ends with nothing attributable and nothing decided.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621HD1716).
+The meeting parser listed no checkable claims.
 
 ## Topics
 
@@ -85,3 +85,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621HD1716).

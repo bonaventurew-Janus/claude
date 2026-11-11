@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:13Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams"
 topics: [investor white paper, case study anonymisation, market positioning, candidate screening, marketing hiring, singapore roundtable, website launch, fundraising, certification programme]
 decisions: [single-unified-candidate-screening-process, white-paper-drop-pag-wanda-case-study, position-as-domain-specialist-not-platform-builder, move-joyce-woo-to-investor-relations, certification-mandatory-singapore-pilot]
@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 523a51fccf7a80a1
-digest_body_sha: b5032bab8745e242
+digest_body_sha: 02e202bde3f076bb
 ---
 
 # CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026
@@ -153,10 +153,6 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 - Should the investor white paper's case study be an anonymised version of the PAG-Wanda transaction, the public-domain Blackstone-Hilton deal, or a reframing away from real estate towards the acquire-improve-exit journey generally? (Andrew Soane)
 - How much of the mechanics of the Janus AI model should the public website explain while the model and its commercial packaging are still being worked out internally? (Andrew Soane)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYGEBCQXVGJ4NMAJE16TEXN1).
-
 ## Topics
 
 - investor white paper
@@ -215,3 +211,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 6 in action items, 1 in blockers, 7 in decisions, 2 in findings, 4 in long horizon, 4 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYGEBCQXVGJ4NMAJE16TEXN1).

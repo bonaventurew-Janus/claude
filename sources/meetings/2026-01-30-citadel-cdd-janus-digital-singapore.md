@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:57Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Citadel Corporate Services could not run the client due diligence identity check for Janus Digital Singapore: Bonaventure Wong did not have his passport to hand, so Germaine Goh moved the whole session to the following Monday at 12:00 in his local time and undertook to send a confirming email with a"
 topics: [client-due-diligence, citadel-corporate-services, janus-digital-singapore, passport-verification, ai-notetaker-on-external-calls, microsoft-teams, session-rescheduled]
 decisions: []
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: missing_transcript
 fact_checked_at: 2026-11-06
 fact_checked_claims: 2
 related: [citadel, janus-digital-singapore, citadel-corporate-services]
-digest_body_sha: 5876100ae6ba7dce
+digest_body_sha: dd1fd433e0aad7cd
 ---
 
 # Citadel CDD Session - Janus Digital Singapore — 30 Jan 2026
@@ -106,10 +106,6 @@ Claims from the meeting, checked against primary sources on 6 Nov 2026. Legal an
 | A corporate service provider's client due diligence session requires the individual being verified to have their passport with them during the call (Germaine) | Wrong. No AML rule makes a passport, or live presentation of one, mandatory. The UK Money Laundering Regulations 2017 reg 28 require identity to be verified using documents or information "obtained from a reliable source which is independent of the person whose identity is being verified", and expressly allow an electronic identification process instead, so a national ID card, driving licence or certified digital ID can serve. Asking for a passport on camera is common practice, not a legal requirement; which evidence suffices depends on the jurisdiction, the supervisor and the customer's risk rating. ([The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, reg 28](https://www.legislation.gov.uk/uksi/2017/692/regulation/28)) |
 | The Fireflies AI notetaker joins automatically every time a meeting is run on Microsoft Teams (Gwendolin) | Partly right. Calendar sync enables auto-join, but it is not unconditional. As of 2026-11-06 the Fireflies help centre documents an "Auto-join calendar meetings" toggle with a dropdown — all meetings with a web-conference link, only meetings you own, only meetings with teammates, or only when fred@fireflies.ai is invited — plus recording and restriction rules that override those settings. It also follows the calendar of the Fireflies account holder who connected it, which is not necessarily the meeting organiser. ([How to set Fireflies to join only meetings you want](https://guide.fireflies.ai/articles/3978936124-how-to-set-fireflies-to-join-only-meetings-you-want), [Microsoft Teams integration](https://fireflies.ai/integrations/videoconferencing/microsoft-teams)) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KG6Y1PTBZ1AVFXBA6VZR9DWR).
-
 ## Topics
 
 - client-due-diligence
@@ -134,3 +130,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[fireflies]] — the auto-joining note-taker Citadel mistook for its invited participant, then agreed to leave in the call
 - [[microsoft-teams]] — platform the CDD session was hosted on, and the one Citadel blamed for the unexplained participant
 - zoom — Gwendolin Lee's usual conferencing tool, which is why the Teams behaviour was unfamiliar to her
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KG6Y1PTBZ1AVFXBA6VZR9DWR).

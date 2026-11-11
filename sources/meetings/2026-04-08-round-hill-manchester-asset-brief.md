@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:45Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look "
 topics: [round-hill-capital, manchester-apartment-asset, real-estate-operating-income, pre-poc-assessment, data-questionnaire, energy-and-operating-cost, uk-property-certification, client-pipeline]
 decisions: [round-hill-manchester-pre-poc-scope, round-hill-manchester-data-questionnaire]
@@ -36,7 +36,7 @@ meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 related: [round-hill, manchester-asset, round-hill-capital]
-digest_body_sha: 2f600524a6c6b330
+digest_body_sha: 520c0d2df5ff82be
 ---
 
 # Round Hill Manchester Asset Brief — 8 Apr 2026
@@ -111,10 +111,6 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 - Will Round Hill engage Janus through the fund, or will Michael Bickford come in personally in his own capacity? (Bonaventure Wong)
 - Which UK certifications or registrations does a Manchester apartment building need or benefit from in order to attract higher-value tenants?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67).
-
 ## Topics
 
 - round-hill-capital
@@ -144,3 +140,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Jdg Cr01 Dxb Office: could be more than one person; candidates: `jdg-cr01`, `jdg-cr02`, `jdg-cr03-dxb-office`. 'jdg cr01 dxb office' is close to 3 people: jdg-cr01, jdg-cr02, jdg-cr03-dxb-office.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67).

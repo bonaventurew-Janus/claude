@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:35Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital
 topics: [recruiting, singapore commercial hire, reit asset management, platform demo, go-to-market, noi and valuation, esg and scope 3, pilots and partnerships]
 decisions: []
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.86
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 reparse_requested: people-labels
-digest_body_sha: 27bd124e1e9da4f1
+digest_body_sha: c101d5431bf14378
 ---
 
 # Singapore Country Head of Commercial Interview — 29 Oct 2026
@@ -95,9 +95,9 @@ Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of
 - **Candidate fit.** Bonaventure framed the role as relationship-building and transformation rather than sales and said the candidate's REIT asset-management experience would be a good match; no role scope, compensation, process or timeline was discussed.
 - **Commercial posture restated at the end.** Janus Digital funds the POCs in Singapore and London, runs an outcome-based share (operator keeps 70%, Janus Digital keeps 30%), and holds its investor base and model country by country for data sovereignty.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M62MA5D6N2GW9G4JE4S8AHVT).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -148,3 +148,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Carl: not identified. First name only (Carl); no page, and a first name is not enough to create one.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M62MA5D6N2GW9G4JE4S8AHVT).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:25:45Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital will approach the Singapore Institute of Technology with a purpose-written proposal rather than its standard introductory deck, and will work SIT first before opening the National University of Singapore through Winston, the contact who brought both leads in"
 topics: [Singapore Institute of Technology, NUS, university partnership, living lab, certification, talent pipeline, Prime Radiant, BDO]
 decisions: [approach-sit-alongside-nus-as-the-first-universities, write-the-sit-proposal-before-opening-nus, write-a-bespoke-sit-brief-not-the-standard-deck, lead-the-university-offer-with-a-living-lab, give-university-students-the-certification-free, keep-prime-radiant-internal-until-commercialised]
@@ -32,7 +32,7 @@ fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
 related: [singapore-institute-of-technology]
-digest_body_sha: 46d442693d988f6f
+digest_body_sha: 9e2e487842e8f169
 ---
 
 # SIT and NUS University Partnership Strategy — 16 Oct 2026
@@ -186,10 +186,6 @@ Claims from the meeting, checked against primary sources and the vault on 7 Nov 
 | A university summer course sent student groups to audit four or five buildings and produced about 10% energy savings over the summer, using Excel for the analysis then and AI tools now (Joyce Woo (Fireflies label; the voice describing a Chinese university programme), unconfirmed) | Partly right. The 10% figure is a credible order of magnitude, but nothing confirms it for this programme design. The US environmental regulator's schools guidance states that "ten percent can be saved by implementing low-cost measures", with more than 30% of school energy use wasted - which is what a walk-through audit typically surfaces. No source documents a university summer programme auditing four or five buildings and delivering around 10% savings within one summer; realised savings also depend on the building owner implementing the measures and on a full year of metered data to confirm them. ([K-12 Schools](https://www.energystar.gov/buildings/resources-audience/k-12-schools)) |
 | A CAD/CAM vendor had its equipment installed at London College of Fashion and students graduated certified on it, so they could put the certification on their CV, and the employers they applied to ran either that equipment or a competitor's (Joyce Woo (Fireflies label; the voice describing a 20-year CAD/CAM career), unconfirmed) | Confirmed. This is an established vendor practice in fashion and design education. A leading fashion CAD/CAM vendor runs a certified education partner programme with around thirty partner institutes worldwide; certified schools describe themselves as vendor-education-certified, teach on the vendor's pattern-making, marker-making and design software, and let students install the programs on their own machines for the duration of the course. Graduates therefore arrive at employers already trained on that vendor's system, which is the stated purpose of the partnerships. ([Lectra Education](https://www.scuolavitali.com/lectra-education/?lang=en), [Lectra's Education Program](https://www.modartech.com/en/lectras-education-program/)) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M51VBSJ4FZS4SSW22PSW1J3R).
-
 ## Topics
 
 - Singapore Institute of Technology
@@ -241,3 +237,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 4 in action items, 2 in blockers, 4 in decisions, 3 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M51VBSJ4FZS4SSW22PSW1J3R).

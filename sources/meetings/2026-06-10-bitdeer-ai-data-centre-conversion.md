@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:59Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "An exploratory first-contact meeting between the Janus side (the recording's organiser email is bonaventurew@janusd.com) and a commercial representative of Bitdeer Technologies Group about Bitdeer's AI data-centre conversion programme"
 topics: [bitdeer, ai-data-centre-conversion, iot-digital-twin, esg-sustainability-reporting, data-centre-operations, malaysia-expansion, partnership-exploratory, entity-structure]
 decisions: []
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: other
 meeting_qa_version: 1
 related: [bitdeer]
-digest_body_sha: ffc6fda1dbdce0e3
+digest_body_sha: d4691e2a08299225
 ---
 
 # Bitdeer AI Data Centre Conversion Partnership Exploration — 10 Jun 2026
@@ -104,10 +104,6 @@ An exploratory first-contact meeting between the Janus side (the recording's org
 - Does the operating-data and ESG platform produce enough measurable technical and valuation benefit at Bitdeer's AI conversion sites to justify a commercial engagement?
 - For Bitdeer's leased Malaysian sites in Kuala Lumpur and Johor, can the platform engage through Bitdeer as operator, or must it go through the third-party data-centre owner?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9GV8K2D04M8Q875D4C1W7).
-
 ## Topics
 
 - bitdeer
@@ -144,3 +140,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 3: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9GV8K2D04M8Q875D4C1W7).

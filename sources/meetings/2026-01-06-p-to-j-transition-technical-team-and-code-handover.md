@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:47Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong signed off the first concrete shape of the Persagy-to-Janus transition: four Persagy delivery staff move to Dubai on the Janus payroll after passing Janus HR interviews, and roughly ten Persagy developers stay in Chengdu on an 18-month joint R&D programme that Janus funds at about U"
 topics: [persagy transition, technical team transfer, joint r&d funding, code handover, translation and documentation, singapore entity, ai-native operating model, commercial model]
 decisions: [persagy-delivery-staff-go-through-janus-hr-interviews, rotate-senior-digital-twin-engineers-monthly, pair-persagy-engineers-with-a-singapore-hired-double, janus-takes-delivery-documentation-in-english-only, recruit-mandarin-proficient-technical-writer-in-singapore, rosa-office-does-qa-not-documentation-production, persagy-staff-get-no-janus-infrastructure-access, no-code-handover-before-an-agreed-feature-freeze, transfer-source-code-offline-from-tencent-cloud-to-aws, standardise-on-one-git-platform-for-everyone, deliver-current-key-accounts-the-legacy-way, set-up-the-singapore-entity-as-the-contracting-hub, slack-is-the-company-wide-communication-platform, janus-covers-living-costs-for-inbound-persagy-staff]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 78b12ce3df2bb949
 related: [p-to-j-transition, persagy]
-digest_body_sha: 1a7cb6f2161c2751
+digest_body_sha: e911ba1a7a397789
 ---
 
 # P to J Transition: Technical Team and Code Handover — 6 Jan 2026
@@ -180,6 +180,10 @@ The code handover route is settled: the building digital twin platform freezes o
   - Bonaventure Wong: Sees Hong Kong mainly as a market where an investor could be brought on board, questions what key accounts it offers, and prefers Dnata and Dubai because that covers 143 airports against Hong Kong's one. (55:48, 56:26)
   - Not settled: Rosa will cover the online meeting for now; Bonaventure wants to know what key accounts Hong Kong would bring and prefers focusing on Dnata and Dubai. Depends on whether an investor or key account can be attached to Hong Kong.
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## External / other-department follow-ups
 
 - [ ] **Send the four Persagy delivery candidates' CVs to Janus HR.** Owner: [[rosa-wu|Rosa Wu]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
@@ -255,10 +259,6 @@ The code handover route is settled: the building digital twin platform freezes o
   - Search terms: patent, software copyright, lawyer, UAE, United States filing
   - Evidence: Rosa Wu: We need to apply for this in UAE or in America.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE64WMK83MJZK8GMTDAYVDBQ).
-
 ## Topics
 
 - persagy transition
@@ -297,3 +297,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - gitlab — raised as the Git platform for the transferred code
 - [[github]] — named by Bonaventure when discussing who would handle the upload, alongside AWS
 - [[slack]] — confirmed as the company-wide communication platform, and explicitly withheld from Persagy staff
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE64WMK83MJZK8GMTDAYVDBQ).

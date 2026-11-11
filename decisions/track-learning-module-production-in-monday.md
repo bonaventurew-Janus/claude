@@ -3,19 +3,18 @@ type: decision
 title: Track learning-module blueprints and objectives in Monday.com
 slug: track-learning-module-production-in-monday
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: []
 sources: [2026-10-19-townhall]
-related: []
+related: [emma-mccall]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 attribution: not-recorded
 ---
-
 # Track learning-module blueprints and objectives in Monday.com
 
 ## Decision

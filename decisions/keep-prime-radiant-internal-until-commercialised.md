@@ -3,19 +3,18 @@ type: decision
 title: Keep Prime Radiant internal and lead external conversations with the buildings work
 slug: keep-prime-radiant-internal-until-commercialised
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: []
 sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 attribution: not-recorded
 ---
-
 # Keep Prime Radiant internal and lead external conversations with the buildings work
 
 ## Decision

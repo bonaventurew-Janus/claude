@@ -3,18 +3,17 @@ type: decision
 title: Batch new engineering hires into Thailand
 slug: thailand-as-engineering-hiring-hub
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-10-20-cto-update]
-related: []
+related: [bonaventure-wong, jon-austin]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Batch new engineering hires into Thailand
 
 ## Decision

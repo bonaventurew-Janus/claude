@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:28Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of ambient travel and dinner audio
 topics: [russia-market-entry, platform-pitch, value-share-pricing, prime-radiant, certification-programme, ip-bank, ai-cost-discipline, engineering-hiring]
 decisions: [russia-entry-via-three-building-discovery, per-market-local-model-and-entity, role-based-certification-over-generic-training, cheapest-capable-model-for-scheduled-runs]
@@ -34,7 +34,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: person_merge
 meeting_qa_status: awaiting-curator
-digest_body_sha: dfcffd929feb7d68
+digest_body_sha: b513dbd09e178366
 ---
 
 # Russia Market Pitch and CEO AI Office Sync — 21 Sep 2026
@@ -170,10 +170,6 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 - Should the knowledge platform be multi-tenant or single-tenant, and can a client insist on hosting it on their own infrastructure? (Bonaventure Wong)
 - Can Janus operate in Russia under its own brand, or must it use a white-label or a separately incorporated and listed vehicle? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M31DVJ1Y3PE0MCSZT7X2KF98).
-
 ## Topics
 
 - russia-market-entry
@@ -228,3 +224,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 8 in action items, 1 in blockers, 3 in decisions, 3 in findings, 1 in long horizon, 1 in open questions, 5 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M31DVJ1Y3PE0MCSZT7X2KF98).

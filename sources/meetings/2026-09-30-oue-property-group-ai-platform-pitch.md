@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:32Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore), with Keppel South Central used as the live Singapore reference: a POC started in November 2025 that now runs autonomously and takes 10% off utility consumption on"
 topics: [real-estate-ai, bms-integration, energy-efficiency, hotel-operations, outcome-based-pricing, poc-proposal, oue, keppel-south-central]
 decisions: []
@@ -36,7 +36,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
 related: [keppel-south-central]
 reparse_requested: people-labels
-digest_body_sha: 2cfafa226b05b4b2
+digest_body_sha: 0abb13eef18cb3e7
 ---
 
 # OUE Property Group AI Platform Pitch — 30 Sep 2026
@@ -85,10 +85,6 @@ Janus Digital pitched its physics-based building AI platform to the OUE group (o
 - Which three OUE properties will be released for the discovery audit, and what BMS, utility and contract data access comes with them? (speaker not confirmed)
 - Who are the OUE-side participants recorded only as Speaker 2 and Speaker 3, and who is the 'Adrian' named as handling hotels?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3RJZW8VZ3EQ7F2DC1JBYWYZ).
-
 ## Topics
 
 - real-estate-ai
@@ -128,3 +124,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 7 in findings, 5 in long horizon, 1 in open questions, 1 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3RJZW8VZ3EQ7F2DC1JBYWYZ).

@@ -3,18 +3,17 @@ type: decision
 title: Stop the current BIM hire and restart the search on domain expertise
 slug: redirect-bim-hire-away-from-development-background-candidate
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-20-cto-update]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Stop the current BIM hire and restart the search on domain expertise
 
 ## Decision

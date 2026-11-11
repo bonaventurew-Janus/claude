@@ -6,7 +6,7 @@ slug: 2026-10-08-keppel-mutual-nda-confidentiality-carve-out
 created: 2026-10-08
 recorded_at: "2026-10-08T09:00:00Z"
 captured_by: bonaventure-wong
-attendees: [joyce-woo, unidentified-speaker, ng-wai-hong-legal, unidentified-peter, bonaventure-wong, ming-chao]
+attendees: [joyce-woo, ng-wai-hong-legal, unidentified-peter, bonaventure-wong, ming-chao]
 duration_min: 45
 fireflies_id: 01M44VE8G8P2QQ4NXPSGCDJTFB
 fireflies_url: "https://app.fireflies.ai/view/01M44VE8G8P2QQ4NXPSGCDJTFB"
@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:32:09Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "The Keppel mutual NDA is stuck on a single clause — whether generalised ideas and concepts are excluded from confidential information — and Janus Digital's counsel Peter said on this call that Janus cannot sign the agreement as Keppel's legal counsel Ng Wai Hong has drafted it"
 topics: [mutual nda, confidential information, residuals clause, unaided memory, keppel, ip ownership, consulting agreement, legal negotiation]
 decisions: [janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]
@@ -30,7 +30,8 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-speaker, unidentified-peter]
 people_binding_sha: 15a416c9baf81406
 reparse_requested: people-labels
-digest_body_sha: ed2d74369b7806fa
+non_person_attendees: [unidentified-speaker]
+digest_body_sha: f233a8ec510e3abf
 ---
 
 # Keppel Mutual NDA — Confidentiality Carve-Out Deadlock — 8 Oct 2026
@@ -120,9 +121,9 @@ Brian at Keppel will take all the options to the Keppel business owner (heard as
   - An: Agreed with his counsel that Keppel's internal policies make a direct consultancy appointment a hurdle, but undertook to put every option, including a possible third-party route, to the business owner. (42:09, 42:48, 43:02)
   - Not settled: Janus proposed it and Joyce endorsed it; Keppel's counsel called it premature and Brian confirmed Keppel's internal policy makes it a hurdle without a prior assessment. It depends on what the Keppel business owner decides.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M44VE8G8P2QQ4NXPSGCDJTFB).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -162,3 +163,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 2 in findings
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M44VE8G8P2QQ4NXPSGCDJTFB).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-05T08:20:46Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying to do in Korea, after Michael said the earlier email and teaser were too broad for him to work with"
 topics: [korea market entry, investor introductions, go-to-market, competitive landscape, model domestication, pilot and poc model, partner economics, regional hubs]
 decisions: [korea-entry-approach-financial-investors-first, endura-korea-partner-economics-deferred-until-intros-convert]
@@ -37,7 +37,7 @@ meeting_qa_score: 0.88
 meeting_qa_blocked_on: ambiguous_source
 related: [korea-market-entry, endura]
 reparse_requested: people-labels
-digest_body_sha: a1bb77868664d39f
+digest_body_sha: 3f7ae90926d21b5f
 ---
 
 # Janus Digital Korea Market Entry Call — 29 Oct 2026
@@ -129,9 +129,9 @@ Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying
   - Bonaventure Wong: The references exist and are visitable: roughly ten POC buildings across Singapore and London, six people serving Keppel in Singapore, and a Keppel building that doubles as the lab. He also offered a free private POC as a way for a sceptical counterparty to see it work before committing. (37:36, 42:49, 48:02, 48:39)
   - Not settled: The parties agreed to start with introductions and revisit the raise afterwards; it depends on whether the Korean meetings produce interest off the Singapore and London references.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5Y50PGVQCGZNYRDQSHGFAJC).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -184,3 +184,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - William Aitken: not identified. Curator/QA override: Bonaventure says 'I'm seeing Andrew tomorrow' (09:31) and 'I'm going to speak with Andrew... with regards to Thailand and Taiwan' (44:42); no surname or company is spoken. The vault has at least six A.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5Y50PGVQCGZNYRDQSHGFAJC).

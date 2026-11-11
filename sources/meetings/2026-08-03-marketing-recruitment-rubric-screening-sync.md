@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:15Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assist"
 topics: [recruitment, candidate-screening, scoring-rubric, workable, marketing-hire, ai-tooling, claude-cowork, google-drive]
 decisions: [workable-rubric-as-interim-candidate-screening, benchmark-in-house-rubric-engine-against-workable-top-five]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8d76b13400eaea06
 related: [claude]
-digest_body_sha: 0392825f38fd42eb
+digest_body_sha: 20d6e8de1a9f52b8
 ---
 
 # Marketing Recruitment Rubric Screening Sync — 3 Aug 2026
@@ -109,10 +109,6 @@ Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have
 - How can the roughly 55 candidates who applied through Workable be scored by the in-house rubric engine given Workable blocks mass download? (Bonaventure Wong)
 - Which scoring system becomes canonical for candidate assessment - Workable's built-in AI or the in-house rubric engine? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ3ZB038B9QY57P10BF7E2W5).
-
 ## Topics
 
 - recruitment
@@ -138,3 +134,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[claude-cowork]] — desktop tool Bonaventure wants the recruiters to use; install needs an IT-assisted update
 - [[google-drive]] — delivery mechanism for the CV pack, job description and top-five candidates
 - [[accessify]] — the other sourcing/assessment platform the shortlist was picked from and where the more advanced rubric engine is being built; the name is garbled in the transcript as 'accessify' / 'SSify'
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ3ZB038B9QY57P10BF7E2W5).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:06Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Janus Digital is tightening offboarding because a recent exit left the company carrying an extra month of WeWork Singapore that WeWork will not refund or re-invoice
 topics: [offboarding, onboarding, wework, facilities ownership, airwallex, payroll banking, licensing compliance, cost leakage]
 decisions: [hr-leads-offboarding, wework-account-ownership, central-facilities-contract-register, extend-onboarding-tool-to-offboarding]
@@ -36,7 +36,7 @@ meeting_qa_score: 0.84
 meeting_qa_status: awaiting-curator
 related: [wework]
 reparse_requested: people-labels
-digest_body_sha: a4580dd5f3421cd9
+digest_body_sha: 60676940f72071f0
 ---
 
 # Offboarding Process and Cost Leakage — 22 Oct 2026
@@ -142,6 +142,10 @@ The second half was payroll banking. Banks accept Airwallex salary credits but r
   - jdg-cr01 DXB Office [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Accepts the lead, noting he will be the first person told when a decision to exit someone is made, and proposes working jointly with the WeWork account owner rather than taking it on alone. (08:43, 09:50)
   - Agreed: HR drives it, because HR learns of an exit first and triggers the rest; each country keeps a touch point and the local CEO cross-checks execution. The WeWork account owner and HR agreed to work the exits jointly.
 
+## Fact-check
+
+Not checked: the check was tried three times without a result.
+
 ## External / other-department follow-ups
 
 - [ ] **Build the central WeWork contract register for all countries.** Owner: [[euclid-wong|Euclid Wong]] (not certain).
@@ -152,10 +156,6 @@ The second half was payroll banking. Banks accept Airwallex salary credits but r
   - Parent task: Offboarding and onboarding process tightening
   - Search terms: wework, facilities register, notice period, contract terms, euclid wong
   - Evidence: jdg-cr01 DXB Office [voice 1 of 2]: what is the rule, what is the termination date, what is the notice period, what is the fee?
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5HM3DXR7640CGM56ES5E4GN).
 
 ## Topics
 
@@ -193,3 +193,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email jona@janusd.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5HM3DXR7640CGM56ES5E4GN).

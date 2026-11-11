@@ -37,6 +37,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
+- [[sources/meetings/2026-11-10-cto-update-funding-and-platform-moves|CTO Update: Funding and Platform Moves — 10 Nov 2026]] — Bonaventure Wong is bridging a cash-timing gap while the client pipeline keeps building: a government payment is three weeks late and now… · 2026-11-10
 - [[sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff|CEO Weekly: PHG POC Terms and OUE Hotel Kickoff — 9 Nov 2026]] — Bonaventure Wong is restructuring how Janus takes a prospect into a proof of concept: discovery first with nothing to sign, then a proposal… · 2026-11-09
 - [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
 - [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview — 29 Oct 2026]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
@@ -87,7 +88,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO weekly meeting]] — Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/China transition · 2026-05-19
 - [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
 - [[sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover|P to J Transition: Technical Team and Code Handover — 6 Jan 2026]] — Bonaventure Wong signed off the first concrete shape of the Persagy-to-Janus transition: four Persagy delivery staff move to Dubai on the… · 2026-01-06
-- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|Singapore Country Head Onboarding and Launch Plan — 5 Jan 2026]] — Joyce Woo will join as Singapore country head on a contract whose terms can be negotiated now but whose official start date must fall after… · 2026-01-05
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 
 ## Lessons

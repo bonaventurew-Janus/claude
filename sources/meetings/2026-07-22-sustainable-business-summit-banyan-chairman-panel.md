@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:08Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "This recording is not a Janus internal meeting: it is a roughly 23 minute conference fireside chat at a \"Sustainable Business Summit\", captured on Joyce Woo's account"
 topics: [sustainability, climate-adaptation, esg-retreat, geopolitics, hospitality-industry, family-business-succession, ai-and-jobs, capital-markets]
 decisions: []
@@ -33,7 +33,7 @@ meeting_qa_blocked_count: 3
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
 meeting_qa_status: awaiting-curator
-digest_body_sha: 93a7c49606e3f1ca
+digest_body_sha: b80a1022ed26e648
 ---
 
 # Sustainable Business Summit Panel - Banyan Chairman — 22 Jul 2026
@@ -66,10 +66,6 @@ This recording is not a Janus internal meeting: it is a roughly 23 minute confer
 - **The chairman's operating creed is survival first.** Survival is 90% of success - with the only reliable guide being the company's own values, because in his view neither China nor the US now offers a followable direction on geopolitics, climate or AI. (not certain)
 - An Asian hospitality chairman used Claude as the generic shorthand for frontier AI when arguing that no model can forecast the next 50 years - a small data point on Anthropic brand salience among non-technical senior business leaders in the region. (not certain)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KY46NWD6KN8ZVX15E2HTFSQJ).
-
 ## Topics
 
 - sustainability
@@ -86,3 +82,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Person: [[joyce-woo]] — the recording was captured on her account; sole listed Janus participant
 - Vendor: [[banyan-group]] — the listed hospitality group whose chairman is the panel subject; named by the moderator and referenced via its first Phuket resort and 15,000 associates
 - Concept candidate: Rainbow Tourism — the chairman's named and defined thesis that travel demand is shifting from one-directional Western outbound flows to multi-origin middle-class travel
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KY46NWD6KN8ZVX15E2HTFSQJ).

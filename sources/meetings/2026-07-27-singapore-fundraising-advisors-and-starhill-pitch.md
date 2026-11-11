@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:10Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform positioning"
 topics: [singapore-fundraising, investor-referral-terms, starhill-platform-strategy, keppel, bim-engine, bitdeer-poc, thailand-tech-hub, real-estate-pipeline]
 decisions: [joyce-leads-first-adviser-meeting-alone, starhill-platform-not-vendor-positioning, raise-price-ladder-uk-first-then-double, defer-modelling-and-engineering-hiring]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
 related: [starhill]
-digest_body_sha: a28bf09958d884a8
+digest_body_sha: c3abb37e0398becb
 ---
 
 # Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026
@@ -166,10 +166,6 @@ Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the
 - Which Singapore insurer, if any, will write life policies for UAE-resident insureds, and under what licensing route can they legally be sold in the UAE? (Joyce Woo)
 - How much time and cost has Janus actually saved by running itself AI-natively, and how should that be measured? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B).
-
 ## Topics
 
 - singapore-fundraising
@@ -211,3 +207,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[monday-com]] — being set up as the company's task and project system
 - binance — cited as an example of how deeply AI has been embedded into a consumer product experience
 - remarkable — Bonaventure's daily planning surface, cited in his argument that he does not need an EA
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B).

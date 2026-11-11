@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-10T05:42:50Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global entity in late February or early March, after two to four weeks of training in Dubai"
 topics: [global expansion, singapore market entry, market equity model, outcome-based pricing, esop and compensation, executive hiring, company-in-a-box, ai-native operations]
 decisions: [rotation-hires-contract-to-global-entity, outcome-based-delta-pricing, local-market-equity-funding-model, localised-domains-and-data-per-market, wework-as-default-office-footprint, north-america-entered-last, partner-with-bms-incumbents, per-market-esop-structure, decks-as-internal-communication-standard, assess-staff-on-ai-usage, aws-replatform-of-acquired-technology, free-partner-certification-for-now]
@@ -27,7 +27,7 @@ original_title: Bjorn-Ceo
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: f0a72855fd182d74
-digest_body_sha: 96b5f9dbe05ef041
+digest_body_sha: 12ef7739ef384283
 ---
 
 # CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026
@@ -219,9 +219,9 @@ The model Bonaventure described treats every country as its own startup: a $5 mi
   - Bonaventure Wong: A local national must take the lead and own the market, because credibility and policymaker access cannot be replicated from outside - but he also noticed that key accounts are already opening doors in every market, which weakens the case for boots on the ground. (47:20, 58:32)
   - Not settled: Bonaventure is still weighing a local-national CEO per country against letting key accounts pull Janus in; it depends on how much door-opening Keppel and similar accounts deliver without a local hire.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KECJZM5T4G586ZHVJETR8KYM).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -272,3 +272,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[siemens]] — BMS incumbent Janus would overlay rather than displace
 - [[johnson-controls]] — BMS incumbent Janus would overlay rather than displace
 - [[honeywell]] — cited by Bjorn as an established building-management player in Scandinavia
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KECJZM5T4G586ZHVJETR8KYM).

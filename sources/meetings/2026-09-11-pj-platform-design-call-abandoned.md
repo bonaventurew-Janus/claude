@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:26Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: The scheduled PJ-Platform design session never took place; the recording is roughly eight minutes of a call abandoned before any platform or design content was reached
 topics: [meeting-abandoned, attendee-absence, reschedule, fireflies-speaker-labels, recording-hygiene, shared-room-device, office-of-ceo]
 decisions: []
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_blocked_count: 2
-digest_body_sha: b11f736d063e1d19
+digest_body_sha: 02da30772ac2f5a6
 ---
 
 # PJ-Platform Design (Call Abandoned) — 11 Sep 2026
@@ -61,10 +61,6 @@ The scheduled PJ-Platform design session never took place; the recording is roug
 
 - Recording a multi-person meeting from a single shared room device defeats Fireflies speaker identification; the advice given on the call was for each participant to record from their own phone app or browser session so every voice gets its own speaker label. (not certain)
 - **Steve had been unreachable since the morning of 2026-09-11.** The in-room attendees could not find him, HR's contact attempts had gone unanswered, and his company laptop was still in the office, from which the group concluded he could not be working remotely. (not certain)
-
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M283M4ASVXV3DMNVBVT94VMB).
 
 ## Topics
 
@@ -98,3 +94,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred from context; 7 people are called Steve.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M283M4ASVXV3DMNVBVT94VMB).

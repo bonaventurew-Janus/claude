@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T13:22:41Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure is setting a Q1 deadline: the POCs convert to contracts by end of January, and the certification programme has to be ready before they do"
 topics: [certification-programme, bim-delivery, poc-to-contract, platform-instrumentation, prime-radiant, singapore-uk-rollout, model-agnostic-ai, revenue-unbundling]
 decisions: [bim-near-term-scope-is-blueprint-conversion, build-platform-usage-instrumentation-in-house, in-person-module-support-before-singapore-move, free-certification-for-poc-partner-engineers, decouple-context-layer-in-the-architecture-now]
@@ -39,7 +39,7 @@ fact_checked_at: 2026-11-06
 fact_checked_claims: 12
 related: [certification-programme]
 reparse_requested: people-labels
-digest_body_sha: cffa5e0527822788
+digest_body_sha: 8e87e58c8cf0578c
 ---
 
 # CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026
@@ -220,10 +220,6 @@ Claims from the meeting and the open questions it raised, checked against primar
   - Search terms: pilot module, handover, delivery engineer track, self-service content pipeline
   - Evidence: jdg-cr02 DXB Office [voice 2 of 2] [31:47]: that might be then a good place for me to start working with Michael and Jihad, for them to do the handover
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M58QF0Y3QRKXXJHXNVDSR0EZ).
-
 ## Topics
 
 - certification-programme
@@ -280,3 +276,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email legal@janusd.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M58QF0Y3QRKXXJHXNVDSR0EZ).

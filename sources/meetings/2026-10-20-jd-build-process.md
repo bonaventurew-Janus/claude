@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:03Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure, Michael Long and Matt De Castro Silva walked the end-to-end job-description build and then edited the Regional Lead Investor Relations and Corporate Development description line by line"
 topics: [job descriptions, recruitment process, investor relations, headhunting automation, skills matrix, hiring criteria, prime radiant]
 decisions: [ir-role-mandate-is-investor-relations-first, no-capital-raise-target-in-ir-job-description, proptech-exposure-belongs-to-country-ceo-role, parameter-setting-session-before-a-search-starts]
@@ -32,7 +32,7 @@ meeting_qa_score: 0.85
 meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: revise
 reparse_requested: people-labels
-digest_body_sha: 2ff5b2bc9073936c
+digest_body_sha: edef3b13e12de2ff
 ---
 
 # IR Job Description Build Process — 20 Oct 2026
@@ -124,9 +124,9 @@ The process behind that is a recorded parameter-setting conversation with the hi
   - Bonaventure: Drop it. The line narrows a role that is about owning a region; he has no energy-management experience himself and talks finance rather than technology. The real requirement is comfort discussing things that have not happened yet, so transformation and innovation exposure is what belongs there. (19:31, 19:48, 20:24, 22:01, 23:16)
   - Agreed: The requirement comes out of the IR description and moves to the country CEO role; the IR preferred qualifications ask instead for digital transformation, innovation and experimental-mindset exposure, with the exact wording still to be researched.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5BV66D37CVA0QR39WE268GP).
+Not checked: the check was tried three times without a result.
 
 ## Topics
 
@@ -163,3 +163,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 1 in action items, 1 in long horizon
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5BV66D37CVA0QR39WE268GP).

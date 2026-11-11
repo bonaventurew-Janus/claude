@@ -3,18 +3,17 @@ type: decision
 title: "Run POCs only in Singapore and London, not in every market"
 slug: singapore-and-london-as-regional-poc-hubs
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-20-cto-update]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Run POCs only in Singapore and London, not in every market
 
 ## Decision

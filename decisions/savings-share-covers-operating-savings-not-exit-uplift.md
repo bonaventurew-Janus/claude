@@ -3,18 +3,17 @@ type: decision
 title: "The savings share covers operating savings only, not uplift in exit valuation"
 slug: savings-share-covers-operating-savings-not-exit-uplift
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-07-long-harbour-uk-poc-follow-up]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # The savings share covers operating savings only, not uplift in exit valuation
 
 ## Decision

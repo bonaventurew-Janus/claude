@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:57Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory role after an earlier conversation stalled"
 topics: [iso-compliance, data-sovereignty, ai-agent-as-a-service, singapore-pivot, hybrid-engagement, tech-hiring, data-rating, regulatory-engagement]
 decisions: [move-all-poc-work-from-uae-to-singapore, engage-external-iso-advisor-on-hybrid-basis]
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
 related: [iso-compliance]
-digest_body_sha: a65c05cef4c07ea6
+digest_body_sha: 5bce929000befa3e
 ---
 
 # Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026
@@ -112,10 +112,6 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 - Does an internationally recognised 'data rating' standard or KPI already exist in the ISO or AI standards world, and if not should Janus work with standards bodies to create one? (Christophe Lai Wai)
 - If Dubai technical hiring has not improved by the August decision point, should the tech hub move to Thailand or Malaysia? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK).
-
 ## Topics
 
 - iso-compliance
@@ -144,3 +140,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[slack]] — cited as a richer input channel for agent workflows because its metadata carries time, date and user ID alongside the content
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK).

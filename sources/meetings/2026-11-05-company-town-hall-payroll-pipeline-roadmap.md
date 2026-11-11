@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T05:28:45Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Salaries are late because the company's funds are frozen behind a bank's internal review, and leadership is arranging bridge financing to cover people until it clears; the review has asked nothing for two weeks and the Hong Kong Inland Revenue has not replied"
 topics: [payroll, bridge financing, poc pipeline, product roadmap, uk market entry, singapore, hiring, business continuity]
 decisions: [decouple-janus-digital-stack-into-standalone-products, thailand-as-fallback-base-for-staff]
@@ -37,7 +37,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.74
 reparse_requested: people-labels
-digest_body_sha: e8d53181dd2e45ce
+digest_body_sha: 074bf381764bf030
 ---
 
 # Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026
@@ -111,10 +111,6 @@ Claims from the meeting and the open questions it raised, checked against primar
 | How long the Hong Kong Inland Revenue normally takes to reply to an enquiry of this kind was not known in the room? (jdg-cr03 DXB Office [voice 2 of 4, shared name, unverified], unconfirmed) | Unverified. Not in the vault. The vault holds no page recording how long the Hong Kong Inland Revenue Department normally takes to answer a company enquiry or clearance request. Searches for the Inland Revenue Department, enquiry and clearance turnaround, and the pending payroll enquiry returned only this meeting's own page plus unrelated Hong Kong tax, payroll and listing pages; none gives a response time. |
 | Whether staff can in practice be moved to Thailand at short notice was assumed rather than checked? (jdg-cr03 DXB Office [voice 2 of 4, shared name, unverified], unconfirmed) | Partly answered. There are four main routes, and which is fastest depends on facts the question does not give. The standard route is a Non-Immigrant 'B' visa (3-month single entry or 1-year multiple entry) plus a work permit from the Department of Employment, Ministry of Labour, which must be granted before the person starts work - the Thai employer files the approval request first. Faster options are the BOI route via the One Stop Service Centre for BOI-promoted companies, the SMART Visa for qualifying skilled staff and executives, and the LTR Visa, whose own timeline shows 3 working days initial review, 17 working days qualification endorsement and 3-5 working days for the work permit. Speed therefore hinges on whether the Thai entity is BOI-promoted and on the employee's role and salary; this is general information, not legal advice. ([Non-Immigrant Visa B (for Business and Work)](https://www.mfa.go.th/en/publicservice/non-immigrant-visa-b-for-business-and-work), [LTR Visa Application Timeline](https://ltr.boi.go.th/page/application-timeline.html), [Standard Process for foreigners who wish to work in Thailand](https://image.mfa.go.th/mfa/0/4vomUwch7u/migrate_directory/services-20170627-202707-925273.pdf)) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6N33JGG5TK1Z07HWKT03G95).
-
 ## Topics
 
 - payroll
@@ -161,3 +157,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email c_188b6tkvn9rfeg7hm71ojgmqkef5e@resource.calendar.google.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6N33JGG5TK1Z07HWKT03G95).

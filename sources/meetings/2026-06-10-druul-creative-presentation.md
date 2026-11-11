@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:00Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the Janus Digital rebrand to Bonaventure Wong and Andrew Soane"
 topics: [brand-identity, creative-direction, competitive-analysis, brand-promise, visual-identity, tone-of-voice, druul-creative, janus-positioning]
 decisions: [real-asset-intelligence-tagline]
@@ -34,7 +34,7 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 1
 related: [druul-creative, janus-digital-rebrand]
-digest_body_sha: 496652e102a6acd6
+digest_body_sha: 872a0fc24167c120
 ---
 
 # Druul Creative Brand Concept Presentation — 10 Jun 2026
@@ -120,10 +120,6 @@ Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand str
   - Search terms: brand gap report, competitive analysis, druul, competitor benchmarking, bloomberg
   - Evidence: Andrew Soane: Simon Stewart sent me the, the report. I'll share that with you.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR1TKB0T22MCJN6NHQWAJA7).
-
 ## Topics
 
 - brand-identity
@@ -166,3 +162,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[honeywell]] — excluded from the competitive set as partly an ecosystem partner; Bonaventure questioned the omission
 - [[johnson-controls]] — excluded from the competitive set alongside Honeywell as partly an ecosystem partner
 - google-fonts — both routes constrained to free Google fonts so regional teams do not hit substitution failures
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR1TKB0T22MCJN6NHQWAJA7).

@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-21-marketing-brand-positioning-messaging]
+sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-21-marketing-brand-positioning-messaging, 2026-11-10-cto-update-funding-and-platform-moves]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
 - [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
   - Evidence: detection request). (owner: @bonaventure-wong; horizon: year) - Position Janus as the OS/platform partner that licenses its 'AI native' capability and shares its model with governm
+- [[2026-11-10-cto-update-funding-and-platform-moves]] — `sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md`
+  - Evidence: lign-external-offering-with-customer-data-classification. - **Detach from the incumbent platform partner gradually, not abruptly.** The separation from Persagy (heard in the transc

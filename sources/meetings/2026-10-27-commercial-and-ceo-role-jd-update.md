@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T13:22:44Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: Bonaventure Wong set the hiring direction for two senior roles and split their mandates
 topics: [head of commercial hire, ceo hire, job description, go to market, real estate advisory, digital transformation, candidate sourcing, jll partnership]
 decisions: [head-of-commercial-hires-an-existing-relationship-book, target-client-side-transformation-not-facilities-management, ceo-search-runs-outside-real-estate-on-transformation-profiles, split-commercial-and-ceo-mandates-by-horizon, go-to-market-through-operators-not-direct-to-occupiers]
@@ -36,7 +36,7 @@ meeting_qa_blocked_on: person_merge
 fact_checked_at: 2026-11-06
 fact_checked_claims: 7
 reparse_requested: people-labels
-digest_body_sha: 5cce3685ae7de5a1
+digest_body_sha: d7e510e2c6074497
 ---
 
 # Commercial and CEO Role JD Update — 27 Oct 2026
@@ -147,10 +147,6 @@ Claims from the meeting, checked against primary sources and the vault on 6 Nov 
 | The digital transformation and AI journey inside companies is driven by the CEO (Michael) | Wrong. The most widely cited survey points the other way: in McKinsey's State of AI (1,491 respondents across 101 nations), 28% of those whose organisations use AI said the chief executive is responsible for overseeing AI governance — a minority, not most. CEO ownership is growing and is associated with better results, but in most organisations the AI agenda sits with a technology or functional leader, often jointly. Note the survey asks about governance oversight, which is narrower than who drives the agenda day to day. ([McKinsey: The State of AI 2025](https://boardagenda.com/resources/mckinsey-the-state-of-ai-2025/)) |
 | Private banks and investment banks hire relationship bankers because of the book of clients they already have access to (Bonaventure) | Partly right. True of private banking and wealth management, where a senior banker's client book is genuinely portable: the industry's Protocol for Broker Recruiting exists precisely to let a departing adviser take client names, addresses, phone numbers, email addresses and account titles to a new firm and solicit them, and firms recruit on that basis. It is weaker for investment banking, where a senior banker is hired for relationships and origination ability rather than a transferable book of accounts — mandates sit with the bank and do not move automatically. ([Protocol for Broker Recruiting](https://www.securitieslaw.com/financial-professionals/broker-protocol-faqs/protocol-for-broker-recruiting/), [Broker Protocol Compliance Requirements When Changing Firms](https://www.kitces.com/blog/broker-protocol-recruiting-requirements-for-moving-brokers-to-breakaway-or-go-independent-ria/)) |
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5XXJNAFX64MK15M3BG6A6DC).
-
 ## Topics
 
 - head of commercial hire
@@ -192,3 +188,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Bonaventure Wong: matched on first name only; currently `bonaventure-wong`. Only one person page is called Bonaventure.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5XXJNAFX64MK15M3BG6A6DC).

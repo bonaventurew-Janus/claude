@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:20:51Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "The CBRE call never happened on 7 October: the CBRE guest emailed minutes before the start asking to move it to the same time on Friday 16 October, and Bonaventure Wong accepted the new slot live on the call"
 topics: [CBRE, scheduling, UK market entry, ACRS Capital, partner introduction, calendar ownership]
 decisions: []
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-ricky-bartlett]
 people_binding_sha: 761f835bd64e0f09
 reparse_requested: people-labels
-digest_body_sha: 65c1f3ee933e6b62
+digest_body_sha: e830a9d2e026518d
 ---
 
 # CBRE Intro Call Postponed to — 7 Oct 2026
@@ -70,9 +70,9 @@ Nothing was pitched and nothing was argued; the recording is two minutes of Bona
 - **Janus owns the reissued invite.** William Aitken asked that the reply and the call come from the Janus side, and Bonaventure Wong took both.
 - **Nothing substantive discussed.** The call closed after about two minutes with no pitch, no commercial discussion and no CBRE attendee present.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3QT7103JD32VQ37CZVDKGN6).
+The meeting parser listed no checkable claims.
 
 ## Topics
 
@@ -99,3 +99,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email ricky.bartlett@cbre.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3QT7103JD32VQ37CZVDKGN6).

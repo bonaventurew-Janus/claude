@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:59Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity, Starhill Global Capital (YTL Corporation, circa 43 prime Singapore malls, REIT domiciled in Singapore), and Bitdeer, a large crypto miner that builds its own ASIC "
 topics: [singapore-reit-pipeline, lippo-group, investor-deck, commercial-pricing, poc-gating, bitdeer, keppel, ipo-readiness]
 decisions: [lead-commercial-conversations-at-financial-layer, selective-poc-markets-given-finite-headcount]
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, person_merge, topic_merge"
 meeting_qa_version: 1
 related: [lippo, lippo-group, starhill-global-capital, ytl-corporation, bitdeer]
-digest_body_sha: b4e935f094f77338
+digest_body_sha: 2ce6c452ae804dd5
 ---
 
 # Lippo and Singapore REIT Pipeline Review — 10 Jun 2026
@@ -129,10 +129,6 @@ Bonaventure (in Singapore) walked Andrew through the live institutional pipeline
 - At what point does the contractual clock start for the portfolio connection window that triggers the penalty: at signature, at the start of the POC, or at POC completion? (Bonaventure Wong)
 - Should Janus build the on-device IoT agent and edge layer itself, or ride on chip manufacturers that are already pushing edge compute into their sensors and devices? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTQY5A187TDSZG4C0VEBESBP).
-
 ## Topics
 
 - singapore-reit-pipeline
@@ -165,3 +161,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 - [[honeywell]] — named as the benchmark competitor that is absent from the financial-data layer
 - dev-connect — raised as a fast on-the-fly deployment approach relevant to the IoT agent prototype
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTQY5A187TDSZG4C0VEBESBP).

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:16Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns the learning-track and certification programme"
 topics: [uk-investor-trip, keppel-poc, learning-tracks, certification-programme, bim-onboarding, persona-led-hiring, pj-group-decoupling, ai-strategy-capital]
 decisions: [market-facing-entity-separation-with-independent-audit, hold-no-dilution-stance-in-current-round, keep-poc-delivery-domestic-per-market, build-generic-persona-programmes-not-keppel-specific]
@@ -30,7 +30,7 @@ unresolved_speakers: [unidentified-emmam]
 people_binding_sha: 5da7adbdfe46133f
 related: [certification-programme]
 reparse_requested: people-labels
-digest_body_sha: a7da300c6d2a1042
+digest_body_sha: 1740f596cc6f2516
 ---
 
 # Emma Sync: Learning Tracks and UK Investor Readout — 13 Aug 2026
@@ -138,10 +138,6 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
   - Search terms: learning track, Lysander, solution delivery consultant, format changes, deployment engineer
   - Evidence: Emma: "Lysander has a deadline of next Tuesday to finish his part"
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z).
-
 ## Topics
 
 - uk-investor-trip
@@ -182,3 +178,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 6 in action items, 2 in decisions, 2 in findings, 1 in open questions, 6 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z).

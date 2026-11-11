@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:45Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL positioning, corporate identity and Andrew's onboarding"
 topics: [jll-partnership, technology-partner-positioning, investor-access-map, marketing-onboarding, corporate-identity, ai-tooling-governance, country-operating-model, visa-and-hr]
 decisions: [build-marketing-assets-on-company-claude-account, focus-markets-uk-and-singapore, retitle-visa-contract-to-marketing-executive, defer-janus-logo-redesign-pending-exploration, marketing-runs-centrally-country-ceos-are-ambassadors, keppel-may-workshop-presented-by-ceo-or-marketing-lead]
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "privacy, topic_merge"
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
-digest_body_sha: b1d775f87e6c1273
+digest_body_sha: bcd87d96e2fc91da
 ---
 
 # CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026
@@ -194,10 +194,6 @@ Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of And
   - Search terms: Michael Bruck, marketing skills, templates, Slack onboarding
   - Evidence: Andrew Soane: Someone I can connect with in the next couple of weeks.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNR92RN7Q8JZKKJ3AJY7BC3D).
-
 ## Topics
 
 - jll-partnership
@@ -251,3 +247,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 13 in action items, 1 in blockers, 7 in decisions, 11 in findings, 7 in long horizon, 5 in open questions, 5 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNR92RN7Q8JZKKJ3AJY7BC3D).

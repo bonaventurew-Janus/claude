@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:10Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side, covering infrastructure, delivery org design, and the Keppel commercial model"
 topics: [aws-migration, tencent-cloud-exit, cloud-security, keppel-partnership, poc-commercials, bim-ai-modeling, delivery-org-structure, morgan-stanley]
 decisions: [aws-developer-backdoor-treated-as-housekeeping, tencent-cloud-assets-consolidate-into-aws, single-communication-channel-through-pj, third-party-construction-and-hardware-out-of-janus-scope, no-outsourcing-of-modeling-work, defer-replacing-sister-company-rd-support, no-free-pocs, keppel-white-label-partnership-70-30, da-handled-without-joint-legal-meeting]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 3b812a654f4e248d
 related: [p-to-j-transition, persagy, keppel]
-digest_body_sha: 7c12f396a878955c
+digest_body_sha: 97870cd5c12fccf0
 ---
 
 # P to J Transition CEO Weekly — 27 Jul 2026
@@ -166,10 +166,6 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
   - Search terms: training document list, Emma McCall, training program, delivery roles
   - Evidence: jdg-cr02 DXB Office: Yeah, Maybe 80% finished.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHR4M24RJY7HD47V59DD1Z2).
-
 ## Topics
 
 - aws-migration
@@ -205,3 +201,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[aws]] — target cloud platform under security review and mid-migration
 - [[tencent-cloud]] — legacy cloud still holding the modeling library, test environment, source repository and image storage
 - [[slack]] — floated as the shared channel to make the Keppel relationship feel like one internal team
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHR4M24RJY7HD47V59DD1Z2).

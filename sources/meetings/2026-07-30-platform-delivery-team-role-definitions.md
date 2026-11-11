@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:11Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous week, plus the three generic job descriptions (Project Manager, Digitalization Engineer, Solution Delivery Consultant) rewritten so they can be handed to partners a"
 topics: [platform delivery roles, job descriptions, solution architect, keppel poc, certification design, bim onboarding, partner enablement, training paths]
 decisions: [solution-architect-stays-in-house, solution-architect-sits-with-technical-sales, delivery-role-map-drops-sister-company-block, share-full-pm-job-description-with-keppel, keppel-poc-as-partner-staffing-test-bed, certification-depth-per-delivery-role, keep-financial-data-scope-out-of-solution-architect-jd, de-process-unchanged-until-bim-server-matures]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 5a9cf1092ca12335
 reparse_requested: people-labels
-digest_body_sha: 771e2fe8340beabf
+digest_body_sha: 014b105b56f611fc
 ---
 
 # Platform Delivery Team Role Definitions — 30 Jul 2026
@@ -149,10 +149,6 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 - What inputs will the in-house BIM modelling engine require, and how will that change what the Digitalization Engineer has to collect? (speaker not confirmed)
 - Which external certifications, such as Green Mark, should be mandatory prerequisites for the three delivery roles versus preferred specialisations? (Bonaventure Wong)
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYRX2ASYSP7EQ8VV880ZACCV).
-
 ## Topics
 
 - platform delivery roles
@@ -200,3 +196,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 7 in action items, 4 in decisions, 3 in findings, 1 in long horizon, 1 in open questions, 3 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYRX2ASYSP7EQ8VV880ZACCV).

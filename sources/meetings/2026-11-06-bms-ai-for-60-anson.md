@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:21Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital pitched its AI building-operations platform to PAG for a proof of concept at 60 Anson Road in Singapore, and PAG's Jonathan Yau closed the call by committing to send a simple RFP next week covering how the system works, what PAG has to supply, and the commercial arrangement"
 topics: [PAG, 60 Anson, BMS AI, proof of concept, RFP, shared savings, Singapore, digital twin]
 decisions: [prove-one-building-before-any-pag-portfolio-rollout]
@@ -35,7 +35,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.83
 meeting_qa_status: awaiting-curator
 reparse_requested: people-labels
-digest_body_sha: e3e0d176ed0eb22d
+digest_body_sha: c44b27703fed6900
 ---
 
 # PAG 60 Anson BMS AI Pitch — 6 Nov 2026
@@ -136,9 +136,9 @@ The hour was adversarial. Jonathan rejected the digital-twin and facilities-mana
   - Bonaventure: He accepted the point, agreed the markets and mandates differ, and said Janus only wants to demonstrate the first building because that is what opens the wider discussion. (59:23, 59:48, 57:16)
   - Agreed: No. Both sides settled on proving one building first, with PAG explicitly making no portfolio commitment because its buildings sit in different countries with different considerations.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6NG5VN1CZKHN6YQ01MGEWGF).
+Not checked: the check was tried three times without a result.
 
 ## Topics
 
@@ -183,3 +183,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email jyau@pag.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6NG5VN1CZKHN6YQ01MGEWGF).

@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-10T05:46:25.554026+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
-sources: [2026-11-09-ai-native-ceo-decision-layer-value-metrics]
-related: [prime-radiant]
+sources: [2026-11-09-ai-native-ceo-decision-layer-value-metrics, sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md]
+related: [prime-radiant, 2026-11-10-cto-update-funding-and-platform-moves]
 ---
 
 # How should the company measure the value Prime Radiant delivers, when the work it enables is new in kind rather than the same work done faster?

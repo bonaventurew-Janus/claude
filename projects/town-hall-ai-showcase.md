@@ -3,7 +3,7 @@ type: project
 title: Town Hall Ai Showcase
 slug: town-hall-ai-showcase
 created: 2026-04-06
-updated: 2026-11-04
+updated: 2026-11-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,7 +11,7 @@ sources: [2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-04
+stub_filled_at: 2026-11-11
 stub_fill_body_sha: 6abc6b367bc8e361
 ---
 

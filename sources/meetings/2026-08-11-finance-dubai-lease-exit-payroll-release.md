@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:16Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the deposit and the first two months' rent, has never moved into the space, and is now being pressed for the full amount"
 topics: [dubai-office-lease, lease-exit-negotiation, payroll, airwallex-kyc, vat-portal-access, headcount-planning, market-expansion, operating-model]
 decisions: [dubai-office-lease-exit-posture, executive-chairman-per-market-operating-model]
@@ -27,7 +27,7 @@ original_title: "Finance: Dubai office lease exit, payroll release and headcount
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 813c823f35c8ba02
-digest_body_sha: 074b67d5454f2f7a
+digest_body_sha: 0d879dede922c62d
 ---
 
 # Finance Sync: Dubai Lease Exit and Payroll Release — 11 Aug 2026
@@ -135,10 +135,6 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
   - Search terms: dubai lease, landlord, lease exit, relet
   - Evidence: Bonaventure Wong: So you scratch my back, I'll scratch your back, so to speak.
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZR0SRJJG4RPAF8TM51DVMCZ).
-
 ## Topics
 
 - dubai-office-lease
@@ -167,3 +163,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[wework]] — the company's preferred serviced office provider, contrasted with the disputed landlord
 - amara-tax — VAT portal Ann can no longer access; spelled as heard, likely the UAE EmaraTax portal
 - clara — second portal Bonaventure also cannot access, suggesting a shared cause with the VAT portal lockout
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZR0SRJJG4RPAF8TM51DVMCZ).

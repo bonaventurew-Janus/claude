@@ -18,7 +18,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:15Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "A short 1:1 between Bonaventure Wong and Peter Sawaqed, an external contact, that never reached business substance"
 topics: [external-contact, 1-1, rescheduled-call, transcript-gap]
 decisions: []
@@ -28,7 +28,7 @@ original_title: Peter /Bonaventure
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e79c0cbb500ea607
-digest_body_sha: 9bbbfbcb8f71e577
+digest_body_sha: 0bd2bc6f9509cfb7
 ---
 
 # Peter Sawaqed Call Cut Short, Rescheduled — 5 Aug 2026
@@ -45,13 +45,13 @@ A short 1:1 between Bonaventure Wong and Peter Sawaqed, an external contact, tha
 
 - Propose a new time to Peter Sawaqed for the call that was cut short, since Peter left the timing entirely to Bonaventure. Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by [[peter-sawaqed|peter sawaqed]].
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ34VCQZR56VQ88VGB0PC9VW).
-
 ## Topics
 
 - external-contact
 - 1-1
 - rescheduled-call
 - transcript-gap
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ34VCQZR56VQ88VGB0PC9VW).

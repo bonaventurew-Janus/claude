@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-09T08:20:58Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Janus Digital is down to two finalists for its first in-house Head of Marketing, and most of this 90-minute final-stage interview with Francesca Wright went on what the role has to carry: no marketing headcount in any office outside Dubai, no assumed CRM or SaaS stack, and a brand architecture the J"
 topics: [head-of-marketing-hire, brand-architecture, go-to-market, uk-market-entry, singapore-market, ai-native-operations, outcome-based-pricing]
 decisions: [country-level-janus-digital-brands, keep-the-janus-digital-name, no-marketing-headcount-outside-dubai]
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jdg-cr01, unidentified-frankie-wright, unidentified-francescawright96]
 people_binding_sha: 987a88224c1410f3
 reparse_requested: people-labels
-digest_body_sha: 35fef532092c413e
+digest_body_sha: 453e70e02dedd232
 ---
 
 # Head of Marketing Final-Stage Interview — 15 Oct 2026
@@ -105,9 +105,9 @@ The company pitch doubled as the role brief. Janus Digital positioned itself as 
   - Francesca Wright (speaker unconfirmed): Agreed, framing it as think globally, act locally. Said a data company has to act locally because legislation, security and data standards differ by country, and that keeping the normal logo and identity per country removes the immediate legal and governance objection a global data brand triggers. Warned against separate umbrella brands as confusing. (82:50, 83:32, 85:54, 86:30)
   - Agreed: Both sides converged on country-level brands under one identity (Janus Digital Singapore, Janus Digital United Kingdom), explicitly rejecting separate umbrella brands. Not yet ratified with the marketing function, which does not exist in-house yet.
 
-## Transcript
+## Fact-check
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4X05FHJRK9PFPPEPDVHMWKB).
+Not checked: this meeting is private.
 
 ## Topics
 
@@ -154,3 +154,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email francescawright96@gmail.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4X05FHJRK9PFPPEPDVHMWKB).

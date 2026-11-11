@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:32Z"
 parser_version: 6
-page_layout: 4
+page_layout: 5
 summary: "Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor from a global project-management and quantity-surveying firm (130 offices worldwide, 20+ in China and Hong Kong, about 20 in the US) through the Janus Digital operational building platform, then asked him how to open doo"
 topics: [business-development, singapore-market-entry, public-sector-pipeline, operational-bim, outcome-based-pricing, partner-introductions, nus-academic-partnership, keppel-south-central]
 decisions: []
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_version: 1
 related: [singapore-market-entry]
-digest_body_sha: efbe16c705b53bd2
+digest_body_sha: 8021ed38573a955e
 ---
 
 # Singapore Market Entry Advisory Meeting — 1 Oct 2026
@@ -108,10 +108,6 @@ Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor 
 - Which Singapore statutory body or institution should Janus Digital target first so that one win propagates across its whole project portfolio?
 - Who are the four unlabelled voices in this meeting, and specifically which Janus Digital people attended alongside Joyce Woo?
 
-## Transcript
-
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3TJGAPBCSZFNTRJZVNQGQMC).
-
 ## Topics
 
 - business-development
@@ -146,3 +142,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 4: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3TJGAPBCSZFNTRJZVNQGQMC).
