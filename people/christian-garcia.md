@@ -4,7 +4,7 @@ title: Christian Garcia
 slug: christian-garcia
 created: 2026-10-07
 updated: 2026-10-07
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium

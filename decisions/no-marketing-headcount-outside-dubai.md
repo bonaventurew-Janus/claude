@@ -4,7 +4,7 @@ title: Run marketing centrally from Dubai with no marketing headcount in the ove
 slug: no-marketing-headcount-outside-dubai
 created: 2026-10-15
 updated: 2026-11-10
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: []
 decided_by: []

@@ -4,7 +4,7 @@ title: "Finance, platform engineering, Singapore and the UK get Prime Radiant on
 slug: sequence-prime-radiant-rollout-behind-the-cloud-version
 created: 2026-10-19
 updated: 2026-10-19
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: []
 decided_by: []

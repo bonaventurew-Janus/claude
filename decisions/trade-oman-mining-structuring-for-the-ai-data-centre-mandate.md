@@ -4,7 +4,7 @@ title: Take the AI data centre and bitcoin mining build as the return on structu
 slug: trade-oman-mining-structuring-for-the-ai-data-centre-mandate
 created: 2026-10-12
 updated: 2026-11-10
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

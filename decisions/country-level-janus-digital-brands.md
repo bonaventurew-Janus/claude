@@ -4,7 +4,7 @@ title: Take Janus Digital to market under country-level brands rather than one g
 slug: country-level-janus-digital-brands
 created: 2026-10-15
 updated: 2026-11-10
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: []
 decided_by: []

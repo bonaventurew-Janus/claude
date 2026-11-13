@@ -4,7 +4,7 @@ title: Stop recording meetings on the JDG-CR03 room account and tag speakers in 
 slug: stop-recording-meetings-on-the-room-account
 created: 2026-10-19
 updated: 2026-10-19
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: []
 decided_by: []

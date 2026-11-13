@@ -10,7 +10,7 @@ sources: [2026-01-05-singapore-country-head-onboarding-launch-plan]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 stub_filled_at: 2026-11-10
 stub_fill_body_sha: 7461a63d5238b8ab
 ---

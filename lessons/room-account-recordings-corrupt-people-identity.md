@@ -6,7 +6,7 @@ created: 2026-10-19
 updated: 2026-10-19
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by:
 sources: [2026-10-19-townhall-prime-radiant-showcase, sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md]

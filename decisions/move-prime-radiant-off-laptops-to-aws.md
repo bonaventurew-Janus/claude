@@ -4,7 +4,7 @@ title: Move Prime Radiant off laptops onto AWS
 slug: move-prime-radiant-off-laptops-to-aws
 created: 2026-10-19
 updated: 2026-11-10
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: []
 decided_by: []

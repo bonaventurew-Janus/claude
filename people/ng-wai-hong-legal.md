@@ -4,7 +4,7 @@ title: Ng Wai Hong Legal
 slug: ng-wai-hong-legal
 created: 2026-10-08
 updated: 2026-10-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium

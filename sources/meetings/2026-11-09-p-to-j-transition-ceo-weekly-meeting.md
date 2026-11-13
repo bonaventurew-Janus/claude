@@ -11,8 +11,8 @@ duration_min: 24
 fireflies_id: 01M705C2C1TMNJKNEEA1P53YVM
 fireflies_url: "https://app.fireflies.ai/view/01M705C2C1TMNJKNEEA1P53YVM"
 audience: department
-departments: [office-of-ceo, pm, it-ops]
-dept_scope: [office-of-ceo, pm, it-ops]
+departments: [it-ops, office-of-ceo, pm]
+dept_scope: [it-ops, office-of-ceo, pm]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-10T08:21:13Z"

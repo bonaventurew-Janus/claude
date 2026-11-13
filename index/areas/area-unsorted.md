@@ -38,14 +38,14 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-engineer-certification-programme|Engineer Certification Programme]] (project) — 1 question · 9 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-accessify|Accessify]] (project) — 4 questions · 6 meetings · 1 outcomes
 - [[index/topics/topic-bim-model-engine|Bim Model Engine]] (project) — 10 meetings
+- [[index/topics/topic-learning-tracks-certification-programme|Learning Tracks Certification Programme]] (project) — 7 meetings · 2 lessons · 1 outcomes
 - [[index/topics/topic-uk-market|Uk Market]] (project) — 1 decision · 7 questions · 2 meetings — newest decision: Any DemandLogic deal has to work across every market, not the UK alone (2026-10-22)
 - [[index/topics/topic-aws-migration|Aws Migration]] (project) — 9 meetings
 - [[index/topics/topic-group-ai-tooling-policy|Group Ai Tooling Policy]] (project) — 1 decision · 2 questions · 5 meetings · 1 lesson — newest decision: Point people to existing public tutorials instead of producing training content in-house (2026-01-05)
-- [[index/topics/topic-learning-tracks-certification-programme|Learning Tracks Certification Programme]] (project) — 7 meetings · 2 lessons
+- [[index/topics/topic-keppel-poc-extension|Keppel Poc Extension]] (project) — 1 decision · 6 meetings · 1 lesson · 1 outcomes — newest decision: Formalize the Keppel POC extension with an official letter and working sessions (2026-07-13)
 - [[index/topics/topic-bim-digital-twin|Bim Digital Twin]] (project) — 8 meetings
 - [[index/topics/topic-fairfax-proposal|Fairfax Proposal]] (project) — 1 question · 7 meetings
 - [[index/topics/topic-janus-real-asset-intelligence|Janus Real Asset Intelligence]] (project) — 1 question · 4 meetings · 1 lesson · 1 brief · 1 pulse
-- [[index/topics/topic-keppel-poc-extension|Keppel Poc Extension]] (project) — 1 decision · 6 meetings · 1 lesson — newest decision: Formalize the Keppel POC extension with an official letter and working sessions (2026-07-13)
 - [[index/topics/topic-keppel-singapore-poc|Keppel Singapore Poc]] (project) — 7 meetings · 1 lesson
 - [[index/topics/topic-keppel-south-central|Keppel South Central]] (project) — 5 questions · 3 meetings
 - [[index/topics/topic-keppel-urban-solutions|Keppel Urban Solutions]] (project) — 1 question · 7 meetings
@@ -58,6 +58,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-manchester-asset|Manchester Asset]] (project) — 1 decision · 2 questions · 4 meetings — newest decision: Request Manchester asset data from Round Hill via a structured questionnaire (2026-04-08)
 - [[index/topics/topic-park-tower-knightsbridge-poc|Park Tower Knightsbridge Poc]] (project) — 7 meetings
 - [[index/topics/topic-brand-pillars-message-house|Brand Pillars Message House]] (project) — 4 meetings · 1 lesson · 1 brief
+- [[index/topics/topic-cayman-holding-company-setup|Cayman Holding Company Setup]] (project) — 1 decision · 4 meetings · 1 outcomes — newest decision: Cayman Island Holding Company Setup (2026-06-09)
 - [[index/topics/topic-company-in-a-box|Company In A Box]] (project) — 6 meetings
 - [[index/topics/topic-department-federation|Department Federation]] (project) — 6 meetings
 - [[index/topics/topic-janus-digital-website|Janus Digital Website]] (project) — 5 meetings · 1 lesson
@@ -65,7 +66,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-keppel-bim-certification|Keppel Bim Certification]] (project) — 1 question · 4 meetings · 1 pulse
 - [[index/topics/topic-ai-native-transition|Ai Native Transition]] (project) — 1 question · 4 meetings
 - [[index/topics/topic-bim-modelling-automation|Bim Modelling Automation]] (project) — 3 meetings · 1 lesson · 1 outcomes
-- [[index/topics/topic-cayman-holding-company-setup|Cayman Holding Company Setup]] (project) — 1 decision · 4 meetings — newest decision: Cayman Island Holding Company Setup (2026-06-09)
 - [[index/topics/topic-china-rd-team|China Rd Team]] (project) — 1 decision · 4 meetings — newest decision: Hold the China source-code handover until the restructuring is done (2026-10-19)
 - [[index/topics/topic-company-budget-forecast|Company Budget Forecast]] (project) — 5 meetings
 - [[index/topics/topic-company-website|Company Website]] (project) — 1 question · 3 meetings · 1 lesson
@@ -82,9 +82,11 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-wanda-poc|Wanda Poc]] (project) — 5 meetings
 - [[index/topics/topic-ai-native-saas-product|Ai Native Saas Product]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-ai-native-transformation|Ai Native Transformation]] (project) — 1 decision · 3 meetings — newest decision: Position AI as 10x top-line growth with the same team, never as labour reduction (2026-05-18)
+- [[index/topics/topic-airwallex-xero-multi-entity-accounting|Airwallex Xero Multi Entity Accounting]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-client-roundtable|Client Roundtable]] (project) — 4 meetings
 - [[index/topics/topic-delivery-analyst-program|Delivery Analyst Program]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-druul-rebranding|Druul Rebranding]] (project) — 4 meetings
+- [[index/topics/topic-dubai-office-lease-exit|Dubai Office Lease Exit]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-institutional-memory-wiki|Institutional Memory Wiki]] (project) — 4 meetings
 - [[index/topics/topic-intern-grad-program|Intern Grad Program]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-investor-white-paper|Investor White Paper]] (project) — 4 meetings
@@ -94,16 +96,15 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-round-hill-capital-pitch|Round Hill Capital Pitch]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-round-hill-uk-poc|Round Hill Uk Poc]] (project) — 4 meetings
 - [[index/topics/topic-roundhill-fairfax|Roundhill Fairfax]] (project) — 4 meetings
+- [[index/topics/topic-september-singapore-event|September Singapore Event]] (project) — 1 question · 2 meetings · 1 outcomes
 - [[index/topics/topic-south-point-poc|South Point Poc]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-uk-entity-setup|Uk Entity Setup]] (project) — 3 meetings · 1 lesson
 - [[index/topics/topic-wanda-pilot|Wanda Pilot]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-wanda-project|Wanda Project]] (project) — 4 meetings
 - [[index/topics/topic-white-label-programme|White Label Programme]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-ai-registry|Ai Registry]] (project) — 1 question · 2 meetings
-- [[index/topics/topic-airwallex-xero-multi-entity-accounting|Airwallex Xero Multi Entity Accounting]] (project) — 3 meetings
 - [[index/topics/topic-crm-selection|Crm Selection]] (project) — 1 question · 2 meetings
 - [[index/topics/topic-cross-street-exchange|Cross Street Exchange]] (project) — 2 meetings · 1 outcomes
-- [[index/topics/topic-dubai-office-lease-exit|Dubai Office Lease Exit]] (project) — 3 meetings
 - [[index/topics/topic-internship-program|Internship Program]] (project) — 1 question · 1 meeting · 1 lesson
 - [[index/topics/topic-janus-platform-reit|Janus Platform Reit]] (project) — 3 meetings
 - [[index/topics/topic-janus-website|Janus Website]] (project) — 2 meetings · 1 outcomes
@@ -111,8 +112,8 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-marketing-crm-selection|Marketing Crm Selection]] (project) — 3 meetings
 - [[index/topics/topic-reit-commercialisation|Reit Commercialisation]] (project) — 3 meetings
 - [[index/topics/topic-round-hill-proposal|Round Hill Proposal]] (project) — 2 meetings · 1 outcomes
-- [[index/topics/topic-september-singapore-event|September Singapore Event]] (project) — 1 question · 2 meetings
 - [[index/topics/topic-singapore-entity-spin-up|Singapore Entity Spin Up]] (project) — 1 meeting · 2 outcomess
+- [[index/topics/topic-three-million-safe-raise|Three Million Safe Raise]] (project) — 1 meeting · 1 lesson · 1 outcomes
 - [[index/topics/topic-training-environment|Training Environment]] (project) — 3 meetings
 - [[index/topics/topic-wanda-portfolio|Wanda Portfolio]] (project) — 3 meetings
 - [[index/topics/topic-wheel-of-time-game|Wheel Of Time Game]] (project) — 1 question · 2 meetings
@@ -134,8 +135,8 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-russia-market-entry|Russia Market Entry]] (project) — 1 meeting · 1 outcomes
 - [[index/topics/topic-singapore-marketing-launch|Singapore Marketing Launch]] (project) — 2 meetings
 - [[index/topics/topic-technology-in-housing|Technology In Housing]] (project) — 2 meetings
-- [[index/topics/topic-three-million-safe-raise|Three Million Safe Raise]] (project) — 1 meeting · 1 lesson
 - [[index/topics/topic-training-program|Training Program]] (project) — 1 question · 1 meeting
+- [[index/topics/topic-wheel-of-time|Wheel Of Time]] (project) — 1 meeting · 1 outcomes
 - [[index/topics/topic-world-model-evaluation|World Model Evaluation]] (project) — 1 meeting · 1 outcomes
 - [[index/topics/topic-ai-for-gp-white-paper|Ai For Gp White Paper]] (project) — 1 meeting
 - [[index/topics/topic-bim-model-server|Bim Model Server]] (project) — 1 meeting
@@ -164,7 +165,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-vadec|Vadec]] (project) — 1 meeting
 - [[index/topics/topic-wanda-phase-two|Wanda Phase Two]] (project) — 1 meeting
 - [[index/topics/topic-website-redesign|Website Redesign]] (project) — 1 meeting
-- [[index/topics/topic-wheel-of-time|Wheel Of Time]] (project) — 1 meeting
 - [[index/topics/topic-white-label-product|White Label Product]] (project) — 1 meeting
 - [[index/topics/topic-wonder-board-data-package|Wonder Board Data Package]] (project) — 1 meeting
 

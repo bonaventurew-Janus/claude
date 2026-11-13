@@ -4,7 +4,7 @@ title: "Keep 'automation' out of how Janus describes its deliverables to the cli
 slug: stop-describing-janus-deliverables-as-automation
 created: 2026-10-12
 updated: 2026-10-12
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
