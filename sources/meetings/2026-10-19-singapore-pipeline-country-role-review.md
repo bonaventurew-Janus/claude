@@ -29,11 +29,11 @@ child_meetings: [2026-10-26-singapore-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8579ddeb66947da6
-meeting_qa_blocked_count: 2
+meeting_qa_blocked_count: 5
 meeting_qa_version: 1
-meeting_qa_blocked_on: "ambiguous_source, privacy"
-meeting_qa_score: 0.86
-meeting_qa_at: 2026-11-07T13:26:13Z
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
+meeting_qa_score: 0.84
+meeting_qa_at: 2026-11-13T07:33:12Z
 meeting_qa_status: awaiting-curator
 digest_body_sha: a3721083f421db67
 ---

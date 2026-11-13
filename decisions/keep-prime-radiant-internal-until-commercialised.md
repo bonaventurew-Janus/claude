@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: []
-sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: [bonaventure-wong]
+sources: [2026-10-16-sit-nus-university-partnership-strategy, sources/meetings/2026-11-02-ceo-roundtable.md]
+related: [bonaventure-wong, 2026-11-02-ceo-roundtable]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

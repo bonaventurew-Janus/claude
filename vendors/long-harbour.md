@@ -6,7 +6,7 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-20-cto-update, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-10-07-long-harbour-uk-poc-follow-up]
+sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-20-cto-update, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-10-07-longharbour-follow-up-discussion-janus-digital]
 related: [2026-10-02-janus-digital-long-harbour-teams-meeting, christian-garcia]
 audience: department
 captured_by: bonaventure-wong
@@ -39,7 +39,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 - [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
 - [[sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital|2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`
-- [[sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up|2026-10-07-long-harbour-uk-poc-follow-up]] — `sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md`
+- [[sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital|2026-10-07-longharbour-follow-up-discussion-janus-digital]] — `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
 
 ---
 

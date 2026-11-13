@@ -3,7 +3,7 @@ type: person
 title: henrym@janusd.com
 slug: henry-m
 created: 2026-08-24
-updated: 2026-11-06
+updated: 2026-11-13
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,31 +15,32 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: ea13b03b49f11f39
+profile_at: 2026-11-13
+profile_body_sha: 0650f8d3c83162d6
+profile_inputs_sha: 936a78630554155c
 ---
 
 # Henry M
 
-## Role
+## Profile (kept current by janus-brain)
 
-Internal Janus employee: a platform reliability engineer, introduced as a new joiner at the 2026-07-13 company townhalls. He owns AWS resources and platform/system stability. Sources never give a surname beyond the initial "M"; his Janus identifying alias is henrym@janusd.com. Before joining Janus he worked at Janus's China-based sister company, where he built that company's own parallel version of the Obsidian-based knowledge-base platform.
+Platform reliability engineer at Janus Digital, introduced as a new joiner at the 13 Jul 2026 townhalls. He owns AWS resources and platform stability and works day to day with Rosa Wu. As of 4 Nov 2026 he is on the agreed pathway to rebuild the Persagy platform from source under the janusd.com entity.
 
-## What they do
+- **Role:** Platform reliability engineer · Janus Digital — platform engineering / infrastructure
+- **Relationship to Janus Digital:** Employee — Platform engineering, working under [[jon-austin]]; joined around July 2026, previously at Janus's China-based sister company
+- **Relevance:** High — Owns AWS resources and platform stability, and built much of the Persagy-side DevOps and build pipeline now central to the rebuild-from-source effort.
+- **Works on:** [[aws]] (AWS resources, reliability and cost); [[persagy]] (build pipeline; rebuild from source)
+- **Latest interactions:**
+  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed among the company townhall participants
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+- **Open threads:**
+  - Rebuild the Persagy platform from source under the janusd.com entity (agreed in the 4 Nov 2026 CTO update, with Rosa Wu, Euclid Wong and Andrey Timokhov) ([[persagy]])
+  - Domain-knowledge transfer through the buddy system run by the certification workstream ([[emma-mccall]])
 
-As of 2026-11-05, Henry works on Janus's AWS-hosted platform infrastructure, pairing closely day-to-day with [[rosa-wu]]. In July 2026 he was credited with finding idle AWS resources that were being billed, and by 11 August 2026 he had closed out his part of the initial engineering-hygiene and basics backlog (phase one of [[jon-austin]]'s remediation plan) — around the same time, he and Rosa ran an AWS review session that right-sized disk and CPU settings to a reduced footprint as part of cost optimisation. Jon Austin's technical assessment of him (requested by [[bonaventure-wong]] in early August 2026, after Henry's low English proficiency relative to the largely English-speaking team was raised as a consideration) found deep platform and AWS domain knowledge and well-thought-out written investigation notes, with the language barrier as the main open question; Bonaventure's explicit instruction was to repurpose rather than exit him over it. Through mid-to-late August 2026, Henry — along with Spike — was repeatedly named a domain-knowledge bottleneck, since the wider team depends on his availability; this is why Emma McCall's certification/training workstream was tasked with running a "buddy system" to extract and transfer his (and Spike's) domain knowledge more broadly. Most recently, in the 2026-11-04 CTO update, Jon Austin discovered that Henry had built much of the Persagy-side DevOps and build pipeline and can debug it; Henry is now one of the people (with Rosa Wu, Euclid Wong and Andrey Timokhov) on the agreed pathway to move code ownership into the janusd.com entity and rebuild the [[persagy]] platform from source rather than keep deploying Persagy's compiled Docker images.
-
-## How Janus interacts with them
-
-Henry sits inside the platform-engineering/infrastructure function, working operationally under [[jon-austin]] (who assessed his role fit and briefs him on review findings) and in direct day-to-day pairing with [[rosa-wu]] on AWS operations, reliability and cost work. Because he previously built the sister company's parallel knowledge-base platform, he is treated as a bridge between Janus and the China-based sister company on platform matters. His inherited familiarity with the Persagy build pipeline has also made him central to the technology in-housing/decoupling programme, specifically the rebuild-persagy-platform-from-source-under-janusd effort agreed in the 2026-11-04 CTO update. His concentrated domain knowledge is explicitly flagged as an organisational risk that [[emma-mccall]]'s certification/knowledge-transfer programme is meant to address through a buddy system.
-
-## Related
-
-- [[jon-austin]] — CTO he works under; commissioned and delivered the technical assessment of his fit
-- [[rosa-wu]] — close day-to-day pairing on AWS reliability, cost optimisation and the Persagy pipeline handover
-- [[emma-mccall]] — certification lead tasked with running the buddy system to transfer his domain knowledge
-- [[aws]] — the platform whose resources and stability he owns
-- [[persagy]] — the vendor platform whose DevOps/build pipeline he built and is now helping rebuild from source
-- [[spike-z]] — named alongside him as the other concentrated domain-knowledge bottleneck
+_As of 2026-11-13, from 17 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

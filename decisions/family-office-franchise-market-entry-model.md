@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-03-05-patrimium-family-office-partner-pitch]
+sources: [2026-03-05-patrimium-family-office-partner-pitch, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,8 @@ The partner's value is market access, not capital: a family with a large local r
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos|2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`
+- [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-11-10T05:43:53.864340+00:00"
 captured_by: bonaventure-wong
 raised_by: christian-garcia
-sources: [2026-10-07-long-harbour-uk-poc-follow-up]
+sources: [2026-10-07-longharbour-follow-up-discussion-janus-digital]
 related: [long-harbour]
 ---
 
@@ -36,4 +36,4 @@ Not answered yet. When a later meeting or decision settles it, janus-brain write
 
 ## Sources
 
-- [[2026-10-07-long-harbour-uk-poc-follow-up]]
+- [[2026-10-07-longharbour-follow-up-discussion-janus-digital]]

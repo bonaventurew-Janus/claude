@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
-related: []
+related: [wework]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

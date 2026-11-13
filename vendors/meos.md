@@ -7,11 +7,11 @@ updated: 2026-09-06
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-05-12-marketing-ceo, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-ceo-roundtable, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-27-ceo-roundtable]
+sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-05-12-marketing-ceo, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-ceo-roundtable, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-27-ceo-roundtable, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-related: [keppel, keppel-poc, keppel-bim-certification]
+related: [keppel, keppel-poc, keppel-bim-certification, 2026-10-28-p-to-j-transition-ceo-weekly-meeting]
 ---
 # Meos
 

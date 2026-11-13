@@ -28,6 +28,7 @@ child_meetings: [2026-01-26-keppel-operational-workshop]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 055191978bcc4a5f
+reparse_requested: people-labels
 digest_body_sha: ac7c30c00706ed41
 ---
 

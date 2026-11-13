@@ -9,14 +9,14 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [2026-10-07-long-harbour-uk-poc-follow-up]
+sources: [2026-10-07-longharbour-follow-up-discussion-janus-digital]
 related: [long-harbour]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 kind: external
 identity_source: fireflies-label
-first_seen: 2026-10-07-long-harbour-uk-poc-follow-up
+first_seen: 2026-10-07-longharbour-follow-up-discussion-janus-digital
 organization: long-harbour
 ---
 
@@ -38,7 +38,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Janus context
 
-External contact; first seen in [[2026-10-07-long-harbour-uk-poc-follow-up]] on 2026-10-07, identified by the Fireflies speaker label.
+External contact; first seen in [[2026-10-07-longharbour-follow-up-discussion-janus-digital]] on 2026-10-07, identified by the Fireflies speaker label.
 
 ## Related
 
@@ -47,9 +47,9 @@ External contact; first seen in [[2026-10-07-long-harbour-uk-poc-follow-up]] on 
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-10-07-long-harbour-uk-poc-follow-up]] — `sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md`
+- [[2026-10-07-longharbour-follow-up-discussion-janus-digital]] — `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
 
 ---
 
-_Stub created from meeting [[2026-10-07-long-harbour-uk-poc-follow-up]] on 2026-10-07._
+_Stub created from meeting [[2026-10-07-longharbour-follow-up-discussion-janus-digital]] on 2026-10-07._
 Long Harbour, asset management (cgs@longharbour.co.uk); attended the 2026-10-07 Janus Digital follow-up

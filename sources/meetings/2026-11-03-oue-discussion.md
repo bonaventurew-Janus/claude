@@ -34,12 +34,12 @@ reparse_requested: people-labels
 related: [changi-airport]
 fact_checked_at: 2026-11-05
 fact_checked_claims: 8
-meeting_qa_at: 2026-11-07T08:32:11Z
+meeting_qa_at: 2026-11-12T08:40:19Z
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
-meeting_qa_blocked_count: 3
+meeting_qa_blocked_count: 5
 meeting_qa_status: awaiting-curator
-meeting_qa_score: 0.85
+meeting_qa_score: 0.8
 digest_body_sha: 7bf1c715acc54eb1
 ---
 

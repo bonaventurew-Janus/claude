@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-11-03-oue-discussion]
-related: [oue]
+sources: [2026-11-03-oue-discussion, sources/meetings/2026-11-03-oue-discussion.md]
+related: [oue, 2026-11-03-oue-discussion]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

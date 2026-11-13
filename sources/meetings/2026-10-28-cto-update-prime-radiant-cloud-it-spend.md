@@ -29,6 +29,12 @@ child_meetings: [2026-10-21-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9a99eb6bca7b714c
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
+meeting_qa_version: 1
+meeting_qa_score: 0.82
+meeting_qa_blocked_count: 11
+meeting_qa_at: 2026-11-13T07:33:12Z
+meeting_qa_status: awaiting-curator
 digest_body_sha: 9dcc671dc651b2bf
 ---
 

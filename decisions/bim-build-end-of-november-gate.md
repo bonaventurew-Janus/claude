@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-10-28-certification-programme-ceo-check-in]
-related: [bim-productisation, redirect-bim-hire-away-from-development-background-candidate]
+sources: [2026-10-28-certification-programme-ceo-check-in, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md]
+related: [bim-productisation, redirect-bim-hire-away-from-development-background-candidate, 2026-10-28-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

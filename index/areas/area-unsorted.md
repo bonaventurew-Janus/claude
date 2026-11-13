@@ -2,7 +2,7 @@
 type: index
 title: "Unsorted"
 slug: area-unsorted
-created: 2026-11-10
+created: 2026-11-13
 generated_by: janus-brain
 ---
 
@@ -17,21 +17,21 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-prime-radiant|Prime Radiant]] (project) — 10 decisions · 57 questions · 81 meetings · 2 lessons · 1 presentation — newest decision: Stand up Prime Radiant on the cloud internally before shaping any product (2026-11-10)
 - [[index/topics/topic-certification-programme|Certification Programme]] (project) — 7 decisions · 8 questions · 51 meetings · 4 lessons — newest decision: Measure production time on one clean learning module before committing to the… (2026-10-28)
 - [[index/topics/topic-keppel-poc|Keppel Poc]] (project) — 5 decisions · 8 questions · 52 meetings · 4 lessons — newest decision: Application-security fixes take priority over functional work in the next delivery (2026-10-20)
-- [[index/topics/topic-janus-digital-singapore|Janus Digital Singapore]] (project) — 3 decisions · 7 questions · 34 meetings · 1 lesson · 1 pulse — newest decision: Bonaventure takes ownership of Singapore and Joyce moves to IR and corporate development (2026-10-26)
-- [[index/topics/topic-uk-market-entry|UK Market Entry]] (project) — 1 decision · 1 question · 40 meetings · 3 lessons — newest decision: Hold UK cloud spend until the January POC migration (2026-10-20)
+- [[index/topics/topic-janus-digital-singapore|Janus Digital Singapore]] (project) — 3 decisions · 7 questions · 34 meetings · 4 lessons · 1 pulse — newest decision: Bonaventure takes ownership of Singapore and Joyce moves to IR and corporate development (2026-10-26)
+- [[index/topics/topic-uk-market-entry|UK Market Entry]] (project) — 1 decision · 1 question · 40 meetings · 5 lessons — newest decision: Hold UK cloud spend until the January POC migration (2026-10-20)
 - [[index/topics/topic-capital-raising|Capital Raising]] (project) — 3 decisions · 6 questions · 31 meetings · 3 lessons · 1 outcomes — newest decision: Bonaventure takes the Singapore POCs and Joyce moves to regional corporate development (2026-10-20)
 - [[index/topics/topic-singapore-market-entry|Singapore Market Entry]] (project) — 39 meetings · 3 lessons
 - [[index/topics/topic-keppel-key-account|Keppel Key Account]] (project) — 2 questions · 25 meetings · 3 lessons
-- [[index/topics/topic-p-to-j-transition|P To J Transition]] (project) — 2 questions · 27 meetings
+- [[index/topics/topic-p-to-j-transition|P To J Transition]] (project) — 3 questions · 27 meetings
 - [[index/topics/topic-bim-productisation|Bim Productisation]] (project) — 4 decisions · 1 question · 20 meetings · 1 lesson — newest decision: Decouple the Janus Digital stack so every part earns on its own (2026-11-05)
 - [[index/topics/topic-singapore-poc-programme|Singapore Poc Programme]] (project) — 23 meetings · 1 lesson · 1 outcomes
-- [[index/topics/topic-janus-uk-market-entry|Janus Uk Market Entry]] (project) — 21 meetings · 2 lessons · 1 outcomes
-- [[index/topics/topic-janus-digital-hiring-plan|Janus Digital Hiring Plan]] (project) — 18 meetings · 3 lessons
-- [[index/topics/topic-global-expansion-2026|Global Expansion 2026]] (project) — 19 meetings · 1 lesson
-- [[index/topics/topic-persagy-janus-transition|Persagy Janus Transition]] (project) — 2 decisions · 16 meetings · 2 lessons — newest decision: Application-security fixes take priority over functional work in the next delivery (2026-10-20)
-- [[index/topics/topic-janus-fundraising|Janus Fundraising]] (project) — 12 meetings · 3 lessons
-- [[index/topics/topic-singapore-entity-setup|Singapore Entity Setup]] (project) — 14 meetings · 1 lesson
-- [[index/topics/topic-head-of-marketing-hire|Head Of Marketing Hire]] (project) — 11 meetings · 2 lessons
+- [[index/topics/topic-global-expansion-2026|Global Expansion 2026]] (project) — 19 meetings · 4 lessons
+- [[index/topics/topic-janus-uk-market-entry|Janus Uk Market Entry]] (project) — 20 meetings · 2 lessons · 1 outcomes
+- [[index/topics/topic-janus-digital-hiring-plan|Janus Digital Hiring Plan]] (project) — 18 meetings · 4 lessons
+- [[index/topics/topic-persagy-janus-transition|Persagy Janus Transition]] (project) — 2 decisions · 16 meetings · 3 lessons — newest decision: Application-security fixes take priority over functional work in the next delivery (2026-10-20)
+- [[index/topics/topic-singapore-entity-setup|Singapore Entity Setup]] (project) — 14 meetings · 6 lessons
+- [[index/topics/topic-janus-fundraising|Janus Fundraising]] (project) — 12 meetings · 4 lessons
+- [[index/topics/topic-head-of-marketing-hire|Head Of Marketing Hire]] (project) — 12 meetings · 2 lessons
 - [[index/topics/topic-keppel-south-central-poc|Keppel South Central Poc]] (project) — 1 decision · 11 meetings · 1 lesson — newest decision: Close the Keppel POC against the BCA Green Mark scorecard (2026-07-13)
 - [[index/topics/topic-singapore-hiring|Singapore Hiring]] (project) — 13 meetings
 - [[index/topics/topic-singapore-market|Singapore Market]] (project) — 1 decision · 7 questions · 5 meetings — newest decision: Stop running on one market and get Andrew opening doors across Asia (2026-10-12)
@@ -55,6 +55,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-ai-native-infrastructure|Ai Native Infrastructure]] (project) — 1 question · 6 meetings
 - [[index/topics/topic-iso-compliance|Iso Compliance]] (project) — 7 meetings
 - [[index/topics/topic-iso-programme|Iso Programme]] (project) — 1 question · 5 meetings · 1 brief
+- [[index/topics/topic-manchester-asset|Manchester Asset]] (project) — 1 decision · 2 questions · 4 meetings — newest decision: Request Manchester asset data from Round Hill via a structured questionnaire (2026-04-08)
 - [[index/topics/topic-park-tower-knightsbridge-poc|Park Tower Knightsbridge Poc]] (project) — 7 meetings
 - [[index/topics/topic-brand-pillars-message-house|Brand Pillars Message House]] (project) — 4 meetings · 1 lesson · 1 brief
 - [[index/topics/topic-company-in-a-box|Company In A Box]] (project) — 6 meetings
@@ -62,7 +63,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-janus-digital-website|Janus Digital Website]] (project) — 5 meetings · 1 lesson
 - [[index/topics/topic-janus-global-expansion|Janus Global Expansion]] (project) — 6 meetings
 - [[index/topics/topic-keppel-bim-certification|Keppel Bim Certification]] (project) — 1 question · 4 meetings · 1 pulse
-- [[index/topics/topic-manchester-asset|Manchester Asset]] (project) — 2 questions · 4 meetings
 - [[index/topics/topic-ai-native-transition|Ai Native Transition]] (project) — 1 question · 4 meetings
 - [[index/topics/topic-bim-modelling-automation|Bim Modelling Automation]] (project) — 3 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-cayman-holding-company-setup|Cayman Holding Company Setup]] (project) — 1 decision · 4 meetings — newest decision: Cayman Island Holding Company Setup (2026-06-09)
@@ -70,8 +70,10 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-company-budget-forecast|Company Budget Forecast]] (project) — 5 meetings
 - [[index/topics/topic-company-website|Company Website]] (project) — 1 question · 3 meetings · 1 lesson
 - [[index/topics/topic-group-entity-restructuring|Group Entity Restructuring]] (project) — 5 meetings
+- [[index/topics/topic-iso-certification|Iso Certification]] (project) — 3 questions · 2 meetings
 - [[index/topics/topic-janus-digital-rebrand|Janus Digital Rebrand]] (project) — 5 meetings
 - [[index/topics/topic-jll-technology-partnership|Jll Technology Partnership]] (project) — 1 question · 4 meetings
+- [[index/topics/topic-singapore-engineering-hire|Singapore Engineering Hire]] (project) — 4 meetings · 1 outcomes
 - [[index/topics/topic-singapore-expansion|Singapore Expansion]] (project) — 4 meetings · 1 outcomes
 - [[index/topics/topic-singapore-market-launch|Singapore Market Launch]] (project) — 4 meetings · 1 outcomes
 - [[index/topics/topic-singapore-white-paper|Singapore White Paper]] (project) — 1 question · 3 meetings · 1 outcomes
@@ -86,20 +88,19 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-institutional-memory-wiki|Institutional Memory Wiki]] (project) — 4 meetings
 - [[index/topics/topic-intern-grad-program|Intern Grad Program]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-investor-white-paper|Investor White Paper]] (project) — 4 meetings
-- [[index/topics/topic-iso-certification|Iso Certification]] (project) — 3 questions · 1 meeting
 - [[index/topics/topic-janus-mobile-ios-app|Janus Mobile Ios App]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-janus-website-rebuild|Janus Website Rebuild]] (project) — 3 meetings · 1 lesson
 - [[index/topics/topic-reit-commercialization|Reit Commercialization]] (project) — 4 meetings
 - [[index/topics/topic-round-hill-capital-pitch|Round Hill Capital Pitch]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-round-hill-uk-poc|Round Hill Uk Poc]] (project) — 4 meetings
 - [[index/topics/topic-roundhill-fairfax|Roundhill Fairfax]] (project) — 4 meetings
-- [[index/topics/topic-singapore-engineering-hire|Singapore Engineering Hire]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-south-point-poc|South Point Poc]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-uk-entity-setup|Uk Entity Setup]] (project) — 3 meetings · 1 lesson
 - [[index/topics/topic-wanda-pilot|Wanda Pilot]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-wanda-project|Wanda Project]] (project) — 4 meetings
 - [[index/topics/topic-white-label-programme|White Label Programme]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-ai-registry|Ai Registry]] (project) — 1 question · 2 meetings
+- [[index/topics/topic-airwallex-xero-multi-entity-accounting|Airwallex Xero Multi Entity Accounting]] (project) — 3 meetings
 - [[index/topics/topic-crm-selection|Crm Selection]] (project) — 1 question · 2 meetings
 - [[index/topics/topic-cross-street-exchange|Cross Street Exchange]] (project) — 2 meetings · 1 outcomes
 - [[index/topics/topic-dubai-office-lease-exit|Dubai Office Lease Exit]] (project) — 3 meetings
@@ -116,7 +117,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-wanda-portfolio|Wanda Portfolio]] (project) — 3 meetings
 - [[index/topics/topic-wheel-of-time-game|Wheel Of Time Game]] (project) — 1 question · 2 meetings
 - [[index/topics/topic-wonder-shopping-malls|Wonder Shopping Malls]] (project) — 3 meetings
-- [[index/topics/topic-airwallex-xero-multi-entity-accounting|Airwallex Xero Multi Entity Accounting]] (project) — 2 meetings
 - [[index/topics/topic-capital-land-poc|Capital Land Poc]] (project) — 2 meetings
 - [[index/topics/topic-certification-and-ecosystem-partners|Certification And Ecosystem Partners]] (project) — 2 meetings
 - [[index/topics/topic-china-reits-benchmarking|China Reits Benchmarking]] (project) — 2 meetings

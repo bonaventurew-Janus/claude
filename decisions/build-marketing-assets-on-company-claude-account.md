@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: []
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [claude, claude-projects]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

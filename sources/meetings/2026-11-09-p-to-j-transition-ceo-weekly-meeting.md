@@ -31,6 +31,12 @@ people_binding_sha: c7c342d776e6774b
 related: [p-to-j-transition]
 fact_checked_at: 2026-11-11
 fact_checked_claims: 3
+meeting_qa_score: 0.72
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-13T07:33:12Z
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_blocked_count: 2
 digest_body_sha: 4ab7e51fa8bffca7
 ---
 

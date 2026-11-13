@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [siemens, honeywell]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

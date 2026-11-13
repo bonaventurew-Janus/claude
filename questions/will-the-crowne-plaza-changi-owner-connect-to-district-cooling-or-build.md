@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-10T05:44:15.789501+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
-related: [rixos]
+sources: [2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, sources/meetings/2026-11-03-oue-discussion.md]
+related: [rixos, 2026-11-03-oue-discussion]
 ---
 
 # Will the Crowne Plaza Changi owner connect to district cooling or build its own plant, and where does the saving sit?

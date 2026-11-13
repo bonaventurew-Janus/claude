@@ -2,7 +2,7 @@
 type: index
 title: "Aws"
 slug: topic-aws
-created: 2026-11-10
+created: 2026-11-13
 generated_by: janus-brain
 ---
 
@@ -106,7 +106,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026]] — Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global… · 2026-01-08
 - [[sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover|P to J Transition: Technical Team and Code Handover — 6 Jan 2026]] — Bonaventure Wong signed off the first concrete shape of the Persagy-to-Janus transition: four Persagy delivery staff move to Dubai on the… · 2026-01-06
-- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|Singapore Country Head Onboarding and Launch Plan — 5 Jan 2026]] — Joyce Woo will join as Janus Digital's Singapore country head on terms that can be negotiated now but with an official start date after 30… · 2026-01-05
+- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|Singapore Country Head Onboarding and Launch Plan — 5 Jan 2026]] — Joyce Woo will join as Janus Digital's Singapore country head on terms Bonaventure Wong can agree and paper now, but with an official start… · 2026-01-05
 - [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|Wanda SaaS Deal and White-Label Partnership Strategy]] — A strategy session between the Janus side and its China technology partner covering four blocks: the Wanda mall phase-two commercial deal,… · 2026-01-01
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01
 - [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|Janus Digital Transition and Singapore Trip Sync]] — Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK' (addressed in the room as 'Sue') used this call to line up… · 2025-12-08

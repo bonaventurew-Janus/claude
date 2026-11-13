@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: []
+sources: [2026-04-08-cco-interview-brian-mort-first-round]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,6 +46,7 @@ External contact; first seen in [[2026-04-08-cco-interview-brian-mort-first-roun
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
 
 ---
 

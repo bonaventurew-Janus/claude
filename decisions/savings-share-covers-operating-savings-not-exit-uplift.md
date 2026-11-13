@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-10-07-long-harbour-uk-poc-follow-up]
+sources: [2026-10-07-longharbour-follow-up-discussion-janus-digital]
 related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Long Harbour probed whether the fee would attach to disposal proceeds as well as
 
 ## When
 
-2026-10-07 · meeting [[2026-10-07-long-harbour-uk-poc-follow-up]] · decided by [[bonaventure-wong]]
+2026-10-07 · meeting [[2026-10-07-longharbour-follow-up-discussion-janus-digital]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Long Harbour probed whether the fee would attach to disposal proceeds as well as
 
 ## Sources
 
-- [[sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up|2026-10-07-long-harbour-uk-poc-follow-up]] — `sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md`
+- [[sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital|2026-10-07-longharbour-follow-up-discussion-janus-digital]] — `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`

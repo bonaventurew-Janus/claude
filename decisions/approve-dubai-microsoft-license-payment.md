@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-dubai-office-microsoft-license-approval]
-related: []
+related: [microsoft]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

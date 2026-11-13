@@ -728,3 +728,5 @@ Answer is required:
 - lessons/volume-hiring-needs-one-benchmarked-screen-2f77d8.md -> lessons/volume-hiring-needs-one-benchmarked-screen.md
 - lessons/whole-site-metering-validates-but-cannot-optimise-75e6d3.md
 - lessons/whole-site-metering-validates-but-cannot-optimise-75e6d3.md -> lessons/whole-site-metering-validates-but-cannot-optimise.md
+- sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md
+- sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md -> 2026-10-07-longharbour-follow-up-discussion-janus-digital

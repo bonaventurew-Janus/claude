@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-06-p-to-j-transition-technical-team-and-code-handover, 2026-10-27-ai-native-ceo, 2026-10-19-townhall-prime-radiant-showcase]
-related: []
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-06-p-to-j-transition-technical-team-and-code-handover, 2026-10-27-ai-native-ceo, 2026-10-19-townhall-prime-radiant-showcase, sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md]
+related: [2026-10-19-townhall-prime-radiant-showcase]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

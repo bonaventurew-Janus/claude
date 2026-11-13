@@ -9,7 +9,7 @@ status: resolved
 owner: []
 decided_by: []
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

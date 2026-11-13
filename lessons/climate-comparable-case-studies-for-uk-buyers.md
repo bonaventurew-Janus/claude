@@ -9,7 +9,7 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by:
-sources: [2026-10-07-long-harbour-uk-poc-follow-up]
+sources: [2026-10-07-longharbour-follow-up-discussion-janus-digital]
 related: [janus-uk-market-entry, long-harbour]
 confidence: high
 ---
@@ -38,7 +38,7 @@ The European evidence may show a smaller headline saving than the Asian assets; 
 
 ## Source
 
-- [[2026-10-07-long-harbour-uk-poc-follow-up]]
+- [[2026-10-07-longharbour-follow-up-discussion-janus-digital]]
 
 ## Evidence
 

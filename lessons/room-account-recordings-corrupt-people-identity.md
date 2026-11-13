@@ -9,8 +9,8 @@ audience: department
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: observed
 stated_by:
-sources: [2026-10-19-townhall-prime-radiant-showcase]
-related: [prime-radiant, fireflies-is-the-standard-recording-tool, jdg-cr03-dxb-office]
+sources: [2026-10-19-townhall-prime-radiant-showcase, sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md]
+related: [prime-radiant, fireflies-is-the-standard-recording-tool, jdg-cr03-dxb-office, 2026-10-19-townhall-prime-radiant-showcase]
 confidence: high
 ---
 

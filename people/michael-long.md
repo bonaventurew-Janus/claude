@@ -3,7 +3,7 @@ type: person
 title: Michael Long
 slug: michael-long
 created: 2026-07-28
-updated: 2026-09-28
+updated: 2026-11-13
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,8 +15,33 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-15
 merged_from: [mike-l]
+profile_at: 2026-11-13
+profile_body_sha: fdda8fc9b7ff110a
+profile_inputs_sha: 777c225dba22b436
 ---
 # Michael Long
+
+## Profile (kept current by janus-brain)
+
+HR Manager at Janus Digital, working on recruitment, incentive design and HR tooling for the People function. Recent sources show him attending company-wide and cross-team meetings, including the Prime Radiant showcase, the SIT and NUS university partnership discussion and the offboarding process meeting.
+
+- **Role:** HR Manager · Janus Digital — HR / People team
+- **Relationship to Janus Digital:** Employee — HR / People team; takes recruitment and incentive-design work delegated by [[bonaventure-wong]]; works with [[theresa-wong]] in HR (as of 2026-07-28)
+- **Relevance:** Medium — Runs recruitment specs, long-term incentive structuring and HR tooling for the People function, and attends the company townhalls and offboarding discussions.
+- **Works on:** [[intern-grad-program]] (Singapore intern/graduate program); [[keppel]] (Keppel candidate CVs for HR platform test); [[michael-bruck]] (Workable and AI/IT tooling policy review); [[andrew-soane]] (marketing hire and LinkedIn employer branding); [[peter-sawat]] (long-term incentive structuring with legal)
+- **Latest interactions:**
+  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
+  - 2026-10-27 · [[2026-10-27-commercial-and-ceo-role-jd-update|Commercial and CEO Role JD Update — 27 Oct 2026]]
+  - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — attended the offboarding process and cost-leakage discussion
+  - 2026-10-20 · [[2026-10-20-jd-build-process|IR Job Description Build Process — 20 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+- **Open threads:**
+  - Review the Workable applicant-tracking adoption against the AI/IT tooling policy with [[michael-bruck]] ([[michael-bruck]])
+  - Collect Keppel candidate CVs to run through the Janus HR platform as its first commercialisation test ([[keppel]])
+  - LinkedIn employer-branding push, planned with [[andrew-soane]] ([[andrew-soane]])
+  - Add IT security and phishing-awareness reminders to onboarding material
+
+_As of 2026-11-13, from 18 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -82,37 +107,3 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 - [[2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
 - [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
 - [[2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`
-
-## Merged Identity Notes
-
-### Merged from people/mike-l.md
-
-# mikel@janusd.com
-
-## Role
-
-Not confirmed. The 2026-09-15 UK recruitment meeting notes tentatively identify the Dubai recruitment lead room account (jdg-cr02, DXB office) as "most likely Mike L", but the source itself flags this with low owner confidence, and a separate open question in the same meeting asks which of the two Dubai attendees — Matt or Mike L — actually owns the UK and marketing head-hunting actions agreed there.
-
-## Org / affiliation
-
-Internal Janus teammate (`mikel@janusd.com`), apparently based out of the Dubai office.
-
-## What they do
-
-Possibly involved in UK/marketing recruitment and head-hunting actions, per the 2026-09-15 meeting — but the source leaves open whether Mike L or "Matt" owns these actions, and whether Mike L is the Dubai recruitment lead.
-
-## Janus context
-
-Attended multiple company townhalls (2026-08-24, 2026-08-31) covering Keppel pipeline, UK pipeline, and global hiring topics, and was discussed (not confirmed present) in the 2026-09-15 UK recruitment / senior marketing hire meeting in connection with Dubai-side hiring ownership and coordinating with [[theresa-wong]] on how HR runs the senior marketing recruitment.
-
-## Related
-
-- [[theresa-wong]]
-
-## Sources
-
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

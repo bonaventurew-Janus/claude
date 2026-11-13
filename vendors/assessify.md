@@ -6,8 +6,8 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 confidence: low
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-10-20-jd-build-process]
-related: []
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-10-20-jd-build-process, sources/meetings/2026-10-20-jd-build-process.md]
+related: [2026-10-20-jd-build-process]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

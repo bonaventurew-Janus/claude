@@ -28,10 +28,12 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 97cb95f483332314
 meeting_qa_version: 1
-meeting_qa_score: 0.85
-meeting_qa_at: 2026-11-07T08:32:11Z
-meeting_qa_status: revise
+meeting_qa_score: 0.86
+meeting_qa_at: 2026-11-13T07:33:12Z
+meeting_qa_status: awaiting-curator
 reparse_requested: people-labels
+meeting_qa_blocked_on: person_merge
+meeting_qa_blocked_count: 1
 digest_body_sha: edef3b13e12de2ff
 ---
 

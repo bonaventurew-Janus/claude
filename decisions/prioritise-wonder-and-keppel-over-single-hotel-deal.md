@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
-related: []
+related: [wonder, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

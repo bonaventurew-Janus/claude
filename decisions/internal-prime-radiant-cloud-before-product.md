@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
-sources: [2026-11-10-cto-update-funding-and-platform-moves]
-related: [prime-radiant]
+sources: [2026-11-10-cto-update-funding-and-platform-moves, sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend.md]
+related: [prime-radiant, 2026-10-28-cto-update-prime-radiant-cloud-it-spend]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

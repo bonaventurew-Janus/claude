@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: [persagy-janus-transition, janus-fundraising, global-expansion-2026, uk-market-entry]
+related: [persagy-janus-transition, janus-fundraising, global-expansion-2026, uk-market-entry, tencent, sequoia-china, adgm]
 confidence: high
 ---
 

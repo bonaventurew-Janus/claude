@@ -3,7 +3,7 @@ type: person
 title: Emma McCall
 slug: emma-mccall
 created: 2026-06-03
-updated: 2026-11-06
+updated: 2026-11-13
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,40 +13,35 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: eec736c21e31feb5
+profile_at: 2026-11-13
+profile_body_sha: 7d09fefc017c4870
+profile_inputs_sha: dac66795808a2582
 ---
 
 # Emma McCall
 
-## Role
+## Profile (kept current by janus-brain)
 
-Head of Training & Certifications at Janus. The role title is stated directly in the sources (e.g. the 2026-09-28 roundtable digest identifies her as "Head of Training and Certifications" when explaining why a certification answer was routed to her). She introduced herself at the 2026-06-29 townhall on her first day, having joined Janus on Monday 29 June 2026 after nine years at [[honeywell]] in training and certification. Although the frontmatter on this page still carries a stale `person_status: external` tag, the sources consistently treat her as internal staff — she has her own onboarding and e-learning enrolment, sits in the office-of-ceo/Dubai-side roster, and holds a recurring CEO-to-training 1:1 sync with [[bonaventure-wong]] (e.g. [[2026-08-27-certification-programme-ceo-sync]], [[2026-10-28-certification-programme-ceo-check-in]]). As of September 2026 she is grouped with [[steve-gray]] on what Bonaventure Wong calls "the Dubai development side."
+Head of Training and Certifications at Janus Digital since 29 June 2026. She owns the training and certification programme, covering internal onboarding modules and a client-facing certification product pitched to prospects such as Keppel. As of late October 2026 she was taking over certification production tooling and building a baseline learning module.
 
-## What they do
+- **Role:** Head of Training and Certifications · Janus Digital — Training and Certifications
+- **Relationship to Janus Digital:** Employee — Training and Certifications; recurring CEO sync with [[bonaventure-wong]]; joined 29 Jun 2026 after nine years in training and certification at [[honeywell]]
+- **Relevance:** High — Owns the certification programme that the CEO wants usable by Keppel or another client by end of January and the training content that feeds Prime Radiant.
+- **Works on:** [[certification-programme]] (owns the programme end to end); [[prime-radiant]] (learning modules and SME knowledge-map sessions); [[keppel]] (certification pitched as differentiator)
+- **Latest interactions:**
+  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
+  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — certification module production split and trial module release assigned to her
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — session handed over to her for training and certification
+  - 2026-10-16 · [[2026-10-16-sit-nus-university-partnership-strategy|SIT and NUS University Partnership Strategy — 16 Oct 2026]] — her certification design feeds the university approach
+- **Open threads:**
+  - Agree the certification module production split with Michael Bruck and Jehad Altoutou (owner not certain, due 27 Oct) ([[2026-10-27-ceo-roundtable]])
+  - Release the DS004 trial module to the internal trial-user group (owner not certain, due 6 Nov) ([[2026-10-27-ceo-roundtable]])
+  - Video rendering cannot be handed to her until the ElevenLabs subscription and Google Cloud billing account exist ([[2026-10-27-ai-native-ceo]])
+  - Write job descriptions for the three client-side certification personas ([[certification-programme]])
+  - Confirm the certification timeline once baseline production data from the first full module exists ([[certification-programme]])
 
-She owns the training and certification programme end to end: internal onboarding/certification for delivery roles (Project Manager, Solution Delivery Consultant, Digitalization Engineer) and an increasingly client-facing certification product pitched to prospects such as [[keppel]] as a commercial differentiator alongside the AI platform and BIM. She contributed Bloom's Taxonomy as the underlying learning framework so certification reaches "apply/create" levels rather than memorisation. By August 2026 she had split the programme into three workstreams: Andrew Soane repurposing marketing assets for the company-introduction tier, herself storyboarding team-essentials modules, and the AI Office owning the harder role-based certifications (deliverable gates for project managers, competency levels for design engineers; the model for solution delivery consultants was still undecided as of late August). She runs the weekly SME knowledge-map sessions (with Euclid Wong, Rosa Wu, Lysander Liu, Spike, Michael Bruck and Jehad Altoutou) that feed [[prime-radiant]].
-
-As of 2026-10-28, she had just taken over the certification production tooling from Michael Bruck and Jehad Altoutou and was building one clean learning module end to end to measure real production cost before committing to any delivery timeline — resisting pressure to extrapolate from the trial module, which she characterised as prototyping and reiteration rather than representative production. She named herself the single producer and reviewer across roughly 80 modules spanning three learning tracks, flagged that as an unresolved bottleneck, and was running a six-task pilot-blueprint batch for the Digital Engineer role. She also completed an earlier Digital Engineer certification trial as the first real test of Prime Radiant's learning-delivery capability (per the 2026-09-28 roundtable), and was tasked with writing job descriptions for the three client-side certification personas so clients can staff and resource a certification engagement. She is also assessing which people from the dismantling PJ department to retain as that team decouples from the knowledge base and hands ownership to her and the team she is growing. Certification content is a stated route to differentiate Janus commercially (an "Uber of engineers" style marketplace, eventual resale of certification delivery to third parties such as airlines, and extension into client organisations from next year using client-side trainers drawn from Keppel's own workforce) and was used to certify Steve Gray as one of the first people through the Janus e-learning material during his onboarding.
-
-## How Janus interacts with them
-
-Bonaventure Wong runs a recurring one-to-one certification/training sync with her and is the main pressure point on timeline: he has repeatedly restated end-of-January as the target for a certification product usable by Keppel or another client, while she has consistently declined to commit until she has measured production data from a real build, and has warned she cannot be both producer and reviewer for the full module set. As of 2026-10-28, this was unresolved — she is building the baseline module and will confirm or revise the timeline only once that data exists, with the certification delivery plan in Monday.com left incomplete until then. She works closely with Michael Bruck and Jehad Altoutou on production tooling and AI-Office-built role-based modules, with Andrew Soane on repurposing marketing/brand assets for the company-introduction tier, and with Lysander Liu, Rosa Wu, Spike and Euclid Wong on the weekly SME knowledge-map sessions that supply Prime Radiant. She attends company town halls and CEO roundtables as the training voice; several of her meeting contributions have been misattributed to other Fireflies speaker labels (e.g. a room-account/"Joyce Woo" label conflation flagged in the 2026-09-28 meeting's QA review), so some sourced statements carry only medium confidence on exact attribution. Open threads as of late October 2026: who besides her reviews and quality-checks modules given that the PJ team's capacity is contested by the Keppel POC and two incoming Singapore hires are not yet onboarded; whether Prime Radiant can generate modules directly from the blueprint, skipping the storyboard step; and where the line sits between educating clients/partners and protecting Janus's IP now that engagements like Keppel are co-development rather than vendor work.
-
-## Related
-
-- [[certification-programme]] — the training/certification build she owns end to end, including the production-tooling handover and module-timeline baseline
-- [[keppel]] — client the certification product is being pitched to as a differentiator and the end-of-January usability target
-- [[prime-radiant]] — destination platform for learning modules and certification content, and the engine behind the proposed storyboard bypass
-- [[bonaventure-wong]] — runs the recurring CEO-to-training sync and is the main source of commercial timeline pressure
-- [[michael-bruck]] — AI Office lead handing her the certification production tools and building role-based modules alongside her
-- [[jehad-altoutou]] — AI Office capacity that gates certification module production and is part of the tooling handover
-- [[lysander-liu]] — owns the Project Manager and Solution Delivery Consultant learning tracks she manages; also cited her feedback on confusing "third party" terminology
-- [[rosa-wu]] — near-daily collaborator on delivery-process documentation and the SME knowledge-map sessions feeding Prime Radiant
-- [[andrew-soane]] — repurposes marketing/brand assets for the company-introduction certification tier
-- [[steve-gray]] — grouped with her on the Dubai development side; she put him through e-learning certification during his onboarding
-- [[euclid-wong]] — participant in the weekly SME knowledge-map sessions
-- [[endura]] — the Morgan Stanley-spinout private-equity partner whose joint venture is a stated route to commercialise the knowledge/certification work
-- [[honeywell]] — her employer for the nine years prior to joining Janus
+_As of 2026-11-13, from 51 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-06T05:28:36.594197+00:00"
 captured_by: bonaventure-wong
 raised_by: emma-mccall
-sources: [2026-10-28-certification-programme-ceo-check-in, 2026-10-28-certification-programme-ceo-check-in]
-related: [keppel-poc, keppel]
+sources: [2026-10-28-certification-programme-ceo-check-in, sources/meetings/2026-10-28-certification-programme-ceo-check-in.md]
+related: [keppel-poc, keppel, 2026-10-28-certification-programme-ceo-check-in]
 ---
 
 # Who reviews and quality-checks the learning modules besides Emma, and how much of that capacity survives the Keppel POC?

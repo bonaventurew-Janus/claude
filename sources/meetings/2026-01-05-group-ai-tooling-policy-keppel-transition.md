@@ -34,7 +34,9 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.93
 meeting_qa_blocked_on: other
 meeting_qa_blocked_count: 2
+reparse_requested: people-labels
 digest_body_sha: 1e186fdd2de8e1ec
+related: [group-ai-tooling-policy, keppel]
 ---
 
 # Group AI Tooling Policy and Keppel Transition — 5 Jan 2026

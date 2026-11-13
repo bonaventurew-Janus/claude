@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-06T05:33:37.318470+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-10-28-cto-update-prime-radiant-cloud-it-spend]
-related: [prime-radiant, data-sovereignty]
+sources: [2026-10-28-cto-update-prime-radiant-cloud-it-spend, sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend.md]
+related: [prime-radiant, data-sovereignty, 2026-10-28-cto-update-prime-radiant-cloud-it-spend]
 ---
 
 # How should Prime Radiant federate across jurisdictions so that knowledge compounds globally without creating silos or breaching data-sovereignty rules?

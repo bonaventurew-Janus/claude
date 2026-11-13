@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-round-hill-manchester-asset-brief]
-related: []
+related: [manchester-asset, round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

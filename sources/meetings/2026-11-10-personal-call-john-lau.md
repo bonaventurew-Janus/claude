@@ -27,6 +27,12 @@ original_title: Call
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1153565087b22f15
+meeting_qa_score: 0.9
+meeting_qa_blocked_count: 2
+meeting_qa_blocked_on: "ambiguous_source, privacy"
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-12T08:40:19Z
 digest_body_sha: 9a50cf468aee5fe7
 ---
 

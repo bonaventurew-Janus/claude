@@ -3,7 +3,7 @@ type: person
 title: Wissam Essadki
 slug: wissam-e
 created: 2026-03-02
-updated: 2026-11-06
+updated: 2026-11-13
 departments: [office-of-ceo]
 status: active
 confidence: medium
@@ -14,29 +14,30 @@ captured_by: bonaventure-wong
 person_status: internal
 employee_id:
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: be74c81977afc9b7
+profile_at: 2026-11-13
+profile_body_sha: f0bb49490588000b
+profile_inputs_sha: dd0223c764144ad0
 ---
 
 # Wissam Essadki
 
-## Overview
+## Profile (kept current by janus-brain)
 
-Wissam Essadki is an internal Janus Digital team member in the Office of the CEO department, based out of the Dubai office. As of 2026-08-31, available sources show him active mainly on office administration/procurement and a Training & Culture workstream, alongside regular attendance at company-wide townhalls.
+Janus Digital team member in the Office of the CEO, based in the Dubai office. Works with [[sunshine-v]] on office administration and procurement and on a Training & Culture initiative, and attends the company-wide townhalls.
 
-## Role
+- **Role:** not stated in the sources · Janus Digital — Office of the CEO (Dubai office)
+- **Relationship to Janus Digital:** Employee — Office of the CEO department, Dubai office; works alongside [[sunshine-v]] and attends meetings hosted by [[bonaventure-wong]]
+- **Relevance:** Low — Supports Dubai office administration and procurement and the Training & Culture recording initiative; no ownership of a client or product workstream is shown in the sources.
+- **Latest interactions:**
+  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed as an attendee at the company showcase of Prime Radiant
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+- **Open threads:**
+  - With [[sunshine-v]], develop a plan to enforce recording across the organisation (signage, campaign slogan) and start capturing documents, audio and video as a repository for training modules (per meeting-minutes notes; status not stated)
 
-An exact job title is not established by the available sources. He is tracked under the Office of the CEO department (per this page's frontmatter) and is based in Dubai, consistently co-located with the "jdg-cr03-dxb-office" room account that joins the same calls. He has worked jointly with [[sunshine-v]] on two fronts: office admin/procurement logistics, and a Training & Culture initiative.
-
-## Context
-
-- Attended a dedicated Office Admin Support Procurement Sync (2026-03-02) hosted by [[bonaventure-wong]] alongside [[sunshine-v]], working through five live threads: a hotel-stay extension for two relocating staff, a branded glassware order, plastic ID card holders, office plant maintenance, and the office phone line.
-- Jointly tasked with [[sunshine-v]], per uploaded meeting-minutes notes, to develop a plan to consistently enforce recording across the organization (posters/signage, campaign slogan "It's not recorded, it didn't happen") and to begin capturing documents, audio, and video as a repository for training modules.
-- Appears as a regular attendee across numerous company-wide townhalls from May through August 2026 (office-of-ceo audience), but the available excerpts do not show him speaking or being attributed specific statements in those sessions beyond attendance.
-
-## Related
-
-- [[sunshine-v]] — frequent working partner on office admin/procurement and the Training & Culture recording-enforcement initiative.
-- [[bonaventure-wong]] — CEO; hosts the townhalls and the admin sync Wissam attends.
+_As of 2026-11-13, from 21 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

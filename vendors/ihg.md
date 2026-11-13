@@ -6,8 +6,8 @@ created: 2026-11-03
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
-related: []
+sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, sources/meetings/2026-11-03-oue-discussion.md]
+related: [2026-11-03-oue-discussion]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

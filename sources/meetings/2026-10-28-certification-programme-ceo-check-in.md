@@ -30,6 +30,12 @@ parent_meeting: 2026-10-27-certification-programme-planning
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8677acf6b9761bf6
+meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
+meeting_qa_version: 1
+meeting_qa_score: 0.78
+meeting_qa_blocked_count: 9
+meeting_qa_at: 2026-11-13T07:33:12Z
+meeting_qa_status: awaiting-curator
 digest_body_sha: 0d1b3716e1e1c2ec
 ---
 

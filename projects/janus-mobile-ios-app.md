@@ -7,7 +7,7 @@ updated: 2026-11-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2025-11-25-janus-digital-group-meeting, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-10-27-ai-native-ceo]
+sources: [2025-11-25-janus-digital-group-meeting, 2026-10-28-cto-update-prime-radiant-cloud-it-spend]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,4 +44,3 @@ No other project page is evidenced as a dependency. The UAE-only hosting require
 
 - [[sources/meetings/2025-11-25-janus-digital-group-meeting|2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
 - [[sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend|2026-10-28-cto-update-prime-radiant-cloud-it-spend]] — `sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend.md`
-- [[sources/meetings/2026-10-27-ai-native-ceo|2026-10-27-ai-native-ceo]] — `sources/meetings/2026-10-27-ai-native-ceo.md`
