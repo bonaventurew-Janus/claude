@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-11-13T08:03:58Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-11-13T14:38:31Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-1263 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1197 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (240; the first 60 shown):
 
@@ -37,6 +37,10 @@ Pages (240; the first 60 shown):
 - `decisions/separate-entity-budgets.md`: broken wikilink `[[opco-revenue-rolls-up-to-cayman]]` — no note resolves to it (by slug, filename, or alias)
 - `index/topics/topic-vault-maintenance-review.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
 - `index/types/type-presentations.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-03-march.md`: broken wikilink `[[public-footprint-must-support-third-party-diligence]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-03-march.md`: broken wikilink `[[legacy-services-unit-caps-ai-native-margins]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-03-march.md`: broken wikilink `[[china-cap-table-exposure-as-market-entry-tax]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-03-march.md`: broken wikilink `[[ip-tax-nexus-follows-engineers-not-registration]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-04-april.md`: broken wikilink `[[market-count-as-infrastructure-redundancy]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-04-april.md`: broken wikilink `[[build-outside-legacy-infrastructure-layer-by-layer]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-04-april.md`: broken wikilink `[[ai-savings-are-a-new-lever-not-a-compounding-stream]]` — no note resolves to it (by slug, filename, or alias)
@@ -66,14 +70,21 @@ Pages (240; the first 60 shown):
 - `outcomes/monthly/2026-05-may.md`: broken wikilink `[[investor-data-must-be-audited-not-self-reported]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-05-may.md`: broken wikilink `[[internal-tools-need-onboarding-trigger]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-05-may.md`: broken wikilink `[[individual-oauth-grants-become-shadow-apps]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[counterparty-verified-data-as-financial-asset]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-06-june.md`: broken wikilink `[[onboarding-time-measures-infrastructure-fragility]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-06-june.md`: broken wikilink `[[localise-hiring-to-citizens-per-market]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-06-june.md`: broken wikilink `[[pitch-claims-that-depend-on-client-platforms-are-conditions]]` — no note resolves to it (by slug, filename, or alias)
+
+### A meeting's action items were not all filed
+
+10 time(s), 0 fixed by the machine; 2026-11-13T08:03 to 2026-11-13T14:38 UTC.
+
+What the machine logged:
+
+- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 4, "meeting_action_items_count": 0}
+- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 7, "meeting_action_items_count": 0}
+- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 1, "meeting_action_items_count": 0}
+- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 3, "meeting_action_items_count": 0}
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-10 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+10 time(s), 0 fixed by the machine; 2026-11-13T14:38 UTC.
 
 Pages (10; the first 10 shown):
 
@@ -90,7 +101,7 @@ Pages (10; the first 10 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-10 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+10 time(s), 0 fixed by the machine; 2026-11-13T14:38 UTC.
 
 Pages (10; the first 10 shown):
 
@@ -105,20 +116,9 @@ Pages (10; the first 10 shown):
 - `sources/meetings/2026-11-10-nov-10-10-12-am.md`: One or more manifest decisions were not persisted as decisions/*.md.
 - `sources/meetings/2026-11-10-singapore-update.md`: One or more manifest decisions were not persisted as decisions/*.md.
 
-### A meeting's action items were not all filed
-
-5 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
-
-What the machine logged:
-
-- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 4, "meeting_action_items_count": 0}
-- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 7, "meeting_action_items_count": 0}
-- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 1, "meeting_action_items_count": 0}
-- Meeting page has fewer action items than its parser manifest. — check=manifest_action_items_applied; file=sources/meetings/<file>.md; evidence={"manifest_action_items": 3, "meeting_action_items_count": 0}
-
 ### A meeting's decisions were not all filed
 
-4 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+8 time(s), 0 fixed by the machine; 2026-11-13T08:03 to 2026-11-13T14:38 UTC.
 
 What the machine logged:
 
@@ -128,7 +128,7 @@ What the machine logged:
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-4 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -139,7 +139,7 @@ Pages (4; the first 4 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -147,7 +147,7 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-161 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+161 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (115; the first 60 shown):
 
@@ -214,7 +214,7 @@ Pages (115; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-49 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+49 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (33; the first 49 shown):
 
@@ -270,7 +270,7 @@ Pages (33; the first 49 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-7 time(s), 0 fixed by the machine; 2026-11-13T07:41 to 2026-11-13T07:41 UTC.
+14 time(s), 0 fixed by the machine; 2026-11-13T07:41 to 2026-11-13T14:21 UTC.
 
 What the machine logged:
 
@@ -282,7 +282,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-6 time(s), 0 fixed by the machine; 2026-11-13T07:41 to 2026-11-13T07:41 UTC.
+12 time(s), 0 fixed by the machine; 2026-11-13T07:41 to 2026-11-13T14:22 UTC.
 
 What the machine logged:
 
@@ -292,17 +292,41 @@ What the machine logged:
 - meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
 - meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
 
-### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
+### A person's profile refresh wrote no result
 
-3 time(s), 0 fixed by the machine; 2026-11-12T08:15 to 2026-11-13T07:16 UTC.
+8 time(s), 0 fixed by the machine; 2026-11-13T14:20 to 2026-11-13T14:20 UTC.
 
 What the machine logged:
 
-- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
+- <person> failed: <person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: <person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+
+### A meeting's quality review wrote no result
+
+6 time(s), 0 fixed by the machine; 2026-11-13T14:19 to 2026-11-13T14:19 UTC.
+
+What the machine logged:
+
+- <person> failed: 2026-10-19-p-to-j-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-10-19-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-10-17-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-10-19-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-10-16-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-10-19-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-10-15-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-10-19-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-10-12-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-10-19-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+
+### A meeting was held for the next sync
+
+5 time(s), 0 fixed by the machine; 2026-11-13T14:15 to 2026-11-13T14:15 UTC.
+
+What the machine logged:
+
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M759D7FF2R7ACZRQJ1TJJX1V transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M6N2Q63ZER8Z8FC03H5Q16SW transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M48CFBGXR5SM1JDCGPQ873W6 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M4ACY55V5TMPP9REWBHEZZ3F transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M47W7KX5PT15P9WX8933CKGP transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -310,21 +334,74 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
-### The sync schedule had stopped and the watchdog restarted it
+### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-1 time(s), 0 fixed by the machine; 2026-11-12T08:25 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-13T07:16 to 2026-11-13T14:08 UTC.
 
 What the machine logged:
 
-- watchdog <person> a dead sync scheduler — last-status was stale (>=21h); re-enabled + started JanusBrainSync; Task Scheduler confirms the fire launched.
+- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-1 time(s), 0 fixed by the machine; 2026-11-13T07:40 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-13T07:40 to 2026-11-13T14:21 UTC.
 
 What the machine logged:
 
 - Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Two pages may be one meeting recorded twice
+
+2 time(s), 0 fixed by the machine; 2026-11-13T07:41 to 2026-11-13T14:22 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
+
+### Meeting pages credit the wrong person
+
+2 time(s), 0 fixed by the machine; 2026-11-13T07:43 to 2026-11-13T14:25 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
+### A meeting page has a vague name
+
+2 time(s), 0 fixed by the machine; 2026-11-13T08:03 to 2026-11-13T14:38 UTC.
+
+What the machine logged:
+
+- Meeting filename/title is weak or <person>. — check=meeting_semantic_name; file=sources/meetings/<file>.md; evidence={"title": "Nov 10, 10:12 AM", "slug": "2026-11-10-nov-10-10-12-am"}
+
+### Content was held back from publishing
+
+2 time(s), 0 fixed by the machine; 2026-11-13T08:03 to 2026-11-13T14:38 UTC.
+
+What the machine logged:
+
+- 7 file(s) held back, the rest published — 10 new lint/QA error(s) in 7 file(s) this fire changed; those file(s) are held back and everything else publishes: outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, sources/meetings/<file>.md …. Held back 1 fire(s) in a row since 2026-11-13T08:03:16Z; 7 file(s) wait on this machine, everything e
+- 7 file(s) held back, the rest published — the Claude step failed this fire; 10 new lint/QA error(s) hold back 7 file(s); those file(s) are held back and everything else publishes: outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, sources/meetings/<file>.md …. Held back 2 fire(s) in a row since 2026-11-13T08:03:16Z; 7 file(s) wait on thi
+
+Pages (8):
+
+- `outcomes/monthly/2026-04-april.md`
+- `outcomes/monthly/2026-05-may.md`
+- `outcomes/monthly/2026-06-june.md`
+- `outcomes/monthly/2026-07-july.md`
+- `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
+- `sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md`
+- `sources/meetings/2026-11-10-nov-10-10-12-am.md`
+- `outcomes/monthly/2026-03-march.md`
+
+### A meeting's claims could not be listed
+
+2 time(s), 0 fixed by the machine; 2026-11-13T14:19 UTC.
+
+What the machine logged:
+
+- claims failed: 2026-11-09-p-to-j-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-11-09-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- claims failed: 2026-11-09-ai-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-11-09-p-to-j-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
 
 ### A meeting recorded twice was merged into one page
 
@@ -334,51 +411,33 @@ What the machine logged:
 
 - 1 page(s) of one meeting recorded twice retired into 2026-10-07-<person> — recordings 01M45MWDJKDYAMMQ12Q7GBPZFG, 01M4ARRQ6F62RVG71RXQB49SA1; kept 2026-10-07-<person> (fewer unconfirmed speakers (0 vs 2 on 2026-10-07-<person>)); 2026-10-07-<person> and 2026-10-07-<person> overlap 54 of 61 min, both name bonaventure-wong, <person>, <person>, <person>; merged 0 unique item(s) from + retired 2026-10-
 
-### Two pages may be one meeting recorded twice
+### Claude could not be reached over the network
 
-1 time(s), 0 fixed by the machine; 2026-11-13T07:41 UTC.
-
-What the machine logged:
-
-- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
-
-### Meeting pages credit the wrong person
-
-1 time(s), 0 fixed by the machine; 2026-11-13T07:43 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:15 UTC.
 
 What the machine logged:
 
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+- Claude API unreachable during headless sync (network) — Exit code 1. Output matched a <person> marker (API Error / ConnectionRefused / DNS). Self-recovering: the next fire resumes. Repeated hits mean this machine is offline or a proxy/firewall blocks <file>.com. See <path-class:external>
 
-### A meeting page has a vague name
+### A sync ran without Claude
 
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
-
-What the machine logged:
-
-- Meeting filename/title is weak or <person>. — check=meeting_semantic_name; file=sources/meetings/<file>.md; evidence={"title": "Nov 10, 10:12 AM", "slug": "2026-11-10-nov-10-10-12-am"}
-
-### Content was held back from publishing
-
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:18 UTC.
 
 What the machine logged:
 
-- 7 file(s) held back, the rest published — 10 new lint/QA error(s) in 7 file(s) this fire changed; those file(s) are held back and everything else publishes: outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, sources/meetings/<file>.md …. Held back 1 fire(s) in a row since 2026-11-13T08:03:16Z; 7 file(s) wait on this machine, everything e
+- degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=1). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
 
-Pages (7):
+### Weekly report's AI step stopped at once
 
-- `outcomes/monthly/2026-04-april.md`
-- `outcomes/monthly/2026-05-may.md`
-- `outcomes/monthly/2026-06-june.md`
-- `outcomes/monthly/2026-07-july.md`
-- `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
-- `sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md`
-- `sources/meetings/2026-11-10-nov-10-10-12-am.md`
+1 time(s), 0 fixed by the machine; 2026-11-13T14:34 UTC.
+
+What the machine logged:
+
+- 2026-W27 report has no AI part
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -386,7 +445,7 @@ Pages (1; the first 1 shown):
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:37 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -394,7 +453,7 @@ Pages (1; the first 1 shown):
 
 ### Meeting pages with vague names [qa: meeting_semantic_name]
 
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:38 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -402,7 +461,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-11-13T08:03 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-13T14:38 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -412,7 +471,7 @@ Pages (1; the first 1 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-1 time(s), 1 fixed by the machine; 2026-11-13T07:17 UTC.
+2 time(s), 2 fixed by the machine; 2026-11-13T07:17 to 2026-11-13T14:09 UTC.
 
 What the machine logged:
 
