@@ -7,7 +7,7 @@ updated: 2026-07-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-18-townhall-beijing-term-sheet-data-rating]
+sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-10-07-longharbour-follow-up-discussion-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,6 +44,7 @@ Project stub. Replace this notice with real content as the project develops.
 - [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
 - [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital|2026-10-07-longharbour-follow-up-discussion-janus-digital]] — `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
 
 ---
 

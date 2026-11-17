@@ -2,7 +2,7 @@
 type: index
 title: "Linkedin"
 slug: topic-linkedin
-created: 2026-11-13
+created: 2026-11-17
 generated_by: janus-brain
 ---
 
@@ -47,7 +47,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
 - [[sources/meetings/2026-06-08-marketing-ceo|Marketing - CEO]] — Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 'the rubber hits the road' — building traction in H2 to… · 2026-06-08
 - [[sources/meetings/2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]] — A company-wide townhall opened with a report from the Beijing trip: investor Guang completed technical due diligence (including a site… · 2026-06-01
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Janus is leading with Singapore as its first deployment market and the UK as the second, and will stop selling Dubai in recruitment and… · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
 - [[sources/meetings/2026-05-19-hr-weekly|HR Weekly: HRIS, Payroll and Hiring Hold]] — Mariam Mahmood opened with the news that the Deel-PaySpace integration is off for an unspecified period because of an issue between the two… · 2026-05-19
 - [[sources/meetings/2026-05-04-townhall|Townhall]] — Company townhall led by the CEO (Bonaventure Wong, speaking via the DXB conference room device) covering the Singapore market launch, ISO… · 2026-05-04
 - [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|Marketing Onboarding and Go-to-Market Strategy]] — Onboarding and go-to-market strategy 1:1 between Bonaventure Wong (CEO/acting CFO) and Andrew Soane, the newly joined marketing lead · 2026-04-13

@@ -4,7 +4,7 @@ title: Theresa Wong
 slug: theresa-wong
 aliases: [theresaw@janusd.com, theresaw]
 created: 2026-06-04
-updated: 2026-09-20
+updated: 2026-11-17
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,8 +13,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-17
+profile_body_sha: 378a60a4fb73dacb
+profile_inputs_sha: 38e4363199049ae9
 ---
 # Theresa Wong
+
+## Profile (kept current by janus-brain)
+
+HR lead at Janus Digital, based with the Dubai team. She is the HR contact for company-policy items, including for the new Singapore entity, and owns the internal CV/JD matching engine. She attends the weekly CEO roundtables and company townhalls.
+
+- **Role:** HR lead · Janus Digital — HR
+- **Relationship to Janus Digital:** Employee — HR lead; HR department with [[mariam-mahmood]]; start date not stated in the sources
+- **Relevance:** Medium — Owns HR processes and the internal CV/JD matching engine, which is being evaluated for the certification programme's persona scoring, and is the HR counterpart for the Singapore entity.
+- **Works on:** [[learning-tracks-certification-programme]] (her CV/JD engine evaluated for persona scoring); [[keppel-poc]] (redeployment use case for her HR engine); [[workable]] (application-form and screening changes); [[joyce-woo]] (HR and policy contact for the Singapore entity)
+- **Latest interactions:**
+  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — attended the CEO roundtable on POC scale-up and certification
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — attended the Prime Radiant company showcase townhall
+  - 2026-10-16 · [[2026-10-16-sit-nus-university-partnership-strategy|SIT and NUS University Partnership Strategy — 16 Oct 2026]] — attended the SIT and NUS partnership strategy meeting
+  - 2026-09-28 · [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — attended the CEO roundtable on platform unbundling and the Singapore pipeline
+- **Open threads:**
+  - Complete the review of recruitment deliverables, SLA and policy pack (action item from the 2 Sep 2026 recruitment review)
+  - Confirm the HR budget lines and the July to December forecast with Ann Greed (as of the 10 Jul 2026 finance review) ([[2026-07-10-finance-budget-entity-structure-review]])
+  - HR's CV/JD matching engine to be evaluated for ranking Keppel staff against role personas ([[learning-tracks-certification-programme]])
+
+_As of 2026-11-17, from 50 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

@@ -4,7 +4,7 @@ title: Andrey Timokhov
 slug: andrey-timokhov
 aliases: [andreyt@janusd.com, andreyt]
 created: 2026-05-19
-updated: 2026-06-08
+updated: 2026-11-17
 departments: [it-ops]
 status: active
 confidence: medium
@@ -14,8 +14,31 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 employee_id:
+profile_at: 2026-11-17
+profile_body_sha: 152639a082cb9ac3
+profile_inputs_sha: 30be21b25b38c229
 ---
 # Andrey Timokhov
+
+## Profile (kept current by janus-brain)
+
+IT Support Specialist in Janus Digital's Dubai IT Ops team. He runs the weekly IT review with the CEO, administers Microsoft 365, Slack, Fireflies and Google Workspace, and is the platform admin of record for SaaS tools. He also distributes Claude skills to staff through GitHub version control (as of Jul 2026).
+
+- **Role:** IT Support Specialist · Janus Digital — IT Support (Dubai)
+- **Relationship to Janus Digital:** Employee — IT Support department, Dubai office; works with [[euclid-wong]] and [[dhyey-m]] and reviews IT Ops weekly with [[bonaventure-wong]]
+- **Relevance:** Medium — Owns IT operations (M365 licensing, device security, SaaS administration, email signature hosting) that the rest of the company depends on.
+- **Works on:** self-host-signature-images (owns migration off Signature Hound)
+- **Latest interactions:**
+  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
+  - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — attended the offboarding process and cost leakage discussion
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — attended the company showcase of Prime Radiant
+  - 2026-08-31 · recruitment meeting
+- **Open threads:**
+  - Convert the IT-finance hardware approval group DM into a private Slack channel (raised 20 Jul 2026)
+  - Work with HR to add IT steps to the employee onboarding process (raised 25 May 2026) ([[2026-05-25-it-meeting]])
+
+_As of 2026-11-17, from 42 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Overview
 

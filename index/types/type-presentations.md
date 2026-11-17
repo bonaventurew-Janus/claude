@@ -2,7 +2,7 @@
 type: index
 title: "Presentations"
 slug: type-presentations
-created: 2026-11-13
+created: 2026-11-17
 generated_by: janus-brain
 ---
 

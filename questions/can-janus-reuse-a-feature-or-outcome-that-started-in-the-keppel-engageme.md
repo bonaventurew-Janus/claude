@@ -1,0 +1,39 @@
+---
+type: question
+title: Can Janus reuse a feature or outcome that started in the Keppel engagement with other clients?
+slug: can-janus-reuse-a-feature-or-outcome-that-started-in-the-keppel-engageme
+created: 2026-11-16
+status: open
+audience: department
+captured_at: "2026-11-16T10:18:36.681204+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-11-16-p-to-j-transition-ceo-weekly-meeting]
+related: [keppel]
+---
+
+# Can Janus reuse a feature or outcome that started in the Keppel engagement with other clients?
+
+## Context
+
+The Keppel service agreement will define who owns which IP. Bonaventure thinks reuse is possible when an idea originates from Janus and harder when it originates from Keppel. IP terms set now could limit Janus's product later, especially when its valuation makes it a target.
+
+## Why This Matters
+
+IP terms set now could limit Janus's product later, especially when its valuation makes it a target.
+
+## Evidence
+
+> Bonaventure Wong [10:37]: if this conversation started in Keppel for a feature of an outcome, can we use it for somewhere else? That's the key question.
+
+## Expected Answer
+
+Legal position in the Keppel service agreement on IP origin and reuse.
+
+## Answer
+
+Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+## Sources
+
+- [[2026-11-16-p-to-j-transition-ceo-weekly-meeting]]

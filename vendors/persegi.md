@@ -6,7 +6,7 @@ created: 2026-02-17
 updated: 2026-02-17
 status: active
 confidence: low
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-08-cco-interview-brian-mort-first-round, 2026-05-14-adia, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-01-townhall, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-hr-weekly]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-08-cco-interview-brian-mort-first-round, 2026-05-14-adia, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-01-townhall, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-hr-weekly, 2026-11-16-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly|2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
 - [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting|2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting|2026-11-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md`

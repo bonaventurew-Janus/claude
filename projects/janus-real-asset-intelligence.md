@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [marketing, office-of-ceo]
-sources: [2026-06-22-keppel-transition-deck-review, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-11-branding-concept-discussion]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-11-branding-concept-discussion, 2026-11-10-10-00-meeting-janus-equitix, 2026-11-10-10-00-meeting-janus-equitix]
 related: [janus-digital-rebrand, brand-pillars-message-house, druul-rebranding, singapore-white-paper, prime-radiant, reit-commercialization, andrew-soane]
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,4 @@ captured_by: bonaventure-wong
 - [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[sources/meetings/2026-06-11-branding-concept-discussion|2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`
+- [[sources/meetings/2026-11-10-10-00-meeting-janus-equitix|2026-11-10-10-00-meeting-janus-equitix]] — `sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md`

@@ -4,7 +4,7 @@ title: Ann Greed
 slug: ann-greed
 aliases: [anng@janusd.com, Ann Greed, anng]
 created: 2026-06-03
-updated: 2026-09-20
+updated: 2026-11-17
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,8 +13,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-17
+profile_body_sha: bde06d2905ff6d59
+profile_inputs_sha: 767ae295c2e5e3fd
 ---
 # Ann Greed
+
+## Profile (kept current by janus-brain)
+
+Financial Controller at Janus Digital, and the operational owner of the finance stack (Xero, Airwallex, the company budget/forecast workbook). She works with Bonaventure Wong on the regular Finance sessions covering entity structure, funding and cash flow. She is also the finance approver for other departments' vendor, licence and card requests.
+
+- **Role:** Financial Controller · Janus Digital — Finance
+- **Relationship to Janus Digital:** Employee — Finance, working with the CEO/CFO function (Bonaventure Wong); internal teammate
+- **Relevance:** High — Owns the Xero/Airwallex accounting setup, the budget/forecast workbook and finance-side approvals for vendors, cards and licences across departments.
+- **Works on:** [[xero]] (month-end close, entity structure); [[airwallex]] (bank feed, cards, bill import); [[company-budget-forecast]] (authors the budget workbook); [[capital-raising]] (capital raise bookkeeping); [[wework]] (office invoice follow-up); [[kpmg]] (NDA logistics)
+- **Latest interactions:**
+  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
+  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — listed among the attendees
+  - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — on the invitee list but absent; named as the finance side chasing the Airwallex contact
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed among the attendees of the company showcase
+- **Open threads:**
+  - Chase the WeWork office invoice (as of the page's last update) ([[wework]])
+  - Coordinate the KPMG NDA logistics ([[kpmg]])
+  - Allocate the Singapore AWS cost with a 90/10 split ([[aws]])
+  - Finance approval of Airwallex card limits for vendor subscriptions (e.g. the Monday.com Pro upgrade), as raised on 20 Jul 2026 ([[airwallex]])
+
+_As of 2026-11-17, from 55 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

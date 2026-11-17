@@ -7,7 +7,7 @@ updated: 2026-11-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-22-keppel-transition-deck-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-certification-programme-ceo-sync, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-04-27-it-ops-status-review, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-10-28-certification-programme-ceo-check-in, 2026-10-22-offboarding, 2026-10-15-interview-head-of-marketing-janus-digital]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-certification-programme-ceo-sync, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-04-27-it-ops-status-review, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-10-28-certification-programme-ceo-check-in, 2026-10-22-offboarding, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-11-13-certification, 2026-11-12-cpca-x-janus-meeting, 2026-10-07-prepare-for-cbre-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -75,3 +75,6 @@ Recurring meeting series / projects this account's sources are concentrated in:
 - [[2026-10-28-certification-programme-ceo-check-in]] — `sources/meetings/2026-10-28-certification-programme-ceo-check-in.md`
 - [[2026-10-22-offboarding]] — `sources/meetings/2026-10-22-offboarding.md`
 - [[2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`
+- [[2026-11-13-certification]] — `sources/meetings/2026-11-13-certification.md`
+- [[2026-11-12-cpca-x-janus-meeting]] — `sources/meetings/2026-11-12-cpca-x-janus-meeting.md`
+- [[2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`

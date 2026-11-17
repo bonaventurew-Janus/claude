@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-prepare-for-cbre-meeting]
 related: []
 captured_by: bonaventure-wong
 ---
@@ -33,3 +33,7 @@ It is the foundational data layer underneath Janus's building-intelligence platf
 - `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
 
 ## Related
+
+## Sources
+
+- [[sources/meetings/2026-10-07-prepare-for-cbre-meeting|2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`

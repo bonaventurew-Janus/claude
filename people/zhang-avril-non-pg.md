@@ -3,7 +3,7 @@ type: person
 title: Zhang Avril Non Pg
 slug: zhang-avril-non-pg
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-17
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -18,11 +18,31 @@ kind: external
 identity_source: fireflies-label
 first_seen: 2026-11-02-jll-janus-digital
 organization: jll
+profile_at: 2026-11-17
+profile_body_sha: 6ff82146a82b5c32
+profile_inputs_sha: 3f1521b6bee40941
 ---
 
 # Zhang Avril Non Pg
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+
+## Profile (kept current by janus-brain)
+
+JLL China attendee on the 2 Nov 2026 introduction call between Janus Digital and JLL's global technology function. That call is the only source that names her; her title and responsibilities are not stated.
+
+- **Role:** not stated in the sources · JLL (China)
+- **Relationship to Janus Digital:** External contact — External contact at [[jll]]; first seen in [[2026-11-02-jll-janus-digital]] on 2 Nov 2026
+- **Relevance:** Low — Attended the first JLL and Janus Digital introduction and AI PoC scoping call; no other involvement is recorded as of 2 Nov 2026.
+- **Works on:** [[jll]] (JLL partnership introduction)
+- **Latest interactions:**
+  - 2026-11-02 · [[2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]] — attended the JLL introduction and AI PoC scoping call
+  - 2026-07-22 · [[2026-07-22-delivery-team-ecosystem-role-map|Delivery Team Ecosystem Role Map — 22 Jul 2026]]
+  - 2026-07-17 · [[2026-07-17-singapore-weekly-meeting|Singapore weekly Meeting]]
+  - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]]
+  - 2026-06-16 · [[2026-06-16-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]]
+
+_As of 2026-11-17, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

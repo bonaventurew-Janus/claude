@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-29-client-certification-programme-design-kickoff, 2026-06-08-townhall, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-10-19-singapore-pipeline-country-role-review, 2026-01-05-singapore-country-head-onboarding-launch-plan]
+sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-29-client-certification-programme-design-kickoff, 2026-06-08-townhall, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-10-19-singapore-pipeline-country-role-review, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-11-10-10-00-meeting-janus-equitix]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -58,3 +58,4 @@ As of 2026-08-11, active and treated as the top delivery priority. Through mid-2
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
 - [[sources/meetings/2026-10-19-singapore-pipeline-country-role-review|2026-10-19-singapore-pipeline-country-role-review]] — `sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md`
 - [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
+- [[sources/meetings/2026-11-10-10-00-meeting-janus-equitix|2026-11-10-10-00-meeting-janus-equitix]] — `sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md`

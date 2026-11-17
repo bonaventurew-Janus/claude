@@ -1,0 +1,40 @@
+---
+type: vendor
+title: Serco
+slug: serco
+created: 2026-11-10
+updated: 2026-11-10
+status: active
+confidence: low
+sources: [2026-11-10-10-00-meeting-janus-equitix]
+related: []
+audience: department
+captured_by: bonaventure-wong
+departments: []
+---
+
+# Serco
+
+Vendor stub. Replace this notice with real content as you learn more.
+
+## Use cases
+
+- (To be populated — which Janus projects use this vendor and how)
+
+## Status
+
+- (Active / under evaluation / deprecated — and why)
+
+## Notes
+
+(Pricing, contact owner, integration touchpoints, gotchas.)
+
+## Sources
+
+(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[sources/meetings/2026-11-10-10-00-meeting-janus-equitix|2026-11-10-10-00-meeting-janus-equitix]] — `sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md`
+
+---
+
+_Stub created from meeting [[2026-11-10-10-00-meeting-janus-equitix]] on 2026-11-10._
+_Mention context:_ named as a downstream FM service provider in Equitix PPP structures

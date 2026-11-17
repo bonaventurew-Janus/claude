@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-09-26-guan-ong-singapore-investment-catch-up, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-04-catch-up-am, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-22-meet-great-janus-digital-uk, 2026-10-12-singapore-update-oman-deal-investor-pipeline, 2026-11-10-cto-update-funding-and-platform-moves, 2026-03-05-patrimium-family-office-partner-pitch, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md, sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md]
-related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-10-19-singapore-pipeline-country-role-review]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-09-26-guan-ong-singapore-investment-catch-up, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-04-catch-up-am, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-22-meet-great-janus-digital-uk, 2026-10-12-singapore-update-oman-deal-investor-pipeline, 2026-11-10-cto-update-funding-and-platform-moves, 2026-03-05-patrimium-family-office-partner-pitch, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md, sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md, 2026-11-13-certification, sources/meetings/2026-11-13-certification.md]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-10-19-singapore-pipeline-country-role-review, 2026-11-13-certification]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
@@ -75,3 +75,4 @@ As of 2026-09-26, the named Singapore prospective investor — recorded across s
 - [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
 - [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
 - [[sources/meetings/2026-11-10-finance-cash-runway-bridge-financing|2026-11-10-finance-cash-runway-bridge-financing]] — `sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md`
+- [[sources/meetings/2026-11-13-certification|2026-11-13-certification]] — `sources/meetings/2026-11-13-certification.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-05-peter-sawat-call-cut-short-rescheduled]
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-05-peter-sawat-call-cut-short-rescheduled, 2026-10-07-prepare-for-cbre-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ As of 2026-06-26, Peter Sawaqed held a 69-minute call with [[bonaventure-wong]] 
 
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
 - [[2026-08-05-peter-sawat-call-cut-short-rescheduled]] — `sources/meetings/2026-08-05-peter-sawat-call-cut-short-rescheduled.md`
+- [[2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`

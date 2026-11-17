@@ -6,7 +6,7 @@ created: 2026-11-02
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-02-jll-janus-digital]
+sources: [2026-11-02-jll-janus-digital, 2026-11-10-10-00-meeting-janus-equitix]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,7 @@ stub_fill_body_sha: f2b33200a3d14ba7
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-11-02-jll-janus-digital|2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`
+- [[sources/meetings/2026-11-10-10-00-meeting-janus-equitix|2026-11-10-10-00-meeting-janus-equitix]] — `sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md`
 
 ---
 

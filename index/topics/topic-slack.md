@@ -2,7 +2,7 @@
 type: index
 title: "Slack"
 slug: topic-slack
-created: 2026-11-13
+created: 2026-11-17
 generated_by: janus-brain
 ---
 
@@ -91,7 +91,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-08-marketing-ceo|Marketing - CEO]] — Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 'the rubber hits the road' — building traction in H2 to… · 2026-06-08
 - [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|Singapore MAS Pathfin.AI Programme]] — The call worked through MAS's Pathfin.AI programme form, which asks Janus to name a client already in production - something Janus does not… · 2026-06-03
 - [[sources/meetings/2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]] — A company-wide townhall opened with a report from the Beijing trip: investor Guang completed technical due diligence (including a site… · 2026-06-01
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Janus is leading with Singapore as its first deployment market and the UK as the second, and will stop selling Dubai in recruitment and… · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
 - [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
 - [[sources/meetings/2026-05-25-it-meeting|IT Ops Review: Slack Governance and Office Rollout]] — Bonaventure Wong reviewed IT Ops with Andrey Timokhov, Euclid Wong and Dhyey Mehta across four threads: budget structure, Slack governance,… · 2026-05-25
 - [[sources/meetings/2026-05-21-singapore-market-entry-readiness-review|Singapore Market Entry Readiness Review]] — The Global CEO walked the Singapore country lead line-by-line through the market-entry readiness checklist, assigning every workstream to a… · 2026-05-21

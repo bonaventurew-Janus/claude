@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2025-11-17-janus-digital-group-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2025-11-17-janus-digital-group-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-11-16-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
@@ -48,3 +48,4 @@ Transition the acquired Chinese platform business — its people, IP, processes 
 
 - [[sources/meetings/2025-11-17-janus-digital-group-meeting|2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting|2026-11-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md`

@@ -2,7 +2,7 @@
 type: index
 title: "Monday Com"
 slug: topic-monday-com
-created: 2026-11-10
+created: 2026-11-17
 generated_by: janus-brain
 ---
 
@@ -58,7 +58,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
 - [[sources/meetings/2026-06-08-ai-native-ceo|CEO AI-Native Onboarding and Keppel Provenance]] — Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Altoutou, with Michael Bruck present on the Dubai side)… · 2026-06-08
 - [[sources/meetings/2026-06-04-singapore-setup-in-a-box|Singapore Setup in a Box]] — Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the… · 2026-06-04
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Janus is leading with Singapore as its first deployment market and the UK as the second, and will stop selling Dubai in recruitment and… · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
 - [[sources/meetings/2026-05-18-ai-native-ceo|AI Native - CEO]] — Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through… · 2026-05-18
 - [[sources/meetings/2026-05-12-ai-native-ceo|AI Native - CEO]] — Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 wiki pages from 79 source files), the federation/mesh model… · 2026-05-12
 - [[sources/meetings/2026-05-08-iso-implentation|ISO Implentation]] — An ISO-implementation working session reviewing how the AI Operations department is encoding its processes (task development, AI tool… · 2026-05-08

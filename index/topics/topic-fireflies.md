@@ -2,7 +2,7 @@
 type: index
 title: "Fireflies"
 slug: topic-fireflies
-created: 2026-11-13
+created: 2026-11-17
 generated_by: janus-brain
 ---
 
@@ -134,7 +134,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
 - [[sources/meetings/2026-06-03-training-certification-design-market-update|Training Certification Design and Market Update]] — A near-four-hour always-on capture containing three substantive work segments separated by long stretches of personal ambient audio · 2026-06-03
 - [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review — 2 Jun 2026]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Janus is leading with Singapore as its first deployment market and the UK as the second, and will stop selling Dubai in recruitment and… · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
 - [[sources/meetings/2026-05-25-it-meeting|IT Ops Review: Slack Governance and Office Rollout]] — Bonaventure Wong reviewed IT Ops with Andrey Timokhov, Euclid Wong and Dhyey Mehta across four threads: budget structure, Slack governance,… · 2026-05-25
 - [[sources/meetings/2026-05-18-ai-native-ceo|AI Native - CEO]] — Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through… · 2026-05-18
 - [[sources/meetings/2026-05-14-m365-licenses-invoice-approval-request|M365 licenses invoice approval request]] — IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup: Janus currently pays for Intune and Entra (device/user… · 2026-05-14

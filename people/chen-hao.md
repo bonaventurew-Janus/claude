@@ -3,7 +3,7 @@ type: person
 title: Chen Hao
 slug: chen-hao
 created: 2026-09-18
-updated: 2026-11-09
+updated: 2026-11-17
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,38 +14,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: 570ffa3c635a5a8a
+profile_at: 2026-11-17
+profile_body_sha: b73e567f28391078
+profile_inputs_sha: 9f73c6b981ac032e
 ---
 
 # Chen Hao
 
-## Role
+## Profile (kept current by janus-brain)
 
-SDC (Solution Delivery Consultant) on Janus Digital's Singapore delivery team. As of 2026-10-27, Chen Hao is a confirmed hire starting 9 November 2026 — this supersedes the earlier (2026-09-18) status of pre-offer external candidate.
+Solution Delivery Consultant (SDC) on Janus Digital's Singapore delivery team, starting 9 November 2026. Takes part in user-acceptance testing of the certification learning modules as part of onboarding. Scheduled to join a meeting with prospective client Resorts World Sentosa in the week after 2 Nov 2026.
 
-## Org / affiliation
+- **Role:** SDC (Solution Delivery Consultant) · Janus Digital — Singapore delivery team
+- **Relationship to Janus Digital:** Employee — Singapore office, SDC; confirmed hire with a start date of 9 November 2026 (as of 27 Oct 2026)
+- **Relevance:** Medium — One of two incoming Singapore hires forming the first module test bed for the certification programme, and already scheduled into Singapore client work.
+- **Works on:** [[learning-tracks-certification-programme]] (UAT on certification modules); [[resorts-world-sentosa]] (joining prospect meeting); [[singapore-hiring]] (Singapore hire); [[singapore-market-entry]] (Singapore delivery team)
+- **Latest interactions:**
+  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — listed as the SDC joining in November who will learn the certification modules before any exam
+- **Open threads:**
+  - Learn the certification modules before sitting any exam, running UAT on them during onboarding ([[learning-tracks-certification-programme]])
+  - Join the meeting with prospective client Resorts World Sentosa (scheduled by Joyce Woo, as of 2 Nov 2026) ([[resorts-world-sentosa]])
 
-Janus Digital, Singapore office. No prior employer or external affiliation has ever been named in the sources; Chen Hao is tracked purely as a Janus hire moving from candidate to employee.
-
-## What they do
-
-As of 2026-09-18, the only fact on record was that Chen Hao, unlike the rest of the Singapore candidate set, had a short notice period — the rest were blocked by two-to-three month notice periods plus the local convention of waiting for a 13th-month bonus, which was otherwise expected to delay any Singapore onboarding until January.
-
-As of 2026-10-27, Chen Hao is one of two incoming Singapore hires (the other a project manager starting in January) who form the "first module test bed" for Janus's certification programme: the SDC and project manager run user-acceptance testing on the certification learning modules as part of their own onboarding, then train their UK equivalents. Chen Hao is expected to learn the certification modules before sitting any exam, rather than starting from certified status.
-
-As of 2026-11-02, Chen Hao is also being pulled into client-facing work within days of starting: Joyce Woo scheduled Chen Hao to join the following week's meeting with prospective Singapore client Resorts World Sentosa.
-
-## Janus context
-
-Chen Hao's hire closed sometime between the 2026-09-18 funding-and-hiring review (two interviews done, no offer out, pipeline held at interview stage pending Bonaventure Wong's decision on Singapore's funding approach) and the 2026-10-27 CEO roundtable, where Chen Hao appears as a settled hire with a 9 November start date. Janus is using Chen Hao's own onboarding as live UAT on the certification module content, and is already looping Chen Hao into real client engagement (Resorts World Sentosa) almost immediately after starting. The short notice period that set Chen Hao apart from the rest of the Singapore candidate pool (as of 2026-09-18) likely explains why this hire, unlike others in that cohort, did not wait for the January onboarding window.
-
-## Related
-
-- [[singapore-hiring]]
-- [[singapore-market-entry]]
-- singapore-hiring-onboards-from-january
-- [[learning-tracks-certification-programme]]
-- [[resorts-world-sentosa]]
+_As of 2026-11-17, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

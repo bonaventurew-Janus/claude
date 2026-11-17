@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-10-26-singapore-update]
-related: []
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-10-26-singapore-update, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-11-16-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
@@ -51,3 +51,4 @@ Position Janus as JLL's AI/data technology partner — cleaning JLL's uncleaned 
 - [[sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch|2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
 - [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
 - [[sources/meetings/2026-10-26-singapore-update|2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`
+- [[sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting|2026-11-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md`

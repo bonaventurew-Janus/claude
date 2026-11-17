@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-10-19-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2026-10-19-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-12-cpca-x-janus-meeting.md]
+related: [2026-11-12-cpca-x-janus-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

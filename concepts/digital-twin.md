@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2, passivelogic-technology-applications-and-market, 2026-05-11-townhall, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-20-round-hill-capital-manchester-pitch-prep, 2026-06-02-round-hill-capital-next-steps, 2026-01-05-cmo-technology-partner-positioning]
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2, passivelogic-technology-applications-and-market, 2026-05-11-townhall, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-20-round-hill-capital-manchester-pitch-prep, 2026-06-02-round-hill-capital-next-steps, 2026-01-05-cmo-technology-partner-positioning, 2026-10-07-prepare-for-cbre-meeting]
 related: []
 captured_by: claude
 ---
@@ -45,3 +45,4 @@ Staff and marketing must avoid this term in client-facing material to protect Ja
 - [[sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep|2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`
 - [[sources/meetings/2026-06-02-round-hill-capital-next-steps|2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`
 - [[sources/meetings/2026-01-05-cmo-technology-partner-positioning|2026-01-05-cmo-technology-partner-positioning]] — `sources/meetings/2026-01-05-cmo-technology-partner-positioning.md`
+- [[sources/meetings/2026-10-07-prepare-for-cbre-meeting|2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`

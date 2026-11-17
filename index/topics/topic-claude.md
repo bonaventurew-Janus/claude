@@ -2,7 +2,7 @@
 type: index
 title: "Claude"
 slug: topic-claude
-created: 2026-11-13
+created: 2026-11-17
 generated_by: janus-brain
 ---
 
@@ -95,7 +95,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-10-janus-obsidian-ai-architecture|Janus Obsidian AI Architecture]] — An unidentified host (Speaker 1, who presents as the company's super admin but is never named in the transcript) walked a visitor (Speaker… · 2026-06-10
 - [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|Round Hill / Fairfax Revised Deck Review]] — Andrew Soane walked the team slide-by-slide through a completely rebuilt Round Hill Capital / Fairfax proposal deck ahead of the client… · 2026-06-05
 - [[sources/meetings/2026-06-03-training-certification-design-market-update|Training Certification Design and Market Update]] — A near-four-hour always-on capture containing three substantive work segments separated by long stretches of personal ambient audio · 2026-06-03
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Janus is leading with Singapore as its first deployment market and the UK as the second, and will stop selling Dubai in recruitment and… · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
 - [[sources/meetings/2026-05-21-singapore-market-entry-readiness-review|Singapore Market Entry Readiness Review]] — The Global CEO walked the Singapore country lead line-by-line through the market-entry readiness checklist, assigning every workstream to a… · 2026-05-21
 - [[sources/meetings/2026-05-20-adia-wanda|ADIA / Wanda Investment Committee Pack Review]] — Bonaventure Wong and Andrew Soane walked through the two halves of the combined ADIA / Wanda pitch pack: the Persagy engineering deck… · 2026-05-20
 - [[sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review|AI Native CEO Weekly Platform Review]] — Weekly AI-native review between Bonaventure Wong (Singapore) and Jehad Altoutou (Dubai), with Joyce joining on Bonaventure's side · 2026-05-18

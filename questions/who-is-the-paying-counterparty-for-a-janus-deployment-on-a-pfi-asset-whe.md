@@ -1,0 +1,39 @@
+---
+type: question
+title: Who is the paying counterparty for a Janus deployment on a PFI asset where the public-sector client holds the utility risk?
+slug: who-is-the-paying-counterparty-for-a-janus-deployment-on-a-pfi-asset-whe
+created: 2026-11-10
+status: open
+audience: department
+captured_at: "2026-11-17T08:19:49.973368+00:00"
+captured_by: bonaventure-wong
+raised_by: meeting
+sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md]
+related: [equitix, 2026-11-10-10-00-meeting-janus-equitix]
+---
+
+# Who is the paying counterparty for a Janus deployment on a PFI asset where the public-sector client holds the utility risk?
+
+## Context
+
+On the candidate acute hospital the NHS trust takes the utility risk, the FM contractor runs the building, and Equitix owns the SPV. The meeting agreed to enter through the FM contractor, but who actually pays for the application once the POC proves out was left as a conversation still to be had. It decides the commercial shape of the whole UK PFI segment: whether Janus contracts with FM providers, with public-sector bodies under procurement rules, or with fund SPVs. Each route has a different sales cycle, procurement path and value-share counterparty, and the wrong assumption makes the pipeline unsellable.
+
+## Why This Matters
+
+It decides the commercial shape of the whole UK PFI segment: whether Janus contracts with FM providers, with public-sector bodies under procurement rules, or with fund SPVs. Each route has a different sales cycle, procurement path and value-share counterparty, and the wrong assumption makes the pipeline unsellable.
+
+## Evidence
+
+> 00 Boardroom - Equitix Ltd Teams Room [voice 2 of 2, shared name, unverified]: "It would have to be a conversation with them around the cost of application"
+
+## Expected Answer
+
+A go-to-market decision for UK PPP and PFI assets naming the contracting counterparty per structure, tested on the first Equitix asset and confirmed by whoever holds the budget there.
+
+## Answer
+
+Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+## Sources
+
+- [[2026-11-10-10-00-meeting-janus-equitix]]

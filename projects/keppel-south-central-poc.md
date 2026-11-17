@@ -7,7 +7,7 @@ updated: 2026-07-29
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-25-asset-owner-bd-call-singapore-indonesia, 2026-11-06-bms-ai-for-60-anson, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-25-asset-owner-bd-call-singapore-indonesia, 2026-11-06-bms-ai-for-60-anson, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md, 2026-11-12-cpca-x-janus-meeting]
 related: [2026-10-16-cbre-building-operations-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia|2026-08-25-asset-owner-bd-call-singapore-indonesia]] — `sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md`
 - [[sources/meetings/2026-11-06-bms-ai-for-60-anson|2026-11-06-bms-ai-for-60-anson]] — `sources/meetings/2026-11-06-bms-ai-for-60-anson.md`
 - [[sources/meetings/2026-10-16-cbre-building-operations-platform-pitch|2026-10-16-cbre-building-operations-platform-pitch]] — `sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md`
+- [[sources/meetings/2026-11-12-cpca-x-janus-meeting|2026-11-12-cpca-x-janus-meeting]] — `sources/meetings/2026-11-12-cpca-x-janus-meeting.md`
