@@ -3,7 +3,7 @@ type: person
 title: Louise Evans
 slug: louise-evans
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-11-19
 departments: []
 status: stub
 confidence: low
@@ -18,11 +18,29 @@ kind: external
 identity_source: fireflies-label
 first_seen: 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google
 organization: long-harbour
+profile_at: 2026-11-19
+profile_body_sha: c458df7ac6715614
+profile_inputs_sha: 22897afbb9c74754
 ---
 
 # Louise Evans
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+
+## Profile (kept current by janus-brain)
+
+Director of asset management at Long Harbour, who joined around October 2026. Janus met Long Harbour on 18 Nov 2026 to pitch a proof of concept; Long Harbour's go-ahead depends on her agreeing.
+
+- **Role:** Director of Asset Management · Long Harbour
+- **Relationship to Janus Digital:** Client — External contact at [[long-harbour]]; first seen in the 18 Nov 2026 POC pitch meeting
+- **Relevance:** High — The Long Harbour proof of concept depends on her agreeing, as of the 18 Nov 2026 meeting.
+- **Works on:** [[long-harbour]] (Long Harbour asset management); [[long-harbour-poc-three-varied-buildings]] (POC on three varied buildings)
+- **Latest interactions:**
+  - 2026-11-18 · [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|Long Harbour POC Pitch and Pricing — 18 Nov 2026]] — POC pitch and pricing; Long Harbour's go-ahead depends on her agreeing
+- **Open threads:**
+  - Long Harbour to take the POC proposal away and come back; her agreement, the POC duration and net-accretive fees decide the go-ahead ([[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]])
+
+_As of 2026-11-19, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

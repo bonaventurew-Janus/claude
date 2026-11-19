@@ -35,6 +35,8 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 6
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-19T07:37:30Z
+fact_checked_at: 2026-11-19
+fact_checked_claims: 10
 digest_body_sha: 9870e9dd8c10140e
 ---
 
@@ -107,7 +109,20 @@ The landlord's two senior voices pushed back hard. Their buildings are mostly le
 
 ## Fact-check
 
-Waiting for the fact-check: 10 claims are queued.
+Claims from the meeting, checked against primary sources and the vault on 19 Nov 2026. Legal and regulatory points are a starting brief for Legal, not legal advice.
+
+| Claim | Finding |
+|---|---|
+| UK commercial landlords can recover justifiable building-efficiency costs from tenants through the service charge (Speaker 5, unconfirmed) | Partly right. Recovery is possible but not automatic. Improvements are generally excluded from service charges, and energy-efficiency works can be recovered only if the lease wording allows it and a proportionate cost-benefit case justifies the cost. The RICS Service Charge Code (second edition) guides this but is professional guidance, not statute. ([Essential updates to the RICS service charges in commercial property](https://www.brownejacobson.com/insights/essential-updates-to-the-rics-service-charges-in-commercial-property)) |
+| UK commercial buildings that do not reach required energy-efficiency certification by 2030 will not be lettable or saleable without penalty (Speaker 3, unconfirmed) | Wrong. The EPC B by 2030 plan was replaced in June 2026 by a proposal for EPC B from 2031, and only for privately rented buildings over 1,000 m², where cost-effective. This needs secondary legislation and was not in force as of the sources' July 2026 date. The rule in force is a minimum EPC E, with substantial penalties and publication on the PRS Exemptions Register for breaches. ([United Kingdom: MEES update for commercial lettings](https://www.bakermckenzie.com/en/insight/publications/2026/07/united-kingdom-mees-update-for-commercial-lettings)) |
+| In Singapore, building electricity costs or enforcement penalties will rise roughly tenfold by 2030 for buildings that do not comply (Speaker 3, unconfirmed) | Unverified. Singapore's Mandatory Energy Improvement regime for energy-intensive existing buildings is real, but the official page opened sets out audit and improvement duties and says nothing about a tenfold cost or penalty increase by 2030. No reliable source for that figure was found. |
+| The Netherlands changes the price of electricity about 70 times a day (Speaker 3, unconfirmed) | Partly right. Dutch day-ahead prices change many times a day, but the figure is 96, not about 70: EU-wide day-ahead trading moved from hourly to 15-minute intervals on 30 September 2025. The 96 is arithmetic from the 15-minute interval; the source page does not name the Netherlands or state the number. ([EU electricity trading in day-ahead markets becomes more dynamic](https://energy.ec.europa.eu/news/eu-electricity-trading-day-ahead-markets-becomes-more-dynamic-2025-10-01_en)) |
+| UK property values are at about a ten-year low, squeezing margins for recent buyers (Speaker 3, unconfirmed) | Unverified. No opened source confirms that UK commercial property values were at a ten-year low on 2026-11-10. Search results described a stalled recovery in 2026, and one asset manager described real-terms valuations near two-decade lows, which is a different claim. |
+| In Singapore, China and the UAE very few buildings lack AI smart monitoring, while UK real-asset AI use is almost non-existent (Speaker 6, unconfirmed) | Unverified. No reliable source gives the share of buildings with AI-based monitoring in Singapore, China, the UAE or the UK, so 'almost all' versus 'rare' cannot be confirmed. One article I opened says the UK lags in smart control adoption, but it gives no figures for the other countries and does not mention AI. |
+| Outside new-build city-centre offices in about three UK cities, the typical UK building has a partial or antiquated BMS and mixed M&E systems (Speaker 5, unconfirmed) | Unverified. I found no reliable survey of how many UK commercial buildings have a partial or outdated building management system. An EU Build Up article says only one in five UK commercial buildings adopt one, but I could not trace its original data and it says nothing about partial or outdated systems. |
+| Variable-speed drives on fans, chillers and motors are cheap to install and let airflow be modulated without shutting the HVAC down (Speaker 3, unconfirmed) | Unverified. I could not open a readable primary source (vendor, utility or government guidance) on VFD retrofit cost, so the 'low-cost' part is unconfirmed. Search summaries suggest fan and pump retrofits often pay back in a few years, but I did not open those pages. |
+| Predictive maintenance can extend HVAC equipment life by about 30% (Speaker 3, unconfirmed) | Unverified. I found no independent source for a 30% life extension. The only figures I opened were from a single vendor blog, which gives predictive-maintained HVAC an 18-22+ year life against 12-15 years for reactive maintenance, with no cited study. The widely cited 30% figure is usually about maintenance cost, not equipment life. |
+| Janus has evidenced average energy savings of about 29% across more than 10,000 deployments (later framed as about 25%) (Speaker 2, unconfirmed) | Consistent with [[janus-gp-ai-imperative-one-pager-aug-2026]]. The speaker said that across more than 10,000 deployments Janus has evidenced average energy savings of around 29%. The August 2026 executive one-pager gives the same figures: about 29% verified energy savings, verified across 10,000+ building datasets in 253 cities. Note the vault counts these as building datasets, and describes the savings as verified against a baseline audited before deployment. |
 
 ## Topics
 

@@ -3,7 +3,7 @@ type: person
 title: Euclid Wong
 slug: euclid-wong
 created: 2026-06-04
-updated: 2026-11-18
+updated: 2026-11-19
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,33 +14,33 @@ captured_by: bonaventure-wong
 person_status: internal
 aliases: [euclidw@janusd.com, Euclid Wong, euclidw]
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-18
-profile_body_sha: 6a23354f9dbaf5e6
-profile_inputs_sha: b96ac028e9353adb
+profile_at: 2026-11-19
+profile_body_sha: e00e3b7e896c42b5
+profile_inputs_sha: 385476c793fb69c0
 ---
 # Euclid Wong
 
 ## Profile (kept current by janus-brain)
 
-Dubai-based member of the Janus Digital team working on the Persagy-to-Janus transition and on the delivery, IT and AWS side of the Singapore POC pipeline. He joins the CEO's weekly P to J Transition sync and most client calls and pitches with Rosa Wu (PAG, CBRE, JLL, OUE, Long Harbour). Since 22 Oct 2026 he has owned the WeWork account across countries as one overall relationship.
+Dubai-based member of the Janus Digital team working on the Persagy-to-Janus transition and on the delivery, IT and AWS side of the Singapore POC pipeline. He joins the CEO's weekly P to J Transition sync and many client calls and pitches with Rosa Wu (PAG, CBRE, JLL, OUE, Long Harbour, Criterion Capital). Since 22 Oct 2026 he has owned the WeWork account across countries as one overall relationship.
 
 - **Role:** not stated in the sources · Janus Digital — Dubai office
 - **Relationship to Janus Digital:** Employee — Janus Digital Dubai office; works with [[rosa-wu]] on the P to J transition and in the weekly sync with [[bonaventure-wong]]; start date not stated in the sources
-- **Relevance:** High — Holds the WeWork account across countries and supplies the delivery, AWS and infrastructure inputs behind the Singapore POC pipeline, and is on the Janus side of current client pitches.
+- **Relevance:** High — Holds the WeWork account across countries, supplies delivery, AWS and infrastructure inputs behind the Singapore POC pipeline, and is on the Janus side of current client pitches.
 - **Works on:** [[p-to-j-transition]] (weekly transition sync); [[leave-request-automation]] (production release coordination); [[hr-leads-offboarding]] (WeWork account side of offboarding); [[adia-wanda-pitch]] (attended ADIA intro call, 22 Apr 2026)
 - **Latest interactions:**
+  - 2026-11-18 · [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|Long Harbour POC Pitch and Pricing — 18 Nov 2026]] — listed among the participants in the Long Harbour POC pitch and pricing meeting
+  - 2026-11-17 · [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|Criterion Capital Intro and Pilot Scoping — 17 Nov 2026]] — listed among the participants in the Criterion Capital intro and pilot scoping call
+  - 2026-11-17 · [[2026-11-17-60-anson-road-rfp-response-strategy|60 Anson Road RFP Response Strategy — 17 Nov 2026]] — listed among the participants in the internal 60 Anson Road RFP response discussion
   - 2026-11-12 · [[2026-11-12-cpca-x-janus-meeting|OUE Crowne Plaza Changi Airport POC Discovery — 12 Nov 2026]] — on the OUE Crowne Plaza Changi call; named with Rosa Wu for technical input to the data-point list for OUE
   - 2026-11-09 · [[2026-11-09-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly — 9 Nov 2026]] — weekly P to J review, recorded only through the shared DXB CR02 room account, so nothing is attributed to him individually
-  - 2026-11-06 · [[2026-11-06-bms-ai-for-60-anson|PAG 60 Anson BMS AI Pitch — 6 Nov 2026]] — on the Janus side of the PAG pitch for a POC at 60 Anson Road, Singapore
-  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
-  - 2026-11-03 · [[2026-11-03-oue-discussion|OUE Airport Hotel POC Strategy — 3 Nov 2026]] — internal Dubai–Singapore session on the OUE airport hotel POC approach
 - **Open threads:**
   - Owns the WeWork account across countries as one overall relationship, working with HR when someone offboards; the function owning the facilities half of offboarding was left open ([[2026-10-22-offboarding]])
   - Get the leave-request-automation service live on production with Jehad Altoutou and Andrey Timokhov ([[leave-request-automation]])
   - Supply AWS and delivery inputs for an itemised Singapore POC cost range on a Singapore cost basis ([[2026-09-01-south-point-poc-collateral-review]])
   - Technical input, with Rosa Wu, to the data-point list and achievable-outcomes statement owed to the OUE contact ([[2026-11-12-cpca-x-janus-meeting]])
 
-_As of 2026-11-18, from 109 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-19, from 112 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

@@ -37,6 +37,7 @@ meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 fact_checked_at: 2026-11-18
 fact_checked_claims: 1
+reparse_requested: people-labels
 digest_body_sha: 3f028811476af4c2
 ---
 

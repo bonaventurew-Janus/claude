@@ -36,8 +36,9 @@ meeting_qa_score: 0.8
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 fact_checked_at: 2026-11-18
 fact_checked_claims: 6
-digest_body_sha: 9f06c0dd52483766
 related: [criterion-capital]
+reparse_requested: people-labels
+digest_body_sha: 9f06c0dd52483766
 ---
 
 # Criterion Capital Intro and Pilot Scoping — 17 Nov 2026

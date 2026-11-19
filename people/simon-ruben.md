@@ -3,43 +3,37 @@ type: person
 title: Simon Ruben
 slug: simon-ruben
 created: 2026-09-11
-updated: 2026-10-02
+updated: 2026-11-19
 audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
 sources: [2026-06-04-catch-up, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-11-17-obe-gptw-aft]
 stub_filled_at: 2026-10-02
-stub_fill_body_sha: 12a1ab5eabd12fb0
+profile_at: 2026-11-19
+profile_body_sha: c8ba7ceed9b9d119
+profile_inputs_sha: 2b3423769318e5c1
 ---
 
 # Simon Ruben
 
-## Role
+## Profile (kept current by janus-brain)
 
-UK real-estate family-office principal. As of 2026-04-16, described as the elder, "legacy" figure of the family — in his eighties — met by [[bonaventure-wong]] in London as part of opening the Janus UK office. Not a Janus employee.
+UK real-estate family-office principal and investor contact, associated with the Ruben/Reuben family investment group. As of 16 Apr 2026, Bonaventure Wong planned to meet him in London on 22 April as part of opening the Janus UK office. He is not a Janus employee, and the sources state no title or firm.
 
-## Org or affiliation
+- **Role:** Not stated in the sources (UK real-estate principal / investor contact) · Ruben/Reuben family investment group (UK); external to Janus Digital
+- **Relationship to Janus Digital:** Investor — External UK investor contact; a 4 Jun 2026 source names the Ruben brothers (David and Simon) as UK investors backing Janus's UK franchise entity; London meeting planned for 22 Apr 2026 with [[bonaventure-wong]]
+- **Relevance:** Medium — Named as one of the UK investor contacts in the Janus UK office opening, though the sources say little else about him directly.
+- **Works on:** [[reuben-brothers]] (family investment vehicle); [[jamie-ruben]] (nephew, UK board seat target); [[richard-livingston]] (same London meeting set); [[michael-bickford]] (same London meeting set)
+- **Latest interactions:**
+  - 2026-11-17 · [[2026-11-17-obe-gptw-aft|Informal Recording Fragment After Client Visit — 17 Nov 2026]] — name appeared in a vault search while checking a claim about a prospect; no verified link
+  - 2026-06-04 · [[2026-06-04-catch-up|Physical AI Pitch and Game-Dev Collaboration Catch-Up]] — mentions the Ruben brothers as UK investors in the franchise entity
+  - 2026-04-16 · [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos|Greece Market Entry and Introducer Terms with Christos Vlachos]] — Bonaventure said he would meet Simon Ruben in London on 22 Apr 2026
+- **Open threads:**
+  - Confirm London dates and times for the 22-25 April trip, which depended on confirmations from Simon Ruben, Richard Livingston and Michael Bickford ([[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]])
+  - Possible duplicate of the page simon-rubin (alternate spelling); merge not yet done ([[simon-rubin]])
 
-Associated with the Ruben/Reuben family investment group referenced elsewhere in the vault as [[reuben-brothers]] (also rendered "Ruben brothers"). A separate 2026-06-04 source names "the Ruben brothers in the UK" — David and Simon — as market-specific investors backing Janus's UK franchise entity, consistent with Simon Ruben being one of that pair.
-
-## What they do
-
-No title, firm name, or specific holdings are stated in the sourced material. He is referenced only as a UK real-estate principal and investor contact, positioned as the patriarch of the family in contrast to his nephew [[jamie-ruben]], described as the younger-generation principal Janus wants engaged.
-
-## Janus context
-
-As of 2026-04-16, Bonaventure Wong's trip to London on 22 April was built around meeting Simon Ruben, [[richard-livingston]] and [[michael-bickford]] to finalise Janus's UK investor and office position, in a context where Janus was being courted by several interested UK parties rather than searching for one. The same meeting records Janus's stated preference for younger family principals who understand technology over the patriarch, naming Simon's nephew Jamie (not Simon) as the target for a UK board seat — real estate being described as a "legacy business." This is the full extent of what the two sourced meetings establish about Simon Ruben directly.
-
-## Related
-
-- Person: [[jamie-ruben]] — Simon Ruben's nephew, the younger-generation principal Janus wants on its UK board
-- Vendor: [[reuben-brothers]] — the family investment vehicle associated with Simon (and, per the 2026-06-04 source, David) Ruben
-- Person: [[richard-livingston]] — fellow UK real-estate contact in the same London meeting set
-- Person: [[michael-bickford]] — fellow UK contact in the same London meeting set
-- Person: [[christos-vlachos]] — attendee of the meeting in which Simon Ruben's London meeting and nephew relationship are described
-
-**Identity note:** the vault separately holds a filled page [[simon-rubin]] (alternate transliteration of the same surname) describing an apparently identical UK Reuben-family investor across many more meetings; that page already flags itself as a probable duplicate of this one. This profile does not perform that merge — flagging only, per instructions, since "Ruben"/"Rubin"/"Reuben" may be ASR mis-spellings of one person split across multiple vault entities.
+_As of 2026-11-19, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

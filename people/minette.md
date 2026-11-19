@@ -3,7 +3,7 @@ type: person
 title: Minette
 slug: minette
 created: 2026-08-12
-updated: 2026-09-27
+updated: 2026-11-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,39 +15,26 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 9d589bc508c49300
+profile_at: 2026-11-19
+profile_body_sha: 242529b4c5674046
+profile_inputs_sha: 39e9579beaa0ce7a
 ---
 
 # Minette
 
-## Role
+## Profile (kept current by janus-brain)
 
-Not stated in either source. Minette appears only in the attendee lists of two Office-of-CEO meetings; neither meeting note attributes any quote, finding, decision or action item to her by name.
+Minette is identified from the meeting notes as being from ACRS Capital, the firm whose William Aitken has introduced Janus to Morgan Stanley and Hummingbird Capital. She attended the 16 Sep 2026 Hummingbird benchmark call and the 18 Nov 2026 Long Harbour POC pitch, where she was invited from ACRS Capital. Her job title is not stated in the sources.
 
-## Org / affiliation
+- **Role:** not stated in the sources · ACRS Capital (as stated in the 18 Nov 2026 meeting note; the affiliation is inferred from context in the notes)
+- **Relationship to Janus Digital:** External contact — ACRS Capital contact who joins deal and partner meetings with Janus; no employment or reporting line with Janus is stated
+- **Relevance:** Low — Attends external deal and partner meetings alongside [[bonaventure-wong]] but no responsibilities, decisions or action items are attributed to her in the sources.
+- **Works on:** [[acrs-capital]] (her firm, per 18 Nov 2026 note); [[hummingbird-capital]] (attended energy-savings benchmark call)
+- **Latest interactions:**
+  - 2026-11-18 · [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|Long Harbour POC Pitch and Pricing — 18 Nov 2026]] — attended the Long Harbour POC pitch; invited from ACRS Capital
+  - 2026-09-16 · [[2026-09-16-hummingbird-big-box-energy-savings-benchmark|Hummingbird Big-Box Energy Savings Benchmark — 16 Sep 2026]] — attended the Hummingbird call with William Aitken
 
-Unknown from these sources. She is not identified as Janus staff, vendor, or client in either meeting note, and no company or team is named for her.
-
-## What they do
-
-No responsibilities are described in either source. In both meetings she is listed as present but is not quoted or otherwise characterised in the summary, findings, decisions, action items or open questions.
-
-## Janus context
-
-As of 2026-08-12, Minette attended the Morgan Stanley Janus Valuation and IPO Discussion — a CEO-only-audience, department-restricted call in which [[william-aitken]] (ACRS Capital) brokered an introduction between [[bonaventure-wong]] and [[george-taylor]] (head of investment banking, [[morgan-stanley]]), also attended by [[francisca-lau]], to discuss how Janus should be valued and its capital-raising/IPO roadmap.
-
-As of 2026-09-16, she also attended the Hummingbird Big-Box Energy Savings Benchmark call, a follow-up with Joe Ibbotson of [[hummingbird-capital]] (introduced by William Aitken of [[acrs-capital]]) on putting Janus's optimisation layer on top of Hummingbird's energy-savings hardware.
-
-Both meetings sit under the Office of CEO with restricted sensitivity and both are convened directly around Bonaventure Wong across otherwise unrelated external deal topics (an investment-bank valuation conversation and a technology-partner evaluation). This recurring pattern suggests she works closely with the CEO — for example as an assistant, coordinator, or notetaker — but that is an inference from attendance across meetings rather than a role either transcript states directly.
-
-## Related
-
-- [[bonaventure-wong]]
-- [[morgan-stanley]]
-- [[george-taylor]]
-- [[william-aitken]]
-- [[hummingbird-capital]]
-- [[acrs-capital]]
+_As of 2026-11-19, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 
