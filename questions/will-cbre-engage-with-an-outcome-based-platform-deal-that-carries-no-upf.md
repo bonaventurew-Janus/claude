@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-07T13:19:37.490484+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-10-16-cbre-building-operations-platform-pitch]
-related: [cbre]
+sources: [2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+related: [cbre, 2026-10-16-cbre-building-operations-platform-pitch]
 ---
 
 # Will CBRE engage with an outcome-based platform deal that carries no upfront cost and splits the upside 70/30 in CBRE's favour?

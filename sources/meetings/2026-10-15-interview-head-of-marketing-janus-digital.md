@@ -29,6 +29,12 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jdg-cr01, unidentified-frankie-wright, unidentified-francescawright96]
 people_binding_sha: 987a88224c1410f3
 reparse_requested: people-labels
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-19T13:25:55Z
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
+meeting_qa_score: 0.8
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_count: 6
 digest_body_sha: 453e70e02dedd232
 ---
 

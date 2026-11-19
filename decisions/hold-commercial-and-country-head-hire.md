@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-11-19-ceo-recruitment]
-related: []
+sources: [2026-11-19-ceo-recruitment, sources/meetings/2026-11-19-ceo-recruitment.md]
+related: [2026-11-19-ceo-recruitment]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

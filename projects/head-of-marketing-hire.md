@@ -7,8 +7,8 @@ updated: 2026-08-10
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-29-cto-update-remote-policy-pe-partnership, sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-10-15-interview-head-of-marketing-janus-digital]
-related: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-29-cto-update-remote-policy-pe-partnership, sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-10-15-interview-head-of-marketing-janus-digital, sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md]
+related: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-10-15-interview-head-of-marketing-janus-digital]
 audience: department
 captured_by: bonaventure-wong
 ---

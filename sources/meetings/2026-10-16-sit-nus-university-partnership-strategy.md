@@ -32,6 +32,12 @@ fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
 related: [singapore-institute-of-technology]
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-19T13:25:55Z
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_score: 0.86
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_count: 5
 digest_body_sha: 9e2e487842e8f169
 ---
 

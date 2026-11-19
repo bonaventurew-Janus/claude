@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by:
-sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: [certification-programme, learning-tracks-certification-programme, internship-program]
+sources: [2026-10-16-sit-nus-university-partnership-strategy, sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md]
+related: [certification-programme, learning-tracks-certification-programme, internship-program, 2026-10-16-sit-nus-university-partnership-strategy]
 confidence: high
 ---
 

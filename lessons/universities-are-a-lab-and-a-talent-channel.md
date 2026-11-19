@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by:
-sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: [certification-programme, singapore-market-entry, janus-digital-hiring-plan]
+sources: [2026-10-16-sit-nus-university-partnership-strategy, sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md]
+related: [certification-programme, singapore-market-entry, janus-digital-hiring-plan, 2026-10-16-sit-nus-university-partnership-strategy]
 confidence: high
 ---
 

@@ -7,8 +7,8 @@ updated: 2026-09-28
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-10-15-interview-head-of-marketing-janus-digital]
-related: []
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-10-15-interview-head-of-marketing-janus-digital, sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md]
+related: [2026-10-15-interview-head-of-marketing-janus-digital]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28

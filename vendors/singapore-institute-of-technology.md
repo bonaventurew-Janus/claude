@@ -6,8 +6,8 @@ created: 2026-10-16
 updated: 2026-11-09
 status: active
 confidence: low
-sources: [2026-10-16-sit-nus-university-partnership-strategy, 2026-10-19-townhall-prime-radiant-showcase]
-related: []
+sources: [2026-10-16-sit-nus-university-partnership-strategy, 2026-10-19-townhall-prime-radiant-showcase, sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md]
+related: [2026-10-16-sit-nus-university-partnership-strategy]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

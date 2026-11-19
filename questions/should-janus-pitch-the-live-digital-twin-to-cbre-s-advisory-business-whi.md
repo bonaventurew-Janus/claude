@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-07T13:19:37.499463+00:00"
 captured_by: bonaventure-wong
 raised_by: william-aitken
-sources: [2026-10-16-cbre-building-operations-platform-pitch]
-related: [digital-twin, cbre]
+sources: [2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+related: [digital-twin, cbre, 2026-10-16-cbre-building-operations-platform-pitch]
 ---
 
 # Should Janus pitch the live digital twin to CBRE's advisory business, which owns disposal and acquisition, as a transaction and valuation tool?

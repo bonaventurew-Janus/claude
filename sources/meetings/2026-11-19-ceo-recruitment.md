@@ -27,6 +27,12 @@ original_title: CEO/Recruitment
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: e029d1a042eaf22d
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-19T13:25:55Z
+meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
+meeting_qa_score: 0.78
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_count: 6
 digest_body_sha: fcc968093dcdc415
 ---
 

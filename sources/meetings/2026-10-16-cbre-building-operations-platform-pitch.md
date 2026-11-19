@@ -30,13 +30,15 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-ricky-bartlett]
 people_binding_sha: d7335e731156e8b8
-meeting_qa_status: revise
+meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
-meeting_qa_at: 2026-11-07T13:29:43Z
-meeting_qa_score: 0.84
+meeting_qa_at: 2026-11-19T13:25:55Z
+meeting_qa_score: 0.88
 fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_blocked_count: 2
 digest_body_sha: e68cc1abc8ae9dce
 ---
 

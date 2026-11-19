@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by:
-sources: [2026-10-16-cbre-building-operations-platform-pitch]
-related: [cbre, acrs-capital, janus-uk-market-entry]
+sources: [2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+related: [cbre, acrs-capital, janus-uk-market-entry, 2026-10-16-cbre-building-operations-platform-pitch]
 confidence: high
 ---
 

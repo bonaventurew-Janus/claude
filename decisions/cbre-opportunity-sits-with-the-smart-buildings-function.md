@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: []
-sources: [2026-10-16-cbre-building-operations-platform-pitch]
-related: [bonaventure-wong, cbre]
+sources: [2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+related: [bonaventure-wong, cbre, 2026-10-16-cbre-building-operations-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
