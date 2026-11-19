@@ -3,7 +3,7 @@ type: pulse
 title: "February 2026 — Office of CEO"
 slug: 2026-02-february
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-11-19
 period: 2026-02
 period_start: 2026-02-01
 period_end: 2026-02-28
@@ -265,13 +265,13 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
-- Sell retrofit economics to the investor's exit, not the operator's budget — lesson
-- Pre-IPO asset owners buy valuation narrative, not operating savings — lesson
-- A single non-negotiable agency term sheet buys consistency and costs a month of lead time — lesson
-- Agency contracting, not candidate search, sets the floor on hiring speed — lesson
-- Hiring lead time starts with agency contracting, not with candidates — lesson
-- Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout — lesson
-- Hands-on tool evaluation is the human bottleneck of an AI-native office — lesson
-- Feed LLM document workflows structured formats, not PDF — lesson
-- Sell through the operator, not around them, when the incumbent contract is 15-20 years long — lesson
+- [[sell-retrofit-economics-to-the-investors-exit|Sell retrofit economics to the investor's exit, not the operator's budget]] — lesson
+- [[pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] — lesson
+- [[single-standard-recruitment-terms-cost-lead-time|A single non-negotiable agency term sheet buys consistency and costs a month of lead time]] — lesson
+- [[recruitment-agency-onboarding-lead-time|Agency contracting, not candidate search, sets the floor on hiring speed]] — lesson
+- [[hiring-lead-time-starts-with-agency-contracting|Hiring lead time starts with agency contracting, not with candidates]] — lesson
+- [[hiring-lead-time-paces-org-buildout|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] — lesson
+- [[tool-evaluation-is-the-human-bottleneck|Hands-on tool evaluation is the human bottleneck of an AI-native office]] — lesson
+- [[llm-document-workflows-avoid-pdf-source|Feed LLM document workflows structured formats, not PDF]] — lesson
+- [[sell-through-the-operator-not-the-asset-owner|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] — lesson
 - Output from a withheld meeting — lesson
