@@ -37,3 +37,7 @@ Bonaventure wants the BIM offering running to back the current marketing. The mo
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-19-ceo-recruitment|2026-11-19-ceo-recruitment]] — `sources/meetings/2026-11-19-ceo-recruitment.md`

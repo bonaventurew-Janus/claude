@@ -37,3 +37,7 @@ The RFP asks for office references with verified savings, which Janus' Singapore
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-19-pag-poc|2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`

@@ -7,7 +7,7 @@ updated: 2026-11-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-11-19-pag-poc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[sources/meetings/2026-11-19-pag-poc|2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`
 
 ---
 

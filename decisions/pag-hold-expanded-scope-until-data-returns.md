@@ -37,3 +37,7 @@ A proposal built on PAG's own data is more accurate than one built on Janus assu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-19-pag-poc|2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`

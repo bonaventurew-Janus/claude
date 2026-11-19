@@ -37,3 +37,7 @@ Bonaventure does not want to add headcount or cost when the PoC is what drives f
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-19-ceo-recruitment|2026-11-19-ceo-recruitment]] — `sources/meetings/2026-11-19-ceo-recruitment.md`

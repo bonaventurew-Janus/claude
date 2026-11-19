@@ -6,7 +6,7 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-14-ceo-roundtable, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-10-cto-update-funding-and-platform-moves, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md, sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md, 2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-17-lunch-pipeline-last-mile-strategy]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-14-ceo-roundtable, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-10-cto-update-funding-and-platform-moves, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md, sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md, 2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-17-lunch-pipeline-last-mile-strategy, 2026-11-19-pag-poc]
 related: [2026-11-10-finance-cash-runway-bridge-financing, 2026-11-10-cto-update-funding-and-platform-moves]
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-11-13-certification|2026-11-13-certification]] — `sources/meetings/2026-11-13-certification.md`
 - [[sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting|2026-11-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-11-17-lunch-pipeline-last-mile-strategy|2026-11-17-lunch-pipeline-last-mile-strategy]] — `sources/meetings/2026-11-17-lunch-pipeline-last-mile-strategy.md`
+- [[sources/meetings/2026-11-19-pag-poc|2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`

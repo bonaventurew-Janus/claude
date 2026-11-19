@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google, sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google.md]
+sources: [2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google, sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google.md, 2026-11-19-pag-poc]
 related: [long-harbour, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]
 audience: department
 captured_by: bonaventure-wong
@@ -66,6 +66,7 @@ External contact; first seen in [[2026-11-18-janus-digital-and-long-harbour-in-p
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]] — `sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google.md`
+- [[2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`
 
 ---
 
