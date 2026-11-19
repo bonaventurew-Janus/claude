@@ -82,6 +82,10 @@ After the room emptied, the recording kept running through the car wait and a de
   - Speaker 4 (speaker unconfirmed): The owner's managing agent is the same for both buildings and can go through the service charge budget; plans such as CAD and DWG files are incomplete. (22:40, 22:50)
   - Agreed: Run discovery on both buildings and pick one at the end.
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## Topics
 
 - building AI proof of concept

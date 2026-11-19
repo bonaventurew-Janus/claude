@@ -3,7 +3,7 @@ type: person
 title: Lord Cecil
 slug: lord-cecil
 created: 2026-08-31
-updated: 2026-09-24
+updated: 2026-11-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: c94d94c2c57ec853
+profile_at: 2026-11-19
+profile_body_sha: 1d4483ce7755d615
+profile_inputs_sha: 687a1ce634872e60
 ---
 
 # Lord Cecil
 
-## Role
+## Profile (kept current by janus-brain)
 
-Not stated in sources — no formal title beyond the honorific "Lord" is given.
+UK-based external connector in Janus's UK pipeline who introduced Janus to a Blackstone contact in the UK. The name also appears in the UK proof-of-concept list alongside Park Tower, Pinnacle, Grosvenor and the Astor family, so it may denote property holdings as well as an individual.
 
-## Org / affiliation
+- **Role:** not stated in the sources · UK-based; affiliation not stated in the sources
+- **Relationship to Janus Digital:** External contact — External connector for the UK pipeline; source of the Blackstone introduction recorded in the 2026-09-21 pipeline meeting
+- **Relevance:** Medium — Opened the Blackstone route for a UK proof of concept and is listed among the UK opportunities in discussion; the Blackstone working session was still to be booked as of 2026-09-21.
+- **Works on:** [[blackstone]] (introduction to Blackstone UK contact); [[uk-expansion]] (UK proof-of-concept pipeline)
+- **Latest interactions:**
+  - 2026-11-18 · [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|Long Harbour POC Pitch and Pricing — 18 Nov 2026]] — Lord Cecil page cited as consistent with Janus's Blackstone and UK POC discussions in the Long Harbour pitch
+  - 2026-08-31 · recruitment meeting
+- **Open threads:**
+  - Technical working session with Blackstone's AI/strategy people still to be booked as of 2026-09-21; the Blackstone contact said a mandate would follow it ([[blackstone]])
 
-UK-based; affiliation otherwise unstated. As of the 2026-08-31 townhall, "Lord Cecil" is listed alongside Park Tower, Pinnacle, Grosvenor and "the Astor family" as one of five UK proof-of-concept opportunities in discussion, suggesting the name may also denote his own property holdings/estate rather than only an individual.
-
-## What they do
-
-Introduced Janus to a Blackstone contact in the UK. Per the 2026-09-21 meeting, that Blackstone contact (reported at USD 300 billion and roughly 20,000 UK properties, including most of Canary Wharf) came from JLL on the investment side and is the person who looks after Keppel in the UK; that contact promised a mandate would follow a technical working session.
-
-## Janus context
-
-External connector in Janus's UK pipeline. Appears in the 2026-08-31 APAC/UK pipeline townhall (as one of five UK POCs in discussion, part of the market sequence after Singapore: London, then Malaysia, then Spain) and in the 2026-09-21 Singapore pipeline/hiring/bridge loan meeting (as the source of the Blackstone introduction, with a working session against Blackstone's AI/strategy people still to be booked as of that date).
-
-## Related
-
-- [[blackstone]]
-- [[uk-expansion]]
+_As of 2026-11-19, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

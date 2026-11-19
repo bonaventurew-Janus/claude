@@ -3,7 +3,7 @@ type: person
 title: Joyce Woo
 slug: joyce-woo
 created: 2026-06-04
-updated: 2026-11-18
+updated: 2026-11-19
 departments: [office-of-ceo]
 status: active
 confidence: high
@@ -14,34 +14,34 @@ captured_by: bonaventure-wong
 person_status: internal
 aliases: [joycew@janusd.com, joyce wong, joyce w, joyce wu, joyce-wong, joyce-w, joyce-wu, Joyce, joyce, Joyce Woo, joycew, J Woo, j woo, j-woo]
 merged_from: [j-woo]
-profile_at: 2026-11-18
-profile_body_sha: b37009fdbe58b46e
-profile_inputs_sha: fa350d9b0cef4c01
+profile_at: 2026-11-19
+profile_body_sha: bc3fb1b4747915ea
+profile_inputs_sha: 1f0e2e1e567d4ba7
 ---
 # Joyce Woo
 
 ## Profile (kept current by janus-brain)
 
-Chief Executive of Janus Digital Singapore, full time since May 2026. She runs the Singapore market end to end: prospect meetings, POC scoping and the local delivery team. She takes the account and commercial half of the pitch alongside the global CEO's platform demo and holds the Singapore client relationships, including OUE, Keppel and PAG.
+Chief Executive of Janus Digital Singapore, full time since May 2026. She runs the Singapore market end to end: prospect meetings, POC scoping and the local delivery team. She takes the account and commercial side of client pitches and holds the Singapore client relationships, including OUE, Keppel and PAG.
 
 - **Role:** Chief Executive, Janus Digital Singapore · Janus Digital — Janus Digital Singapore
 - **Relationship to Janus Digital:** Employee — Janus Digital Singapore; Singapore signatory alongside [[bonaventure-wong]] (Co-founder and Global Chief Executive); full time since May 2026
 - **Relevance:** High — She runs the Singapore entity and owns the live Singapore client pipeline (OUE, Keppel, PAG, university partnerships), where much of the current POC work sits.
-- **Works on:** [[janus-digital-singapore]] (the entity she runs); [[oue]] (account lead; Changi airport hotel POC); [[keppel]] (relationship owner; NDA and commercial agreement); [[poc-journey]] (sales-to-delivery motion in Singapore); [[certification-programme]] (Singapore government recognition)
+- **Works on:** [[janus-digital-singapore]] (the entity she runs); [[oue]] (account lead; Changi airport hotel POC); [[keppel]] (relationship owner; NDA and commercial agreement); [[poc-journey]] (sales-to-delivery motion in Singapore); [[certification-programme]] (Singapore government recognition); [[pag-rfp-track-record-sister-company-cases]] (PAG RFP track-record section)
 - **Latest interactions:**
+  - 2026-11-19 · [[2026-11-19-pag-poc|PAG RFP Response and UK POC Pipeline — 19 Nov 2026]] — attended the PAG RFP response session; raised the RFP cybersecurity section and the wording of the track-record section
+  - 2026-11-17 · [[2026-11-17-60-anson-road-rfp-response-strategy|60 Anson Road RFP Response Strategy — 17 Nov 2026]] — attended the 60 Anson Road RFP response strategy session
   - 2026-11-12 · [[2026-11-12-cpca-x-janus-meeting|OUE Crowne Plaza Changi Airport POC Discovery — 12 Nov 2026]] — attended the OUE / IHG discovery call on Crowne Plaza Changi Airport; next step is an exchange of data lists
-  - 2026-11-06 · [[2026-11-06-bms-ai-for-60-anson|PAG 60 Anson BMS AI Pitch — 6 Nov 2026]] — PAG 60 Anson pitch; PAG to send a simple RFP, Janus to send the POC one-pager and supported-systems list
+  - 2026-11-06 · [[2026-11-06-bms-ai-for-60-anson|PAG 60 Anson BMS AI Pitch — 6 Nov 2026]] — attended the PAG 60 Anson pitch; PAG to send a simple RFP
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
-  - 2026-11-03 · [[2026-11-03-oue-discussion|OUE Airport Hotel POC Strategy — 3 Nov 2026]] — internal Dubai–Singapore session on the OUE airport hotel POC; she was chasing a replacement date with the counterparty
-  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — asked to manage the JLL and Procter and Gamble engagement into two POCs
 - **Open threads:**
-  - Send PAG the POC one-pager and the list of already-supported BMS, sensor and IoT systems before PAG drafts its RFP (as of 6 Nov 2026; owner not confirmed in the source) ([[2026-11-06-bms-ai-for-60-anson]])
+  - Get John's input on the PAG RFP cybersecurity section (raised by her on 19 Nov 2026; owner given as the team) ([[2026-11-19-pag-poc]])
   - Exchange data lists with the OUE / IHG team for Crowne Plaza Changi Airport (agreed as the next step on 12 Nov 2026) ([[2026-11-12-cpca-x-janus-meeting]])
   - Manage the JLL and Procter and Gamble engagement into two POCs (assigned 27 Oct 2026) ([[2026-10-27-ceo-roundtable]])
   - Front the Singapore Institute of Technology partnership from Singapore, with a purpose-written proposal before NUS is opened ([[2026-10-16-sit-nus-university-partnership-strategy]])
   - Convene a joint Janus–Keppel legal call to close the NDA (open as of 28 Sep 2026) ([[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]])
 
-_As of 2026-11-18, from 124 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-19, from 126 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

@@ -3,7 +3,7 @@ type: person
 title: Richard Livingston
 slug: richard-livingston
 created: 2026-03-05
-updated: 2026-09-20
+updated: 2026-11-19
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,8 +12,30 @@ related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-19
+profile_body_sha: fedf1b9a891d3379
+profile_inputs_sha: d502c367259fc962
 ---
 # Richard Livingston
+
+## Profile (kept current by janus-brain)
+
+External UK real-estate and investor contact associated with Round Hill Capital. Janus has approached him since March 2026 as a prospective local-entity partner and/or investor for the UK market launch. As of 30 Jul 2026, William Aitken was working the relationship as part of the UK property-owner pipeline.
+
+- **Role:** not stated in the sources · Associated with Round Hill Capital (external to Janus Digital)
+- **Relationship to Janus Digital:** External contact — Prospective UK-market investor/partner for Janus; not a Janus employee; first named 5 Mar 2026; relationship held by William Aitken (ACRS Capital) with Bonaventure Wong
+- **Relevance:** Medium — One of the named UK investor/partner prospects in the UK market-entry pipeline, though the UK/Round Hill track was slowed in May 2026 until Singapore is established and was still being worked in the 30 Jul 2026 pipeline review.
+- **Works on:** [[janus-uk-market-entry]] (prospective UK investor/partner); [[round-hill-capital]] (associated fund/entity)
+- **Latest interactions:**
+  - 2026-11-17 · [[2026-11-17-obe-gptw-aft|Informal Recording Fragment After Client Visit — 17 Nov 2026]]
+  - 2026-08-17 · recruitment meeting
+  - 2026-08-10 · recruitment meeting
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
+  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — pipeline review; Aitken to secure a meeting with him during the 3 Aug London week
+- **Open threads:**
+  - William Aitken to secure a meeting with him during the week of 3 Aug 2026 (due 7 Aug); outcome not in the sources ([[2026-07-30-uk-property-pipeline-london-trip]])
+
+_As of 2026-11-19, from 13 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

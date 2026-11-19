@@ -37,8 +37,8 @@ meeting_qa_at: 2026-11-19T07:37:30Z
 fact_checked_at: 2026-11-19
 fact_checked_claims: 24
 reparse_requested: people-labels
-digest_body_sha: 728b839a8ebeaf2f
 related: [blackstone]
+digest_body_sha: 728b839a8ebeaf2f
 ---
 
 # Blackstone Intro Pitch with Paul Wolpe — 18 Nov 2026

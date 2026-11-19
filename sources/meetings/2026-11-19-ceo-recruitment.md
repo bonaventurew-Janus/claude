@@ -98,6 +98,10 @@ The push comes from UK prospects who want a team on the ground, the limits on Si
 - **Retrofitting objection.** UK recruits question how the platform works in buildings with no building management system; Bonaventure's line is that the platform is a model, not a retrofit business.
 - **Funding.** Bridge finance should cover about a quarter and a fund release leaves more cash than expected; Bonaventure updates the team tomorrow.
 
+## Fact-check
+
+Not checked: this meeting is private.
+
 ## Topics
 
 - recruitment

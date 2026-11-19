@@ -3,7 +3,7 @@ type: person
 title: Richard Reuben
 slug: richard-reuben
 created: 2026-03-20
-updated: 2026-09-27
+updated: 2026-11-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,33 +12,30 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 7018d48bf7951f93
+profile_at: 2026-11-19
+profile_body_sha: 711411c82aaf24fe
+profile_inputs_sha: f97a35e5e96a4fc1
 ---
 
 # Richard Reuben
 
-## Role
+## Profile (kept current by janus-brain)
 
-Richard Reuben is a principal in the Reuben Brothers' UK real estate and investment circle (referenced once via the associated name "LNR"). As of 2026-06-25, he and his brother [[roger-reuben]] are named collectively as "the Reuben brothers" — described in the sources as Janus's UK investors and the largest privately owned real estate family in the UK.
+Principal in the Reuben Brothers' UK real estate and investment circle (LNR), external to Janus. He floated taking a UK/Europe licence of the Janus platform in March 2026 and is named with his brother [[roger-reuben]] as Janus's UK investors as of 25 Jun 2026.
 
-## Context
+- **Role:** Principal, Reuben Brothers / LNR circle (exact title not stated in the sources) · Reuben Brothers (LNR) — UK real estate and investment family
+- **Relationship to Janus Digital:** External contact — External counterparty in Janus's UK market entry: prospective UK/Europe licensee and, as of 25 Jun 2026, referred to as a UK investor alongside [[roger-reuben]]. Asked for UK exclusivity, which Janus declined (2026-04-01); the instruction was to keep him warm.
+- **Relevance:** Medium — One of the large UK property owners in the UK market-entry pipeline and, with his brother, referenced as a UK investor in Janus.
+- **Works on:** [[uk-market-entry]] (UK property-owner pipeline); [[reuben-brothers]] (family investment circle); [[tim-weston]] (evaluated Janus on his behalf); [[william-aitken]] (pipeline run via ACRS Capital)
+- **Latest interactions:**
+  - 2026-11-17 · [[2026-11-17-obe-gptw-aft|Informal Recording Fragment After Client Visit — 17 Nov 2026]]
+  - 2026-04-01 · [[2026-04-01-uk-second-market-plan-singapore-funding-close|UK Second Market Plan and Singapore Funding Close]] — named as the UK owner who asked for exclusivity and was refused
+  - 2026-03-20 · [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — pitch to Tim Weston on his behalf after he floated a UK/Europe licence
+- **Open threads:**
+  - Keep the relationship warm as part of the plan to build competitive demand among large UK owners, with no exclusivity for any single owner ([[2026-04-01-uk-second-market-plan-singapore-funding-close]])
+  - Open question from the licence pitch: where Janus fits in his/LNR's ecosystem and whether there is an application worth a formal presentation ([[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]])
 
-Richard is an external counterparty in Janus's UK market-entry effort, not an internal teammate. He first surfaces on 2026-03-20, when Tim Weston (a real-estate/technical contact) brought Bonaventure Wong a cold pitch of the Janus building-intelligence platform to evaluate on Richard's behalf, after Richard had floated taking a UK/Europe licence of Janus; the open question raised at that meeting was where Janus fits within Richard's/LNR's ecosystem, and whether there was an application worth a formal presentation. No commercial commitment was made — Tim took the pitch back to Richard and the team to revert.
-
-By 2026-04-01, Richard appears as one of the named targets in the UK property-owner pipeline being worked by William Aitken (ACRS Capital) for Bonaventure, alongside Jamie and Roger, reached via an introduction through Simon. Richard had asked Janus for UK exclusivity; Bonaventure refused this (no-uk-exclusivity — no exclusivity for any single UK property owner), while the explicit instruction was to "keep Richard warm" as part of a strategy to engineer competitive demand among large UK owners rather than negotiate with one at a time.
-
-As of 2026-06-25, the Reuben brothers (Richard and Roger) are referenced again as Janus's UK investors, with the UK family-office desk built around them floated as a possible later placement for a prospective investor-relations hire (Jake Wimbush), a few months out from the Singapore market entry point.
-
-Note: a separate vault page, [[roger-reuben]], covers Richard's brother. The two are treated as distinct people per the sources, which name them individually as siblings within the same family/investment circle — no source material conflates them into a single identity.
-
-## Related
-
-- [[uk-market-entry]]
-- no-uk-exclusivity
-- [[tim-weston]]
-- [[william-aitken]]
-- [[roger-reuben]]
-- [[reuben-brothers]]
+_As of 2026-11-19, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 
