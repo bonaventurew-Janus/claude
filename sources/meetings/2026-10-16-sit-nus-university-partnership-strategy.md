@@ -6,7 +6,7 @@ slug: 2026-10-16-sit-nus-university-partnership-strategy
 created: 2026-10-16
 recorded_at: "2026-10-16T07:55:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, emma-mccall, rosa-wu, theresa-wong, michael-long, jdg-cr02]
+attendees: [bonaventure-wong, joyce-woo, unidentified-emma, rosa-wu, theresa-wong, michael-long, jdg-cr02]
 duration_min: 65
 fireflies_id: 01M51VBSJ4FZS4SSW22PSW1J3R
 fireflies_url: "https://app.fireflies.ai/view/01M51VBSJ4FZS4SSW22PSW1J3R"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-07T13:25:45Z"
+parsed_at: "2026-11-19T13:43:21Z"
 parser_version: 6
 page_layout: 5
 summary: "Janus Digital will approach the Singapore Institute of Technology with a purpose-written proposal rather than its standard introductory deck, and will work SIT first before opening the National University of Singapore through Winston, the contact who brought both leads in"
@@ -25,25 +25,26 @@ action_items_count: 5
 confidence_overall: medium
 original_title: Discuss SIT collaboration
 people_review: pending
-speaker_resolution: inferred
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-emma]
 merged_speaker_ids: [Joyce Woo, jdg-cr02@janusd.com]
-people_binding_sha: 4293f377537d17f0
+people_binding_sha: 794d591c8d46d65b
 fact_checked_at: 2026-11-07
 fact_checked_claims: 11
-reparse_requested: people-labels
-related: [singapore-institute-of-technology]
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-19T13:25:55Z
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_score: 0.86
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
-digest_body_sha: 9e2e487842e8f169
+reparse_requested: people-labels
+digest_body_sha: 01365bd480df1fbe
+related: [singapore-institute-of-technology]
 ---
 
 # SIT and NUS University Partnership Strategy — 16 Oct 2026
 
-**Source:** Fireflies recording, 65 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[emma-mccall|Emma McCall]], [[rosa-wu|Rosa Wu]], [[theresa-wong|Theresa Wong]], [[michael-long|Michael Long]] and [[jdg-cr02|jdg-cr02 DXB Office]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 65 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], Unidentified speaker (unconfirmed: Emma McCall), [[rosa-wu|Rosa Wu]], [[theresa-wong|Theresa Wong]], [[michael-long|Michael Long]] and [[jdg-cr02|jdg-cr02 DXB Office]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -117,7 +118,7 @@ The case for universities is not revenue. One campus is one operator and will ne
 
 - **A repeatable university playbook.** If SIT and NUS work, the same living-lab-plus-certification model applies to any university in any market. Horizon: year.
 - **Register as an IWSP host.** Two or three defined placement roles on the eight-month programme, led by HR, converting the best students into graduate research. Horizon: quarter.
-- **A joint Janus-university certification.** Certified building operator modules inside SIT on a smart-FM and sustainable-building pathway, stackable towards a graduate certificate. Owner: [[emma-mccall|Emma McCall]]. Horizon: quarter.
+- **A joint Janus-university certification.** Certified building operator modules inside SIT on a smart-FM and sustainable-building pathway, stackable towards a graduate certificate. Owner: not confirmed. Horizon: quarter.
 - **Sponsored applied research on campus data.** A master's or PhD project on physics-first AI for HVAC and district cooling. Horizon: year.
 - **Thought leadership through SIT.** A guest lecture this academic term, a joint white paper off the living-lab results, and SIT co-hosting a Singapore roundtable. Horizon: quarter.
 - **A Prime Radiant for each individual career.** Capture students early by persona and connect how careers grow across companies and countries.
@@ -238,9 +239,9 @@ Claims from the meeting, checked against primary sources and the vault on 7 Nov 
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - Joyce Woo: Fireflies gives this name to more than one voice; currently `joyce-woo`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-- Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
+- Emma McCall: not identified. Curator/QA override: Attendee mikel@janusd.com maps to this page, but the transcript only says Mike or Michael, and the vault has many Michael pages. The page is a low-confidence stub. The voice that asked about certifica.
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-janusd-com; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-- Unattributed until confirmed: 4 in action items, 2 in blockers, 4 in decisions, 3 in this week
+- Unattributed until confirmed: 4 in action items, 2 in blockers, 5 in decisions, 1 in long horizon, 3 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

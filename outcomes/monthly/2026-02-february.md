@@ -15,32 +15,32 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 24
-decisions_count: 34
+decisions_count: 11
 meetings_count: 6
 meeting_hours: 3.5
-outputs_count: 10
+outputs_count: 1
 generated_by: janus-brain
 ---
 
 # February 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **6** meetings (3.5 h) · **34** decisions (11 with no recorded decider) · **10** outputs · **24** highlights across 4 weekly report(s)
+> **6** meetings (3.5 h) · **11** decisions (6 with no recorded decider) · **1** outputs · **24** highlights across 4 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 2 Feb – 8 Feb | 1 | 6 | 2 | [[2026-02-02 - Week 6\|Week 6]] |
+| 2 Feb – 8 Feb | 1 | 3 | 0 | [[2026-02-02 - Week 6\|Week 6]] |
 | 9 Feb – 15 Feb | 1 | 0 | 0 | [[2026-02-09 - Week 7\|Week 7]] |
-| 16 Feb – 22 Feb | 3 | 23 | 7 | [[2026-02-16 - Week 8\|Week 8]] |
-| 23 Feb – 1 Mar | 1 | 5 | 1 | [[2026-02-23 - Week 9\|Week 9]] |
+| 16 Feb – 22 Feb | 3 | 5 | 0 | [[2026-02-16 - Week 8\|Week 8]] |
+| 23 Feb – 1 Mar | 1 | 3 | 1 | [[2026-02-23 - Week 9\|Week 9]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 6 (3.5 h) | 19 | 10 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 6 (3.5 h) | 5 | 1 |
 | [[joyce-woo\|Joyce Woo]] | 2 | 2 (1.7 h) | 0 | 0 |
 
 ## Highlights
@@ -265,13 +265,4 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
-- [[sell-retrofit-economics-to-the-investors-exit|Sell retrofit economics to the investor's exit, not the operator's budget]] — lesson
-- [[pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] — lesson
-- [[single-standard-recruitment-terms-cost-lead-time|A single non-negotiable agency term sheet buys consistency and costs a month of lead time]] — lesson
-- [[recruitment-agency-onboarding-lead-time|Agency contracting, not candidate search, sets the floor on hiring speed]] — lesson
-- [[hiring-lead-time-starts-with-agency-contracting|Hiring lead time starts with agency contracting, not with candidates]] — lesson
-- [[hiring-lead-time-paces-org-buildout|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] — lesson
-- [[tool-evaluation-is-the-human-bottleneck|Hands-on tool evaluation is the human bottleneck of an AI-native office]] — lesson
-- [[llm-document-workflows-avoid-pdf-source|Feed LLM document workflows structured formats, not PDF]] — lesson
-- [[sell-through-the-operator-not-the-asset-owner|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] — lesson
-- Output from a withheld meeting — lesson
+- [[pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] — lesson

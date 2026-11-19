@@ -33,6 +33,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
 meeting_qa_score: 0.78
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 6
+reparse_requested: people-labels
 digest_body_sha: fcc968093dcdc415
 ---
 

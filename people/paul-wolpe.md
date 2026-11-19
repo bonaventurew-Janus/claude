@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [2026-11-18-black-stone-meeting-with-paul-wolpe]
+sources: [2026-11-18-black-stone-meeting-with-paul-wolpe, 2026-11-19-pag-poc]
 related: [blackstone]
 audience: department
 captured_by: bonaventure-wong
@@ -66,6 +66,8 @@ External contact; first seen in [[2026-11-18-black-stone-meeting-with-paul-wolpe
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-11-18-black-stone-meeting-with-paul-wolpe]] — `sources/meetings/2026-11-18-black-stone-meeting-with-paul-wolpe.md`
+- [[2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`
+  - Evidence: project page scopes free offline discovery on three properties, from the 18 Nov pitch to Paul Wolpe. No page records Mike wanting to work on three properties, and it says nothing i
 
 ---
 

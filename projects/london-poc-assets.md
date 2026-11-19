@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: []
 related: [grosvenor-70-grosvenor-street-poc, criterion-capital-trocadero-poc, jll-pg-london-corporate-office-poc, long-harbour-uk-poc, equitix-uk-social-infrastructure-poc, blackstone-europe-poc, singapore-and-london-as-regional-poc-hubs]
+audience: department
 ---
 # London POC assets
 

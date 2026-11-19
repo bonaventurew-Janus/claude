@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-singapore-update]
 related: [resorts-world-sentosa, singapore-poc-assets]
+audience: department
 ---
 # Resorts World Sentosa POC (Resorts World Sentosa)
 

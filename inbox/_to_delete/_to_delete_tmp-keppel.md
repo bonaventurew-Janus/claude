@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-11-02-ceo-roundtable, 2026-11-12-cpca-x-janus-meeting, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]
 related: [keppel, singapore-poc-assets]
+audience: department
 ---
 # Keppel South Central POC (Keppel)
 

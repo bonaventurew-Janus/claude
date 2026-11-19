@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-19-pag-poc]
-related: []
+related: [wanda]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

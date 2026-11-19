@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: [2026-11-02-jll-janus-digital, 2026-11-10-singapore-update, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-17-lunch-pipeline-last-mile-strategy]
 related: [jll, london-poc-assets]
+audience: department
 ---
 # P&G London corporate office POC (JLL / P&G)
 

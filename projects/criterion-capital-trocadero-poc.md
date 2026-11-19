@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
 related: [criterion-capital, london-poc-assets]
+audience: department
 ---
 # The Trocadero POC (Criterion Capital)
 

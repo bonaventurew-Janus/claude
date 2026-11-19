@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-10-16-sit-nus-university-partnership-strategy]
 related: [singapore-institute-of-technology, singapore-poc-assets]
+audience: department
 ---
 # SIT Punggol Campus POC (Singapore Institute of Technology)
 

@@ -6,7 +6,7 @@ created: 2026-10-16
 updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
+owner:
 decided_by: []
 sources: [2026-10-16-sit-nus-university-partnership-strategy]
 related: [certification-programme, nus]
@@ -14,6 +14,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
+people_review: pending
 ---
 # Give university students the Janus certification free rather than charging
 
@@ -31,7 +32,7 @@ Charging students would turn a relationship play into a small, slow revenue line
 
 ## When
 
-2026-10-16 · meeting [[2026-10-16-sit-nus-university-partnership-strategy]] · decider not recorded · owned by [[emma-mccall]]
+2026-10-16 · meeting [[2026-10-16-sit-nus-university-partnership-strategy]] · decider not recorded · owned by an unconfirmed speaker
 
 ## Implications
 

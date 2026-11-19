@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -75,6 +75,8 @@ Mark declined to bring Janus onto the SBF platform, which stalled Joyce Woo's pl
   - Evidence: o lockup, including the gold 'Making Real Asset Intelligence' strapline and the trademark mark, subject to a colour check: Bonaventure wants the brand yellow pulled closer to Chine
 - [[2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
   - Evidence: pendent. Not fully settled: bonaventure said he hopes to finish before the eighteen-month mark, so the schedule is an intention rather than a plan with checkpoints. See [[aws-repla
+- [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]] — `sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md`
+  - Evidence: page can confirm it. | | The Singapore building has the highest (platinum) sustainability mark (bonaventure [voice 1 of 2, shared name, unverified], unconfirmed) | Consistent with
 
 ---
 

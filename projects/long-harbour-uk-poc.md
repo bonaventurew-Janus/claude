@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: [2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-10-07-longharbour-follow-up-discussion-janus-digital, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]
 related: [long-harbour, london-poc-assets]
+audience: department
 ---
 # Three varied UK buildings POC (Long Harbour)
 

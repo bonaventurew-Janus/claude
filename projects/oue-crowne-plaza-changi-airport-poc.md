@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-12-cpca-x-janus-meeting]
 related: [oue, singapore-poc-assets]
+audience: department
 ---
 # Crowne Plaza Changi Airport POC (OUE / Tokyo Century JV)
 

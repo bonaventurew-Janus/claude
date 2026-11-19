@@ -232,3 +232,7 @@ No candidates found.
 - `jll-london-office-as-normal-poc` (`decisions/jll-london-office-as-normal-poc.md`) missing: related
 - `keep-uae-client-engagement-offshore-until-local-ceo-hired` (`decisions/keep-uae-client-engagement-offshore-until-local-ceo-hired.md`) missing: related
 - `keppel-transition-hire-incumbent-team-common-law-ip` (`decisions/keppel-transition-hire-incumbent-team-common-law-ip.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

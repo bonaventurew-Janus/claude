@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: []
 related: [keppel-south-central-poc, pag-60-anson-road-poc, oue-crowne-plaza-changi-airport-poc, jll-pg-singapore-innovation-center-poc, resorts-world-sentosa-opportunity, sit-punggol-living-lab, nus-living-lab, singapore-and-london-as-regional-poc-hubs]
+audience: department
 ---
 # Singapore POC assets
 

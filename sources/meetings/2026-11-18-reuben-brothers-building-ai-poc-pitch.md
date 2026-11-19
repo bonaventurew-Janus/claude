@@ -35,6 +35,7 @@ meeting_qa_score: 0.78
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 6
 digest_body_sha: ecfb4cade65428f3
+related: [reuben-brothers]
 ---
 
 # Reuben Brothers Building AI PoC Pitch — 18 Nov 2026

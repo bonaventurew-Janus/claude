@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-11-06-bms-ai-for-60-anson, 2026-11-17-60-anson-road-rfp-response-strategy]
 related: [pag, singapore-poc-assets]
+audience: department
 ---
 # 60 Anson Road POC (PAG)
 

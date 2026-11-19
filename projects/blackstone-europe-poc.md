@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: [2026-11-18-black-stone-meeting-with-paul-wolpe]
 related: [blackstone, london-poc-assets]
+audience: department
 ---
 # Three European assets POC (Blackstone)
 

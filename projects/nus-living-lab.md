@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-10-16-sit-nus-university-partnership-strategy, 2026-11-10-cto-update-funding-and-platform-moves]
 related: [nus, singapore-poc-assets]
+audience: department
 ---
 # NUS campus building POC (National University of Singapore)
 

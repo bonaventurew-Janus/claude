@@ -11,6 +11,7 @@ countries: [sg]
 captured_by: claude
 sources: [2026-11-02-jll-janus-digital, 2026-11-10-singapore-update, 2026-11-17-lunch-pipeline-last-mile-strategy]
 related: [jll, singapore-poc-assets]
+audience: department
 ---
 # P&G Singapore Innovation Center POC (JLL / P&G)
 

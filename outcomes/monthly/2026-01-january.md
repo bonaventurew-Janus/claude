@@ -15,7 +15,7 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 11
-decisions_count: 45
+decisions_count: 13
 meetings_count: 9
 meeting_hours: 11.2
 outputs_count: 6
@@ -25,22 +25,22 @@ generated_by: janus-brain
 # January 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **9** meetings (11.2 h) · **45** decisions (10 with no recorded decider) · **6** outputs · **11** highlights across 3 weekly report(s)
+> **9** meetings (11.2 h) · **13** decisions (4 with no recorded decider) · **6** outputs · **11** highlights across 3 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
 | 29 Dec – 4 Jan | 2 | 0 | 0 | [[2025-12-29 - Week 1\|Week 1]] |
-| 5 Jan – 11 Jan | 6 | 45 | 6 | [[2026-01-05 - Week 2\|Week 2]] |
+| 5 Jan – 11 Jan | 6 | 13 | 6 | [[2026-01-05 - Week 2\|Week 2]] |
 | 26 Jan – 1 Feb | 1 | 0 | 0 | [[2026-01-26 - Week 5\|Week 5]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 9 (11.2 h) | 32 | 6 |
-| [[joyce-woo\|Joyce Woo]] | 2 | 7 (10.9 h) | 0 | 0 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 9 (11.2 h) | 7 | 6 |
+| [[joyce-woo\|Joyce Woo]] | 2 | 7 (10.9 h) | 2 | 0 |
 
 ## Highlights
 
@@ -163,12 +163,12 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
-- [[singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] — lesson
-- [[shared-capture-account-for-company-meeting-memory|Meeting capture defaults to personal drives, so company memory needs a shared capture account]] — lesson
-- [[engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] — lesson
-- [[technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] — lesson
-- [[cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] — lesson
-- [[local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] — lesson
+- [[price-from-client-margin-not-feature-gating|Price from the client's own margin, not by gating features]] — lesson
+- [[onboarding-a-hire-still-serving-notice|A hire on notice can work with you, as long as nothing is papered]] — lesson
+- [[hiring-during-a-notice-period|Hire during a notice period by splitting the contract from the systems]] — lesson
+- [[country-ceo-supply-gates-market-expansion|Market expansion is gated by country CEO supply, not by demand]] — lesson
+- [[contract-position-decides-room-access|The partner's paper, not the working relationship, decides who may be in the client's room]] — lesson
+- [[answer-the-narrower-question-first|When someone says you are on different pages, answer the narrower question first]] — lesson
 
 ## Coverage and caveats
 

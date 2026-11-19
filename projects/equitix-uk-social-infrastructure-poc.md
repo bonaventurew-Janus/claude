@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: [2026-11-10-10-00-meeting-janus-equitix]
 related: [equitix, london-poc-assets]
+audience: department
 ---
 # Royal London Hospital (candidate) POC (Equitix)
 
