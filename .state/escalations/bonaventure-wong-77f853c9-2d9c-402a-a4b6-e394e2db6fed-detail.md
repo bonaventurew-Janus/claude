@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-11-17T09:13:15Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-11-19T08:05:39Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-1187 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+1171 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (239; the first 60 shown):
 
@@ -37,43 +37,43 @@ Pages (239; the first 60 shown):
 - `decisions/separate-entity-budgets.md`: broken wikilink `[[opco-revenue-rolls-up-to-cayman]]` — no note resolves to it (by slug, filename, or alias)
 - `index/topics/topic-vault-maintenance-review.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
 - `index/types/type-presentations.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-01-january.md`: broken wikilink `[[singapore-investor-decks-lead-with-story-not-terms]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-01-january.md`: broken wikilink `[[shared-capture-account-for-company-meeting-memory]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-01-january.md`: broken wikilink `[[engaging-a-hire-still-serving-notice]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-01-january.md`: broken wikilink `[[technical-translation-needs-a-domain-reviewer]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-01-january.md`: broken wikilink `[[cross-cloud-migrations-need-settings-parity-checks]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-01-january.md`: broken wikilink `[[local-investor-eligibility-varies-by-jurisdiction]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[sell-retrofit-economics-to-the-investors-exit]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[single-standard-recruitment-terms-cost-lead-time]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[recruitment-agency-onboarding-lead-time]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[hiring-lead-time-starts-with-agency-contracting]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[hiring-lead-time-paces-org-buildout]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[tool-evaluation-is-the-human-bottleneck]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[llm-document-workflows-avoid-pdf-source]]` — no note resolves to it (by slug, filename, or alias)
+- `outcomes/monthly/2026-02-february.md`: broken wikilink `[[sell-through-the-operator-not-the-asset-owner]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-03-march.md`: broken wikilink `[[public-footprint-must-support-third-party-diligence]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-03-march.md`: broken wikilink `[[legacy-services-unit-caps-ai-native-margins]]` — no note resolves to it (by slug, filename, or alias)
 - `outcomes/monthly/2026-03-march.md`: broken wikilink `[[china-cap-table-exposure-as-market-entry-tax]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-03-march.md`: broken wikilink `[[ip-tax-nexus-follows-engineers-not-registration]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[market-count-as-infrastructure-redundancy]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[build-outside-legacy-infrastructure-layer-by-layer]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[ai-savings-are-a-new-lever-not-a-compounding-stream]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[system-of-record-needs-narrative-log]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[enter-real-estate-families-through-failing-assets]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[ai-function-owns-grounding-not-model-training]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[geopolitical-continuity-non-usd-jurisdiction]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[data-value-rises-with-the-altitude-it-is-surfaced-at]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[sell-through-incumbents-in-long-tenure-contract-markets]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-04-april.md`: broken wikilink `[[market-entry-runs-on-decade-old-relationships]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[text-native-artefacts-render-visuals-on-demand]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[sequence-market-entry-by-ai-maturity]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[multi-hop-reseller-chains-break-escalation]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[domain-experts-build-their-own-dashboards]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[ai-written-tests-need-live-walkthrough]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[ai-api-spend-needs-per-key-attribution]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[outcome-based-pricing-makes-clients-verify-your-data]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[git-as-substrate-for-shared-markdown-knowledge-base]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[reopen-vendor-choice-when-promised-integration-slips]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[hr-platform-payroll-priced-per-country-not-per-seat]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[convert-a-hiring-freeze-into-explicit-candidate-declines]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[trace-headline-figures-to-their-derivation]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[verify-residency-status-before-positioning-a-market-hire]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[back-office-assembles-market-entry-country-lead-receives]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[soft-skills-and-network-over-domain-expertise]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[process-owners-drive-automation-not-compliance-consultants]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[investor-data-must-be-audited-not-self-reported]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[internal-tools-need-onboarding-trigger]]` — no note resolves to it (by slug, filename, or alias)
-- `outcomes/monthly/2026-05-may.md`: broken wikilink `[[individual-oauth-grants-become-shadow-apps]]` — no note resolves to it (by slug, filename, or alias)
+- `people/bonaventure-wong.md`: broken wikilink `[[people/bonaventure-wong/self]]` — no note resolves to it (by slug, filename, or alias)
+- `people/charles.md`: broken wikilink `[[bjorn-niclas]]` — no note resolves to it (by slug, filename, or alias)
+- `people/germaine-goh.md`: broken wikilink `[[reschedule-cdd-to-monday]]` — no note resolves to it (by slug, filename, or alias)
+- `people/guan.md`: broken wikilink `[[guang-malaysia-separate-equity-bucket]]` — no note resolves to it (by slug, filename, or alias)
+- `people/ivan.md`: broken wikilink `[[ivan-not-head-of-commercial]]` — no note resolves to it (by slug, filename, or alias)
+- `people/simon-tarskih.md`: broken wikilink `[[iso-documentation-top-priority]]` — no note resolves to it (by slug, filename, or alias)
+- `people/timur.md`: broken wikilink `[[alpen]]` — no note resolves to it (by slug, filename, or alias)
+- `processes/monday-coo-office.md`: broken wikilink `[[reset-monday-management-to-objective-boards]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/iso-automation.md`: broken wikilink `[[iso-implementation-is-top-priority]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/janus-real-asset-intelligence.md`: broken wikilink `[[target-capital-owners-not-operators]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/prime-radiant.md`: broken wikilink `[[prime-radiant-cloud-migration]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/singapore-hiring.md`: broken wikilink `[[two-pillar-org-structure]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/singapore-hiring.md`: broken wikilink `[[lead-with-financial-data-layer]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/singapore-hiring.md`: broken wikilink `[[hire-head-of-commercial-singapore]]` — no note resolves to it (by slug, filename, or alias)
+- `projects/singapore-hiring.md`: broken wikilink `[[sector-driven-commercial-directors]]` — no note resolves to it (by slug, filename, or alias)
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-4 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -84,21 +84,21 @@ Pages (4; the first 4 shown):
 
 ### Content was held back from publishing
 
-1 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 What the machine logged:
 
-- 3 file(s) held back, the rest published — 3 new lint/QA error(s) in 3 file(s) this fire changed; those file(s) are held back and everything else publishes: outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md. Held back 3 fire(s) in a row since 2026-11-13T08:03:16Z; 3 file(s) wait on this machine, everything else published. Held-back files: outcomes/monthly/<file>.md,
+- 3 file(s) held back, the rest published — 3 new lint/QA error(s) in 3 file(s) this fire changed; those file(s) are held back and everything else publishes: outcomes/monthly/<file>.md, outcomes/monthly/<file>.md, outcomes/monthly/<file>.md. Held back 4 fire(s) in a row since 2026-11-13T08:03:16Z; 3 file(s) wait on this machine, everything else published. Held-back files: outcomes/monthly/<file>.md,
 
 Pages (3):
 
+- `outcomes/monthly/2026-01-january.md`
+- `outcomes/monthly/2026-02-february.md`
 - `outcomes/monthly/2026-03-march.md`
-- `outcomes/monthly/2026-04-april.md`
-- `outcomes/monthly/2026-05-may.md`
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-1 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -106,7 +106,7 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-163 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+163 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (117; the first 60 shown):
 
@@ -173,7 +173,7 @@ Pages (117; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-49 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+49 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (33; the first 49 shown):
 
@@ -229,7 +229,7 @@ Pages (33; the first 49 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-21 time(s), 0 fixed by the machine; 2026-11-16T10:17 to 2026-11-17T08:54 UTC.
+28 time(s), 0 fixed by the machine; 2026-11-18T09:27 to 2026-11-19T07:57 UTC.
 
 What the machine logged:
 
@@ -241,7 +241,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-18 time(s), 0 fixed by the machine; 2026-11-16T10:17 to 2026-11-17T08:54 UTC.
+24 time(s), 0 fixed by the machine; 2026-11-18T09:26 to 2026-11-19T07:57 UTC.
 
 What the machine logged:
 
@@ -253,7 +253,7 @@ What the machine logged:
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -263,7 +263,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-11-16T10:05 to 2026-11-17T08:09 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-18T09:17 to 2026-11-19T07:11 UTC.
 
 What the machine logged:
 
@@ -271,49 +271,24 @@ What the machine logged:
 
 ### Meeting speakers not confirmed
 
-2 time(s), 0 fixed by the machine; 2026-11-16T10:18 to 2026-11-17T08:19 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-18T09:30 to 2026-11-19T07:24 UTC.
 
 What the machine logged:
 
-- people review needed on 3 meeting(s): speakers not confirmed — 2026-04-08 CCO Candidate Interview - Brian Mort (First Round); 2026-11-10 Equitix UK Social Infrastructure POC Discussion; 2026-11-10 UK Infrastructure Fund Pitch and POC Scoping. Each page has a ## People review section.
-- people review needed on 2 meeting(s): speakers not confirmed — 2026-11-12 OUE Crowne Plaza Changi Airport POC Discovery; 2026-11-13 Certification Progress and Client Pipeline Update. Each page has a ## People review section.
-
-### Pages with no properties block [lint: frontmatter_present]
-
-2 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
-
-Pages (2; the first 2 shown):
-
-- `outputs/meeting-brief-2026-11-10.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
-- `outputs/meeting-brief-2026-11-16.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
-
-### Meeting transcripts could not be fetched ahead of the sync
-
-1 time(s), 0 fixed by the machine; 2026-11-16T10:11 UTC.
-
-What the machine logged:
-
-- Headless Fireflies REST <person> failed — See <path-class:external>
+- people review needed on 2 meeting(s): speakers not confirmed — 2026-11-10 UK Landlord Janus Pitch and Diagnostic Offer; 2026-11-17 Criterion Capital Intro and Pilot Scoping. Each page has a ## People review section.
+- people review needed on 3 meeting(s): speakers not confirmed — 2026-11-17 Criterion Capital Intro and Pilot Scoping; 2026-11-18 Blackstone Intro Pitch with Paul Wolpe; 2026-11-18 Long Harbour POC Pitch and Pricing. Each page has a ## People review section.
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-1 time(s), 0 fixed by the machine; 2026-11-17T08:54 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-18T09:53 to 2026-11-19T07:56 UTC.
 
 What the machine logged:
 
 - Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
 
-### A meeting recorded twice was merged into one page
-
-1 time(s), 0 fixed by the machine; 2026-11-17T08:54 UTC.
-
-What the machine logged:
-
-- 1 page(s) of one meeting recorded twice retired into 2026-11-10-10-00-<person> — recordings 01M72ESDH33MYNSBPX79RPPMXZ, 01M72F4PWK3B0H4XG0ZJMTM18X; kept 2026-11-10-10-00-<person> (fewer unconfirmed speakers (5 vs 29 on 2026-11-10-uk-<person>)); 2026-11-10-10-00-<person> and 2026-11-10-uk-<person> overlap 51 of 63 min, both name bonaventure-wong; merged 49 unique item(s) from + retired 2026-11-10-u
-
 ### Two pages may be one meeting recorded twice
 
-1 time(s), 0 fixed by the machine; 2026-11-17T08:54 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-18T09:54 to 2026-11-19T07:57 UTC.
 
 What the machine logged:
 
@@ -321,23 +296,78 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-1 time(s), 0 fixed by the machine; 2026-11-17T08:57 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-18T09:57 to 2026-11-19T07:58 UTC.
 
 What the machine logged:
 
 - 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
+### Pages with no properties block [lint: frontmatter_present]
+
+2 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
+
+Pages (2; the first 2 shown):
+
+- `outputs/meeting-brief-2026-11-10.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+- `outputs/meeting-brief-2026-11-16.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+
+### A meeting recorded twice was merged into one page
+
+1 time(s), 0 fixed by the machine; 2026-11-18T09:54 UTC.
+
+What the machine logged:
+
+- 1 page(s) of one meeting recorded twice retired into 2026-10-07-finance-01m48cfb — recordings 01M48CFBGXR5SM1JDCGPQ873W6, 01M4ACY55V5TMPP9REWBHEZZ3F; kept 2026-10-07-finance-01m48cfb (richest note (substantive=True, decisions=4, action_items=6, body_len=13834)); 2026-10-07-finance-01m48cfb and 2026-10-07-finance-01m4acy5 overlap 66 of 76 min, both name <person>, bonaventure-wong; merged 58 unique 
+
+### The sync schedule had stopped and the watchdog restarted it
+
+1 time(s), 0 fixed by the machine; 2026-11-19T07:11 UTC.
+
+What the machine logged:
+
+- watchdog <person> a dead sync scheduler — last-status was stale (>=21h); re-enabled + started JanusBrainSync; Task Scheduler confirms the fire launched.
+
+### Meeting notes waiting for a curator decision
+
+1 time(s), 0 fixed by the machine; 2026-11-19T07:19 UTC.
+
+What the machine logged:
+
+- 124 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
+
+### Same-day meeting pages that may be duplicates
+
+1 time(s), 0 fixed by the machine; 2026-11-19T07:19 UTC.
+
+What the machine logged:
+
+- 22 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
+
+### A raw meeting transcript was found in the vault
+
+1 time(s), 0 fixed by the machine; 2026-11-19T07:19 UTC.
+
+What the machine logged: kept on the machine (a privacy or security finding).
+
 ### Pages cite a meeting that does not exist
 
-1 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 What the machine logged:
 
 - Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
 
+### Publishing waits while Obsidian is open
+
+1 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
+
+What the machine logged:
+
+- Content publication deferred: this vault is open in Obsidian. janus-brain never rebases, stashes or commits content while a human may be editing; telemetry still publishes.
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -345,7 +375,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -353,7 +383,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -365,7 +395,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-19T08:05 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -375,34 +405,16 @@ Pages (5; the first 5 shown):
 - `sources/meetings/2026-05-05-singapore-market.md`: One or more manifest decisions were not persisted as decisions/*.md.
 - `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`: One or more manifest decisions were not persisted as decisions/*.md.
 
-### Meetings whose page was renamed [qa: manifest_meeting_file_renamed]
-
-1 time(s), 0 fixed by the machine; 2026-11-17T09:12 UTC.
-
-Pages (1; the first 1 shown):
-
-- `.state/meeting-digest/2026-11-10-nov-10-10-12-am.json`: Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.
-
 ## Fixed by the machine in the last 24 hours
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-11-16T10:07 to 2026-11-17T08:10 UTC.
+2 time(s), 2 fixed by the machine; 2026-11-18T09:18 to 2026-11-19T07:12 UTC.
 
 What the machine logged:
 
-- required connector(s) not registered: fireflies, monday — Meetings come in by the direct Fireflies fetch, which uses the Fireflies API key; the Fireflies connection inside Claude Code is only a fallback. The last successful direct fetch was 2026-11-13T14:14:31Z, more than 48 hours ago. Claude Code has no Fireflies connection either. Claude Desktop's connectors are not visible to scheduled runs unl
 - required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: none
 
-Pages (2):
+Pages (1):
 
-- `connector:fireflies`
 - `connector:monday`
-
-### A meeting's parser credited the wrong person, and it was corrected
-
-1 time(s), 1 fixed by the machine; 2026-11-16T10:18 UTC.
-
-What the machine logged:
-
-- parser named the wrong person 1 time(s); corrected before writing — 2026-11-16 P to J Transition CEO Weekly: Keppel Service Agreement: <person> DXB Office (Rosa) is <person>, not <person>
