@@ -24,7 +24,7 @@ decisions: [long-harbour-poc-three-varied-buildings]
 action_items_count: 1
 confidence_overall: medium
 original_title: Janus Digital and Long Harbour In-person meeting - Google
-related: [2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-10-07-longharbour-follow-up-discussion-janus-digital]
+related: [2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-10-07-longharbour-follow-up-discussion-janus-digital, long-harbour]
 child_meetings: [2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-10-07-longharbour-follow-up-discussion-janus-digital]
 people_review: pending
 speaker_resolution: unresolved

@@ -232,3 +232,7 @@ No candidates found.
 - `keppel-transition-hire-incumbent-team-common-law-ip` (`decisions/keppel-transition-hire-incumbent-team-common-law-ip.md`) missing: related
 - `layered-disclosure-rules-for-client-facing-material` (`decisions/layered-disclosure-rules-for-client-facing-material.md`) missing: related
 - `let-the-staff-health-insurance-lapse` (`decisions/let-the-staff-health-insurance-lapse.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

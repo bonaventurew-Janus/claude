@@ -163,12 +163,12 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
-- [[singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] — lesson
-- [[shared-capture-account-for-company-meeting-memory|Meeting capture defaults to personal drives, so company memory needs a shared capture account]] — lesson
-- [[engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] — lesson
-- [[technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] — lesson
-- [[cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] — lesson
-- [[local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] — lesson
+- Lead a Singapore investor deck with story and partners, not terms — lesson
+- Meeting capture defaults to personal drives, so company memory needs a shared capture account — lesson
+- Engaging a country head who is still serving notice — lesson
+- Technical translation needs a domain reviewer, not just a language pass — lesson
+- Cross-cloud migrations lose data silently when settings parity is assumed — lesson
+- Test local investor eligibility before sizing a market round — lesson
 
 ## Coverage and caveats
 

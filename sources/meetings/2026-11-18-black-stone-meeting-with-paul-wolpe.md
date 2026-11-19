@@ -37,12 +37,13 @@ meeting_qa_at: 2026-11-19T07:37:30Z
 fact_checked_at: 2026-11-19
 fact_checked_claims: 24
 reparse_requested: people-labels
-digest_body_sha: d908c90f3cba7214
+digest_body_sha: 728b839a8ebeaf2f
+related: [blackstone]
 ---
 
 # Blackstone Intro Pitch with Paul Wolpe — 18 Nov 2026
 
-**Source:** Fireflies recording, 26 minutes, with [[bonaventure-wong-voice-1|Bonaventure Wong Voice 1]], [[bonaventure-wong-voice-2|Bonaventure Wong Voice 2]], [[paul-wolpe|Paul Wolpe]], [[rosa-wu|Rosa Wu]], Speaker 6 (unconfirmed) and Speaker 4 (unconfirmed). Not yet confirmed: Speaker 6, Speaker 4. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 26 minutes, with Bonaventure Wong Voice 1, Bonaventure Wong Voice 2, [[paul-wolpe|Paul Wolpe]], [[rosa-wu|Rosa Wu]], Speaker 6 (unconfirmed) and Speaker 4 (unconfirmed). Not yet confirmed: Speaker 6, Speaker 4. Written by janus-brain from the transcript.
 
 ## Summary
 
