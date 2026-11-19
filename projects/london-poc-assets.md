@@ -24,7 +24,7 @@ One-pager: `Claude outputs/London-POC-one-pager.pdf` (HTML master alongside). De
 | 2 | [[criterion-capital-trocadero-poc|The Trocadero]] | Criterion Capital | Site selection | Confirm the pilot site agreed at the 18 Nov in-person meeting with Criterion's engineering, FM and property teams. | £6bn+ AUM; 9 to 24 hotels (8,500+ rooms) by 2027 |
 | 3 | [[jll-pg-london-corporate-office-poc|P&G London corporate office]] | JLL / P&G | NDA | Sign the NDA with JLL, then open the P&G conversation; JLL's global contact engages in December. | P&G offices and technical sites in 60+ countries, FM by JLL |
 | 4 | [[long-harbour-uk-poc|Three varied UK buildings]] | Long Harbour | Proposal | Send the POC discovery questionnaire; Long Harbour decides with Louise Evans, Director of Asset Management. | £3.5bn AUM: UK build-to-rent and single-family homes |
-| 5 | [[equitix-uk-social-infrastructure-poc|UK social-infrastructure asset]] | Equitix | Asset shortlist | Equitix to send three candidate assets with vintage, size, data and who holds utility and lifecycle risk. | US$20bn+ AUM; 300+ assets in 24 countries |
+| 5 | [[equitix-uk-social-infrastructure-poc|Royal London Hospital (candidate)]] | Equitix | Asset shortlist | Equitix to send three candidate assets with vintage, size, data and who holds utility and lifecycle risk. | US$20bn+ AUM; 300+ assets in 24 countries |
 | 6 | [[blackstone-europe-poc|Three European assets]] | Blackstone | Asset shortlist | Blackstone reviews the material and brainstorms candidate European assets; nothing scheduled yet. | €126bn European real estate across 20 countries |
 
 _Status as at 2026-11-19._

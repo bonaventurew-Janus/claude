@@ -1,6 +1,6 @@
 ---
 type: project
-title: "UK social-infrastructure asset POC (Equitix)"
+title: "Royal London Hospital (candidate) POC (Equitix)"
 slug: equitix-uk-social-infrastructure-poc
 created: 2026-11-19
 updated: 2026-11-19
@@ -12,14 +12,16 @@ captured_by: claude
 sources: [2026-11-10-10-00-meeting-janus-equitix]
 related: [equitix, london-poc-assets]
 ---
-# UK social-infrastructure asset POC (Equitix)
+# Royal London Hospital (candidate) POC (Equitix)
 
-Part of [[london-poc-assets]]. Owner: [[equitix|Equitix]]. Location: UK (three candidates).
+Part of [[london-poc-assets]]. Owner: [[equitix|Equitix]]. Location: Whitechapel, London E1 (Barts Health PFI).
 
 **Stage:** Asset shortlist · **Next step:** Equitix to send three candidate assets with vintage, size, data and who holds utility and lifecycle risk.
 
 ## The asset
 
+- Lead candidate: the Royal London Hospital, Whitechapel, part of the Barts Health PFI run by Capital Hospitals. Equitix acquired a 37.5% stake in the Barts PFI, and Equitix's Dr Peter Harding has been a director of Capital Hospitals since May 2024.
+- Not yet confirmed by Equitix as the POC asset: the 10 Nov meeting named an acute hospital with a CHP unit, without naming it.
 - Equitix social infrastructure: around 180 assets, just over 100 legacy PFI/PPP (stated in the meeting, unverified).
 - On most of these assets the public-sector counterparty carries the utility risk and Equitix never sees the bills.
 
@@ -50,6 +52,8 @@ Scope: Janus Digital-funded POC entered through the FM contractor; contracted vi
 ## Sources
 
 - [[sources/meetings/2026-11-10-10-00-meeting-janus-equitix|2026-11-10-10-00-meeting-janus-equitix]]
+- [CMS: Equitix acquires 37.5% of Barts PFI](https://cms.law/content/download/99152/file/Infrastructure & Projects - Secondary Markets.pdf)
+- [Companies House: Capital Hospitals officers](https://pay.company-information.service.gov.uk/company/05462470/officers)
 - [Equitix: US$20bn milestone](https://equitix.com/news/equitix-strengthens-european-platform-following-20bn-milestone-with-senior-appointments-in-capital-formation-and-investments-2/)
 - [Equitix: 300+ assets](https://equitix.com/news/patient-capital-purposeful-returns/)
 - [Equitix: about](https://equitix.com/about/)
