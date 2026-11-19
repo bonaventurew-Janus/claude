@@ -6,8 +6,8 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-20-cto-update, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-10-07-longharbour-follow-up-discussion-janus-digital, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-prepare-for-cbre-meeting]
-related: [2026-10-02-janus-digital-long-harbour-teams-meeting, christian-garcia]
+sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-20-cto-update, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-10-07-longharbour-follow-up-discussion-janus-digital, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-prepare-for-cbre-meeting, 2026-10-07-finance-01m48cfb, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google, sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google.md]
+related: [2026-10-02-janus-digital-long-harbour-teams-meeting, christian-garcia, louise-evans, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -42,6 +42,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital|2026-10-07-longharbour-follow-up-discussion-janus-digital]] — `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
 - [[sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting|2026-11-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-10-07-prepare-for-cbre-meeting|2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`
+- [[sources/meetings/2026-10-07-finance-01m48cfb|2026-10-07-finance-01m48cfb]] — `sources/meetings/2026-10-07-finance-01m48cfb.md`
+- [[sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]] — `sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google.md`
 
 ---
 

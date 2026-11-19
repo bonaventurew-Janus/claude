@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-10-19-singapore-pipeline-country-role-review]
-related: [bonaventure-wong, joyce-woo]
+related: [bonaventure-wong, joyce-woo, resorts-world]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

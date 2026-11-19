@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-17T08:19:49.960284+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-11-10-10-00-meeting-janus-equitix]
-related: [equitix, outcome-based-model]
+sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md]
+related: [equitix, outcome-based-model, 2026-11-10-10-00-meeting-janus-equitix]
 ---
 
 # How does the savings baseline in a Janus outcome-based contract adjust for energy-price and inflation movements?

@@ -6,7 +6,7 @@ created: 2026-06-03
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-06-03-nelsons-legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-03-training-certification-design-market-update]
+sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-06-03-nelsons-legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-03-training-certification-design-market-update, 2026-10-07-finance-01m48cfb]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Other vendors/advisors discussed alongside ADGM across the two calls: [[ey]] (ta
 - [[sources/meetings/2026-06-03-nelsons-legal|2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-06-03-training-certification-design-market-update|2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[sources/meetings/2026-10-07-finance-01m48cfb|2026-10-07-finance-01m48cfb]] — `sources/meetings/2026-10-07-finance-01m48cfb.md`

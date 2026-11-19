@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-27-singapore-ai-roundtable-planning, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-06-08-townhall, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction]
-related: []
+sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-27-singapore-ai-roundtable-planning, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-06-08-townhall, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md]
+related: [2026-10-17-bitdeer-oman-bitcoin-mining-introduction]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20

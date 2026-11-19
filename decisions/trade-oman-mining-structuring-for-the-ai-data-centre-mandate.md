@@ -8,8 +8,8 @@ departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, offic
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-10-12-singapore-update-oman-deal-investor-pipeline]
-related: [bonaventure-wong]
+sources: [2026-10-12-singapore-update-oman-deal-investor-pipeline, sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md]
+related: [bonaventure-wong, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

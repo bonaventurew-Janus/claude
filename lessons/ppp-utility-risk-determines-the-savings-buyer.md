@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by:
-sources: [2026-11-10-10-00-meeting-janus-equitix]
-related: [uk-market-entry, janus-real-asset-intelligence]
+sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md]
+related: [uk-market-entry, janus-real-asset-intelligence, 2026-11-10-10-00-meeting-janus-equitix]
 confidence: high
 ---
 

@@ -28,12 +28,14 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-waitken, unidentified-s]
 people_binding_sha: 700c2d19ddd9cd29
-meeting_qa_at: 2026-11-07T13:26:13Z
-meeting_qa_score: 0.8
+meeting_qa_at: 2026-11-19T07:37:30Z
+meeting_qa_score: 0.86
 meeting_qa_version: 1
-meeting_qa_status: revise
+meeting_qa_status: awaiting-curator
 reparse_requested: people-labels
 related: [bitdeer]
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
+meeting_qa_blocked_count: 4
 digest_body_sha: 15441518b2045183
 ---
 

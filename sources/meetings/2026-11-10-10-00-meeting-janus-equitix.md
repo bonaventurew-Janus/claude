@@ -6,7 +6,7 @@ slug: 2026-11-10-10-00-meeting-janus-equitix
 created: 2026-11-10
 recorded_at: "2026-11-10T10:00:00Z"
 captured_by: bonaventure-wong
-attendees: [00-boardroom, bonaventure-wong, rosa-wu, euclid-wong, unidentified-jona, unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden, unidentified-board-room]
+attendees: [00-boardroom, bonaventure-wong, rosa-wu, euclid-wong, unidentified-jona, unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden]
 duration_min: 66
 fireflies_id: 01M72ESDH33MYNSBPX79RPPMXZ
 fireflies_url: "https://app.fireflies.ai/view/01M72ESDH33MYNSBPX79RPPMXZ"
@@ -29,15 +29,16 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jona, unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden, unidentified-board-room]
 people_binding_sha: 2265913a2abe4b6b
-meeting_qa_blocked_count: 9
+meeting_qa_blocked_count: 8
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-11-17T08:33:15Z
-meeting_qa_score: 0.78
+meeting_qa_at: 2026-11-19T07:37:30Z
+meeting_qa_score: 0.76
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy, topic_merge"
 meeting_qa_version: 1
 reparse_requested: people-labels
-digest_body_sha: 3bf9459a9e9a7ecb
 related: [equitix, real-asset-intelligence]
+non_person_attendees: [unidentified-board-room]
+digest_body_sha: f32a23fc425778e3
 ---
 
 # Equitix UK Social Infrastructure POC Discussion — 10 Nov 2026

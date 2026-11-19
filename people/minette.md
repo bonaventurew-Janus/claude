@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,4 @@ Both meetings sit under the Office of CEO with restricted sensitivity and both a
 
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]] — `sources/meetings/2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google.md`

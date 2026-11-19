@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]] — `sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md`

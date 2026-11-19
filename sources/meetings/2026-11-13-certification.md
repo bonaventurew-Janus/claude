@@ -33,6 +33,7 @@ meeting_qa_at: 2026-11-17T08:33:15Z
 meeting_qa_score: 0.84
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy, topic_merge"
 meeting_qa_version: 1
+reparse_requested: people-labels
 digest_body_sha: ce87aa1093ab9dd7
 ---
 

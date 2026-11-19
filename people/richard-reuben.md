@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+sources: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-11-17-obe-gptw-aft]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -45,3 +45,5 @@ Note: a separate vault page, [[roger-reuben]], covers Richard's brother. The two
 - [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
 - [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
+- [[2026-11-17-obe-gptw-aft]] — `sources/meetings/2026-11-17-obe-gptw-aft.md`
+  - Evidence: rospect. The searches only found unrelated people with similar names (Richard Livingston, Richard Reuben, Simon Ruben). | | The people Janus is talking to at this prospect, a priva

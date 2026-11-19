@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-04-08-cco-interview-brian-mort-first-round, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-04-01-uk-second-market-plan-singapore-funding-close]
+sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-04-08-cco-interview-brian-mort-first-round, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-11-17-finance-cash-flow-fundraising-checkin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Likely the same real-world person as [[simon-ruben]] (see notes on identity belo
 - [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
 - [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[2026-11-17-finance-cash-flow-fundraising-checkin]] — `sources/meetings/2026-11-17-finance-cash-flow-fundraising-checkin.md`

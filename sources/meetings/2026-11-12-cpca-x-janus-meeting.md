@@ -36,8 +36,9 @@ meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
 meeting_qa_version: 1
 fact_checked_at: 2026-11-17
 fact_checked_claims: 40
-digest_body_sha: 295c9ad3696af3f3
 related: [changi-airport]
+reparse_requested: people-labels
+digest_body_sha: 295c9ad3696af3f3
 ---
 
 # OUE Crowne Plaza Changi Airport POC Discovery — 12 Nov 2026

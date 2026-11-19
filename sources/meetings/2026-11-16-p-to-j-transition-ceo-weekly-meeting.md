@@ -29,11 +29,11 @@ child_meetings: [2026-11-09-p-to-j-transition-ceo-weekly-meeting]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: bb5903703e55182a
-meeting_qa_blocked_count: 9
+meeting_qa_blocked_count: 7
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-11-17T08:33:15Z
-meeting_qa_score: 0.8
-meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
+meeting_qa_at: 2026-11-18T09:39:22Z
+meeting_qa_score: 0.82
+meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
 meeting_qa_version: 1
 digest_body_sha: 457eacd67b0b89ca
 ---

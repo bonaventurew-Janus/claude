@@ -732,3 +732,5 @@ Answer is required:
 - sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md -> 2026-10-07-longharbour-follow-up-discussion-janus-digital
 - sources/meetings/2026-11-10-uk-infrastructure-fund-pitch-poc-scoping.md
 - sources/meetings/2026-11-10-uk-infrastructure-fund-pitch-poc-scoping.md -> 2026-11-10-10-00-meeting-janus-equitix
+- sources/meetings/2026-10-07-finance-01m4acy5.md
+- sources/meetings/2026-10-07-finance-01m4acy5.md -> 2026-10-07-finance-01m48cfb

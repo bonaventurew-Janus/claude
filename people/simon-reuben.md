@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-06-04-catch-up-am, 2026-06-04-catch-up]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-06-04-catch-up-am, 2026-06-04-catch-up, 2026-10-07-finance-01m48cfb]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,6 +48,7 @@ External investor-prospect contact. As of the 2026-04-13 source, Reuben Brothers
 - [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
 - [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
 - [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[2026-10-07-finance-01m48cfb]] — `sources/meetings/2026-10-07-finance-01m48cfb.md`
 
 ---
 
