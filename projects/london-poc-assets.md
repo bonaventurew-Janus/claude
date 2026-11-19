@@ -10,8 +10,7 @@ departments: [office-of-ceo]
 countries: [gb]
 captured_by: claude
 sources: []
-related: [grosvenor-70-grosvenor-street-poc, criterion-capital-trocadero-poc, jll-pg-london-corporate-office-poc, long-harbour-uk-poc, equitix-uk-social-infrastructure-poc, blackstone-europe-poc, singapore-and-london-as-regional-poc-hubs]
-audience: department
+related: [grosvenor-70-grosvenor-street-poc, criterion-capital-trocadero-poc, jll-pg-london-corporate-office-poc, long-harbour-uk-poc, equitix-uk-social-infrastructure-poc, blackstone-europe-poc, lr-nobu-hotel-london-portman-square-poc, singapore-and-london-as-regional-poc-hubs]
 ---
 # London POC assets
 
@@ -27,5 +26,6 @@ One-pager: `Claude outputs/London-POC-one-pager.pdf` (HTML master alongside). De
 | 4 | [[long-harbour-uk-poc|Three varied UK buildings]] | Long Harbour | Proposal | Send the POC discovery questionnaire; Long Harbour decides with Louise Evans, Director of Asset Management. | £3.5bn AUM: UK build-to-rent and single-family homes |
 | 5 | [[equitix-uk-social-infrastructure-poc|Royal London Hospital (candidate)]] | Equitix | Asset shortlist | Equitix to send three candidate assets with vintage, size, data and who holds utility and lifecycle risk. | US$20bn+ AUM; 300+ assets in 24 countries |
 | 6 | [[blackstone-europe-poc|Three European assets]] | Blackstone | Asset shortlist | Blackstone reviews the material and brainstorms candidate European assets; nothing scheduled yet. | €126bn European real estate across 20 countries |
+| 7 | [[lr-nobu-hotel-london-portman-square-poc|Nobu Hotel London Portman Square]] | L+R (London + Regional) | Go-ahead | Confirm POC scope and data access with L+R and the Nobu Hospitality hotel team. | L+R hotels: Iconic Luxury Hotels plus 48 Holiday Inn Express |
 
 _Status as at 2026-11-19._
