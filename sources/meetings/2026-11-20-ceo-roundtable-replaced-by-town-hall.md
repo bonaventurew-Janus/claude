@@ -1,0 +1,81 @@
+---
+type: source
+source_type: meeting
+title: CEO Roundtable Replaced by Town Hall — 20 Nov 2026
+slug: 2026-11-20-ceo-roundtable-replaced-by-town-hall
+created: 2026-11-20
+recorded_at: "2026-11-20T06:00:00Z"
+captured_by: bonaventure-wong
+attendees: [joyce-woo, jon-austin, bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, ann-greed, emma-mccall, michael-long, unidentified-steveg, unidentified-jona, unidentified-legal]
+duration_min: 20
+fireflies_id: 01M7HF4E0BVYTZ6DEYS3AJ6R8J
+fireflies_url: "https://app.fireflies.ai/view/01M7HF4E0BVYTZ6DEYS3AJ6R8J"
+audience: department
+departments: [office-of-ceo]
+dept_scope: [office-of-ceo]
+sensitivity: dept
+task_tracker: none
+parsed_at: "2026-11-20T13:11:15Z"
+parser_version: 6
+page_layout: 5
+summary: "The CEO Roundtable on 20 November did not take place: it was switched to a town hall at 6 pm Singapore time, announced in the commercial hub channel on Slack, and only Joyce Woo and Jon Austin joined the bridge before Joyce signed off"
+topics: [meeting rescheduled, town hall, PAG RFP, Slack commercial hub]
+decisions: []
+action_items_count: 0
+confidence_overall: high
+original_title: CEO RoundTable
+related: [2026-11-19-pag-poc, 2026-11-20-townhall]
+child_meetings: [2026-11-20-townhall]
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-steveg, unidentified-jona, unidentified-legal]
+people_binding_sha: 2f8b57b681dc184a
+digest_body_sha: a1aa2a4ee2a75b20
+---
+
+# CEO Roundtable Replaced by Town Hall — 20 Nov 2026
+
+**Source:** Fireflies recording, 20 minutes, with [[joyce-woo|Joyce Woo]], [[jon-austin|Jon Austin]], [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[rosa-wu|Rosa Wu]], [[ann-greed|Ann Greed]], [[emma-mccall|Emma McCall]], [[michael-long|Michael Long]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+
+## Summary
+
+The CEO Roundtable on 20 November did not take place: it was switched to a town hall at 6 pm Singapore time, announced in the commercial hub channel on Slack, and only Joyce Woo and Jon Austin joined the bridge before Joyce signed off. Neither of them had known about the change beforehand.
+
+The only work topic was the PAG RFP: Joyce mentioned the quick call held the day before, Jon said he had caught up with Rosa afterwards, and Joyce believed the work had been done. No decisions, tasks or new information came out of this call.
+
+## Context
+
+- **Roundtable replaced by a town hall.** The session moved to a town hall at 6 pm Singapore time, as posted on Slack in the commercial hub channel, so nothing was discussed on this call.
+
+## Topics
+
+- meeting rescheduled
+- town hall
+- PAG RFP
+- Slack commercial hub
+
+## Related
+
+- Project: [[60-anson-road-poc-pag]] — the PAG RFP call held the day before was mentioned as done
+- Person: [[rosa-wu]] — Jon caught up with Rosa after the PAG RFP call
+
+## Related meetings
+
+- related: [[2026-11-19-pag-poc]] — Joyce refers to the quick call 'yesterday' about the PAG RFP, which Jon missed
+- follow-up: [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — the roundtable was switched to a town hall at 6 pm Singapore time the same day
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
+
+- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+- Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
+- A speaker: not identified. Email steveg@janusd.com is on no person page.
+- A speaker: not identified. Email jona@janusd.com is on no person page.
+- A speaker: not identified. Email legal@janusd.com is on no person page.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M7HF4E0BVYTZ6DEYS3AJ6R8J).

@@ -9,7 +9,7 @@ owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [gb]
 captured_by: claude
-sources: [2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-17-lunch-pipeline-last-mile-strategy, 2026-11-19-pag-poc]
+sources: [2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-17-lunch-pipeline-last-mile-strategy, 2026-11-19-pag-poc, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: [london-and-regional, london-poc-assets]
 audience: department
 ---
@@ -56,3 +56,4 @@ Scope: Hotel POC entered through the operator's ecosystem rather than sold to th
 - [The Caterer: L+R hotel portfolio](https://thecaterer.com/all-content/second-nobu-hotel-to-open-in-london)
 
 _Asset page written 2026-11-19 from Prime Radiant meeting records and public sources, alongside the London POC one-pager. Items marked unverified come from transcript-only attribution._
+- [[sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
