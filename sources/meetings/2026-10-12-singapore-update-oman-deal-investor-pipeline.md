@@ -28,6 +28,12 @@ related: [2026-10-12-townhall]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
+meeting_qa_blocked_count: 6
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-11-20T13:21:50Z
+meeting_qa_score: 0.82
 digest_body_sha: 5dda2311815218e9
 ---
 

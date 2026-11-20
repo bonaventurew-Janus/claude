@@ -9,8 +9,8 @@ audience: department
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by:
-sources: [2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
-related: [keppel, keppel-partnership, ip-licensing-structure]
+sources: [2026-10-08-keppel-mutual-nda-confidentiality-carve-out, sources/meetings/2026-10-08-keppel-nda-ip-clause-deadlock-debrief.md]
+related: [keppel, keppel-partnership, ip-licensing-structure, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief]
 confidence: high
 ---
 

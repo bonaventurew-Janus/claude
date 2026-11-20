@@ -30,6 +30,12 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2]
 people_binding_sha: 6eb721c4effec6b4
+meeting_qa_blocked_count: 6
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-11-20T13:21:50Z
+meeting_qa_score: 0.86
 digest_body_sha: c14e4bd1537bedff
 ---
 

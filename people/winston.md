@@ -9,8 +9,8 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-28-singapore-market-entry-capital-update, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-09-ai-native-ceo-decision-layer-value-metrics, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md, 2026-11-10-singapore-update, 2026-11-17-finance-cash-flow-fundraising-checkin, sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
-related: [2026-11-10-finance-cash-runway-bridge-financing, 2026-10-16-sit-nus-university-partnership-strategy]
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-28-singapore-market-entry-capital-update, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-09-ai-native-ceo-decision-layer-value-metrics, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-11-10-finance-cash-runway-bridge-financing.md, 2026-11-10-singapore-update, 2026-11-17-finance-cash-flow-fundraising-checkin, sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md]
+related: [2026-11-10-finance-cash-runway-bridge-financing, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09

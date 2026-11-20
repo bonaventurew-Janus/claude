@@ -30,6 +30,10 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steveg, unidentified-jona, unidentified-legal]
 people_binding_sha: 2f8b57b681dc184a
+meeting_qa_score: 0.85
+meeting_qa_at: 2026-11-20T13:21:50Z
+meeting_qa_version: 1
+meeting_qa_status: pass
 digest_body_sha: a1aa2a4ee2a75b20
 ---
 

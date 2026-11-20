@@ -31,6 +31,12 @@ unresolved_speakers: [unidentified-speaker, unidentified-peter]
 people_binding_sha: 15a416c9baf81406
 reparse_requested: people-labels
 non_person_attendees: [unidentified-speaker]
+meeting_qa_blocked_count: 8
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy, topic_merge"
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-11-20T13:21:50Z
+meeting_qa_score: 0.86
 digest_body_sha: f233a8ec510e3abf
 ---
 
