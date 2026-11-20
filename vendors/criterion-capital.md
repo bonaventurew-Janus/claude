@@ -10,7 +10,7 @@ sources: [sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion
 related: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Criterion Capital

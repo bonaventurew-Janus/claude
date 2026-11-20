@@ -4,7 +4,7 @@ title: Kerem Bal
 slug: kerem-bal
 created: 2026-11-17
 updated: 2026-11-18
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium

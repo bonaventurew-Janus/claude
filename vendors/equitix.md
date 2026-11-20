@@ -10,7 +10,7 @@ sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10
 related: [2026-11-10-10-00-meeting-janus-equitix]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Equitix

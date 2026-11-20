@@ -11,8 +11,8 @@ duration_min: 26
 fireflies_id: 01M71PE4PVHXZ1V17TRCE3NNGB
 fireflies_url: "https://app.fireflies.ai/view/01M71PE4PVHXZ1V17TRCE3NNGB"
 audience: ceo-only
-departments: [office-of-ceo, finance]
-dept_scope: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
+dept_scope: [finance, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-17T15:08:13Z"

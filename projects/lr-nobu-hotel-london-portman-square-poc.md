@@ -11,6 +11,7 @@ countries: [gb]
 captured_by: claude
 sources: [2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-11-17-lunch-pipeline-last-mile-strategy, 2026-11-19-pag-poc]
 related: [london-and-regional, london-poc-assets]
+audience: department
 ---
 # Nobu Hotel London Portman Square POC (L+R (London + Regional))
 

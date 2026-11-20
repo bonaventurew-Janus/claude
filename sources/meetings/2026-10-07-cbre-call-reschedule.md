@@ -30,6 +30,10 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2, speaker-3, unidentified-william]
 people_binding_sha: 99ad17cd94fdd4dd
+meeting_qa_status: pass
+meeting_qa_at: 2026-11-20T12:40:48Z
+meeting_qa_score: 0.85
+meeting_qa_version: 1
 digest_body_sha: 777e1d9f77176243
 ---
 

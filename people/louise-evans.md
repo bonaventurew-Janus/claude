@@ -4,7 +4,7 @@ title: Louise Evans
 slug: louise-evans
 created: 2026-11-18
 updated: 2026-11-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium
