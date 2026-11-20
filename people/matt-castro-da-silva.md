@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-update-singapore-poc-bim-strategy, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-29-chat, sources/meetings/2026-10-20-jd-build-process.md, 2026-10-20-jd-build-process, 2026-11-19-ceo-recruitment]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-update-singapore-poc-bim-strategy, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-29-chat, sources/meetings/2026-10-20-jd-build-process.md, 2026-10-20-jd-build-process, 2026-11-19-ceo-recruitment, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-20-jd-build-process]
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,5 @@ _As of 2026-11-18, from 3 sources. janus-brain keeps this section current from t
   - Evidence: -wong|Bonaventure]], [[michael-long|Michael Long]] and Unidentified speaker (unconfirmed: Matt Castro Da Silva). Some speakers were identified from the transcript, not from Firefli
 - [[2026-11-19-ceo-recruitment]] — `sources/meetings/2026-11-19-ceo-recruitment.md`
   - Evidence: , Unidentified speaker (unconfirmed: Michael Long) and Unidentified speaker (unconfirmed: Matt Castro Da Silva). Some speakers were identified from the transcript, not from Firefli
+- [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
+  - Evidence: -m|henrym@janusd.com, Lysander Liu, Unidentified speaker (unconfirmed: Matt Castro Da Silva) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Uniden

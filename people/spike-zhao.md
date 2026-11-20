@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase]
+sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,6 +50,7 @@ _As of 2026-11-13, from 5 sources. janus-brain keeps this section current from t
 - [[2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
 - [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
+- [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
 
 ---
 

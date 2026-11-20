@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-11-19-pag-poc]
+sources: [sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-11-19-pag-poc, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
 audience: department
 captured_by: bonaventure-wong
@@ -67,6 +67,7 @@ External contact; first seen in [[2026-11-17-bonaventure-janus-digital-x-omar-cr
 - [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]] — `sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md`
 - [[2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`
   - Evidence: wner and is the owner's son (Bonaventure) | Unverified. Not in the vault. The vault calls Omar Aziz a Criterion Capital decision-maker who proposed the Trocadero, but his role is n
+- [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
 
 ---
 

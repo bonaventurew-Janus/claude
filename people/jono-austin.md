@@ -7,7 +7,7 @@ updated: 2026-11-17
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-10-19-townhall]
+sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-10-19-townhall, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -62,3 +62,4 @@ _As of 2026-11-17, from 13 sources. janus-brain keeps this section current from 
 - [[2026-10-27-ceo-prime-radiant-hosting-ip-review]] — `sources/meetings/2026-10-27-ceo-prime-radiant-hosting-ip-review.md`
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
   - Evidence: abels 'Jon Austin'; the slug is left null because the vault holds both 'John Austin' and 'Jono Austin' and the binding is unconfirmed. - Parent task: Certification Programme - Rela
+- [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
