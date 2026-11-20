@@ -34,6 +34,8 @@ meeting_qa_score: 0.85
 meeting_qa_at: 2026-11-20T13:21:50Z
 meeting_qa_version: 1
 meeting_qa_status: pass
+fact_checked_at: 2026-11-20
+fact_checked_claims: 3
 digest_body_sha: a1aa2a4ee2a75b20
 ---
 
@@ -50,6 +52,16 @@ The only work topic was the PAG RFP: Joyce mentioned the quick call held the day
 ## Context
 
 - **Roundtable replaced by a town hall.** The session moved to a town hall at 6 pm Singapore time, as posted on Slack in the commercial hub channel, so nothing was discussed on this call.
+
+## Fact-check
+
+Claims from the meeting, checked against the vault on 20 Nov 2026.
+
+| Claim | Finding |
+|---|---|
+| The PAG RFP work discussed on a quick call (yesterday) was, J Woo thinks, completed (Joyce) (the speaker was unsure) | Unverified. Not in the vault. The vault does not record the PAG RFP work as finished. The 60 Anson Road project page lists full RFP submission as due 25 Nov 2026, and a 19 Nov decision settled only how the track-record section (A3) will be answered. Speaker was unsure ("I think") and no page confirms what was completed. |
+| The CEO roundtable call was switched to a town hall at 6 Singapore time (Joyce) | Unverified. Not in the vault. No vault page other than the meeting's own write-up records the CEO roundtable being switched to a town hall at 6 Singapore time. Looked for a town hall or roundtable notice for 20 Nov. |
+| Messages about the switch to a town hall were exchanged on Slack under the commercial hub channel (Joyce) | Unverified. Not in the vault. Slack messages in the commercial hub channel are not captured in the vault outside the meeting's own page. Looked for a record of the town hall announcement. |
 
 ## Topics
 

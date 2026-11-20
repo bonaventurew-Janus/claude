@@ -35,8 +35,8 @@ meeting_qa_at: 2026-11-18T09:39:22Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
-fact_checked_at: 2026-11-18
-fact_checked_claims: 1
+fact_checked_at: 2026-11-20
+fact_checked_claims: 18
 reparse_requested: people-labels
 digest_body_sha: 3f028811476af4c2
 ---
@@ -110,11 +110,28 @@ Rosa's review of the owner's data found the chiller plant and HVAC were upgraded
 
 ## Fact-check
 
-Claims from the meeting, checked against the vault on 18 Nov 2026.
+Claims from the meeting, checked against primary sources and the vault on 20 Nov 2026.
 
 | Claim | Finding |
 |---|---|
-| The building's chiller plant and HVAC were upgraded at the end of last year and now run close to the highest Green Mark efficiency level, leaving little HVAC energy-saving potential (Speaker 3 (Rosa), unconfirmed) | Unverified. Not in the vault. No vault page records 60 Anson Road's chiller plant or HVAC upgrade at the end of last year, its Green Mark tier, or Rosa's estimate of remaining savings. The PAG Q&A brief of 2026-11-07 only says new, efficient plant can still yield about a further 10% on an optimised baseline, as a Janus pitch claim. It does not say which building that applies to, so it neither confirms nor contradicts her reading of PAG's data. |
+| The speaker just got an email from Blackstone's head of AI Global (30 Churchill Place - 2D [voice 1 of 2, shared name, unverified], unconfirmed) | Unverified. Not in the vault. No vault page records an email from a Blackstone head of AI Global. The Blackstone pages cover the 18 Nov pitch to Paul Wolpe and a UK listing contact, not this person. |
+| The 60 Anson Road building's chiller plant and HVAC system were upgraded (at the end of last year, per the speaker's following line) (Speaker) | Unverified. Not in the vault. The only pages that say the chiller plant and HVAC were upgraded at the end of last year restate this meeting, so they cannot confirm it. No independent page, such as an owner or building record, gives the upgrade or its date. |
+| The building's HVAC efficiency is already high after the upgrade (Speaker) | Unverified. Not in the vault. The speaker's view comes from reviewing the owner's data. No vault page outside this meeting records the building's HVAC efficiency level or that data. |
+| The building's HVAC efficiency is approaching the highest Green Mark level (Speaker) | Unverified. Not in the vault. The project page records the building as Green Mark Platinum, which is a building certification. It does not say how efficient the HVAC is or how close it is to the top Green Mark level, so it does not settle this. |
+| The remaining potential energy saving in the building's HVAC is very small (Speaker) | Unverified. Not in the vault. The speaker said they tried the calculation but did not give a figure. No vault page outside this meeting quantifies the remaining HVAC savings at 60 Anson Road. |
+| Most of the building's remaining energy use (outside the chiller plant) is in areas occupied by tenants (Speaker) | Unverified. Not in the vault. The only mention that the remaining load sits in tenant areas restates this meeting. No building energy breakdown by chiller plant and tenant areas is in the vault. |
+| The landlord does not pay for the tenants' energy use (Speaker) | Unverified. Not in the vault. No vault page records who pays for tenants' energy at 60 Anson Road, such as lease terms or utility billing. The project page repeats the point from this meeting only. |
+| The RFP focuses only on HVAC energy savings (Speaker) | Unverified. Not in the vault. The RFP document is not in the vault. The project page says 'HVAC energy-savings RFP' but that restates this meeting. The 6 Nov pitch meeting only expected the RFP to cover how the system works, what PAG supplies and the commercial terms. |
+| The company does not have much data or experience to support offering operating revenue for office buildings (Speaker) | Unverified. Not in the vault. The speaker said Janus has little data or experience to support offering operating revenue for office buildings. No vault page assesses Janus's track record on that offer. I searched for operating-revenue and verified-operational-data pages. |
+| Jonathan (the RFP issuer's contact) used AI to produce the RFP (Speaker 2, unconfirmed) | Unverified. Not in the vault. The speaker said Jonathan used AI to write the RFP, and only about this meeting's own write-up records that. No other vault page says how the RFP was produced. The 6 Nov pitch page says only that PAG would send a simple RFP. |
+| Jonathan, the RFP issuer's contact, is based in Hong Kong (30 Churchill Place - 2D [voice 2 of 2, shared name, unverified], unconfirmed) | Consistent with [[2026-11-06-bms-ai-for-60-anson]]. The 6 Nov pitch page says PAG's Hong Kong office is running the RFP, and that PAG's Jonathan Yau committed to send it. That fits Jonathan being based in Hong Kong, though the page does not give his personal location. |
+| The RFP issuer needs the company to confirm by tomorrow (18 Nov 2026) whether it is interested in participating in the RFP process (30 Churchill Place - 2D [voice 2 of 2, shared name, unverified], unconfirmed) | Consistent with [[pag-60-anson-road-poc]]. The 60 Anson Road project page records 'interest and NDA confirmed 18 Nov', which is the day after the meeting. That fits a need to confirm interest by the next day, though no page quotes the issuer's deadline. |
+| The RFP was probably also sent to a few other providers, not only to the company (30 Churchill Place - 2D [voice 2 of 2, shared name, unverified], unconfirmed) (the speaker was unsure) | Unverified. Not in the vault. The speaker said they suspected this and did not know. No vault page records who else received the PAG RFP or how many bidders there are. |
+| There is a call with Jonathan tomorrow, and he still needs the company to write an email back to him (30 Churchill Place - 2D [voice 1 of 2, shared name, unverified], unconfirmed) | Unverified. Not in the vault. No vault page outside this meeting records a call with Jonathan on 18 Nov or a request for a written reply. The project page records only that interest and NDA were confirmed on 18 Nov. |
+| RFPs are flexible (Speaker 4, unconfirmed) | Not a checkable fact. This is a general judgement about how rigid a request for proposal is, not a fact a source can confirm. How much an RFP can be bent depends on the issuer and its procurement rules, so no single source settles it. |
+| The RFP issuer probably does not really know what it wants (30 Churchill Place - 2D [voice 1 of 2, shared name, unverified], unconfirmed) (the speaker was unsure) | Not a checkable fact. The speaker is guessing about the RFP issuer's intent ("my inkling"). That is an opinion about what someone else wants, and no vault page can confirm it. |
+| The RFP limits answers to less than 150 words (then corrected to 200) (30 Churchill Place - 2D [voice 1 of 2, shared name, unverified], unconfirmed) (the speaker was unsure) | Unverified. Not in the vault. The speaker read an answer limit of 150 words and then said 200, which is unsettled. No vault page outside this meeting gives the RFP's word limit, and the RFP document itself is not in the vault. |
+| The RFP submission deadline is November 25th (30 Churchill Place - 2D [voice 2 of 2, shared name, unverified], unconfirmed) | Consistent with [[pag-60-anson-road-poc]]. The 60 Anson Road project page gives the full RFP submission as due 25 Nov 2026, with interest and NDA confirmed on 18 Nov. That matches the speaker's distinction: tomorrow is confirming interest, and submission is November 25th. |
 
 ## Topics
 
