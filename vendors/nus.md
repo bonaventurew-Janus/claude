@@ -6,8 +6,8 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-10-01-singapore-market-entry-advisory-meeting, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-26-singapore-update, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-10-cto-update-funding-and-platform-moves]
-related: []
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-10-01-singapore-market-entry-advisory-meeting, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-26-singapore-update, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-10-cto-update-funding-and-platform-moves, sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md]
+related: [2026-10-01-singapore-market-entry-advisory-meeting]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

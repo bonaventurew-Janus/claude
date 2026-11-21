@@ -3,7 +3,7 @@ type: person
 title: Winston
 slug: winston
 created: 2026-09-14
-updated: 2026-11-11
+updated: 2026-11-20
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,33 +14,33 @@ related: [2026-11-10-finance-cash-runway-bridge-financing, 2026-10-16-sit-nus-un
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-profile_at: 2026-11-11
-profile_body_sha: 4701096684abb11f
-profile_inputs_sha: 09e522f25c44e66d
+profile_at: 2026-11-20
+profile_body_sha: aa996b0e72277efd
+profile_inputs_sha: 8e5f9982847830a9
 ---
 
 # Winston
 
 ## Profile (kept current by janus-brain)
 
-Winston is an external Singapore contact: a board member at Genting's Resorts World Sentosa property and a part-time architecture lecturer at NUS, who previously led some of Singapore's largest projects as architect and project manager. He is the route into Resorts World Sentosa and the contact who brought in both the SIT and NUS university leads; as of 27 Oct 2026 he validated Janus Digital's live operating BIM as a Genting development board member. As of 9 Nov 2026 Bonaventure Wong is working to bring him alongside the company; no surname is given in any source.
+Winston is an external Singapore contact: a board member at Genting's Resorts World Sentosa property and a part-time architecture lecturer at NUS, who previously led some of Singapore's largest projects as architect and project manager. He is the route into Resorts World Sentosa and the contact who brought in both the SIT and NUS university leads. As of 20 Nov 2026 he is described as a retired adviser helping with Resorts World and NUS introductions; no surname is given in any source.
 
 - **Role:** Board member, Resorts World Sentosa (Genting); part-time lecturer in architecture, NUS · Genting / Resorts World Sentosa; National University of Singapore (part-time)
 - **Relationship to Janus Digital:** External contact — External contact in Singapore, not a Janus Digital employee; relationship owned by [[joyce-woo]], with [[bonaventure-wong]] leading the move to bring him alongside the company as of 9 Nov 2026
 - **Relevance:** High — He is the named route into Resorts World Sentosa and the source of the SIT and NUS university leads that Janus Digital's Singapore market entry runs through.
-- **Works on:** [[resorts-world-sentosa]] (board member; the route in); [[genting]] (development board; validated the live operating BIM); [[nus]] (part-time architecture lecturer; the NUS opening); [[janus-digital-singapore]] (Singapore market entry context); [[write-the-sit-proposal-before-opening-nus]] (reads the SIT proposal first); [[joyce-woo]] (owns the relationship)
+- **Works on:** [[resorts-world-sentosa]] (board member; the route in); [[genting]] (development board; validated the live operating BIM); [[nus]] (part-time architecture lecturer; NUS opening); [[janus-digital-singapore]] (Singapore market entry context); [[write-the-sit-proposal-before-opening-nus]] (reads the SIT proposal first)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed as the retired adviser and board member helping with Resorts World and NUS introductions
   - 2026-11-09 · [[2026-11-09-ai-native-ceo-decision-layer-value-metrics|AI Native CEO: Decision Layer and Value Metrics — 9 Nov 2026]] — named as the Resorts World Sentosa route in and as someone Bonaventure wants alongside the company
   - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — recorded as the Genting development board member who validated the live operating BIM
   - 2026-10-16 · [[2026-10-16-sit-nus-university-partnership-strategy|SIT and NUS University Partnership Strategy — 16 Oct 2026]] — the contact who brought in both university leads; SIT proposal goes to him before NUS is opened
 - **Open threads:**
   - Send Winston the purpose-written SIT brief for his read, then use it to arrange a first call with the NUS professors ([[write-the-sit-proposal-before-opening-nus]])
-  - Bring Winston alongside the company — owner Bonaventure Wong ([[2026-11-09-ai-native-ceo-decision-layer-value-metrics]])
-  - Question put to him via Joyce Woo (due 2026-10-01, outcome not stated in the sources): whether Singapore's local-entity requirement for university and government access applies to every university or only to government-linked associations…
+  - Bring Winston alongside the company; owner Bonaventure Wong ([[2026-11-09-ai-native-ceo-decision-layer-value-metrics]])
   - Whether his Resorts World committee role converts into a direct development role once a POC is delivered
   - Whether he joins Janus Digital's architecture advisory board
 
-_As of 2026-11-11, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-20, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

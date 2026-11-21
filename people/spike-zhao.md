@@ -3,7 +3,7 @@ type: person
 title: Spike Zhao
 slug: spike-zhao
 created: 2026-07-22
-updated: 2026-11-13
+updated: 2026-11-20
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -15,9 +15,9 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-09
-profile_at: 2026-11-13
-profile_body_sha: 52b6d366646d3a37
-profile_inputs_sha: 3790e73da6ac255c
+profile_at: 2026-11-20
+profile_body_sha: 822e9385ccf831bc
+profile_inputs_sha: 39cf25337c11cc28
 ---
 
 # Spike Zhao
@@ -28,19 +28,19 @@ Modelling / digitalization engineer on the Janus Platform Delivery Team. Owns an
 
 - **Role:** Digitalization engineer (modelling / BIM) · Janus Digital — Platform Delivery Team
 - **Relationship to Janus Digital:** Employee — Platform Delivery Team, working alongside [[lysander-liu]] and [[rosa-wu]]; start date not stated in the sources. Identity with the pages spike-z and spike is not yet reconciled.
-- **Relevance:** Medium — Holds the digitalization engineer delivery role that the external certification track is built around, and is the source for modelling-standard and family-library questions that inform the decision on outsourcing modelling.
+- **Relevance:** Medium — Holds the digitalization engineer delivery role that the external certification track is built around, and is the source for modelling-standard and family-library questions.
 - **Works on:** [[bim-digital-twin]] (named owner of the BIM build); [[certification-programme]] (digitalization engineer role it trains for)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed as an attendee
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
   - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed as an attendee; speaker attribution flagged as unresolved
   - 2026-07-22 · [[2026-07-22-delivery-team-ecosystem-role-map|Delivery Team Ecosystem Role Map — 22 Jul 2026]] — joined to answer modelling questions; named owner of the family-library requirements action
-  - 2026-06-29 · [[2026-06-29-client-certification-programme-design-kickoff|Client Certification Programme Design Kickoff]] — named as owner of the BIM build; did not attend
 - **Open threads:**
   - Send the Revit plugin family-library requirements to Rosa Wu's team (owner assigned as of 22 Jul 2026, not confirmed) ([[2026-07-22-delivery-team-ecosystem-role-map]])
   - Reconcile the duplicate person pages spike-zhao, spike-z and spike
 
-_As of 2026-11-13, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-20, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

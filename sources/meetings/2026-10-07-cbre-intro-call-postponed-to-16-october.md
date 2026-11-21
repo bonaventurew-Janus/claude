@@ -31,6 +31,10 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-ricky-bartlett]
 people_binding_sha: 761f835bd64e0f09
 reparse_requested: people-labels
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-21T08:15:32Z
+meeting_qa_status: pass
+meeting_qa_score: 0.88
 digest_body_sha: e830a9d2e026518d
 ---
 

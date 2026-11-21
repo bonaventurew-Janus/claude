@@ -32,6 +32,12 @@ speaker_resolution: labelled
 people_binding_sha: 265e7b1a0bbb03f7
 fact_checked_at: 2026-11-17
 fact_checked_claims: 12
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-21T08:15:32Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.86
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
+meeting_qa_blocked_count: 8
 digest_body_sha: 6bcbc202fd71e24e
 ---
 

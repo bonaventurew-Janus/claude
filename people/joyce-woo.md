@@ -3,7 +3,7 @@ type: person
 title: Joyce Woo
 slug: joyce-woo
 created: 2026-06-04
-updated: 2026-11-19
+updated: 2026-11-21
 departments: [office-of-ceo]
 status: active
 confidence: high
@@ -14,9 +14,9 @@ captured_by: bonaventure-wong
 person_status: internal
 aliases: [joycew@janusd.com, joyce wong, joyce w, joyce wu, joyce-wong, joyce-w, joyce-wu, Joyce, joyce, Joyce Woo, joycew, J Woo, j woo, j-woo]
 merged_from: [j-woo]
-profile_at: 2026-11-19
-profile_body_sha: bc3fb1b4747915ea
-profile_inputs_sha: 1f0e2e1e567d4ba7
+profile_at: 2026-11-21
+profile_body_sha: 9faf5497bbd875fa
+profile_inputs_sha: a8a8d892ed0f4b8d
 ---
 # Joyce Woo
 
@@ -29,11 +29,11 @@ Chief Executive of Janus Digital Singapore, full time since May 2026. She runs t
 - **Relevance:** High — She runs the Singapore entity and owns the live Singapore client pipeline (OUE, Keppel, PAG, university partnerships), where much of the current POC work sits.
 - **Works on:** [[janus-digital-singapore]] (the entity she runs); [[oue]] (account lead; Changi airport hotel POC); [[keppel]] (relationship owner; NDA and commercial agreement); [[poc-journey]] (sales-to-delivery motion in Singapore); [[certification-programme]] (Singapore government recognition); [[pag-rfp-track-record-sister-company-cases]] (PAG RFP track-record section)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — joined the bridge for the CEO Roundtable that had moved to a town hall; only the PAG RFP was mentioned
   - 2026-11-19 · [[2026-11-19-pag-poc|PAG RFP Response and UK POC Pipeline — 19 Nov 2026]] — attended the PAG RFP response session; raised the RFP cybersecurity section and the wording of the track-record section
   - 2026-11-17 · [[2026-11-17-60-anson-road-rfp-response-strategy|60 Anson Road RFP Response Strategy — 17 Nov 2026]] — attended the 60 Anson Road RFP response strategy session
   - 2026-11-12 · [[2026-11-12-cpca-x-janus-meeting|OUE Crowne Plaza Changi Airport POC Discovery — 12 Nov 2026]] — attended the OUE / IHG discovery call on Crowne Plaza Changi Airport; next step is an exchange of data lists
   - 2026-11-06 · [[2026-11-06-bms-ai-for-60-anson|PAG 60 Anson BMS AI Pitch — 6 Nov 2026]] — attended the PAG 60 Anson pitch; PAG to send a simple RFP
-  - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
 - **Open threads:**
   - Get John's input on the PAG RFP cybersecurity section (raised by her on 19 Nov 2026; owner given as the team) ([[2026-11-19-pag-poc]])
   - Exchange data lists with the OUE / IHG team for Crowne Plaza Changi Airport (agreed as the next step on 12 Nov 2026) ([[2026-11-12-cpca-x-janus-meeting]])
@@ -41,7 +41,7 @@ Chief Executive of Janus Digital Singapore, full time since May 2026. She runs t
   - Front the Singapore Institute of Technology partnership from Singapore, with a purpose-written proposal before NUS is opened ([[2026-10-16-sit-nus-university-partnership-strategy]])
   - Convene a joint Janus–Keppel legal call to close the NDA (open as of 28 Sep 2026) ([[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]])
 
-_As of 2026-11-19, from 126 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-21, from 127 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

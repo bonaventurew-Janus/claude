@@ -3,7 +3,7 @@ type: person
 title: Wissam Essadki
 slug: wissam-e
 created: 2026-03-02
-updated: 2026-11-13
+updated: 2026-11-20
 departments: [office-of-ceo]
 status: active
 confidence: medium
@@ -14,30 +14,30 @@ captured_by: bonaventure-wong
 person_status: internal
 employee_id:
 stub_filled_at: 2026-11-06
-profile_at: 2026-11-13
-profile_body_sha: f0bb49490588000b
-profile_inputs_sha: dd0223c764144ad0
+profile_at: 2026-11-20
+profile_body_sha: 2a26fb3e30d48bf0
+profile_inputs_sha: f182beca14781091
 ---
 
 # Wissam Essadki
 
 ## Profile (kept current by janus-brain)
 
-Janus Digital team member in the Office of the CEO, based in the Dubai office. Works with [[sunshine-v]] on office administration and procurement and on a Training & Culture initiative, and attends the company-wide townhalls.
+Janus Digital team member in the Office of the CEO, based in the Dubai office. Works with [[sunshine-v]] on office administration and procurement and on a Training & Culture recording initiative. Listed as an attendee at the company-wide townhalls, most recently on 20 Nov 2026.
 
 - **Role:** not stated in the sources · Janus Digital — Office of the CEO (Dubai office)
 - **Relationship to Janus Digital:** Employee — Office of the CEO department, Dubai office; works alongside [[sunshine-v]] and attends meetings hosted by [[bonaventure-wong]]
-- **Relevance:** Low — Supports Dubai office administration and procurement and the Training & Culture recording initiative; no ownership of a client or product workstream is shown in the sources.
+- **Relevance:** Low — Supports Dubai office administration and procurement and the Training & Culture recording initiative; the sources show no ownership of a client or product workstream.
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed as an attendee at the company town hall
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
-  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed as an attendee at the company showcase of Prime Radiant
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed as an attendee at the Prime Radiant company showcase
   - 2026-08-31 · recruitment meeting
-  - 2026-08-24 · recruitment meeting
 - **Open threads:**
-  - With [[sunshine-v]], develop a plan to enforce recording across the organisation (signage, campaign slogan) and start capturing documents, audio and video as a repository for training modules (per meeting-minutes notes; status not stated)
+  - With [[sunshine-v]], develop a plan to enforce recording across the organisation (signage, campaign slogan) and start capturing documents, audio and video as a repository for training modules (per meeting-minutes notes; status not stated) ([[sunshine-v]])
 
-_As of 2026-11-13, from 21 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-20, from 22 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, 2026-06-10-druul-creative-presentation, ai-marketing-strategy-for-cmo, janus-digital-chief-commercial-officer-jd, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-04-catch-up-am, 2026-10-20-jd-build-process, 2026-10-07-prepare-for-cbre-meeting, 2026-10-07-longharbour-follow-up-discussion-janus-digital]
-related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, 2026-06-10-druul-creative-presentation, ai-marketing-strategy-for-cmo, janus-digital-chief-commercial-officer-jd, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-04-catch-up-am, 2026-10-20-jd-build-process, 2026-10-07-prepare-for-cbre-meeting, 2026-10-07-longharbour-follow-up-discussion-janus-digital, sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-10-07-longharbour-follow-up-discussion-janus-digital]
 captured_by: claude
 ---
 

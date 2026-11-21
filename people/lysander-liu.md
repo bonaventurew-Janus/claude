@@ -3,7 +3,7 @@ type: person
 title: Lysander Liu
 slug: lysander-liu
 created: 2026-08-13
-updated: 2026-11-13
+updated: 2026-11-21
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,33 +14,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-profile_at: 2026-11-13
-profile_body_sha: acbb8ac35a813e55
-profile_inputs_sha: 4e2e12a1b3736510
+profile_at: 2026-11-21
+profile_body_sha: 852a26c05762366a
+profile_inputs_sha: c618729f55fef460
 ---
 
 # Lysander Liu
 
 ## Profile (kept current by janus-brain)
 
-Project Manager on Janus's platform delivery team, based on the Dubai delivery line. He owns the end-to-end delivery-process knowledge base that the certification programme is built from, and the platform delivery role ecosystem map and the PM and Solution Delivery Consultant learning tracks derived from it.
+Project Manager on Janus's platform delivery team, working with [[rosa-wu]] and [[spike-zhao]]. He owns the end-to-end delivery-process knowledge base that the certification programme is built from, and built the platform delivery role ecosystem map and the PM and Solution Delivery Consultant learning tracks derived from it.
 
 - **Role:** Project Manager (platform delivery) · Janus Digital — platform delivery team
-- **Relationship to Janus Digital:** Employee — Platform delivery team (Dubai-based PJ/CTO delivery line), working with [[rosa-wu]] and [[spike-zhao]]; first referenced in February 2026
+- **Relationship to Janus Digital:** Employee — Platform delivery team (Dubai-based delivery line), working with [[rosa-wu]] and [[spike-zhao]]; first referenced in February 2026
 - **Relevance:** Medium — Holds the delivery-process knowledge and the PM/SDC training tracks that feed the certification programme and the role documents shared with Keppel.
-- **Works on:** [[certification-programme]] (delivery-process knowledge base, PM/SDC tracks); [[keppel]] (role map and job descriptions shared); [[prime-radiant]] (tech-stack knowledge validation); [[learning-tracks-certification-programme]] (persona tracks and process flows); [[bim-productisation]] (joined CEO strategy session, Sept 2026)
+- **Works on:** [[certification-programme]] (delivery-process knowledge base, PM/SDC tracks); [[learning-tracks-certification-programme]] (persona tracks and process flows); [[keppel]] (role map and job descriptions shared); [[prime-radiant]] (tech-stack knowledge validation); [[bim-productisation]] (joined CEO strategy session, Sept 2026)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among the town hall attendees
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
   - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — attendee; named as building something similar with Obsidian outside Prime Radiant
   - 2026-09-08 · [[2026-09-08-ceo-platform-bim-productisation-strategy|CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026]] — attended the CEO platform review on BIM productisation
-  - 2026-08-31 · recruitment meeting
 - **Open threads:**
   - Migrate the delivery-process knowledge base from his personal laptop into a shared store such as Obsidian or Prime Radiant ([[2026-06-29-client-certification-programme-design-kickoff]])
   - Build the Project Manager and Solution Delivery Consultant training paths ([[2026-07-30-platform-delivery-team-role-definitions]])
   - Open question whether Keppel will mirror the PM/SDC/Digitalization Engineer delivery structure with its own staff ([[keppel]])
 
-_As of 2026-11-13, from 39 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-21, from 40 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

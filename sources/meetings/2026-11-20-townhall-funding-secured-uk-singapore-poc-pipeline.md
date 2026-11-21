@@ -39,6 +39,7 @@ meeting_qa_at: 2026-11-20T13:21:50Z
 meeting_qa_score: 0.78
 fact_checked_at: 2026-11-20
 fact_checked_claims: 52
+reparse_requested: people-labels
 digest_body_sha: 645b07d568434be2
 ---
 

@@ -6,8 +6,8 @@ created: 2026-05-05
 updated: 2026-05-05
 status: active
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-14-ceo-roundtable, 2026-05-05-singapore-market]
-related: []
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-14-ceo-roundtable, 2026-05-05-singapore-market, sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md]
+related: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

@@ -6,8 +6,8 @@ created: 2026-06-03
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-06-03-nelsons-legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-03-training-certification-design-market-update, 2026-10-07-finance-01m48cfb]
-related: []
+sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-06-03-nelsons-legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-03-training-certification-design-market-update, 2026-10-07-finance-01m48cfb, sources/meetings/2026-10-07-finance-01m48cfb.md]
+related: [2026-10-07-finance-01m48cfb]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

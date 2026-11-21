@@ -4,7 +4,7 @@ title: Michael Bruck
 slug: michael-bruck
 aliases: [michaelb@janusd.com, Michael Bruck, michaelb]
 created: 2026-05-26
-updated: 2026-11-11
+updated: 2026-11-20
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,33 +13,34 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-11
-profile_body_sha: 4a43569db88b299a
-profile_inputs_sha: d0a2ba4d2bfd3f42
+profile_at: 2026-11-20
+profile_body_sha: 49522c65b7f41158
+profile_inputs_sha: 8fb4b487de44dc08
 ---
 # Michael Bruck
 
 ## Profile (kept current by janus-brain)
 
-Michael Bruck heads Janus Digital's AI Office in Dubai, reporting to the CEO through the recurring AI Native - CEO review and working day-to-day with Jehad Altoutou. He and Jehad built and run Prime Radiant and the AI-native operating stack behind it (a Google plus Anthropic core, n8n workflow automation and NeMo Guardrails agents), and his team onboards other departments onto the platform. As of 9 Nov 2026 he is steering Prime Radiant from a knowledge store toward a decision and judgement layer, and owns the platform-instrumentation and CX/persona work that has to come first.
+Heads Janus Digital's AI Office (the AI-native office) in Dubai and works day-to-day with Jehad Altoutou. He and Jehad build and run Prime Radiant and the AI-native stack behind it, and his team onboards other departments onto the platform. As of 9 Nov 2026 he is steering Prime Radiant from a knowledge store toward a decision and judgement layer.
 
-- **Role:** Head of the AI Office (AI-native office) · Janus Digital - AI Office, Dubai
-- **Relationship to Janus Digital:** Employee — Heads the AI Office in Dubai; reports to [[bonaventure-wong]] (CEO) through the recurring AI Native - CEO review and works alongside [[jehad-altoutou]]
-- **Relevance:** High — Owns Prime Radiant and the AI-native stack the department runs on, and sets their architecture direction.
-- **Works on:** [[prime-radiant]] (knowledge-base platform he and Jehad build and run); prime-radiant-cloud-migration (move off laptop storage into the cloud); n8n-and-nemo-claw-for-automation-and-agents (automation and enterprise-agent stack); move-training-material-into-prime-radiant (new training mode, starting with BIM); [[learning-tracks-certification-programme]] (AI Office input to the certification tracks); [[leave-request-automation]] (coordinates the production deployment)
+- **Role:** Head of the AI Office (AI-native office) · Janus Digital — AI Office, Dubai
+- **Relationship to Janus Digital:** Employee — Heads the AI Office in Dubai; reports to [[bonaventure-wong]] (CEO) through the recurring AI Native - CEO review; works alongside [[jehad-altoutou]]
+- **Relevance:** High — Owns Prime Radiant and the AI-native stack the department runs on, sets their architecture direction, and was asked on 28 Sep 2026 to design the knowledge layer as an independent product.
+- **Works on:** [[prime-radiant]] (knowledge-base platform he and Jehad build and run); prime-radiant-cloud-migration (move off laptop storage into the cloud); n8n-and-nemo-claw-for-automation-and-agents (automation and enterprise-agent stack); move-training-material-into-prime-radiant (new training mode, starting with BIM); [[learning-tracks-certification-programme]] (AI Office input to certification tracks); [[leave-request-automation]] (coordinates production deployment)
 - **Latest interactions:**
-  - 2026-11-09 · [[2026-11-09-ai-native-ceo-decision-layer-value-metrics|AI Native CEO: Decision Layer and Value Metrics — 9 Nov 2026]] — set the direction from knowledge store to decision layer; took the CX and persona analysis
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among the participants of the company town hall
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — listed among the participants; the roundtable was switched to a town hall
+  - 2026-11-09 · [[2026-11-09-ai-native-ceo-decision-layer-value-metrics|AI Native CEO: Decision Layer and Value Metrics — 9 Nov 2026]] — set direction from knowledge store to decision layer; took the CX and persona analysis
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-28 · [[2026-10-28-always-on-agent-infrastructure-challenges|Always-On Agent Architecture Lecture — 28 Oct 2026]] — recorded an external lecture on always-on agent architecture; the only Janus attendee
-  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — named owner of the platform-instrumentation gap blocking Prime Radiant
-  - 2026-10-27 · [[2026-10-27-ai-native-ceo|CEO AI-Native Review: Prime Radiant Cloud and Sovereignty — 27 Oct 2026]] — worked the data-sovereignty question for the Prime Radiant cloud move; no architecture chosen
 - **Open threads:**
-  - Scope the tooling and rebuild needed to instrument platform usage and decouple the context layer; the platform still has no usage instrumentation ([[2026-10-27-ceo-roundtable]])
-  - Plan the CX and persona analysis to establish what clients want from the interface before any modality is built ([[2026-11-09-ai-native-ceo-decision-layer-value-metrics]])
-  - Settle the data-sovereignty architecture for Prime Radiant before it moves off laptops into the cloud ([[2026-10-27-ai-native-ceo]])
+  - Scope the tooling and rebuild needed to instrument platform usage and decouple the context layer; the platform has no usage instrumentation (owner not certain) ([[2026-10-27-ceo-roundtable]])
+  - Plan the CX and persona analysis to find what clients want from the interface before any modality is built ([[2026-11-09-ai-native-ceo-decision-layer-value-metrics]])
+  - Settle the data-sovereignty architecture for Prime Radiant before it moves off laptops into the cloud; no architecture was chosen on 27 Oct ([[2026-10-27-ai-native-ceo]])
+  - Design the knowledge layer as an independent product, as asked by the CEO on 28 Sep 2026 ([[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]])
   - Advise Steve Gray, with John Austin, on whether Prime Radiant can carry BIM-scale relationships or needs a separate data layer ([[2026-09-15-bim-data-architecture-database-vs-prime-radiant]])
 
-_As of 2026-11-11, from 112 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-20, from 114 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

@@ -31,6 +31,12 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
 people_binding_sha: cd19e49484c8a33f
 reparse_requested: people-labels
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-21T08:15:32Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.82
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_blocked_count: 9
 digest_body_sha: 6279a5ace6dce122
 ---
 

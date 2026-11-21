@@ -3,7 +3,7 @@ type: person
 title: Jona
 slug: jon-austin
 created: 2026-09-01
-updated: 2026-11-19
+updated: 2026-11-21
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,9 +15,9 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-07
-profile_at: 2026-11-19
-profile_body_sha: fcaac7c08abb4d7b
-profile_inputs_sha: f1f720b21741dfb1
+profile_at: 2026-11-21
+profile_body_sha: d456ec950bacd935
+profile_inputs_sha: 0df198dc825e6fad
 ---
 
 # Jon Austin
@@ -31,16 +31,16 @@ Chief Technology Officer of Janus Digital, based in Singapore and reporting to t
 - **Relevance:** High — Owns how Janus's platform runs and ships (infrastructure, deployment, vendor transition) and the Prime Radiant cloud move.
 - **Works on:** [[prime-radiant]] (cloud architecture and deployment); [[persagy-janus-transition]] (source-code and IP handover); [[keppel-poc]] (IP boundary, benchmarking, change turnaround); [[jll]] (technical and security pack); [[certification-programme]] (technical integration with Emma McCall); [[company-budget-forecast]] (technology budget with Ann Greed)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — joined the bridge for the CEO Roundtable that was switched to a town hall; discussed the PAG RFP
   - 2026-11-18 · [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|Long Harbour POC Pitch and Pricing — 18 Nov 2026]] — listed as a participant in the Long Harbour POC pitch (speaker identity inferred)
   - 2026-11-17 · [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|Criterion Capital Intro and Pilot Scoping — 17 Nov 2026]] — listed as a participant in the Criterion Capital intro and pilot scoping call (speaker identity inferred)
   - 2026-11-17 · [[2026-11-17-60-anson-road-rfp-response-strategy|60 Anson Road RFP Response Strategy — 17 Nov 2026]] — attended the 60 Anson Road RFP response strategy discussion
   - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — attended the offboarding process and cost discussion
-  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
 - **Open threads:**
   - Run Prime Radiant: he is on a Linux machine, which Prime Radiant does not support, so he moves to a Mac or Windows machine or waits for the AWS cloud version (as of 19 Oct 2026; owner not confirmed). ([[2026-10-19-townhall-prime-radiant-showcase]])
   - Write the edge-to-cloud connectivity options position for building sites (action item from the 10 Jul 2026 infrastructure brief). ([[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]])
 
-_As of 2026-11-19, from 15 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-21, from 16 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

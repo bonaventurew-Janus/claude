@@ -3,7 +3,7 @@ type: person
 title: Michael Long
 slug: michael-long
 created: 2026-07-28
-updated: 2026-11-13
+updated: 2026-11-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,33 +15,33 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-15
 merged_from: [mike-l]
-profile_at: 2026-11-13
-profile_body_sha: fdda8fc9b7ff110a
-profile_inputs_sha: 777c225dba22b436
+profile_at: 2026-11-20
+profile_body_sha: d5aff4bfe8fdc7de
+profile_inputs_sha: 5dbfa4409da1eaae
 ---
 # Michael Long
 
 ## Profile (kept current by janus-brain)
 
-HR Manager at Janus Digital, working on recruitment, incentive design and HR tooling for the People function. Recent sources show him attending company-wide and cross-team meetings, including the Prime Radiant showcase, the SIT and NUS university partnership discussion and the offboarding process meeting.
+HR Manager at Janus Digital, working on recruitment, long-term incentive design and HR tooling for the People function. Takes recruitment and incentive work delegated by [[bonaventure-wong]] and works with [[theresa-wong]] in HR. Listed among attendees of the company town halls, including the 20 Nov 2026 funding town hall.
 
 - **Role:** HR Manager · Janus Digital — HR / People team
-- **Relationship to Janus Digital:** Employee — HR / People team; takes recruitment and incentive-design work delegated by [[bonaventure-wong]]; works with [[theresa-wong]] in HR (as of 2026-07-28)
-- **Relevance:** Medium — Runs recruitment specs, long-term incentive structuring and HR tooling for the People function, and attends the company townhalls and offboarding discussions.
-- **Works on:** [[intern-grad-program]] (Singapore intern/graduate program); [[keppel]] (Keppel candidate CVs for HR platform test); [[michael-bruck]] (Workable and AI/IT tooling policy review); [[andrew-soane]] (marketing hire and LinkedIn employer branding); [[peter-sawat]] (long-term incentive structuring with legal)
+- **Relationship to Janus Digital:** Employee — HR / People team; works on tasks delegated by [[bonaventure-wong]] and alongside [[theresa-wong]] (as of 2026-07-28)
+- **Relevance:** Medium — Runs recruitment specs, long-term incentive structuring with legal and HR tooling, and joins the company town halls and offboarding discussions.
+- **Works on:** [[intern-grad-program]] (Singapore intern/graduate program); [[keppel]] (Keppel candidate CVs for HR platform test); [[michael-bruck]] (Workable and AI/IT tooling policy review); [[andrew-soane]] (marketing hire, LinkedIn employer branding); [[peter-sawat]] (long-term incentive structuring with legal)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among attendees of the town hall
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — listed among participants; the roundtable was replaced by a town hall
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-27 · [[2026-10-27-commercial-and-ceo-role-jd-update|Commercial and CEO Role JD Update — 27 Oct 2026]]
   - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — attended the offboarding process and cost-leakage discussion
-  - 2026-10-20 · [[2026-10-20-jd-build-process|IR Job Description Build Process — 20 Oct 2026]]
-  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
 - **Open threads:**
   - Review the Workable applicant-tracking adoption against the AI/IT tooling policy with [[michael-bruck]] ([[michael-bruck]])
   - Collect Keppel candidate CVs to run through the Janus HR platform as its first commercialisation test ([[keppel]])
   - LinkedIn employer-branding push, planned with [[andrew-soane]] ([[andrew-soane]])
   - Add IT security and phishing-awareness reminders to onboarding material
 
-_As of 2026-11-13, from 18 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-20, from 20 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

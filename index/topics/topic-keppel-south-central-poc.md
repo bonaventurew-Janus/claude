@@ -2,7 +2,7 @@
 type: index
 title: "Keppel South Central POC (Keppel)"
 slug: topic-keppel-south-central-poc
-created: 2026-11-19
+created: 2026-11-20
 generated_by: janus-brain
 ---
 
@@ -42,4 +42,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Related subjects
 
-[[index/topics/topic-keppel|Keppel]] · [[projects/singapore-poc-assets|Singapore POC assets]]
+[[index/topics/topic-keppel|Keppel]] · [[index/topics/topic-singapore-poc-assets|Singapore POC assets]]

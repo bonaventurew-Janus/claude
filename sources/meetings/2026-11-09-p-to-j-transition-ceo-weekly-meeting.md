@@ -29,8 +29,8 @@ speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: c7c342d776e6774b
 related: [p-to-j-transition]
-fact_checked_at: 2026-11-11
-fact_checked_claims: 3
+fact_checked_at: 2026-11-21
+fact_checked_claims: 2
 meeting_qa_score: 0.72
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
@@ -83,18 +83,12 @@ Nothing was closed. The scope question — which data points, hardware and senso
 
 ## Fact-check
 
-Claims from the meeting and the open questions it raised, checked against primary sources on 11 Nov 2026.
+Claims from the meeting, checked against the vault on 21 Nov 2026.
 
 | Claim | Finding |
 |---|---|
-| Connecting the data points, hardware and sensors needed to build a mapped building model is extremely expensive (jdg-cr02 DXB Office, unconfirmed) | Confirmed. Metering and sensing points are a recognised cost driver. GSA/NREL guidance dated 15 January 2025 puts custom submetering at $800-$2,000 per point historically and advanced metering infrastructure at $2,000-$10,000 per meter, with newer low-cost wireless submeters at about $200 per point ($250 revenue-grade). A 2023 DOE/NREL cost analysis names high cost as a leading barrier, with fewer than 20% of buildings having adopted sensors and controls. Cost scales with how many points the model needs. ([Low-Cost Submetering Guidance for GSA](https://www.gsa.gov/system/files/Low-Cost%20Submetering%20Guidance%20for%20GSA_15Jan25.pdf), [Sensors and Controls Cost Analysis (BTO Peer Review 2023)](https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-sensors-controls-cost-nrel-trenbath.pdf), [Innovations in Sensors and Controls for Building Energy Management](https://connectedcommunities.lbl.gov/sites/default/files/2021-09/Innovations%20Sensors%20and%20Controls%2075601.pdf)) |
-| Facility management is a separate function performed by the building's own facility-management teams, not by the group being discussed (jdg-cr02 DXB Office, unconfirmed) | Confirmed. ISO 41011:2017 defines facility management as an organizational function and defines the contracting machinery around it: facility management agreement, service level agreement, service provider (internal or external), outsourcing, out-tasking, mobilisation and demobilisation, with the demand organization as a separate party and asset management defined separately. Industry data in the Global FM Impact Report 2023 puts the global FM market at US$1.125 trillion, with outsourced services up 48% from 2017 to 2022. ([ISO 41011:2017 Facility management - Vocabulary](https://cdn.standards.iteh.ai/samples/68167/3bec41b3c6a64fd881b735dd3ec1ae74/ISO-41011-2017.pdf), [The Global FM Impact Report 2023](https://fmj.ifma.org/the-global-fm-impact-report-2023)) |
-
-### Open questions researched
-
-| Question | Finding |
-|---|---|
-| Raising a cooling setpoint from 22 to 23 degrees was treated as producing efficiency, but with no stated operating benefit attached to it? (jdg-cr02 DXB Office, unconfirmed) | Partly answered. Mainly energy and cost reduction, but the size depends on climate and cooling load. A measured study of 432 US commercial buildings found a median 1.1% cut in annual whole-building electricity per 1 degree C setpoint increase (interquartile range 0.6-1.7%; retail 1.5%, office 1.1%), with cooling a median 9.5% of total use. A UC Berkeley simulation of a large office put 24 to 25 degrees C at 7-15% annual savings, varying by climate. The building's own cooling share and climate decide where in that range it lands. ([Evaluation of cooling setpoint setback savings in commercial buildings using electricity and exterior temperature time s](https://www.osti.gov/pages/servlets/purl/1977093), [Energy savings from extended air temperature setpoints and reductions in room air mixing](https://escholarship.org/content/qt28x9d7xj/qt28x9d7xj.pdf)) |
+| The company does not have an engineer (or engineers) (jdg-cr02 DXB Office, unconfirmed) | Unverified. Not in the vault. The speaker's remark is ambiguous about who "we" is (in context it concerns who would handle building or facility work, not Janus's own staff). No vault page other than the meeting write-ups states whether PHG or Janus has engineers on staff. |
+| PHG is not a facility management business (jdg-cr02 DXB Office, unconfirmed) | Unverified. Not in the vault. The vendor page for PHG is an empty stub with no description of its business. The 2026-11-09 decision is about Janus entering accounts through asset managers rather than facility managers; it does not say what PHG does. |
 
 ## Topics
 

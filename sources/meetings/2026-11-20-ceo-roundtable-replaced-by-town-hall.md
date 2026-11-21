@@ -6,7 +6,7 @@ slug: 2026-11-20-ceo-roundtable-replaced-by-town-hall
 created: 2026-11-20
 recorded_at: "2026-11-20T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [joyce-woo, jon-austin, bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, ann-greed, emma-mccall, michael-long, unidentified-steveg, unidentified-jona, unidentified-legal]
+attendees: [joyce-woo, jon-austin, bonaventure-wong, euclid-wong, theresa-wong, unidentified-michael, rosa-wu, ann-greed, emma-mccall, unidentified-steveg, unidentified-jona, michael-long, unidentified-legal]
 duration_min: 20
 fireflies_id: 01M7HF4E0BVYTZ6DEYS3AJ6R8J
 fireflies_url: "https://app.fireflies.ai/view/01M7HF4E0BVYTZ6DEYS3AJ6R8J"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-20T13:11:15Z"
+parsed_at: "2026-11-20T13:43:52Z"
 parser_version: 6
 page_layout: 5
 summary: "The CEO Roundtable on 20 November did not take place: it was switched to a town hall at 6 pm Singapore time, announced in the commercial hub channel on Slack, and only Joyce Woo and Jon Austin joined the bridge before Joyce signed off"
@@ -24,24 +24,25 @@ decisions: []
 action_items_count: 0
 confidence_overall: high
 original_title: CEO RoundTable
-related: [2026-11-19-pag-poc, 2026-11-20-townhall]
+related: [2026-11-19-pag-poc, 2026-11-20-townhall, slack]
 child_meetings: [2026-11-20-townhall]
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-steveg, unidentified-jona, unidentified-legal]
-people_binding_sha: 2f8b57b681dc184a
+unresolved_speakers: [unidentified-michael, unidentified-steveg, unidentified-jona, unidentified-legal]
+people_binding_sha: f575e70156a9c4f4
 meeting_qa_score: 0.85
 meeting_qa_at: 2026-11-20T13:21:50Z
 meeting_qa_version: 1
 meeting_qa_status: pass
 fact_checked_at: 2026-11-20
 fact_checked_claims: 3
-digest_body_sha: a1aa2a4ee2a75b20
+reparse_requested: people-labels
+digest_body_sha: 3ce726c6e2fbfe7d
 ---
 
 # CEO Roundtable Replaced by Town Hall — 20 Nov 2026
 
-**Source:** Fireflies recording, 20 minutes, with [[joyce-woo|Joyce Woo]], [[jon-austin|Jon Austin]], [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[rosa-wu|Rosa Wu]], [[ann-greed|Ann Greed]], [[emma-mccall|Emma McCall]], [[michael-long|Michael Long]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 20 minutes, with [[joyce-woo|Joyce Woo]], [[jon-austin|Jon Austin]], [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael Bruck), [[rosa-wu|Rosa Wu]], [[ann-greed|Ann Greed]], [[emma-mccall|Emma McCall]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), [[michael-long|Michael Long]] and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -84,7 +85,7 @@ Claims from the meeting, checked against the vault on 20 Nov 2026.
 
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
-- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+- Michael Bruck: not identified. Curator/QA override: The Fireflies label 'Jon Austin' is addressed as 'John' by Joyce. The vault has three overlapping pages (jon-austin titled 'Jona', john-austin, jono-austin) and the jon-austin page describes the CTO. .
 - Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
 - A speaker: not identified. Email steveg@janusd.com is on no person page.
 - A speaker: not identified. Email jona@janusd.com is on no person page.

@@ -3,7 +3,7 @@ type: person
 title: matthews@janusd.com
 slug: matthew-s
 created: 2026-08-31
-updated: 2026-11-13
+updated: 2026-11-21
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,33 +15,33 @@ audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 stub_filled_at: 2026-11-06
-profile_at: 2026-11-13
-profile_body_sha: 6c7d867dc3c0a0b3
-profile_inputs_sha: b5dff19e2665d709
+profile_at: 2026-11-21
+profile_body_sha: 3e40cca4f0f3928e
+profile_inputs_sha: 951c32173f7a9211
 ---
 
 # Matthew S
 
 ## Profile (kept current by janus-brain)
 
-Recruiting and hiring coordinator in the Office of the CEO. As of 2026-11-06 the sources show him sourcing and screening candidates, running interview logistics and recruiting collateral for several open searches (Singapore and UK commercial, Head of ISO, AI software developer, marketing), reporting progress to Bonaventure Wong.
+Recruiting and hiring coordinator in the Office of the CEO. The sources show him sourcing and screening candidates, running interview logistics and producing recruiting collateral for several open searches (Singapore and UK commercial, Head of ISO, AI software developer, marketing), and reporting hiring progress to Bonaventure Wong. As of 2026-11-20 he is listed among attendees of the company town halls.
 
 - **Role:** Recruiter / talent-acquisition coordinator (no formal title stated in the sources) · Janus Digital — Office of the CEO
 - **Relationship to Janus Digital:** Employee — Office of the CEO recruiting; reports hiring progress to [[bonaventure-wong]] and works alongside [[michael-long]]; start date not stated in the sources
 - **Relevance:** Medium — Runs day-to-day sourcing, screening and interview logistics across the company's open hiring searches.
 - **Works on:** [[michael-long]] (recruiting co-lead on rubric and searches); [[andrew-soane]] (marketing hiring rubric and recruiting creatives); [[michael-bruck]] (AI software developer screening)
 - **Latest interactions:**
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among attendees of the town hall
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
   - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed among attendees of the Prime Radiant company showcase
   - 2026-09-02 · recruitment meeting
-  - 2026-08-31 · recruitment meeting
 - **Open threads:**
-  - Who schedules the follow-up interview for the Singapore Country Head of Commercial search; the 2026-09-23 note infers it sits with him, unconfirmed
+  - Who schedules the follow-up interview for the Singapore Country Head of Commercial search; a 2026-09-23 note infers it sits with him, unconfirmed
   - Ownership of the UK and marketing head-hunting actions (open question from 2026-09-15 whether it is him or a colleague)
   - LinkedIn recruiting creatives awaiting sign-off from [[andrew-soane]] as of 2026-09-02 ([[andrew-soane]])
 
-_As of 2026-11-13, from 16 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-21, from 17 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

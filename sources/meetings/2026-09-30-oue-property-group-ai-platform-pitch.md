@@ -28,11 +28,11 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2, speaker-3, speaker-4]
 people_binding_sha: fa07750468058aea
-meeting_qa_at: 2026-11-07T08:32:11Z
-meeting_qa_blocked_count: 3
-meeting_qa_score: 0.84
+meeting_qa_at: 2026-11-21T08:15:32Z
+meeting_qa_blocked_count: 6
+meeting_qa_score: 0.82
 meeting_qa_status: awaiting-curator
-meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_version: 1
 related: [keppel-south-central]
 reparse_requested: people-labels

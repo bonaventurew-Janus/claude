@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-30-uk-property-pipeline-london-trip, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-06-10-two-pillar-organisational-strategy, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
+sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-30-uk-property-pipeline-london-trip, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-06-10-two-pillar-organisational-strategy, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-11-10-uk-landlord-janus-pitch-diagnostic-offer]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,4 @@ Steve is an internal Janus employee. His mandate, as described across the source
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
 - [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
 - [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[2026-11-10-uk-landlord-janus-pitch-diagnostic-offer]] — `sources/meetings/2026-11-10-uk-landlord-janus-pitch-diagnostic-offer.md`

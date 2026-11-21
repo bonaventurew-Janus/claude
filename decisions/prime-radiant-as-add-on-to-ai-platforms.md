@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-10-07-finance-01m48cfb]
-related: [prime-radiant, claude, gemini]
+sources: [2026-10-07-finance-01m48cfb, sources/meetings/2026-10-07-finance-01m48cfb.md]
+related: [prime-radiant, claude, gemini, 2026-10-07-finance-01m48cfb]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
