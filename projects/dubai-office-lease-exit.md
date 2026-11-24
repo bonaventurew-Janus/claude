@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-11-17-finance-cash-flow-fundraising-checkin.md]
+sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-11-17-finance-cash-flow-fundraising-checkin.md, 2026-11-24-cto-update]
 related: [2026-11-17-finance-cash-flow-fundraising-checkin]
 audience: department
 captured_by: bonaventure-wong
@@ -55,3 +55,4 @@ As of 2026-08-12, unresolved and pre-litigation.
 - [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
 - [[sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel|2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
 - [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-11-24-cto-update|2026-11-24-cto-update]] — `sources/meetings/2026-11-24-cto-update.md`

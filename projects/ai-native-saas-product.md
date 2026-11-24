@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-27-ceo-ai-native-iso-strategy, 2026-01-05-cmo-technology-partner-positioning]
-related: []
+sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-27-ceo-ai-native-iso-strategy, 2026-01-05-cmo-technology-partner-positioning, sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md]
+related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

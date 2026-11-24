@@ -7,8 +7,8 @@ updated: 2026-07-31
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief]
-related: []
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief, 2026-11-23-ceo-roundtable, sources/meetings/2026-11-23-ceo-roundtable.md]
+related: [2026-11-23-ceo-roundtable]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -45,3 +45,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp|2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
 - [[sources/meetings/2026-10-08-keppel-nda-ip-clause-deadlock-debrief|2026-10-08-keppel-nda-ip-clause-deadlock-debrief]] — `sources/meetings/2026-10-08-keppel-nda-ip-clause-deadlock-debrief.md`
+- [[sources/meetings/2026-11-23-ceo-roundtable|2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`

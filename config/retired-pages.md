@@ -734,3 +734,5 @@ Answer is required:
 - sources/meetings/2026-11-10-uk-infrastructure-fund-pitch-poc-scoping.md -> 2026-11-10-10-00-meeting-janus-equitix
 - sources/meetings/2026-10-07-finance-01m4acy5.md
 - sources/meetings/2026-10-07-finance-01m4acy5.md -> 2026-10-07-finance-01m48cfb
+- sources/meetings/2026-11-23-ceo-roundtable-kfxq.md
+- sources/meetings/2026-11-23-ceo-roundtable-kfxq.md -> 2026-11-23-ceo-roundtable

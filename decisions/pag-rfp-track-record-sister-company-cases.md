@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-11-19-pag-poc]
-related: [wanda]
+sources: [2026-11-19-pag-poc, sources/meetings/2026-11-24-pag-rfp-discussion.md]
+related: [wanda, 2026-11-24-pag-rfp-discussion]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

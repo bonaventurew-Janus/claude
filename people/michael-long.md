@@ -3,45 +3,45 @@ type: person
 title: Michael Long
 slug: michael-long
 created: 2026-07-28
-updated: 2026-11-20
+updated: 2026-11-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: [mikel@janusd.com, mike l, mike-l]
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-19-townhall, 2026-10-20-jd-build-process, 2026-10-22-offboarding, 2026-10-20-cto-update, 2026-10-16-sit-nus-university-partnership-strategy, 2026-10-19-townhall-prime-radiant-showcase, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-11-19-ceo-recruitment, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-ceo-roundtable-replaced-by-town-hall]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-19-townhall, 2026-10-20-jd-build-process, 2026-10-22-offboarding, 2026-10-20-cto-update, 2026-10-16-sit-nus-university-partnership-strategy, 2026-10-19-townhall-prime-radiant-showcase, 2026-10-15-interview-head-of-marketing-janus-digital, 2026-11-19-ceo-recruitment, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-ceo-roundtable-replaced-by-town-hall, 2026-11-23-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-15
 merged_from: [mike-l]
-profile_at: 2026-11-20
-profile_body_sha: d5aff4bfe8fdc7de
-profile_inputs_sha: 5dbfa4409da1eaae
+profile_at: 2026-11-24
+profile_body_sha: b199cc124f9131c0
+profile_inputs_sha: 5cf3bed48ae10232
 ---
 # Michael Long
 
 ## Profile (kept current by janus-brain)
 
-HR Manager at Janus Digital, working on recruitment, long-term incentive design and HR tooling for the People function. Takes recruitment and incentive work delegated by [[bonaventure-wong]] and works with [[theresa-wong]] in HR. Listed among attendees of the company town halls, including the 20 Nov 2026 funding town hall.
+HR Manager at Janus Digital in the HR / People team. Works on recruitment specs, HR tooling and policy, and the Singapore intern/graduate program, on tasks delegated by [[bonaventure-wong]]. Listed among attendees of the company town halls and CEO roundtables through 23 Nov 2026.
 
 - **Role:** HR Manager · Janus Digital — HR / People team
 - **Relationship to Janus Digital:** Employee — HR / People team; works on tasks delegated by [[bonaventure-wong]] and alongside [[theresa-wong]] (as of 2026-07-28)
-- **Relevance:** Medium — Runs recruitment specs, long-term incentive structuring with legal and HR tooling, and joins the company town halls and offboarding discussions.
-- **Works on:** [[intern-grad-program]] (Singapore intern/graduate program); [[keppel]] (Keppel candidate CVs for HR platform test); [[michael-bruck]] (Workable and AI/IT tooling policy review); [[andrew-soane]] (marketing hire, LinkedIn employer branding); [[peter-sawat]] (long-term incentive structuring with legal)
+- **Relevance:** Medium — Runs recruitment specs and HR tooling for the People function and takes part in company-wide meetings.
+- **Works on:** [[intern-grad-program]] (Singapore intern/graduate program); [[keppel]] (Keppel candidate CVs for HR platform test); [[michael-bruck]] (Workable and AI/IT tooling policy review); [[andrew-soane]] (marketing hire, LinkedIn employer branding)
 - **Latest interactions:**
-  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among attendees of the town hall
-  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — listed among participants; the roundtable was replaced by a town hall
+  - 2026-11-23 · [[2026-11-23-ceo-roundtable|CEO Roundtable: Singapore POC Pipeline — 23 Nov 2026]] — listed among participants
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among attendees
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — listed among participants; roundtable replaced by a town hall
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-27 · [[2026-10-27-commercial-and-ceo-role-jd-update|Commercial and CEO Role JD Update — 27 Oct 2026]]
-  - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — attended the offboarding process and cost-leakage discussion
 - **Open threads:**
   - Review the Workable applicant-tracking adoption against the AI/IT tooling policy with [[michael-bruck]] ([[michael-bruck]])
   - Collect Keppel candidate CVs to run through the Janus HR platform as its first commercialisation test ([[keppel]])
   - LinkedIn employer-branding push, planned with [[andrew-soane]] ([[andrew-soane]])
   - Add IT security and phishing-awareness reminders to onboarding material
 
-_As of 2026-11-20, from 20 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-24, from 21 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -111,3 +111,4 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
   - Evidence: 4 minutes, with Bonaventure Wong, Unidentified speaker (unconfirmed: Michael Long) and Unidentified speaker (unconfirmed: Matt Castro Da Silva). Some speakers were identif
 - [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
 - [[2026-11-20-ceo-roundtable-replaced-by-town-hall]] — `sources/meetings/2026-11-20-ceo-roundtable-replaced-by-town-hall.md`
+- [[2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`

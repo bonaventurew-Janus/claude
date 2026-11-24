@@ -3,52 +3,39 @@ type: person
 title: Peter Legal Counsel
 slug: peter-legal-counsel
 created: 2026-07-13
-updated: 2026-09-27
+updated: 2026-11-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief, 2026-11-23-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 84b3fcb80fcd96d7
+profile_at: 2026-11-24
+profile_body_sha: 901dce7caa503097
+profile_inputs_sha: 9f192943757279fe
 ---
 
 # Peter Legal Counsel
 
-## Role
+## Profile (kept current by janus-brain)
 
-External legal counsel engaged by Janus Digital. As of 2026-07-27, referred to in sources only by first name ("Peter"); no surname is confirmed in the meetings that mention him. He is Malaysia-based and is described as "incoming legal counsel" — engaged from outside the company, not an existing member of the internal roster.
+External legal counsel engaged by Janus Digital, based in Malaysia and known in the sources by first name only. As of 23 Nov 2026 he is drafting the Keppel master agreement. Earlier work covered the Keppel and KPMG NDAs and the commercial structure for the Keppel Urban Solutions platform.
 
-## Org / affiliation
+- **Role:** External legal counsel · External to Janus Digital (Malaysia-based counsel engaged by the CEO's office)
+- **Relationship to Janus Digital:** External contact — Engaged by [[bonaventure-wong]] (CEO); not a Janus employee per the July 2026 sources; surname not confirmed
+- **Relevance:** High — His drafting of the Keppel master agreement and his NDA review gate the Keppel relationship and the Singapore POC pipeline.
+- **Works on:** [[keppel-urban-solutions]] (Keppel platform contract drafting); [[singapore-market-launch]] (legal support for launch); [[no-client-work-before-nda-signed]] (NDA review feeds this rule)
+- **Latest interactions:**
+  - 2026-11-23 · [[2026-11-23-ceo-roundtable|CEO Roundtable: Singapore POC Pipeline — 23 Nov 2026]] — listed as legal counsel drafting the Keppel master agreement
+  - 2026-07-13 · [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners|Townhall: Morgan Stanley PE Partnership and New Joiners]]
+- **Open threads:**
+  - Keppel master agreement being drafted (as of 23 Nov 2026) ([[keppel-urban-solutions]])
 
-Not a Janus employee at the time of these sources; an external counsel being onboarded to provide legal support, operating from Malaysia. His relationship to Janus is that of engaged/incoming counsel rather than a client or vendor counterparty.
-
-## What they do
-
-- Reviewing the two competing Keppel NDAs plus a separate KPMG NDA, and advising which instrument Janus should execute.
-- Putting the commercial arrangement for the Keppel Urban Solutions platform (the "powered by Janus" white-label structure) into legal language, producing what is described as Janus's first commercial contract.
-- Reviewing liability wording tied to the Keppel relationship.
-- Providing the legal support needed to finalize Janus's Singapore market launch (targeted for after 2026-08-09), alongside the new partnership with the ex-Morgan Stanley Asia-Pacific private equity team.
-
-## Janus context
-
-Bonaventure Wong (CEO) is the internal contact who engages Peter directly: Bonaventure sent all the outstanding NDAs (both Keppel NDAs and the KPMG NDA) to Peter on 2026-07-13 for review, with a target turnaround of about a week, and expects Peter to then travel from Malaysia to Singapore to start the Keppel relationship directly once that review clears. Peter's legal framing work is a blocking dependency for several workstreams: the Keppel MSA/SOW contracting architecture, the rule that no client work (including Starhill) begins before an NDA is signed, and the Singapore launch timeline. Separately, on 2026-07-27 Bonaventure asked [[andrey-timokhov]] to provision Peter with a legal email account and Google Drive storage so he can start immediately given the NDA cycle already underway with Keppel's legal team.
-
-Note: the vault's own QA pass has flagged that several partial-name "Peter" stubs exist (including a `peter-sawat` person page and an `engage-peter-sawat-as-legal-support` decision) that may refer to the same individual as this incoming legal counsel; that consolidation has not been confirmed and is left for a human/high-confidence review rather than assumed here.
-
-## Related
-
-- [[keppel-urban-solutions]] — the Keppel platform commercial arrangement Peter is drafting into contract form.
-- keppel-nda-executed-under-singapore-law — related Keppel NDA/legal-instrument decision.
-- [[no-client-work-before-nda-signed]] — the NDA-gating rule his review work feeds.
-- partner-with-ex-morgan-stanley-apac-pe-team — the Morgan Stanley PE partnership whose Singapore launch he is supporting legally.
-- [[singapore-market-launch]] — the market launch his legal engagement is finalized to support.
-- [[bonaventure-wong]] — CEO, the internal contact who engages and directs him.
-- [[andrey-timokhov]] — IT Ops contact asked to provision Peter's account access.
+_As of 2026-11-24, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 
@@ -58,3 +45,4 @@ Note: the vault's own QA pass has flagged that several partial-name "Peter" stub
   - Evidence: visioning - Related existing tasks: new joiner IT provisioning - Dedupe search terms: peter legal counsel, legal email account, google drive provisioning, onboarding access - Evide
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
 - [[2026-10-08-keppel-nda-ip-clause-deadlock-debrief]] — `sources/meetings/2026-10-08-keppel-nda-ip-clause-deadlock-debrief.md`
+- [[2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`

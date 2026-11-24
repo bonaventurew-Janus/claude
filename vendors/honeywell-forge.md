@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-04-13-marketing-onboarding-go-to-market-strategy]
+sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-11-23-ceo-roundtable, 2026-11-23-ceo-roundtable]
 captured_by: bonaventure-wong
 status: active
 updated: 2026-09-06
@@ -29,3 +29,4 @@ This sharpens rather than reverses the April 2026 positioning above. The public 
 
 - [[sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms|2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[sources/meetings/2026-11-23-ceo-roundtable|2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`

@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-06-ai-native-ceo]
+sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-06-ai-native-ceo, 2026-11-23-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,3 +44,4 @@ The AI Registry is Janus's system of record for tracking which AI tools are in u
 
 - [[sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization|2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-11-23-ai-native-ceo|2026-11-23-ai-native-ceo]] — `sources/meetings/2026-11-23-ai-native-ceo.md`

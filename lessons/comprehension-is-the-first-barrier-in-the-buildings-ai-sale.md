@@ -9,8 +9,8 @@ audience: department
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by:
-sources: [2026-10-15-interview-head-of-marketing-janus-digital]
-related: [uk-market-entry, head-of-marketing-hire, brand-pillars-message-house, outcome-based-pricing]
+sources: [2026-10-15-interview-head-of-marketing-janus-digital, sources/meetings/2026-11-23-ceo-roundtable.md]
+related: [uk-market-entry, head-of-marketing-hire, brand-pillars-message-house, outcome-based-pricing, 2026-11-23-ceo-roundtable]
 confidence: high
 ---
 
