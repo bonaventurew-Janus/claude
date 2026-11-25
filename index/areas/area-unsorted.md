@@ -2,7 +2,7 @@
 type: index
 title: "Unsorted"
 slug: area-unsorted
-created: 2026-11-24
+created: 2026-11-25
 generated_by: janus-brain
 ---
 
@@ -70,6 +70,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-iso-certification|Iso Certification]] (project) — 3 questions · 3 meetings
 - [[index/topics/topic-janus-global-expansion|Janus Global Expansion]] (project) — 6 meetings
 - [[index/topics/topic-keppel-bim-certification|Keppel Bim Certification]] (project) — 1 question · 4 meetings · 1 pulse
+- [[index/topics/topic-round-hill-uk-poc|Round Hill Uk Poc]] (project) — 6 meetings
 - [[index/topics/topic-training-modules|Training Modules]] (project) — 5 meetings · 1 outcomes
 - [[index/topics/topic-uk-entity-setup|Uk Entity Setup]] (project) — 5 meetings · 1 lesson
 - [[index/topics/topic-wanda-poc|Wanda Poc]] (project) — 6 meetings
@@ -78,9 +79,9 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-company-website|Company Website]] (project) — 1 question · 3 meetings · 1 lesson
 - [[index/topics/topic-dubai-office-lease-exit|Dubai Office Lease Exit]] (project) — 4 meetings · 1 outcomes
 - [[index/topics/topic-group-entity-restructuring|Group Entity Restructuring]] (project) — 5 meetings
+- [[index/topics/topic-institutional-memory-wiki|Institutional Memory Wiki]] (project) — 5 meetings
 - [[index/topics/topic-investment-one-pager|Investment One Pager]] (project) — 1 decision · 1 question · 3 meetings — newest decision: Keep the investment one-pager on the round and the PoCs, not case studies (2026-11-10)
 - [[index/topics/topic-janus-digital-rebrand|Janus Digital Rebrand]] (project) — 5 meetings
-- [[index/topics/topic-round-hill-uk-poc|Round Hill Uk Poc]] (project) — 5 meetings
 - [[index/topics/topic-roundhill-fairfax|Roundhill Fairfax]] (project) — 4 meetings · 1 outcomes
 - [[index/topics/topic-singapore-engineering-hire|Singapore Engineering Hire]] (project) — 4 meetings · 1 outcomes
 - [[index/topics/topic-singapore-expansion|Singapore Expansion]] (project) — 4 meetings · 1 outcomes
@@ -94,10 +95,8 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-ai-registry|Ai Registry]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-airwallex-xero-multi-entity-accounting|Airwallex Xero Multi Entity Accounting]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-client-roundtable|Client Roundtable]] (project) — 4 meetings
-- [[index/topics/topic-cross-street-exchange|Cross Street Exchange]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-delivery-analyst-program|Delivery Analyst Program]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-druul-rebranding|Druul Rebranding]] (project) — 4 meetings
-- [[index/topics/topic-institutional-memory-wiki|Institutional Memory Wiki]] (project) — 4 meetings
 - [[index/topics/topic-intern-grad-program|Intern Grad Program]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-investor-white-paper|Investor White Paper]] (project) — 4 meetings
 - [[index/topics/topic-janus-mobile-ios-app|Janus Mobile Ios App]] (project) — 3 meetings · 1 outcomes
@@ -112,6 +111,8 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-wanda-project|Wanda Project]] (project) — 4 meetings
 - [[index/topics/topic-capital-land-poc|Capital Land Poc]] (project) — 3 meetings
 - [[index/topics/topic-crm-selection|Crm Selection]] (project) — 1 question · 2 meetings
+- [[index/topics/topic-cross-street-exchange|Cross Street Exchange]] (project) — 2 meetings · 1 outcomes
+- [[index/topics/topic-crowne-plaza-changi-airport-poc-oue-tokyo-century-jv|Crowne Plaza Changi Airport Poc Oue Tokyo Century Jv]] (project) — 3 meetings
 - [[index/topics/topic-greece-market-entry|Greece Market Entry]] (project) — 2 meetings · 1 outcomes
 - [[index/topics/topic-infrastructure-migration|Infrastructure Migration]] (project) — 3 meetings
 - [[index/topics/topic-internship-program|Internship Program]] (project) — 1 question · 1 meeting · 1 lesson
@@ -148,6 +149,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-nus-campus-building-poc-national-university-of-singapore|Nus Campus Building Poc National University Of Singapore]] (project) — 2 meetings
 - [[index/topics/topic-pm-workflow-agent|Pm Workflow Agent]] (project) — 1 question · 1 meeting
 - [[index/topics/topic-resorts-world-sentosa-poc-resorts-world-sentosa|Resorts World Sentosa Poc Resorts World Sentosa]] (project) — 2 meetings
+- [[index/topics/topic-sit-punggol-campus-poc-singapore-institute-of-technology|Sit Punggol Campus Poc Singapore Institute Of Technology]] (project) — 2 meetings
 - [[index/topics/topic-technology-in-housing|Technology In Housing]] (project) — 2 meetings
 - [[index/topics/topic-the-trocadero-poc-criterion-capital|The Trocadero Poc Criterion Capital]] (project) — 2 meetings
 - [[index/topics/topic-three-european-assets-poc-blackstone|Three European Assets Poc Blackstone]] (project) — 2 meetings
@@ -161,7 +163,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-ai-for-gp-white-paper|Ai For Gp White Paper]] (project) — 1 meeting
 - [[index/topics/topic-bim-model-server|Bim Model Server]] (project) — 1 meeting
 - [[index/topics/topic-oue-crowne-plaza-changi-airport-poc|Crowne Plaza Changi Airport POC (OUE / Tokyo Century JV)]] (project) — 1 meeting
-- [[index/topics/topic-crowne-plaza-changi-airport-poc-oue-tokyo-century-jv|Crowne Plaza Changi Airport Poc Oue Tokyo Century Jv]] (project) — 1 meeting
 - [[index/topics/topic-dubai-investor-event|Dubai Investor Event]] (project) — 1 meeting
 - [[index/topics/topic-genesis-3|Genesis 3]] (project) — 1 meeting
 - [[index/topics/topic-iso-process-standardization|Iso Process Standardization]] (project) — 1 outcomes
@@ -179,7 +180,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-rwanda-phe|Rwanda Phe]] (project) — 1 meeting
 - [[index/topics/topic-singapore-investment-memo|Singapore Investment Memo]] (project) — 1 meeting
 - [[index/topics/topic-singapore-poc-assets|Singapore POC assets]] (project) — 1 meeting
-- [[index/topics/topic-sit-punggol-campus-poc-singapore-institute-of-technology|Sit Punggol Campus Poc Singapore Institute Of Technology]] (project) — 1 meeting
 - [[index/topics/topic-sweden-market|Sweden Market]] (project) — 1 meeting
 - [[index/topics/topic-technical-intern-programme|Technical Intern Programme]] (project) — 1 meeting
 - [[index/topics/topic-criterion-capital-trocadero-poc|The Trocadero POC (Criterion Capital)]] (project) — 1 meeting

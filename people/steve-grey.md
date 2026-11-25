@@ -3,7 +3,7 @@ type: person
 title: Steve Grey
 slug: steve-grey
 created: 2026-06-10
-updated: 2026-09-24
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,27 +12,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 537ed7f7c9bd9a40
+profile_at: 2026-11-25
+profile_body_sha: d98c6a5210c43a31
+profile_inputs_sha: f42d294b1b07aa6c
 ---
 
 # Steve Grey
 
-## Role
+## Profile (kept current by janus-brain)
 
-Chief Platform Officer at Janus, recruited by Bonaventure Wong from June 2026 onward and confirmed joining 1 September 2026. He spent roughly ten years at Tencent (leading its gaming division, credited in one account with work on Final Fantasy VII-era titles) and ten years before that at Electronic Arts.
+Chief Platform Officer at Janus Digital, who joined on 1 September 2026. He owns the BIM workstream (an in-house BIM server and a client onboarding portal) and the rebuild of the digital-twin front end to gaming-industry standards. He works with the infrastructure lead on the front-end and dashboard layer.
 
-## Context
+- **Role:** Chief Platform Officer · Janus Digital — Platform office
+- **Relationship to Janus Digital:** Employee — Janus Digital platform office; mandate set by Bonaventure Wong; joined 1 September 2026, previously at Tencent gaming and EA
+- **Relevance:** High — Owns the BIM engine and onboarding portal and the digital-twin front-end rebuild, which Janus positions as a new revenue channel and a selling point in UK and Singapore pipeline conversations.
+- **Works on:** [[bim-productisation]] (BIM engine and onboarding portal); [[keppel]] (reference deployment for BIM and front end)
+- **Latest interactions:**
+  - 2026-11-10 · [[2026-11-10-uk-landlord-janus-pitch-diagnostic-offer|UK Landlord Janus Pitch and Diagnostic Offer — 10 Nov 2026]] — referred to in a UK landlord pitch as the head of gaming hired for the digital twin
+  - 2026-08-03 · recruitment meeting
+  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — previewed to ACRS Capital as rebuilding the digital-twin front end from 1 September
+  - 2026-07-30 · [[2026-07-30-platform-delivery-team-role-definitions|Platform Delivery Team Role Definitions — 30 Jul 2026]] — mandate to own BIM, in-house BIM server and onboarding portal
+  - 2026-07-27 · [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026]] — building the BIM model engine, cited in Singapore positioning
 
-Steve is an internal Janus employee. His mandate, as described across the sources under this spelling of his name, is twofold: own BIM (building an in-house BIM server connected to the Janus knowledge library plus a client-onboarding portal with role-based authentication over operating and financial data) and rebuild the digital-twin front end to gaming-industry standards — moving it from an engineer-built interface to hover-driven, information-dense interaction designed to drive upsell scenarios and cross-silo correlations (e.g. surfacing lower insurance premiums). Early framing (June 2026, before he signed) positioned him as a candidate to build a gamified e-learning/certification platform; by the time he actually joined, that had narrowed to the BIM and front-end platform mandate, with certification/gamification left with [[emma-mccall]]'s team. The new BIM engine he is building is credited with compressing model production from the normal two-to-four weeks down to about a day, which Bonaventure frames as both a new revenue channel (a subscription front end selling physics-based models to architects, starting in Singapore) and the basis for turning architects into a Janus distribution channel. Bonaventure previewed him publicly during UK pipeline conversations (e.g. with William Aitken of [[acrs-capital]]) as the person who will make the Janus digital twin credible to institutional UK property owners.
-
-## Related
-
-- [[emma-mccall]] — certification/training lead; gamification of e-learning was originally discussed as part of what became Steve's hire
-- [[keppel]] — reference deployment for the BIM and front-end rebuild
-- [[bim-productisation]] — the BIM engine and onboarding-portal workstream he owns
-- [[acrs-capital]] — William Aitken's firm; Steve's hire was previewed to them as part of the UK property pipeline pitch
-- [[tencent]] — employer for roughly ten years before Janus
-- [[ea-games]] — employer for roughly ten years before Tencent
+_As of 2026-11-25, from 10 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

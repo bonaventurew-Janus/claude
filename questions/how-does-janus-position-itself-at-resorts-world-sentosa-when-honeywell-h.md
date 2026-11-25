@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-23T13:13:07.985407+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-11-23-ceo-roundtable]
-related: [resorts-world-sentosa, resorts-world, honeywell, resorts-world-sentosa-opportunity]
+sources: [2026-11-23-ceo-roundtable, sources/meetings/2026-11-23-ceo-roundtable.md]
+related: [resorts-world-sentosa, resorts-world, honeywell, resorts-world-sentosa-opportunity, 2026-11-23-ceo-roundtable]
 ---
 
 # How does Janus position itself at Resorts World Sentosa when Honeywell holds a broad district chiller and building contract there?

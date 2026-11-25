@@ -6,7 +6,7 @@ created: 2026-07-22
 updated: 2026-07-22
 status: active
 confidence: low
-sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-12-singapore-update-oman-deal-investor-pipeline, 2026-10-07-prepare-for-cbre-meeting, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-12-singapore-update-oman-deal-investor-pipeline, 2026-10-07-prepare-for-cbre-meeting, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-11-23-ceo-roundtable, 2026-11-23-ceo-roundtable]
-related: [keppel]
+sources: [2026-11-23-ceo-roundtable, sources/meetings/2026-11-23-ceo-roundtable.md]
+related: [keppel, 2026-11-23-ceo-roundtable]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

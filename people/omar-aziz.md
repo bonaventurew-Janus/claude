@@ -3,7 +3,7 @@ type: person
 title: Omar Aziz
 slug: omar-aziz
 created: 2026-11-17
-updated: 2026-11-20
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -18,9 +18,9 @@ kind: external
 identity_source: fireflies-label
 first_seen: 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call
 organization: "criterion-capital"
-profile_at: 2026-11-20
-profile_body_sha: 25924d8d4432c668
-profile_inputs_sha: 141abe38b14ccce6
+profile_at: 2026-11-25
+profile_body_sha: 0016ce1e98bf309f
+profile_inputs_sha: 56e7cd1a1f5cd8f3
 ---
 
 # Omar Aziz
@@ -29,21 +29,22 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Profile (kept current by janus-brain)
 
-Contact at Criterion Capital, described in the vault as a decision-maker there. On the 17 Nov 2026 intro call he proposed the Trocadero, Criterion's largest multi-tenant building, as the site for a no-upfront-cost pilot of the Janus platform.
+Contact at Criterion Capital, described in the vault as a decision-maker there. On the 17 Nov 2026 intro call he proposed the Trocadero, Criterion's largest multi-tenant building, as the site for a no-upfront-cost pilot of the Janus platform. As of 24 Nov 2026 the pilot site is offered but not recorded as agreed.
 
 - **Role:** not stated in the sources · Criterion Capital
 - **Relationship to Janus Digital:** External contact — Criterion Capital contact for the Trocadero pilot discussions; first seen in the 17 Nov 2026 intro call
-- **Relevance:** High — He proposed the Trocadero as the pilot site, one of the UK POC opportunities in the pipeline, and the site is offered but not yet agreed as of 20 Nov 2026.
+- **Relevance:** High — He proposed the Trocadero as the pilot site, one of the UK POC opportunities in the pipeline.
 - **Works on:** [[criterion-capital-trocadero-poc]] (proposed Trocadero as pilot site)
 - **Latest interactions:**
-  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — Town Hall referenced the Trocadero pilot; the speaker's link to him was uncertain (first name not spoken)
+  - 2026-11-24 · [[2026-11-24-cto-update|CEO-CTO Update: Singapore POC, Security Backlog, Roadmap — 24 Nov 2026]] — CEO-CTO update; the vault check records only that he proposed the Trocadero on 17 Nov
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — Town Hall referenced the Trocadero pilot; the link to him was uncertain as his first name was not spoken
   - 2026-11-19 · [[2026-11-19-pag-poc|PAG RFP Response and UK POC Pipeline — 19 Nov 2026]] — mentioned as the Trocadero owner's contact; his role is not confirmed in the vault
   - 2026-11-17 · [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|Criterion Capital Intro and Pilot Scoping — 17 Nov 2026]] — intro call; proposed the Trocadero and asked for an in-person pilot meeting on 18 Nov
 - **Open threads:**
   - Requested a 9am in-person pilot meeting on 18 Nov 2026 (invite owned by Kerem Bal) to agree the pilot site; the outcome is not in the sources ([[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]])
   - Trocadero pilot site offered but not yet confirmed as agreed ([[criterion-capital-trocadero-poc]])
 
-_As of 2026-11-20, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-25, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

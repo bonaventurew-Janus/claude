@@ -6,7 +6,7 @@ created: 2026-11-03
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-12-cpca-x-janus-meeting]
+sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-12-cpca-x-janus-meeting, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,7 @@ No source material describes who holds the other side of the Japan joint venture
 - [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
 - [[sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff|2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]] — `sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff.md`
 - [[sources/meetings/2026-11-12-cpca-x-janus-meeting|2026-11-12-cpca-x-janus-meeting]] — `sources/meetings/2026-11-12-cpca-x-janus-meeting.md`
+- [[sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
 
 ---
 

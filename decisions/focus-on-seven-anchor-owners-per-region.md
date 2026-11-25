@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
-related: []
+sources: [2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md]
+related: [2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -33,6 +33,7 @@ These owners give access to about 550 London buildings, 10,000 globally and 8,00
 ## When
 
 2026-11-20 · meeting [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] · decider not recorded
+2026-11-20 · also decided in meeting [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]]
 
 ## Implications
 

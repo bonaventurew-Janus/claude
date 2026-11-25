@@ -3,7 +3,7 @@ type: person
 title: Jona
 slug: jon-austin
 created: 2026-09-01
-updated: 2026-11-21
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,32 +15,34 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-07
-profile_at: 2026-11-21
-profile_body_sha: d456ec950bacd935
-profile_inputs_sha: 0df198dc825e6fad
+profile_at: 2026-11-25
+profile_body_sha: 4d4536a8354f31ba
+profile_inputs_sha: 39c219f653a8e756
 ---
 
 # Jon Austin
 
 ## Profile (kept current by janus-brain)
 
-Chief Technology Officer of Janus Digital, based in Singapore and reporting to the CEO. He owns infrastructure and deployment decisions, including the Persagy-to-Janus code and IP handover and the cloud architecture for Prime Radiant. He also supports enterprise prospects and POC engagements on technical and security questions.
+Chief Technology Officer of Janus Digital, based in Singapore and reporting to the CEO. He owns infrastructure and deployment decisions, including the Persagy-to-Janus code and IP handover and the Prime Radiant cloud architecture. As of 24 Nov 2026 he is also working on the Singapore POCs (Keppel first) and on PAG's data-security questionnaire for the 60 Anson Road RFP.
 
 - **Role:** Chief Technology Officer · Janus Digital — CTO office
-- **Relationship to Janus Digital:** Employee — CTO, reporting to [[bonaventure-wong]]; onboarded as infrastructure lead in early July 2026
-- **Relevance:** High — Owns how Janus's platform runs and ships (infrastructure, deployment, vendor transition) and the Prime Radiant cloud move.
-- **Works on:** [[prime-radiant]] (cloud architecture and deployment); [[persagy-janus-transition]] (source-code and IP handover); [[keppel-poc]] (IP boundary, benchmarking, change turnaround); [[jll]] (technical and security pack); [[certification-programme]] (technical integration with Emma McCall); [[company-budget-forecast]] (technology budget with Ann Greed)
+- **Relationship to Janus Digital:** Employee — CTO, reporting to [[bonaventure-wong]]; onboarded as infrastructure lead in early July 2026; runs a recurring CEO-CTO update
+- **Relevance:** High — Owns how Janus's platform runs and ships (infrastructure, deployment, vendor transition), the Prime Radiant cloud move, and technical and security input to Singapore POCs and RFPs.
+- **Works on:** [[prime-radiant]] (cloud architecture and deployment); [[persagy-janus-transition]] (source-code and IP handover); [[keppel-poc]] (IP boundary, benchmarking, change turnaround); [[pag-security-questionnaire-certification-answer]] (PAG security questionnaire answer); [[jll]] (technical and security pack); [[certification-programme]] (technical integration with Emma McCall)
 - **Latest interactions:**
-  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — joined the bridge for the CEO Roundtable that was switched to a town hall; discussed the PAG RFP
+  - 2026-11-24 · [[2026-11-24-pag-rfp-discussion|PAG RFP Response Review — 24 Nov 2026]] — worked through PAG's data-security and data-protection questionnaire with the team
+  - 2026-11-24 · [[2026-11-24-cto-update|CEO-CTO Update: Singapore POC, Security Backlog, Roadmap — 24 Nov 2026]] — CEO-CTO update: team to back the Singapore POCs, Keppel first, plus security backlog and roadmap
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — joined the bridge for the CEO Roundtable that was switched to a town hall; PAG RFP discussed
   - 2026-11-18 · [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google|Long Harbour POC Pitch and Pricing — 18 Nov 2026]] — listed as a participant in the Long Harbour POC pitch (speaker identity inferred)
   - 2026-11-17 · [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|Criterion Capital Intro and Pilot Scoping — 17 Nov 2026]] — listed as a participant in the Criterion Capital intro and pilot scoping call (speaker identity inferred)
-  - 2026-11-17 · [[2026-11-17-60-anson-road-rfp-response-strategy|60 Anson Road RFP Response Strategy — 17 Nov 2026]] — attended the 60 Anson Road RFP response strategy discussion
-  - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — attended the offboarding process and cost discussion
 - **Open threads:**
+  - Raise hiring a Persegi codebase engineer at the Persegi meeting (action item from the 24 Nov CEO-CTO update; owner not certain). ([[2026-11-24-cto-update]])
+  - Email Peter about UK GDPR Data Protection Officer requirements (action item from the 24 Nov CEO-CTO update; owner not certain). ([[2026-11-24-cto-update]])
   - Run Prime Radiant: he is on a Linux machine, which Prime Radiant does not support, so he moves to a Mac or Windows machine or waits for the AWS cloud version (as of 19 Oct 2026; owner not confirmed). ([[2026-10-19-townhall-prime-radiant-showcase]])
   - Write the edge-to-cloud connectivity options position for building sites (action item from the 10 Jul 2026 infrastructure brief). ([[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]])
 
-_As of 2026-11-21, from 16 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-25, from 18 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

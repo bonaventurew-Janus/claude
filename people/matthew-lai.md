@@ -3,7 +3,7 @@ type: person
 title: matthewl@janusd.com
 slug: matthew-lai
 created: 2026-08-24
-updated: 2026-11-09
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -15,42 +15,33 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: dba0deafeaf2539f
 merged_from: [matthew-l]
+profile_at: 2026-11-25
+profile_body_sha: 4f86769b129e36a1
+profile_inputs_sha: b53b3dffd2311f55
 ---
 
 # matthewl@janusd.com
 
-## Role
+## Profile (kept current by janus-brain)
 
-Matthew Lai is a senior commercial/business-development figure at Janus Digital. As of 2026-08-24, he personally ran a company-wide townhall update dominated by the Keppel Urban Solutions relationship — the NDA went out the same day, and Keppel's innovation team bought into Janus Digital's outcome-based proposition after rejecting the sister company's commercial model. He speaks in the first person across multiple action items and findings in that meeting (as "Matthew Lai"), which is unusual among this batch of stub entities where most named attendees never speak. As of 2026-10-19, he continued attending company-wide townhalls (the Training and Certification Programme Showcase), though the record of that session does not attribute any quoted remarks to him specifically.
+Senior commercial and business-development colleague at Janus Digital. He owns the Keppel Urban Solutions relationship and the UK pipeline, and has driven the certification-programme launch timeline and Singapore market positioning. As of 19 Oct 2026 he is listed as an attendee at company-wide townhalls.
 
-## Org / affiliation
+- **Role:** Senior commercial / business development (exact title not stated in the sources) · Janus Digital
+- **Relationship to Janus Digital:** Employee — Internal Janus Digital colleague (janusd.com address); reporting line and start date not stated in the sources
+- **Relevance:** High — Owns the Keppel relationship and the UK pipeline, and sets commercial positioning and the certification-programme launch timeline.
+- **Works on:** [[keppel]] (relationship owner); [[keppel-poc]] (likely first POC for certification); [[certification-programme]] (set launch timeline); [[singapore-hiring]] (pushed Singapore hires into pipeline)
+- **Latest interactions:**
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed among attendees at the company-wide Prime Radiant showcase
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+- **Open threads:**
+  - Get new UK and Singapore POC opportunities into the CRM (as of 24 Aug 2026)
+  - Keppel named as the likely first POC to recruit and certify delivery-role staff against the certification programme (as of 19 Oct 2026) ([[keppel-poc]])
 
-Internal Janus Digital colleague (@janusd.com email address).
-
-## What they do
-
-Owns and drives the Keppel relationship and the UK pipeline: sent introduction emails to UK counterparts met on a UK trip, directed [[euclid-wong]], [[rosa-wu]] and [[andrew-soane]] to send NDAs and open POC conversations with those UK contacts, and pushed to get new UK and Singapore POC opportunities into the CRM. He set commercial framing and pricing positioning (a tested 30/70 commercial split, roughly USD 10,000 per building), directed the certification-programme launch timeline to [[emma-mccall]], and flagged Prime Radiant's NDA-gap detection as a compliance capability worth showcasing to prospects like Keppel. He was also the first participant in an internal AI-certification pilot (alongside [[joyce-woo]] on the less-technical side), per the 2026-06-29 Keppel-win townhall. He travels for investor meetings and client trips (a UK trip for the Park Tower POC, an investor meeting at month-end).
-
-As of 2026-10-19, the same threads he has been driving remain live in the company's work: the training-and-certification programme he set the launch deadline for now has its first working learning module (DS004) and is moving from trial toward pilot; Keppel is named in that meeting as the likely first POC to recruit and certify delivery-role staff against; and the incoming Singapore hires he previously pushed into the pipeline are named as the probable assistance layer for certification delivery. None of these points in the 2026-10-19 source are attributed to Matthew Lai by name — he appears only in the attendee list for that session — so they are recorded here as continuity of his known areas of ownership, not as new statements from him.
-
-## Janus context
-
-Central to the Keppel Urban Solutions relationship (NDA, commercial-model positioning, outcome-based-service pitch), the UK pipeline (introductions, NDAs, POC conversations with multiple counterparts), the certification-programme launch, and Singapore-market-entry positioning (cited the Singapore Prime Minister's national AI push as an opening for Janus's data-sovereignty/local-model story). Delegates NDA and CRM work to [[euclid-wong]], [[rosa-wu]], and [[andrew-soane]]. As of 2026-10-19, still listed among attendees at the company-wide townhall covering the certification programme's first module, Keppel as its likely first POC, and Singapore hiring as its assistance layer — all areas he previously drove — with no new open items recorded against his name in that session.
-
-## Related
-
-- [[keppel]] - relationship he personally owns and narrates to the company
-- [[keppel-poc]] - his Keppel relationship is named as the likely first POC to recruit and certify delivery-role staff (2026-10-19)
-- [[certification-programme]] - he set the launch timeline that the programme is now executing against (first module live as of 2026-10-19)
-- [[singapore-hiring]] - Singapore hires he pushed into the pipeline are now named as the certification assistance layer
-- [[bonaventure-wong]] - CEO; townhall and strategy counterpart
-- [[euclid-wong]] - directed to send NDAs and open UK POC conversations
-- [[rosa-wu]] - directed to send NDAs and open UK POC conversations
-- [[andrew-soane]] - directed to send NDAs and open UK POC conversations
-- [[emma-mccall]] - owns the certification-programme launch Matthew Lai set the deadline for
-- [[joyce-woo]] - co-participant in the internal AI-certification pilot
+_As of 2026-11-25, from 15 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

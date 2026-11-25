@@ -7,7 +7,7 @@ updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo-go-to-market-sync, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, 2026-07-22-sustainable-business-summit-banyan-chairman-panel, 2026-06-05-stanley, 2026-11-02-ceo-roundtable, 2026-10-20-cto-update]
+sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo-go-to-market-sync, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, 2026-07-22-sustainable-business-summit-banyan-chairman-panel, 2026-06-05-stanley, 2026-11-02-ceo-roundtable, 2026-10-20-cto-update, 2026-11-24-cto-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -62,3 +62,5 @@ Rose has two distinct threads of contact with Janus that no source has yet tied 
   - Evidence: be around just after Christmas, like February onwards. **Bonaventure Wong** [64:06]: So Rose and Lizenda have visas already, right? **Joyce Woo** [64:09]: Yes. **jdg-cr02 DXB Offic
 - [[2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
   - Evidence: backlog is undefined and spread across people.** Product knowledge sits with Bonaventure, Rose and Euclid rather than in a written list, so investment cannot be allocated against i
+- [[2026-11-24-cto-update]] — `sources/meetings/2026-11-24-cto-update.md`
+  - Evidence: lidation brief records that an asset manager's team needs about 3 days to answer why opex rose, and the 29 Oct interview records 3 to 5 days for simulations. The ESR vendor page fr

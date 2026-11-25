@@ -736,3 +736,5 @@ Answer is required:
 - sources/meetings/2026-10-07-finance-01m4acy5.md -> 2026-10-07-finance-01m48cfb
 - sources/meetings/2026-11-23-ceo-roundtable-kfxq.md
 - sources/meetings/2026-11-23-ceo-roundtable-kfxq.md -> 2026-11-23-ceo-roundtable
+- sources/meetings/2026-11-20-town-hall-uk-singapore-poc-pipeline.md
+- sources/meetings/2026-11-20-town-hall-uk-singapore-poc-pipeline.md -> 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline

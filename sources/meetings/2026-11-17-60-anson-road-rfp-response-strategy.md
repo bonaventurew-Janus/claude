@@ -6,7 +6,7 @@ slug: 2026-11-17-60-anson-road-rfp-response-strategy
 created: 2026-11-17
 recorded_at: "2026-11-17T09:30:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, euclid-wong, jon-austin, howard-chen, jdg-cr01, 30-churchill-place, rosa-wu]
+attendees: [bonaventure-wong, joyce-woo, euclid-wong, jon-austin, howard-chen, jdg-cr01, 30-churchill-place, rosa-wu, speaker-4, speaker-2, speaker-6]
 duration_min: 33
 fireflies_id: 01M7MDB3AY1EM50EFM1H825PN4
 fireflies_url: "https://app.fireflies.ai/view/01M7MDB3AY1EM50EFM1H825PN4"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-17T15:08:12Z"
+parsed_at: "2026-11-25T08:10:39Z"
 parser_version: 6
 page_layout: 5
 summary: "Janus will answer the 60 Anson Road HVAC energy-savings RFP by confirming interest tomorrow (2026-11-18, together with the NDA) and sending back a broad data request, not a scope-expansion pitch"
@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-4, speaker-2, speaker-6]
 merged_speaker_ids: [30 Churchill Place]
-people_binding_sha: 10059b2ba4a14544
+people_binding_sha: ec0ecd754b455cfe
 meeting_qa_version: 1
 meeting_qa_blocked_count: 4
 meeting_qa_at: 2026-11-18T09:39:22Z
@@ -38,12 +38,12 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 fact_checked_at: 2026-11-20
 fact_checked_claims: 18
 reparse_requested: people-labels
-digest_body_sha: 3f028811476af4c2
+digest_body_sha: 4e1f37954d4d6598
 ---
 
 # 60 Anson Road RFP Response Strategy — 17 Nov 2026
 
-**Source:** Fireflies recording, 33 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[jon-austin|Jon Austin]], Howard Chen, [[jdg-cr01|jdg-cr01@janusd.com]], 30 Churchill Place - 2D and [[rosa-wu|Rosa Wu]]. Some speakers are not yet confirmed. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 33 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[jon-austin|Jon Austin]], [[howard-chen|Howard Chen]], [[jdg-cr01|jdg-cr01@janusd.com]], 30 Churchill Place - 2D, [[rosa-wu|Rosa Wu]], Speaker 4 (unconfirmed: John), Speaker 2 (unconfirmed) and Speaker 6 (unconfirmed). Not yet confirmed: Speaker 4, Speaker 2, Speaker 6. Written by janus-brain from the transcript.
 
 ## Summary
 

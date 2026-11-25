@@ -6,7 +6,7 @@ created: 2026-08-31
 updated: 2026-08-31
 status: active
 confidence: low
-sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-30-uk-property-pipeline-london-trip, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-22-meet-great-janus-digital-uk, 2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-13-certification.md, 2026-11-17-lunch-pipeline-last-mile-strategy, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google, 2026-11-19-pag-poc, 2026-11-18-reuben-brothers-building-ai-poc-pitch, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
+sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-30-uk-property-pipeline-london-trip, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-22-meet-great-janus-digital-uk, 2026-11-13-certification, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-13-certification.md, 2026-11-17-lunch-pipeline-last-mile-strategy, 2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google, 2026-11-19-pag-poc, 2026-11-18-reuben-brothers-building-ai-poc-pitch, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-25-commercial-hub-poc-playbook-walkthrough]
 related: [2026-11-13-certification]
 audience: department
 captured_by: bonaventure-wong
@@ -45,3 +45,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-11-19-pag-poc|2026-11-19-pag-poc]] — `sources/meetings/2026-11-19-pag-poc.md`
 - [[sources/meetings/2026-11-18-reuben-brothers-building-ai-poc-pitch|2026-11-18-reuben-brothers-building-ai-poc-pitch]] — `sources/meetings/2026-11-18-reuben-brothers-building-ai-poc-pitch.md`
 - [[sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
+- [[sources/meetings/2026-11-25-commercial-hub-poc-playbook-walkthrough|2026-11-25-commercial-hub-poc-playbook-walkthrough]] — `sources/meetings/2026-11-25-commercial-hub-poc-playbook-walkthrough.md`

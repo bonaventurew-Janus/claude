@@ -31,10 +31,11 @@ unresolved_speakers: [unidentified-emmam, unidentified-steveg, unidentified-jona
 people_binding_sha: 7082918016883ed9
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
-meeting_qa_score: 0.82
-meeting_qa_blocked_count: 10
-meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
-meeting_qa_at: 2026-11-24T13:22:25Z
+meeting_qa_score: 0.8
+meeting_qa_blocked_count: 5
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_at: 2026-11-25T08:20:34Z
+reparse_requested: people-labels
 digest_body_sha: f5785abcad5f426f
 ---
 

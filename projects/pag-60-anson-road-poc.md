@@ -9,8 +9,8 @@ owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
 captured_by: claude
-sources: [2026-11-06-bms-ai-for-60-anson, 2026-11-17-60-anson-road-rfp-response-strategy]
-related: [pag, singapore-poc-assets]
+sources: [2026-11-06-bms-ai-for-60-anson, 2026-11-17-60-anson-road-rfp-response-strategy, sources/meetings/2026-11-24-pag-rfp-discussion.md]
+related: [pag, singapore-poc-assets, 2026-11-24-pag-rfp-discussion]
 audience: department
 ---
 # 60 Anson Road POC (PAG)

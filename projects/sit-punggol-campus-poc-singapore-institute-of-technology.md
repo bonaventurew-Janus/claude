@@ -7,7 +7,7 @@ updated: 2026-11-23
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-11-23-ceo-roundtable]
+sources: [2026-11-23-ceo-roundtable, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-11-23-ceo-roundtable|2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`
+- [[sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
 
 ---
 

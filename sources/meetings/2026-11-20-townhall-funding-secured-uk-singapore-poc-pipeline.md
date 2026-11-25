@@ -10,6 +10,7 @@ attendees: [jdg-cr03-dxb-office, euclid-wong, matthew-s, emma-mccall, theresa-wo
 duration_min: 34
 fireflies_id: 01M7WCZ4BFD4G4WH3EHXDRDZGG
 fireflies_url: "https://app.fireflies.ai/view/01M7WCZ4BFD4G4WH3EHXDRDZGG"
+alternate_fireflies_ids: [01M7WDMGEGKSMD0736Y8FFC0TP]
 audience: org
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -40,7 +41,7 @@ meeting_qa_score: 0.78
 fact_checked_at: 2026-11-20
 fact_checked_claims: 52
 reparse_requested: people-labels
-digest_body_sha: 645b07d568434be2
+digest_body_sha: 952686df854e62b0
 ---
 
 # Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026
@@ -57,6 +58,8 @@ The stated strategy is to focus on these seven to eight owners in each region, b
 
 - **Keep Blackstone as a client, not an investor.** Blackstone is held on the property-management side and kept warm, but not brought into the fundraising, because it would push the valuation down. Not fully settled: stated by an unverified voice on a shared room account, and framed as keeping Blackstone 'on the warm cycle' rather than ruling it out. See [[blackstone-client-not-investor]].
 - **Focus only on the seven or eight anchor owners in each region.** Delivery and sales effort goes to the seven Asia Pacific owners and eight UK owners already engaged, with the Singapore POC as the immediate priority, rather than new markets. Not fully settled: stated by an unverified voice on a shared room account; it is a stated strategy in an update, not a choice debated in the meeting. See [[focus-on-seven-anchor-owners-per-region]].
+- **Focus delivery on the seven anchor POC owners in each region.** The company concentrates on delivering the POCs with the seven anchor owners in the UK and in Singapore, treating everything else as expansion, with the Singapore POC to be nailed down first. Not fully settled: stated by an unconfirmed speaker in a one-way presentation; no owner for delivery was named. See [[focus-on-seven-anchor-owners-per-region]].
+- **Keep Blackstone as a real estate client, not an investor.** Blackstone stays warm as a client for managing its real estate, while the European raise goes to the three families instead. Not fully settled: one person's stated position in a presentation; the speaker is not confirmed. See [[blackstone-client-not-investor]].
 
 ## Action items
 
@@ -66,6 +69,9 @@ The stated strategy is to focus on these seven to eight owners in each region, b
 - **Submit the PAG RFP for 60 Anson Road next week.** The bid is being prepared now and looks positive. Owner: the team.
 - **Get the Keppel service agreement signed.** Commercial sign-off is done and the NDA impasse is over. Owner: the team.
 - **Finish the tender by Wednesday.** A tender was mentioned at the close, with Wednesday given as the deadline. Owner: the team.
+- **Submit the 60 Anson Road RFP.** Due next week for the PHG-owned building, which looks positive. Owner: the team.
+- **Finish the open tender by Wednesday 25 November.** Owner: not confirmed.
+- **Get the Keppel service agreement signed.** Commercial sign-off is done, the contract is next. Owner: the team.
 
 ### Longer horizon
 
@@ -75,6 +81,12 @@ The stated strategy is to focus on these seven to eight owners in each region, b
 - **Enter the model business with a physics-based model.** Decouple and build R&D so engineers and architects use it instead of LLMs. Horizon: year.
 - **Build the BIM business as a defence against AI agents.** Authenticate agents, control what they take, and capture their decisions back. Horizon: year.
 - **Turn Prime Radiant context into assets under management.** A knowledge bank whose context is valued alongside the hard asset, ahead of an IPO in three to five years. Horizon: year.
+- **Close the European fundraising.** Three families invest if the POCs deliver. Horizon: quarter.
+- **Raise Asian capital through Endura's introductions.** Bangkok Bank owners, the Fubon family in Taiwan and Korean investors after Singapore POC success. Horizon: quarter.
+- **Train UK hires on a live Singapore POC.** An HR idea to minimise headcount and prepare staff for the next European POC. Horizon: weeks.
+- **Build a physics-based model business.** Decoupled R&D, sold to engineers and architects as the alternative to LLMs. Horizon: year.
+- **Position BIM as a defence layer against AI agents.** Authenticate what agents take from an asset and bring decisions back. Horizon: year.
+- **Sell Prime Radiant context as an asset.** A knowledge bank counted like assets under management, aiming at an IPO in three to five years. Horizon: year.
 
 ## Findings
 
@@ -86,6 +98,10 @@ The stated strategy is to focus on these seven to eight owners in each region, b
 - **Least resistance comes from owners who carry utility and operating risk.** Discovery maps which owners take utility risk, operating risk, both or neither. (not certain)
 - **Blackstone sees operating context as sale value.** Its real-estate innovation head asked whether a property sold with Janus in it earns a premium from the new owner. (not certain)
 - **Resorts World Sentosa benchmark against Honeywell.** It already has an outcome-based arrangement with Honeywell, so Janus can compete on a second asset. (not certain)
+- **Owners buy the pilot first.** Several UK owners said 'show me on one building and we will invest and roll out'. (not certain)
+- **Blackstone asked about a sale premium.** Could it sell a property at a premium because the platform's context comes with it. (not certain)
+- **Equinox is the most security-sensitive prospect.** It is running full cyber-security due diligence on the NHS hospital POC. (not certain)
+- Resorts World Sentosa already has an outcome-based deal with Honeywell, giving a head-to-head benchmark opportunity. (not certain)
 
 ## Open questions
 
@@ -99,6 +115,12 @@ The stated strategy is to focus on these seven to eight owners in each region, b
 - **Fundraising.** European close depends on delivering the UK pilots; Asian investor introductions via Endora depend on the Singapore POC.
 - **Strategy.** Focus only on the seven or eight owners per region; Russia is not pursued now and Kazakhstan may come next year.
 - **Product direction.** Physics-based model, BIM defence against AI agents, and Prime Radiant context sold as value alongside the hard asset.
+- **UK pipeline.** Eight owners and buildings are in discovery, with the estate head office as the showcase pilot and Equinox in security due diligence.
+- **European fundraising.** Three families will invest if the POCs deliver; Blackstone stays warm as a real estate client, not an investor.
+- **Singapore.** Keppel is moving to a service agreement after commercial sign-off, and the 60 Anson Road RFP goes in next week.
+- **Asia investors.** Endura will introduce Bangkok Bank owners, the Fubon family in Taiwan and Korean investors once the Singapore POC succeeds.
+- **Focus.** Deliver the seven anchor POCs per region; everything else is expansion.
+- **Long-term product.** A physics-based model business, BIM defence against AI agents, and context as a tangible asset ahead of an IPO in three to five years.
 
 ## Fact-check
 
@@ -169,6 +191,7 @@ Claims from the meeting, checked against primary sources and the vault on 20 Nov
 - physics-based model and BIM defence
 - Prime Radiant context as an asset
 - staff mobility UK to Singapore
+- Blackstone as client
 
 ## Related
 
@@ -198,15 +221,31 @@ Claims from the meeting, checked against primary sources and the vault on 20 Nov
 - Person: [[jono-austin]] — praised for delivering the infrastructure side in the technical meeting (heard as Jono)
 - Person: [[rosa-wu]] — named alongside Euclid in the technical meeting
 - Person: [[euclid-wong]] — named alongside Rosa in the technical meeting
+- Vendor: [[keppel]] — moved from NDA to a service agreement with commercial sign-off
+- Vendor: [[phg]] — brought in 60 Anson Road; RFP due next week
+- Vendor: [[oue]] — talks on the Crowne Plaza Changi Airport
+- Vendor: [[tokyo-century]] — co-owner of the Crowne Plaza Changi Airport
+- Vendor: [[endura]] — ex-Morgan Stanley private equity introducing Asian investors
+- Vendor: [[rubin-brothers]] — UK owner offering two buildings
+- Vendor: [[honeywell]] — benchmark incumbent at Resorts World Sentosa
+- Vendor: [[anthropic]] — its IPO cited as validation for the model business
+- Project: [[crowne-plaza-changi-airport-poc-oue-tokyo-century-jv]] — Crowne Plaza Changi Airport discussion
+- Project: [[sit-punggol-campus-poc-singapore-institute-of-technology]] — SIT dean agreed to move forward
+- Project: [[russia-market-entry]] — invitation to Russia not taken up at this time
+- Person: [[william]] — co-leads the UK estate account with the presenter
+- Person: [[john]] — credited with delivering the infrastructure side of the JLL meeting
+- Source: [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — sibling page from a different Fireflies recording (01M7WCZ4BFD4G4WH3EHXDRDZGG) of the same town hall, including the funding section
 
 ## Related meetings
 
 - follow-up: [[2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — this town hall reports the funding that resolves the late-salary situation raised on 5 November, and says the OUE hotel was 'mentioned last time'
+- related: [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — Same town hall on the same date, captured by a second Fireflies recording; this ROOM 9E copy starts mid-meeting at the UK pipeline.
 
 ## Tool mentions
 
 - [[honeywell]] — incumbent outcome-based provider at Resorts World Sentosa that Janus will benchmark against
 - demand-logic — building analytics firm Grosvenor has invested in
+- [[demandlogic]] — a UK estate prospect invested in it
 
 ## People review
 

@@ -7,7 +7,7 @@ updated: 2026-11-19
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-11-19-pag-poc, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
+sources: [2026-11-19-pag-poc, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong

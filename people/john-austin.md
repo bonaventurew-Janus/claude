@@ -3,7 +3,7 @@ type: person
 title: John Austin
 slug: john-austin
 created: 2026-09-01
-updated: 2026-11-18
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -15,34 +15,34 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
 merged_from: [jon-a]
-profile_at: 2026-11-18
-profile_body_sha: 8d4d49df2c97c741
-profile_inputs_sha: 518040af6582149a
+profile_at: 2026-11-25
+profile_body_sha: 17da0c09f3cdabb3
+profile_inputs_sha: 284f3be886f05387
 ---
 
 # John Austin
 
 ## Profile (kept current by janus-brain)
 
-CTO of Janus Digital, owning infrastructure, cloud hosting, security and data sovereignty. As of 28 Sep 2026 he was joining full time from 1 Oct 2026 as the company's first fully remote hire, based in Australia. He is the CEO's counterpart on bank-grade security and audit logging for the planned knowledge/IP-custody layer.
+CTO of Janus Digital, owning infrastructure, cloud hosting, security and data sovereignty. As of 28 Sep 2026 he was joining full time from 1 Oct 2026 as the company's first fully remote hire, based in Australia. In the latest source (24 Nov 2026) a "Jon Austin" took on the data protection policy for the PAG RFP response.
 
 - **Role:** Chief Technology Officer (CTO) · Janus Digital — CEO office / company leadership track
 - **Relationship to Janus Digital:** Employee — CTO working with [[bonaventure-wong]] (CEO); moved from a part-time "Mission Plus" engagement to a full-time remote start planned for 1 Oct 2026; IT/Operations was slated to report to him once the appointment was confirmed; also appears as jona@janusd.com, "Jono" or "Jon Austin"
-- **Relevance:** High — Owns infrastructure, hosting and security for the platform, including the security and audit-logging requirements for the knowledge/IP-custody layer of the planned three-layer split.
-- **Works on:** [[prime-radiant]] (cloud hosting and security); [[ai-native-infrastructure]] (infrastructure lead since July 2026); unbundle-janus-digital-into-three-priced-layers (security and audit logging for knowledge layer); [[keppel-south-central-poc]] (connectivity model input); [[singapore-poc-programme]] (introduced as infrastructure platform lead to OUE)
+- **Relevance:** High — Owns infrastructure, hosting and security for the platform, including security and audit-logging requirements for the planned knowledge/IP-custody layer.
+- **Works on:** [[prime-radiant]] (cloud hosting and security); [[ai-native-infrastructure]] (infrastructure lead since July 2026); [[keppel-south-central-poc]] (connectivity model input); [[singapore-poc-programme]] (introduced as infrastructure platform lead to OUE)
 - **Latest interactions:**
+  - 2026-11-24 · [[2026-11-24-pag-rfp-discussion|PAG RFP Response Review — 24 Nov 2026]] — a "Jon Austin" committed to work on the data protection policy for the PAG RFP response
   - 2026-11-12 · [[2026-11-12-cpca-x-janus-meeting|OUE Crowne Plaza Changi Airport POC Discovery — 12 Nov 2026]] — introduced to the OUE / IHG team as in charge of Janus's infrastructure platform; spoke on POC intent
   - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
   - 2026-09-28 · [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — CEO asked for his side on cyber security and logs for the knowledge layer
-  - 2026-09-15 · [[2026-09-15-bim-data-architecture-database-vs-prime-radiant|BIM Data Architecture: Database vs Prime Radiant — 15 Sep 2026]] — named as infrastructure counterpart to consult on Prime Radiant capacity at BIM scale
   - 2026-08-31 · recruitment meeting
 - **Open threads:**
-  - Define security and audit-logging requirements (agent authorisation, in/out logging, retention, audit reporting) for the knowledge/IP-custody layer, to be accepted by [[michael-bruck]]; not yet assignable in Monday because he is not on the… ([[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]])
+  - Write a data protection policy for the PAG RFP response (60 Anson Road POC); owner label "Jon Austin" did not exactly match this page's name (as of 24 Nov 2026) ([[2026-11-24-pag-rfp-discussion]])
+  - Define security and audit-logging requirements (agent authorisation, in/out logging, retention, audit reporting) for the knowledge/IP-custody layer, to be accepted by [[michael-bruck]] ([[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]])
   - Be consulted by [[steve-gray]] and [[michael-bruck]] on whether Prime Radiant can carry BIM-scale data before any database is designed ([[2026-09-15-bim-data-architecture-database-vs-prime-radiant]])
   - Agree Prime Radiant cloud hosting infrastructure and security with [[michael-bruck]] ([[prime-radiant]])
-  - Possible identity merge of the people/jono and people/jono-austin pages into this page, flagged for the curator
 
-_As of 2026-11-18, from 24 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-25, from 25 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 
