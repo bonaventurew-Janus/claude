@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-11-25T08:50:46Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-11-25T13:54:30Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-1154 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+1154 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (237; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (237; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+6 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -95,7 +95,7 @@ Pages (2; the first 2 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-165 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+165 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (119; the first 60 shown):
 
@@ -162,7 +162,7 @@ Pages (119; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-49 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+49 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (33; the first 49 shown):
 
@@ -218,7 +218,7 @@ Pages (33; the first 49 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-28 time(s), 0 fixed by the machine; 2026-11-24T13:09 to 2026-11-25T08:44 UTC.
+21 time(s), 0 fixed by the machine; 2026-11-25T08:09 to 2026-11-25T13:47 UTC.
 
 What the machine logged:
 
@@ -230,7 +230,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-24 time(s), 0 fixed by the machine; 2026-11-24T13:09 to 2026-11-25T08:44 UTC.
+18 time(s), 0 fixed by the machine; 2026-11-25T08:09 to 2026-11-25T13:47 UTC.
 
 What the machine logged:
 
@@ -242,7 +242,7 @@ What the machine logged:
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-4 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -253,7 +253,7 @@ Pages (4; the first 4 shown):
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -263,41 +263,41 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-11-24T13:00 to 2026-11-25T08:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T08:00 to 2026-11-25T13:00 UTC.
 
 What the machine logged:
 
 - <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
 
-### Meeting speakers not confirmed
+### Meeting notes waiting for a curator decision
 
-2 time(s), 0 fixed by the machine; 2026-11-24T13:10 to 2026-11-25T08:10 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T08:11 to 2026-11-25T13:06 UTC.
 
 What the machine logged:
 
-- people review needed on 1 meeting(s): speakers not confirmed — 2026-11-24 PAG RFP Response Review. Each page has a ## People review section.
-- people review needed on 4 meeting(s): speakers not confirmed — 2026-11-17 60 Anson Road RFP Response Strategy; 2026-11-19 PAG RFP Response and UK POC Pipeline; 2026-11-20 Town Hall UK and Singapore POC Pipeline; 2026-11-24 PAG RFP Response Review. Each page has a ## People review section.
+- 147 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
+- 148 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
+
+### Same-day meeting pages that may be duplicates
+
+2 time(s), 0 fixed by the machine; 2026-11-25T08:11 to 2026-11-25T13:06 UTC.
+
+What the machine logged:
+
+- 23 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
+- 22 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-11-24T13:44 to 2026-11-25T08:44 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T08:44 to 2026-11-25T13:46 UTC.
 
 What the machine logged:
 
 - Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
 
-### A meeting recorded twice was merged into one page
-
-2 time(s), 0 fixed by the machine; 2026-11-24T13:46 to 2026-11-25T08:44 UTC.
-
-What the machine logged:
-
-- 1 page(s) of one meeting recorded twice retired into 2026-11-23-<person> — recordings 01M7GTQMCMCM5C70F0B87TRKRM, 01M83G8Z40AZQ5NJQVGBYKKFXQ; kept 2026-11-23-<person> (longer recording (92 vs 77 min on 2026-11-23-<person>)); 2026-11-23-<person> and 2026-11-23-<person> overlap 77 of 77 min, both name <person>, bonaventure-wong, <person>, <person>, <person>, <person>, <person>; merged 62 unique item
-- 1 page(s) of one meeting recorded twice retired into 2026-11-20-<person> — recordings 01M7WCZ4BFD4G4WH3EHXDRDZGG, 01M7WDMGEGKSMD0736Y8FFC0TP; kept 2026-11-20-<person> (fewer unconfirmed speakers (2 vs 6 on 2026-11-20-<person>)); 2026-11-20-<person> and 2026-11-20-<person> overlap 22 of 22 min, both name <person>, <person>, bonaventure-wong, dhyey-m, <person>, henry-m, <person>, matthew-s, <person>
-
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-11-24T13:46 to 2026-11-25T08:44 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T08:44 to 2026-11-25T13:47 UTC.
 
 What the machine logged:
 
@@ -305,7 +305,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-11-24T13:48 to 2026-11-25T08:46 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T08:46 to 2026-11-25T13:49 UTC.
 
 What the machine logged:
 
@@ -313,31 +313,31 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-2 time(s), 0 fixed by the machine; 2026-11-24T13:52 to 2026-11-25T08:50 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-25T08:50 to 2026-11-25T13:54 UTC.
 
 What the machine logged:
 
 - Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
 
-### Meeting notes waiting for a curator decision
+### Meeting speakers not confirmed
 
-1 time(s), 0 fixed by the machine; 2026-11-25T08:11 UTC.
-
-What the machine logged:
-
-- 147 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
-
-### Same-day meeting pages that may be duplicates
-
-1 time(s), 0 fixed by the machine; 2026-11-25T08:11 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-25T08:10 UTC.
 
 What the machine logged:
 
-- 23 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
+- people review needed on 4 meeting(s): speakers not confirmed — 2026-11-17 60 Anson Road RFP Response Strategy; 2026-11-19 PAG RFP Response and UK POC Pipeline; 2026-11-20 Town Hall UK and Singapore POC Pipeline; 2026-11-24 PAG RFP Response Review. Each page has a ## People review section.
+
+### A meeting recorded twice was merged into one page
+
+1 time(s), 0 fixed by the machine; 2026-11-25T08:44 UTC.
+
+What the machine logged:
+
+- 1 page(s) of one meeting recorded twice retired into 2026-11-20-<person> — recordings 01M7WCZ4BFD4G4WH3EHXDRDZGG, 01M7WDMGEGKSMD0736Y8FFC0TP; kept 2026-11-20-<person> (fewer unconfirmed speakers (2 vs 6 on 2026-11-20-<person>)); 2026-11-20-<person> and 2026-11-20-<person> overlap 22 of 22 min, both name <person>, <person>, bonaventure-wong, dhyey-m, <person>, henry-m, <person>, matthew-s, <person>
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -345,7 +345,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -353,7 +353,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -365,7 +365,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-25T13:54 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -375,19 +375,11 @@ Pages (5; the first 5 shown):
 - `sources/meetings/2026-05-05-singapore-market.md`: One or more manifest decisions were not persisted as decisions/*.md.
 - `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`: One or more manifest decisions were not persisted as decisions/*.md.
 
-### Meetings whose page was renamed [qa: manifest_meeting_file_renamed]
-
-1 time(s), 0 fixed by the machine; 2026-11-25T08:50 UTC.
-
-Pages (1; the first 1 shown):
-
-- `.state/meeting-digest/2026-11-20-town-hall-meeting-room-9e.json`: Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.
-
 ## Fixed by the machine in the last 24 hours
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-11-24T13:01 to 2026-11-25T08:01 UTC.
+2 time(s), 2 fixed by the machine; 2026-11-25T08:01 to 2026-11-25T13:01 UTC.
 
 What the machine logged:
 
