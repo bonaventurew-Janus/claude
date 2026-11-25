@@ -3,7 +3,7 @@ type: person
 title: Dr Fu
 slug: dr-fu
 created: 2026-05-22
-updated: 2026-09-20
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -22,6 +22,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 As of 2026-06-23, role and organization are not established beyond meeting mentions — an external contact, not a Janus teammate. In the 2026-05-11 discussion, the participants group "Christina Ong/Dr Fu" together as investor-side contacts on the Singapore market, but the exact relationship between the two names (co-investors vs. one person referenced two ways) is not clarified in the source.
 
 ## Context
+
+Curator confirmed on 2026-11-25 that Dr Fu is a different person from [[peter-fu]].
 
 Dr Fu appears in two sources. In the 2026-05-11 discussion of Janus's per-market "franchise" model, the group describes Singapore as the first live market, with "investors Guang Ong and Christina Ong/Dr Fu" tied to the ~$5M raise for ~10% equity in the local entity. In the 2026-06-23 Singapore-trip planning meeting, Bonaventure Wong is assigned an action item to meet Dr Fu during the week of 5 July, alongside other Singapore-trip targets (Morgan Stanley Real Estate via Andrew's intro, JLL, Shangri La, Accor/RAD, Double Dragon). No other Janus deliverable, project, or decision references Dr Fu directly.
 
