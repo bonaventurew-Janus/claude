@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md]
+sources: [2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md]
 related: [2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
 audience: department
 captured_by: bonaventure-wong

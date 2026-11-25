@@ -29,6 +29,12 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 51d70e9f3adf6ad2
+meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
+meeting_qa_score: 0.78
+meeting_qa_at: 2026-11-25T13:17:48Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 9
+meeting_qa_status: awaiting-curator
 digest_body_sha: 2dd915cc24dfbfde
 ---
 

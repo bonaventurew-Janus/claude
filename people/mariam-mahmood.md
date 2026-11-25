@@ -4,7 +4,7 @@ title: Mariam Mahmood
 slug: mariam-mahmood
 aliases: [mariamm@janusd.com, mariamm]
 created: 2026-05-26
-updated: 2026-09-20
+updated: 2026-11-25
 departments: [hr]
 status: active
 confidence: medium
@@ -15,8 +15,32 @@ captured_by: bonaventure-wong
 person_status: internal
 employee_id:
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-25
+profile_body_sha: 479ad3a1b075466a
+profile_inputs_sha: dff2cf039a7a98ca
 ---
 # Mariam Mahmood
+
+## Profile (kept current by janus-brain)
+
+HR Manager at Janus Digital, based in Dubai. She coordinates hiring processes and gives HR sign-off on internal tools built for the department, and she attends company townhalls as the HR point of contact.
+
+- **Role:** HR Manager · Janus Digital — Human Resources
+- **Relationship to Janus Digital:** Employee — Human Resources department, Dubai; works alongside [[theresa-wong]] as the second HR approver
+- **Relevance:** Medium — HR point of contact for recruitment, onboarding and the HR management platform go-live, and she runs the existing Slack annual-leave workflow.
+- **Works on:** [[leave-request-automation]] (HR built and tested it); [[theresa-wong]] (joint HR approver on platform go-live)
+- **Latest interactions:**
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed as an attendee of the company showcase
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+- **Open threads:**
+  - HR sign-off (with Theresa Wong) on the internal HR management platform go-live; it was about 98-99% complete as of 6 Jul 2026 ([[theresa-wong]])
+  - Her existing Slack annual-leave workflow was raised in the 17 Jun 2026 IT sessions as input to a Slack app shortlist; HR's feature requirements were to be confirmed
+  - Possible owner, with Theresa Wong, of the Airwallex approver handover paperwork (owner not confirmed)
+
+_As of 2026-11-25, from 47 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Overview
 

@@ -3,7 +3,7 @@ type: person
 title: Andrew Soane
 slug: andrew-soane
 created: 2026-06-04
-updated: 2026-09-20
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,8 +14,33 @@ captured_by: bonaventure-wong
 person_status: internal
 aliases: [andrew.c.soane@googlemail.com, andrew soane cmo, andrew-soane-cmo, andrews@janusd.com, andrews]
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-25
+profile_body_sha: c81bcb6a90acb086
+profile_inputs_sha: 8b4b3008662f276d
 ---
 # Andrew Soane
+
+## Profile (kept current by janus-brain)
+
+Chief Marketing Officer at Janus Digital, reporting to the CEO. He owns brand strategy, messaging and sales collateral, leads go-to-market marketing for the Singapore launch and manages the Druul Creative agency relationship. As of September 2026 he also builds marketing systems on Claude and Prime Radiant, with roughly 30 percent of his time allocated to Prime Radiant work.
+
+- **Role:** Chief Marketing Officer (CMO) · Janus Digital — Marketing
+- **Relationship to Janus Digital:** Employee — Marketing, reporting to [[bonaventure-wong]] (CEO); joined April 2026
+- **Relevance:** High — Owns the brand, message house, client collateral (POC one-pagers, competitive analysis, FAQ) and the Singapore go-to-market work that supports current POCs and the roundtable.
+- **Works on:** [[singapore-marketing-launch]] (Singapore go-to-market lead); [[brand-pillars-message-house]] (message house owner); [[druul-creative]] (creative agency relationship); [[janus-digital-rebrand]] (brand and visual identity); [[design-agency-rfp]] (ran the agency RFP)
+- **Latest interactions:**
+  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed among attendees at the company-wide Prime Radiant showcase
+  - 2026-09-28 · [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — attended; CEO to share the revised storytelling strategy with him
+  - 2026-09-21 · [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — attended the weekly CEO roundtable
+  - 2026-09-15 · [[2026-09-15-marketing-ceo-jv-poc-sales-enablement|Marketing-CEO Sync: JV POC and Sales Enablement]] — one-to-one marketing sync on the Keppel JV POC, sales enablement kit and Druul phase-two deliverables
+- **Open threads:**
+  - Receive the revised Janus storytelling strategy from the CEO and confirm the narrative direction (as of 28 Sep 2026) ([[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]])
+  - Send the itemised Druul phase-two deliverables list so the CEO can authorise the outstanding invoice (as of 15 Sep 2026) ([[2026-09-15-marketing-ceo-jv-poc-sales-enablement]])
+  - Rework the competitor comparison and build the FAQ document; send the UK kit link with client feedback form (as of 11 Sep 2026) ([[2026-09-11-marketing-competitive-analysis-criteria-format]])
+  - Repurpose marketing assets into company and platform introduction content for the certification programme (as of 27 Aug 2026) ([[2026-08-27-certification-programme-ceo-sync]])
+
+_As of 2026-11-25, from 120 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

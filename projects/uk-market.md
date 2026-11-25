@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-01-uk-second-market-plan-singapore-funding-close]
-related: []
+sources: [2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md]
+related: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

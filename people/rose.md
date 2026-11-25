@@ -3,7 +3,7 @@ type: person
 title: Rose
 slug: rose
 created: 2026-04-27
-updated: 2026-11-09
+updated: 2026-11-25
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,35 +12,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: 0244fa2019c3ccfb
+profile_at: 2026-11-25
+profile_body_sha: 0c00e6e53d7dd36f
+profile_inputs_sha: a29e54e425920510
 ---
 
 # Rose
 
-## Role
+## Profile (kept current by janus-brain)
 
-No source gives Rose's surname, employer, or title, and none confirms whether she is internal Janus staff or an external/agency contact. Through 2026-06-17, the evidence placed her as a marketing/creative contact working alongside [[andrew-soane]] (Janus's marketing lead) on client-facing branding and deck materials, specifically for Keppel. As of 2026-10-20, a CTO-update meeting in the office of the CEO names her -- alongside [[bonaventure-wong]] and [[euclid-wong]] -- as one of the people in whom undocumented product knowledge about the Janus platform backlog currently sits. This is a materially broader role than the marketing-only picture from earlier sources and suggests closer, ongoing involvement with Janus's product/project work, not only creative output.
+Rose appears in the vault by first name only; no source gives her surname, employer or title. Through June 2026 she is named as a marketing/creative contact working with [[andrew-soane]] on Keppel branding and deck materials. As of 20 Oct 2026 the CTO named her, with Bonaventure Wong and [[euclid-wong]], as one of the people who hold the Janus platform backlog knowledge that is not yet written down.
 
-## What they do
+- **Role:** not stated in the sources · not stated in the sources (affiliation with Janus Digital is unconfirmed)
+- **Relationship to Janus Digital:** Other — Affiliation unconfirmed (internal or external); works with [[andrew-soane]] on Keppel marketing materials; first-name-only references in some sources may refer to [[rosa-wu]], which is unconfirmed
+- **Relevance:** Medium — Named as a holder of undocumented product backlog knowledge for [[prime-radiant]] and as a contact on the Keppel branding and deck work.
+- **Works on:** [[keppel]] (Keppel branding and deck materials); [[prime-radiant]] (product backlog knowledge)
+- **Latest interactions:**
+  - 2026-11-24 · [[2026-11-24-cto-update|CEO-CTO Update: Singapore POC, Security Backlog, Roadmap — 24 Nov 2026]]
+  - 2026-08-26 · [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|CEO/Marketing: Client One-Pagers and Roundtable Topic]] — a first-name reference to a conversation with Rose feeding Andrew's notes on the client one-pagers
+  - 2026-07-22 · [[2026-07-22-sustainable-business-summit-banyan-chairman-panel|Sustainable Business Summit Panel - Banyan Chairman — 22 Jul 2026]]
+  - 2026-07-10 · [[2026-07-10-finance-budget-entity-structure-review|Finance Budget and Entity Structure Review]]
+  - 2026-06-17 · [[2026-06-17-it-meeting|IT Meeting]]
+- **Open threads:**
+  - Compile the product backlog knowledge held by Bonaventure, Rose and Euclid into a written list (raised 20 Oct 2026); no owner or timeline recorded for Rose's part ([[prime-radiant]])
+  - Align Keppel-facing rollout branding and marketing materials with Andrew Soane (action item from 27 Apr 2026) ([[keppel]])
 
-- As of 2026-04-27: named in a marketing/CEO go-to-market sync as aligning Keppel branding and marketing materials together with Andrew Soane.
-- As of 2026-06-17: a meeting between [[bonaventure-wong]] and Andrew Soane about Druul Creative's brand work notes, as a same-week action item, that Andrew would spend time with Rose the next day helping with the Keppel deck, ahead of a 25th-of-the-month client call.
-- As of 2026-06-05: an action item records that Rose is going to talk to Michael and compare tool options -- a technology/tooling comparison task, distinct from the Keppel creative work.
-- As of 2026-10-20: CTO Jon Austin, discussing why the Prime Radiant / platform engineering backlog cannot be properly resourced, states that product knowledge sits with Bonaventure, Rose and Euclid rather than in a written list, so investment cannot be allocated against it. This frames Rose as one of a small group (with the CEO and [[euclid-wong]]) holding undocumented knowledge of what the product backlog should contain -- a notably more central, technical role than any prior source had shown.
-- The 2026-11-02 CEO roundtable was reviewed for this update but, as currently parsed, does not mention Rose by name anywhere in its body or decisions. (See Notes below -- this source's own metadata flags its speaker labelling as unresolved and queued for re-parsing, so a prior citation referencing a Rose-related visa remark could not be reconfirmed from the file as it stands.)
-
-## How Janus interacts with them
-
-Rose has two distinct threads of contact with Janus that no source has yet tied together under a single relationship: (1) client-facing creative/marketing work on Keppel materials, run through [[andrew-soane]], and (2) as of 2026-10-20, informal ownership of platform/product backlog knowledge alongside the CEO and Euclid Wong -- knowledge that Jon Austin says needs to be captured in writing before engineering investment in [[prime-radiant]] can be properly allocated. There is an open thread, as of 2026-10-20, to compile that scattered product knowledge (Bonaventure's, Rose's, and Euclid's) into a written backlog; no owner or timeline specific to Rose's portion has been recorded yet. Her affiliation (internal vs. external, and any title) remains unestablished across all sources to date.
-
-## Related
-
-- [[andrew-soane]] - marketing lead she works with directly on Keppel branding and deck materials
-- [[keppel]] - client whose branding/deck materials Rose has worked on
-- [[euclid-wong]] - named alongside Rose, as of 2026-10-20, as a holder of undocumented product/backlog knowledge
-- [[jon-austin]] - CTO who, as of 2026-10-20, identified Rose as holding product knowledge needed to resource the backlog
-- [[prime-radiant]] - the platform/product whose backlog is blocked partly on knowledge held informally by Rose
-- [[rosa-wu]] - distinct person with a similar name; see note on transcription ambiguity in one source
+_As of 2026-11-25, from 9 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

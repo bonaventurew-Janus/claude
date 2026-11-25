@@ -19,7 +19,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-keppel-poc|Keppel Poc]] (project) — 5 decisions · 8 questions · 56 meetings · 4 lessons — newest decision: Application-security fixes take priority over functional work in the next delivery (2026-10-20)
 - [[index/topics/topic-certification-programme|Certification Programme]] (project) — 7 decisions · 8 questions · 52 meetings · 4 lessons — newest decision: Measure production time on one clean learning module before committing to the… (2026-10-28)
 - [[index/topics/topic-janus-digital-singapore|Janus Digital Singapore]] (project) — 3 decisions · 7 questions · 37 meetings · 4 lessons · 1 pulse — newest decision: Bonaventure takes ownership of Singapore and Joyce moves to IR and corporate development (2026-10-26)
-- [[index/topics/topic-uk-market-entry|UK Market Entry]] (project) — 1 decision · 1 question · 41 meetings · 6 lessons — newest decision: Hold UK cloud spend until the January POC migration (2026-10-20)
+- [[index/topics/topic-uk-market-entry|UK Market Entry]] (project) — 1 decision · 1 question · 42 meetings · 6 lessons — newest decision: Hold UK cloud spend until the January POC migration (2026-10-20)
 - [[index/topics/topic-capital-raising|Capital Raising]] (project) — 3 decisions · 6 questions · 33 meetings · 3 lessons · 1 outcomes — newest decision: Bonaventure takes the Singapore POCs and Joyce moves to regional corporate development (2026-10-20)
 - [[index/topics/topic-singapore-market-entry|Singapore Market Entry]] (project) — 39 meetings · 3 lessons
 - [[index/topics/topic-p-to-j-transition|P To J Transition]] (project) — 4 questions · 28 meetings
@@ -36,9 +36,9 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-keppel-south-central-poc|Keppel South Central POC (Keppel)]] (project) — 1 decision · 13 meetings · 1 lesson — newest decision: Close the Keppel POC against the BCA Green Mark scorecard (2026-07-13)
 - [[index/topics/topic-singapore-hiring|Singapore Hiring]] (project) — 14 meetings
 - [[index/topics/topic-singapore-market|Singapore Market]] (project) — 1 decision · 8 questions · 5 meetings — newest decision: Stop running on one market and get Andrew opening doors across Asia (2026-10-12)
+- [[index/topics/topic-engineer-certification-programme|Engineer Certification Programme]] (project) — 1 question · 10 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-janus-real-asset-intelligence|Janus Real Asset Intelligence]] (project) — 1 question · 7 meetings · 3 lessons · 1 brief · 1 pulse
 - [[index/topics/topic-accessify|Accessify]] (project) — 4 questions · 7 meetings · 1 outcomes
-- [[index/topics/topic-engineer-certification-programme|Engineer Certification Programme]] (project) — 1 question · 9 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-bim-digital-twin|Bim Digital Twin]] (project) — 1 decision · 10 meetings — newest decision: The development roadmap is the physics model, BIM digital twin, operations product and… (2026-11-24)
 - [[index/topics/topic-learning-tracks-certification-programme|Learning Tracks Certification Programme]] (project) — 8 meetings · 2 lessons · 1 outcomes
 - [[index/topics/topic-uk-market|Uk Market]] (project) — 1 decision · 7 questions · 2 meetings · 1 outcomes — newest decision: Any DemandLogic deal has to work across every market, not the UK alone (2026-10-22)
@@ -134,6 +134,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-grosvenor-70-grosvenor-street-poc|70 Grosvenor Street POC (Grosvenor)]] (project) — 2 meetings
 - [[index/topics/topic-certification-and-ecosystem-partners|Certification And Ecosystem Partners]] (project) — 2 meetings
 - [[index/topics/topic-china-reits-benchmarking|China Reits Benchmarking]] (project) — 2 meetings
+- [[index/topics/topic-oue-crowne-plaza-changi-airport-poc|Crowne Plaza Changi Airport POC (OUE / Tokyo Century JV)]] (project) — 2 meetings
 - [[index/topics/topic-design-agency-rfp|Design Agency Rfp]] (project) — 1 meeting · 1 outcomes
 - [[index/topics/topic-global-entity-expansion|Global Entity Expansion]] (project) — 1 meeting · 1 lesson
 - [[index/topics/topic-global-project-delivery-standardisation|Global Project Delivery Standardisation]] (project) — 1 meeting · 1 outcomes
@@ -148,6 +149,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-mri-digital-twin|Mri Digital Twin]] (project) — 2 meetings
 - [[index/topics/topic-nus-campus-building-poc-national-university-of-singapore|Nus Campus Building Poc National University Of Singapore]] (project) — 2 meetings
 - [[index/topics/topic-pm-workflow-agent|Pm Workflow Agent]] (project) — 1 question · 1 meeting
+- [[index/topics/topic-resorts-world-sentosa-opportunity|Resorts World Sentosa POC (Resorts World Sentosa)]] (project) — 1 question · 1 meeting
 - [[index/topics/topic-resorts-world-sentosa-poc-resorts-world-sentosa|Resorts World Sentosa Poc Resorts World Sentosa]] (project) — 2 meetings
 - [[index/topics/topic-sit-punggol-campus-poc-singapore-institute-of-technology|Sit Punggol Campus Poc Singapore Institute Of Technology]] (project) — 2 meetings
 - [[index/topics/topic-technology-in-housing|Technology In Housing]] (project) — 2 meetings
@@ -162,24 +164,22 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-70-grosvenor-street-poc-grosvenor|70 Grosvenor Street Poc Grosvenor]] (project) — 1 meeting
 - [[index/topics/topic-ai-for-gp-white-paper|Ai For Gp White Paper]] (project) — 1 meeting
 - [[index/topics/topic-bim-model-server|Bim Model Server]] (project) — 1 meeting
-- [[index/topics/topic-oue-crowne-plaza-changi-airport-poc|Crowne Plaza Changi Airport POC (OUE / Tokyo Century JV)]] (project) — 1 meeting
 - [[index/topics/topic-dubai-investor-event|Dubai Investor Event]] (project) — 1 meeting
 - [[index/topics/topic-genesis-3|Genesis 3]] (project) — 1 meeting
 - [[index/topics/topic-iso-process-standardization|Iso Process Standardization]] (project) — 1 outcomes
 - [[index/topics/topic-it-support-specialist-technical-assessment|It Support Specialist Technical Assessment]] (project) — 1 meeting
 - [[index/topics/topic-janus-brain-bootstrap|janus-brain-bootstrap]] (project) — 1 meeting
 - [[index/topics/topic-leave-request-automation|Leave Request Automation]] (project) — 1 meeting
+- [[index/topics/topic-london-poc-assets|London POC assets]] (project) — 1 meeting
 - [[index/topics/topic-lucena-onboarding|Lucena Onboarding]] (project) — 1 meeting
 - [[index/topics/topic-lr-nobu-hotel-london-portman-square-poc|Nobu Hotel London Portman Square POC (L+R (London + Regional))]] (project) — 1 meeting
 - [[index/topics/topic-odd-world|Odd World]] (project) — 1 meeting
 - [[index/topics/topic-odd-world-games|Odd World Games]] (project) — 1 meeting
 - [[index/topics/topic-persegi-janus-transition|Persegi Janus Transition]] (project) — 1 meeting
-- [[index/topics/topic-resorts-world-sentosa-opportunity|Resorts World Sentosa POC (Resorts World Sentosa)]] (project) — 1 question
 - [[index/topics/topic-rixos-audit|Rixos Audit]] (project) — 1 meeting
 - [[index/topics/topic-rixos-core|Rixos Core]] (project) — 1 meeting
 - [[index/topics/topic-rwanda-phe|Rwanda Phe]] (project) — 1 meeting
 - [[index/topics/topic-singapore-investment-memo|Singapore Investment Memo]] (project) — 1 meeting
-- [[index/topics/topic-singapore-poc-assets|Singapore POC assets]] (project) — 1 meeting
 - [[index/topics/topic-sweden-market|Sweden Market]] (project) — 1 meeting
 - [[index/topics/topic-technical-intern-programme|Technical Intern Programme]] (project) — 1 meeting
 - [[index/topics/topic-criterion-capital-trocadero-poc|The Trocadero POC (Criterion Capital)]] (project) — 1 meeting
@@ -189,4 +189,4 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-white-label-product|White Label Product]] (project) — 1 meeting
 - [[index/topics/topic-xero-finance-setup|Xero Finance Setup]] (project) — 1 outcomes
 
-**No linked pages yet (10):** [[projects/aip-projects-board|Aip Projects Board]] · [[projects/dubai-onboarding-guidance-video|Dubai Onboarding Guidance Video]] · [[projects/london-poc-assets|London POC assets]] · [[projects/nus-living-lab|NUS campus building POC (National University of Singapore)]] · [[projects/official-janus-website|Official Janus Website]] · [[projects/jll-pg-london-corporate-office-poc|P&G London corporate office POC (JLL / P&G)]] · [[projects/jll-pg-singapore-innovation-center-poc|P&G Singapore Innovation Center POC (JLL / P&G)]] · [[projects/equitix-uk-social-infrastructure-poc|Royal London Hospital (candidate) POC (Equitix)]] · [[projects/sit-punggol-living-lab|SIT Punggol Campus POC (Singapore Institute of Technology)]] · [[projects/long-harbour-uk-poc|Three varied UK buildings POC (Long Harbour)]]
+**No linked pages yet (10):** [[projects/aip-projects-board|Aip Projects Board]] · [[projects/dubai-onboarding-guidance-video|Dubai Onboarding Guidance Video]] · [[projects/nus-living-lab|NUS campus building POC (National University of Singapore)]] · [[projects/official-janus-website|Official Janus Website]] · [[projects/jll-pg-london-corporate-office-poc|P&G London corporate office POC (JLL / P&G)]] · [[projects/jll-pg-singapore-innovation-center-poc|P&G Singapore Innovation Center POC (JLL / P&G)]] · [[projects/equitix-uk-social-infrastructure-poc|Royal London Hospital (candidate) POC (Equitix)]] · [[projects/singapore-poc-assets|Singapore POC assets]] · [[projects/sit-punggol-living-lab|SIT Punggol Campus POC (Singapore Institute of Technology)]] · [[projects/long-harbour-uk-poc|Three varied UK buildings POC (Long Harbour)]]
