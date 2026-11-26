@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-05-19-it-meeting, sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md]
-related: [2026-09-01-marketing-ceo-south-point-poc-collateral]
+sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-05-19-it-meeting, sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md, sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md]
+related: [2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

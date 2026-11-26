@@ -3,7 +3,7 @@ type: person
 title: Hugh Equinox
 slug: hugh-equinox
 created: 2026-08-24
-updated: 2026-09-26
+updated: 2026-11-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,36 +14,30 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 6dc8ae975530408d
+profile_at: 2026-11-26
+profile_body_sha: 1ea1be97436b1244
+profile_inputs_sha: a1a44ffdcf5b7d9d
 ---
 
 # Hugh Equinox
 
-No surname is given in any source. He is consistently referred to only as "Hugh" or "Hugh at Equinox" / "an Equinox contact (Hugh)." As with [[brian-keppel]] and [[sammy-keppel]], "Equinox" in the page slug and title is a company qualifier, not a surname — see [[equinox]].
+## Profile (kept current by janus-brain)
 
-## Role
+CEO and founder of Equinox, a UK infrastructure fund described as 30 billion pounds in size, and Janus Digital's main contact there. He offered a building for a first UK proof-of-concept and, as of 21 Sep 2026, wants Janus to brief his technical team as the next gate.
 
-CEO and founder of Equinox (2026-08-24 source). No other title is given.
+- **Role:** CEO and founder, Equinox · Equinox (UK infrastructure fund)
+- **Relationship to Janus Digital:** Client — Client-side counterpart at Equinox, a UK proof-of-concept prospect for Janus Digital; not a Janus employee. Relationship owned by [[bonaventure-wong]] as of 21 Sep 2026, originally by [[matthew-lai]].
+- **Relevance:** High — Equinox is one of five UK proof-of-concepts Janus is counting on to validate the shift to selling to fund managers, and Hugh controls the fund's engagement with Janus.
+- **Works on:** [[equinox]] (vendor engagement and UK POC); [[park-tower-knightsbridge-poc]] (parallel UK single-building POC); [[pinnacle]] (parallel UK single-building POC)
+- **Latest interactions:**
+  - 2026-09-21 · [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — listed as the Equinox contact who wants Janus to brief his technical team
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+- **Open threads:**
+  - Schedule the Equinox technical-team call with Hugh (due 2026-10-02); no Janus-side technical presenter named as of 21 Sep 2026 ([[equinox]])
+  - NDA to be put in place before an infrastructure asset can be scoped (task raised 31 Aug 2026) ([[equinox]])
 
-## Org / affiliation
-
-Equinox — described as a 30 billion pound UK infrastructure fund (2026-08-24). He is a client-side counterpart, not a Janus employee.
-
-## What they do
-
-As the founder-CEO of Equinox, Hugh controls the fund's engagement with Janus: he offered a building for a first proof-of-concept as part of the UK single-building POC motion alongside Park Tower Knightsbridge and Pinnacle (2026-08-24), then asked to meet Janus with his own team in the UK, which triggered a task to put an NDA in place before an infrastructure asset could be scoped (2026-08-31). By 2026-09-21, Bonaventure describes Equinox as having "cleared the capital-side conversation" and reports Hugh now wants Janus in front of his technical team for the next gate — technical due diligence.
-
-## Janus context
-
-As of 2026-09-21, Equinox is one of five UK proof-of-concepts Bonaventure Wong is counting on to validate the pivot from selling to facility managers toward selling to fund managers and heads of AI strategy at integrated asset managers. Matthew Lai was the original first-person owner of the UK relationship — he messaged Hugh directly and planned to meet him during a UK trip after 31 October 2026 to land the NDA and agree a candidate site (2026-08-31). By 2026-09-21 the relationship and the next step — scheduling the Equinox technical-team call with Hugh (due 2026-10-02) — sit with Bonaventure Wong, though no Janus-side technical presenter has yet been named for that call. The underlying vendor engagement is tracked at [[equinox]].
-
-## Related
-
-- [[equinox]]
-- [[bonaventure-wong]]
-- [[matthew-lai]]
-- [[park-tower-knightsbridge-poc]]
-- [[pinnacle]]
+_As of 2026-11-26, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

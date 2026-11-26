@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.527248+00:00"
 captured_by: bonaventure-wong
-raised_by: bonaventure-wong
+raised_by:
 sources: [2026-08-27-singapore-investor-pitch-referral-intro]
 related: []
+people_review: pending
 ---
 
 # Will the JLL Global proof of concept run in London or Singapore?

@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-10-28-certification-programme-ceo-check-in, 2026-10-27-ceo-prime-radiant-hosting-ip-review, sources/meetings/2026-10-28-certification-programme-ceo-check-in.md]
-related: [2026-10-28-certification-programme-ceo-check-in]
+sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-10-28-certification-programme-ceo-check-in, 2026-10-27-ceo-prime-radiant-hosting-ip-review, sources/meetings/2026-10-28-certification-programme-ceo-check-in.md, sources/meetings/2026-08-27-certification-programme-ceo-sync.md]
+related: [2026-10-28-certification-programme-ceo-check-in, 2026-08-27-certification-programme-ceo-sync]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

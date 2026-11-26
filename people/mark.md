@@ -3,7 +3,7 @@ type: person
 title: Mark
 slug: mark
 created: 2026-09-28
-updated: 2026-10-05
+updated: 2026-11-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,32 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: 1c92dd0fcebeb86a
+profile_at: 2026-11-26
+profile_body_sha: 9db913f1e888c2e1
+profile_inputs_sha: 9258a10d50d95dbf
 ---
 
 # Mark
 
-## Role
+## Profile (kept current by janus-brain)
 
-As of 2026-09-28, Mark is the newly installed chairperson of the Singapore Business Federation (SBF).
+Chairperson of the Singapore Business Federation (SBF), newly installed as of 28 Sep 2026. He controls eligibility and admission decisions for the federation. He declined to bring Janus onto the SBF platform, which stalled the platform-listing route in the Singapore market entry work.
 
-## Org / affiliation
+- **Role:** Chairperson, Singapore Business Federation · Singapore Business Federation (external)
+- **Relationship to Janus Digital:** External contact — External contact at the Singapore Business Federation, a government-linked body that gates local market access; no reporting line to Janus
+- **Relevance:** Medium — His SBF decision blocked Janus's platform-listing route in Singapore, and SBF membership requires paid-up capital above S$500k and at least 30% local shareholding, which Janus does not meet.
+- **Works on:** [[singapore-market-entry]] (SBF platform-listing route blocked)
+- **Latest interactions:**
+  - 2026-11-17 · [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|Criterion Capital Intro and Pilot Scoping — 17 Nov 2026]]
+  - 2026-11-02 · [[2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]]
+  - 2026-09-11 · [[2026-09-11-marketing-competitive-analysis-criteria-format|Marketing Competitive Analysis Criteria and Format]]
+  - 2026-09-11 · [[2026-09-11-bonaventure-andrew-competitor-comparison|Marketing Competitive Analysis Criteria and Format]]
+  - 2026-07-27 · [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion|Townhall: Knowledge Base, BIM Engine, Market Expansion]]
+- **Open threads:**
+  - Local-shareholding restructuring deferred; Janus is repositioning as a 24-person global team with a Singapore office instead of pursuing SBF membership near term ([[singapore-market-entry]])
 
-External — Singapore Business Federation, one of the government-linked bodies (alongside ASME, IMDA and SMU) that gates local market access in Singapore on local-company status.
-
-## What they do
-
-As SBF chairperson he controls eligibility and admission decisions for the federation. In this capacity he explained the eligibility blockers to [[joyce-woo]] — Singapore Business Federation membership requires paid-up capital above half a million Singapore dollars and at least 30% local shareholding, thresholds Janus does not meet.
-
-## Janus context
-
-Mark declined to bring Janus onto the SBF platform, which stalled Joyce Woo's platform-listing proposal as part of [[singapore-market-entry]]. Bonaventure Wong's response was to defer any local-shareholding restructuring and instead reposition the Janus pitch as a 24-person global team with a Singapore office, rather than pursue SBF membership further in the near term.
-
-## Related
-
-- [[singapore-market-entry]] — the project whose platform-listing route Mark's SBF decision blocked.
-- [[joyce-woo]] — Janus's Singapore country lead, who raised the SBF eligibility blockers after meeting Mark.
-- [[bonaventure-wong]] — decided to defer restructuring rather than pursue SBF membership after this blocker surfaced.
+_As of 2026-11-26, from 14 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

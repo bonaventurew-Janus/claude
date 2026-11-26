@@ -3,7 +3,7 @@ type: person
 title: Peter Sawat
 slug: peter-sawat
 created: 2026-07-10
-updated: 2026-09-25
+updated: 2026-11-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,41 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: e5d730ca8347605e
+profile_at: 2026-11-26
+profile_body_sha: 0e85d9cd6be7c822
+profile_inputs_sha: a209c4de084e98e7
 ---
 
 # Peter Sawat
 
-## Role
+## Profile (kept current by janus-brain)
 
-As of 2026-08-11, Peter Sawat is being onboarded as Janus's legal counsel. The exact shape of the role was unsettled through mid-2026 — as of 2026-07-10 Finance was still asking whether he would join as full-time General Counsel or part-time with equity — and the arrangement that emerged is a consultancy engagement on pro-rated pay until he can move full-time, with full-time timing tied to Janus operating in five to ten countries (decision: peter-engaged-as-consultancy-until-full-time). He is referred to internally as "our legal guy" / company legal, reporting into the CEO relationship rather than a formal department.
+Legal counsel being onboarded to Janus Digital as of 11 Aug 2026, engaged on a consultancy basis until he can move full-time. Former global head of legal at Mubadala, with a private equity and Dentons background. Provides legal support on the China private equity mandate and the JLL/Keppel partner-delivery framework.
 
-## Org / affiliation
+- **Role:** Legal counsel (consultancy engagement; General Counsel role under discussion) · Janus Digital — Office of the CEO (external legal counsel)
+- **Relationship to Janus Digital:** Advisor — External, not yet a Janus employee; engaged as a consultant until full-time, with the CEO [[bonaventure-wong]] as relationship holder
+- **Relevance:** High — Provides legal support for the China PE mandate and the JLL/Keppel framework, and his Mubadala relationship is being used to open Mubadala as a client account.
+- **Works on:** engage-peter-sawat-as-legal-support (legal support, China PE mandate); peter-engaged-as-consultancy-until-full-time (engagement structure); [[mubadala]] (client account opening, starting with an NDA)
+- **Latest interactions:**
+  - 2026-11-02 · [[2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]] — JLL intro call; a Peter Sawat page was cited on the effort to open Mubadala as a client
+  - 2026-07-13 · [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026]]
+  - 2026-07-10 · [[2026-07-10-finance-budget-entity-structure-review|Finance Budget and Entity Structure Review]] — his General Counsel role (full-time or part-time) was left unresolved; Bonaventure to meet him
+- **Open threads:**
+  - NDA and legal workstream waiting on a named legal owner; NDA review still to be assigned (as of 10 Jul 2026) ([[2026-07-10-finance-budget-entity-structure-review]])
+  - Draft the legal and commercial framework for the JLL/Keppel partner-delivery arrangement, together with [[jon-austin]]
+  - Open Mubadala as a client account, starting with an NDA
 
-External contact, not yet a Janus employee. Formerly global head of legal at Mubadala globally for 15-20 years, most recently based in Malaysia; also has a background in private equity and previously worked at the law firm Dentons. His exit from Mubadala was still pending as of the 2026-07-10 finance review, and restrictions arising from Mubadala prevent him from joining Janus as a full contractor or on a day-rate basis, which is why the consultancy structure was chosen.
-
-## What they do
-
-- Provides legal support across several live workstreams: he was engaged specifically as legal support for the China private equity mandate (decision: engage-peter-sawat-as-legal-support), which begins with an NDA and then a commercial/legal structure with a sovereign-LP-backed owner.
-- Tasked, alongside [[jon-austin]], with drafting the legal and commercial framework for the JLL/Keppel partner-delivery arrangement so the shared platform model stays auditable.
-- His own Mubadala relationship is being used to try to open Mubadala as a client account, extending Janus's scope there beyond asset and property management into ground-up transformation of internal processes and the tech stack, starting with an NDA. He is also cited as having relationships with other sovereign institutions, including [[temasek]] and [[adia]].
-- Advises on compensation/equity structuring: [[michael-long]] is to bring him a phantom-share and long-term incentive proposal (for the regional IR hire comp design) for review and a proposal back to Bonaventure.
-
-## Janus context
-
-External, high-trust contact with a direct relationship to CEO [[bonaventure-wong]] ("I want to wait until Peter comes. I need to talk to him on Monday."). He surfaces across several distinct threads: the CEO all-hands covering the Keppel renewal and prospective Mubadala entry, the China PE mandate townhall where his legal engagement was named as a decision, the Finance budget/entity-structure review where his GC terms were unresolved, the CTO update where he was paired with Jon Austin on the JLL/Keppel legal framework, and the HR/comp review where his own consultancy package and his role advising on the IR equity scheme were discussed ([[theresa-wong]] holds the record of his agreed timing and proration). A separate 1:1 call between Bonaventure and Peter on 2026-08-05 was cut short after Bonaventure lost his phone mid-call in London; the transcript captured only opening banter (Peter's own PE and Dentons background) before the connection dropped, no business substance was reached, and the two agreed Bonaventure would propose a new time.
-
-## Related
-
-- [[bonaventure-wong]] — primary relationship holder; personally driving the engagement and the Mubadala/China introductions
-- [[jon-austin]] — paired with Peter on the JLL/Keppel partner-delivery legal framework
-- [[michael-long]] — bringing Peter the phantom-share/long-term incentive proposal for review
-- [[theresa-wong]] — holds the agreed timing and proration basis for Peter's own package
-- [[mubadala]] — former employer; target client account his relationship is meant to open
-- [[temasek]] — sovereign institution he has dealt with
-- [[adia]] — sovereign institution he has dealt with
-- engage-peter-sawat-as-legal-support — decision engaging him for the China PE mandate
-- peter-engaged-as-consultancy-until-full-time — decision on his engagement structure
+_As of 2026-11-26, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

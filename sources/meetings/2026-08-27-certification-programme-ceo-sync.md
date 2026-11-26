@@ -30,6 +30,12 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c22fcf5f700416a6
 reparse_requested: people-labels
+meeting_qa_score: 0.8
+meeting_qa_at: 2026-11-26T08:16:31Z
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
+meeting_qa_blocked_count: 4
+meeting_qa_status: awaiting-curator
 digest_body_sha: 4d3a8911523d0527
 ---
 

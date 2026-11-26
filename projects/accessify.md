@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ai-native-ceo-decision-layer-value-metrics, 2026-11-23-ai-native-ceo]
-related: []
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ai-native-ceo-decision-layer-value-metrics, 2026-11-23-ai-native-ceo, sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md]
+related: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

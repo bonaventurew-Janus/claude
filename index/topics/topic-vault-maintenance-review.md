@@ -2,7 +2,7 @@
 type: index
 title: "Vault Maintenance Review"
 slug: topic-vault-maintenance-review
-created: 2026-11-25
+created: 2026-11-26
 generated_by: janus-brain
 ---
 

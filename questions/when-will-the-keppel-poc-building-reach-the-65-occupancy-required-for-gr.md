@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.527248+00:00"
 captured_by: bonaventure-wong
-raised_by: bonaventure-wong
+raised_by:
 sources: [2026-08-27-singapore-investor-pitch-referral-intro]
 related: [keppel-poc, green-mark, keppel, outcome-based-model]
+people_review: pending
 ---
 
 # When will the Keppel POC building reach the 65% occupancy required for Green Mark certification, and are the last two anchor leases signed?
