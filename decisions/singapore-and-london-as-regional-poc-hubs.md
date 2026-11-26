@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-10-20-cto-update]
-related: [bonaventure-wong]
+sources: [2026-10-20-cto-update, sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md]
+related: [bonaventure-wong, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

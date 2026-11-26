@@ -3,7 +3,7 @@ type: person
 title: Elton Pag
 slug: elton-pag
 created: 2026-09-08
-updated: 2026-11-09
+updated: 2026-11-26
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,42 +14,30 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-stub_fill_body_sha: 0facdea65962626e
+profile_at: 2026-11-26
+profile_body_sha: 5fbba73741b69063
+profile_inputs_sha: 51470ed1223313e6
 ---
 
 # Elton Pag
 
-## Role
+## Profile (kept current by janus-brain)
 
-No title is evidenced in any source. He is identified only as a colleague of Andy Nicholson on PAG's real assets team, working the Singapore side of the Janus evaluation. As of 2026-10-26, he is also the named re-entry point for Janus's outreach once PAG's side of the conversation had gone quiet.
+Member of PAG's real assets team, a colleague of Andy Nicholson, focused on the Singapore side of PAG's evaluation of the Janus Digital platform. He attended the 8 Sep 2026 platform intro call and, as of 26 Oct 2026, was reported back in town as a contact for re-opening the conversation.
 
-## Org / affiliation
+- **Role:** not stated in the sources · PAG — real assets team
+- **Relationship to Janus Digital:** Client — Prospective client/partner contact at [[pag]], one of two named counterparts with Andy Nicholson in the Singapore real-assets platform evaluation
+- **Relevance:** Medium — One of PAG's two named counterparts in the Singapore evaluation, and a contact Janus planned to re-engage as of 26 Oct 2026 while PAG was quiet in the Singapore funnel.
+- **Works on:** [[pag]] (prospective client account); [[singapore-poc-programme]] (Singapore POC evaluation)
+- **Latest interactions:**
+  - 2026-09-09 · [[2026-09-09-pag-singapore-poc-process-next-steps|PAG Singapore POC Process Next Steps — 9 Sep 2026]] — Janus debrief; his 5,000-person facility-management figure was discussed and he was named for the POC process document
+  - 2026-09-08 · [[2026-09-08-pag-real-assets-ai-platform-intro|PAG Real Assets AI Platform Intro]] — attended the PAG platform intro call, focused on Singapore
+- **Open threads:**
+  - Janus to email him and Andy Nicholson the one-page POC process document and a request for two or three candidate buildings (next step set 9 Sep 2026) ([[2026-09-09-pag-singapore-poc-process-next-steps]])
+  - Joyce Woo to send him a protocol-free vendor list plus a video update (direction as of 26 Oct 2026)
+  - Open question of how much of PAG's facility-management headcount is in-house versus with JLL/CBRE ([[2026-09-09-pag-singapore-poc-process-next-steps]])
 
-PAG — an Asia-Pacific asset manager and prospective Janus Digital client/partner. He sits on PAG's real assets team alongside Andy Nicholson, on the Singapore real-assets platform evaluation (a separate PAG thread from the 60 Anson Road BMS-efficiency pitch run through PAG contact Jonathan Yau, first evidenced 2026-11-06 — the sources do not connect Elton to that thread).
-
-## What they do
-
-As of 2026-09-09, the evidence was limited to two data points: he attended the 2026-09-08 platform intro call as part of PAG's evaluating team, and he separately told Joyce Woo that PAG has roughly 5,000 people doing facility management — a figure the Janus team believes spans PAG's regional properties and probably includes outsourced staff alongside direct employees.
-
-As of 2026-10-26, he was reported to be "back in town" after a period of no contact, at a point when PAG as a whole had gone quiet in Janus's Singapore prospect funnel — grouped with Guang and other stalled counterparties the board was pressing Janus to re-activate. No further remit, decision authority, or seniority is evidenced in any source.
-
-## Janus context
-
-External prospective-client/partner contact. Along with Andy Nicholson, he is one of PAG's two named counterparts in the real-assets platform evaluation. Janus's 2026-09-09 next step was to email him and Andy Nicholson the one-page POC process document plus a request for two or three candidate buildings, once Joyce Woo finalised the wording. His facility-management headcount figure feeds Janus's read of the scale of PAG's operations, including the open question of how much of that headcount sits in-house versus with JLL/CBRE.
-
-As of 2026-10-26, with PAG's side gone quiet and Elton reported back in town, Bonaventure directed Joyce Woo to send him a protocol-free vendor list plus a video update — a deliberate choice to re-open the conversation with a substantive update rather than a bare chase, so as not to look desperate. This sits inside a wider push: the board had told Bonaventure there was no POC anywhere in Singapore and no movement on the capital raise, so re-engaging quiet contacts like Elton is part of widening the funnel that the board is demanding visible progress on by year end.
-
-## Related
-
-- [[pag]]
-- andy-nicholson
-- [[joyce-woo]]
-- [[bonaventure-wong]]
-- [[singapore-poc-programme]]
-- [[capital-raising]]
-- [[janus-digital-singapore]]
-- [[jll]]
-- [[cbre]]
+_As of 2026-11-26, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -3,7 +3,7 @@ type: person
 title: spikez@janusd.com
 slug: spike-z
 created: 2026-05-04
-updated: 2026-11-06
+updated: 2026-11-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,28 +13,28 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 866ee774ee47d575
+profile_at: 2026-11-26
+profile_body_sha: 9c68cfaab06e2a90
+profile_inputs_sha: 8bf1abf8969480cf
 ---
 
 # Spike Z
 
-## Role
+## Profile (kept current by janus-brain)
 
-Known internally as "Spike" (email spikez@janusd.com). No formal title, team, or department is stated anywhere in the sources reviewed. Spike appears as a listed attendee across a long run of recurring company-wide Dubai-room townhalls spanning 2026-05-04 through 2026-08-31, but several of those meeting notes explicitly flag that Fireflies did not identify Spike as a speaker — Spike is on the attendee list but not recorded as talking. The only place Spike is actually discussed, rather than merely listed, is a pair of near-duplicate write-ups of a 2026-08-14 commercial/marketing-hires recruitment meeting, which name Spike (paired with [[henry-m]]) as holding concentrated domain knowledge the rest of the team depends on.
+Janus Digital team member (email spikez@janusd.com), known internally as Spike. Listed as an attendee of the recurring company-wide townhalls from May to August 2026. The sources do not state a title, team or specific responsibilities.
 
-## What they do
+- **Role:** not stated in the sources · Janus Digital — team not stated in the sources
+- **Relationship to Janus Digital:** Employee — Janusd.com address and attendee of company-wide townhalls; department, reporting line and start date not stated in the sources
+- **Relevance:** Low — The sources show attendance at company townhalls only, with no owned project, account or decision attributed to them.
+- **Latest interactions:**
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+  - 2026-08-24 · recruitment meeting
+  - 2026-08-17 · recruitment meeting
+  - 2026-08-17 · [[2026-08-17-townhall-uk-investor-tour-singapore-keppel|Company Townhall: UK Investor Tour and Singapore Keppel Push]]
 
-As of 2026-08-14, the only documented substance is that Spike — together with Henry — was named as one of two people in whom domain knowledge is concentrated, making the pair a bottleneck: the rest of the team is described as "domain novices" who depend on Spike's and Henry's availability to progress domain work. The sources do not say what that domain knowledge covers, what Spike's day-to-day responsibilities are, or tie Spike to any specific client, product area, project, or decision. No other recorded output, ownership, or decision is attributed to Spike across the full backlinking source set.
-
-## How Janus interacts with them
-
-Spike attends the same recurring company-wide townhalls as [[henry-m]], [[dhyey-m]], [[wissam-e]], and [[sunshine-v]], but the sources give no evidence of active participation — no quoted statements, findings, or decisions attributed to Spike in any townhall transcript. The one concrete interaction on record: in the 2026-08-14 recruitment/hiring meeting, the group (per the notes, raised by [[bonaventure-wong]]) identified the Henry-and-Spike domain-knowledge bottleneck as a problem to solve, and agreed a buddy-system plan to extract that knowledge into the wider team, with [[emma-mccall]]'s incoming training workstream expected to carry most of the transfer, on a weeks-to-quarter horizon. No further open threads involving Spike are recorded as of the latest source (2026-08-31).
-
-## Related
-
-- [[henry-m]] - paired with Spike throughout as the other domain-knowledge holder and bottleneck
-- [[emma-mccall]] - owns the training/buddy-system workstream expected to carry the knowledge transfer
-- [[bonaventure-wong]] - raised the bottleneck and the buddy-system plan in the 2026-08-14 meeting
+_As of 2026-11-26, from 15 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-11-02-jll-janus-digital]
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-11-02-jll-janus-digital, 2026-10-27-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -78,6 +78,8 @@ _As of 2026-11-26, from 14 sources. janus-brain keeps this section current from 
   - Evidence: page can confirm it. | | The Singapore building has the highest (platinum) sustainability mark (bonaventure [voice 1 of 2, shared name, unverified], unconfirmed) | Consistent with
 - [[2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`
   - Evidence: that the JLL side believes Sodexo holds it, but both rest on this 2 Nov meeting alone and mark it a reported belief. Speaker said a competitor holds it; no independent source confi
+- [[2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`
+  - Evidence: ation hub at Biopolis) and a P&G London corporate office. The pages, written 19 Nov 2026, mark the two-POC report as unverified, and the London address is not recorded. | | JLL's m
 
 ---
 

@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-25-pag-private-equity-intro-real-estate-fit]
-related: []
+sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-25-pag-private-equity-intro-real-estate-fit, sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md]
+related: [2026-08-25-pag-private-equity-intro-real-estate-fit]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

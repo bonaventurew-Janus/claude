@@ -3,7 +3,7 @@ type: person
 title: Duke Of Westminster
 slug: duke-of-westminster
 created: 2026-03-05
-updated: 2026-09-20
+updated: 2026-11-26
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,8 +12,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-26
+profile_body_sha: bace0c9bc3773d50
+profile_inputs_sha: 2716cd93f67133f1
 ---
 # Duke Of Westminster
+
+## Profile (kept current by janus-brain)
+
+External contact, not a Janus employee. Named in March 2026 as a prospective UK-market investor for the 19 March London meeting round, and linked to the Grosvenor estate, which Janus has been trying to reach through intermediaries (as of 30 Jul 2026).
+
+- **Role:** not stated in the sources (referred to as "Duke of Westminster") · Grosvenor estate (external)
+- **Relationship to Janus Digital:** External contact — Prospective UK-market investor named for the 19 March 2026 London meetings; the Grosvenor estate is the target of the UK property-owner outreach. No Janus-internal role.
+- **Relevance:** Medium — Tied to the UK market entry investor round and to the Grosvenor Estates outreach in the UK property-owner pipeline, where the contact has not yet opened Grosvenor's office (as of 30 Jul 2026).
+- **Works on:** [[grosvenor]] (estate; POC conversation reopened 31 Aug 2026); [[uk-market-entry]] (UK pipeline and targeting)
+- **Latest interactions:**
+  - 2026-08-31 · recruitment meeting
+  - 2026-08-10 · recruitment meeting
+  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — listed in the UK property-owner pipeline; Grosvenor's office not yet opened
+  - 2026-03-05 · [[2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — named as a prospective UK-market investor for the 19 March London meeting
+- **Open threads:**
+  - Reach a Grosvenor Estates contact or get a named intermediary to make the introduction ([[2026-07-30-uk-property-pipeline-london-trip]])
+
+_As of 2026-11-26, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
