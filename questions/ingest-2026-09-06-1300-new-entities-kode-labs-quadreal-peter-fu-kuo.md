@@ -3,7 +3,7 @@ type: question
 title: "Create entity pages for KODE Labs, QuadReal, Peter Fu, and Kuo International?"
 slug: ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo
 created: 2026-09-06
-updated: 2026-11-25
+updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 audience: department
@@ -24,9 +24,7 @@ KODE Labs (Detroit / Kosovo, founded 2017) sells KODE OS, a cloud-native indepen
 
 QuadReal Property Group, Canadian institutional owner-operator (US$61B+ AUM, GRESB #1 North America), standardised ~60 properties on KODE OS. Executives named in the analysis: Thano Lambrinos (SVP Digital Buildings), Bill Masse (VP Digital Building Projects). Useful as the reference model of a portfolio-wide building-OS buyer. `related: [kode-labs, brookfield, blackstone]`, `confidence: medium`.
 
-## 3. `people/peter-fu.md` — resolved 2026-11-25: created as a separate person
-
-> **Resolved 2026-11-25:** the curator confirmed Dr Fu and Peter Fu are two different people. `people/peter-fu.md` created as a stub; `dr-fu` is unchanged. The original proposal is kept below.
+## 3. `people/peter-fu.md` — hold, possible duplicate
 
 Singapore-based asset owner and prospective investor; Bonaventure and team visited his office late Aug 2026; the 31 Aug email draft asks him to nominate a building for a free asset-level analysis and to critique the investment thesis. **Collision risk:** [[dr-fu]] is an existing stub describing a "Dr Fu", Singapore investor, alongside Christina Ong (meetings 2026-05-11 and 2026-06-23). Same person is plausible but unconfirmed. Curator to decide: rename `dr-fu` to `peter-fu` and merge, or create separately.
 
