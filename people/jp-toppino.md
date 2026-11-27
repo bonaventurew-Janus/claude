@@ -3,7 +3,7 @@ type: person
 title: Jp Toppino
 slug: jp-toppino
 created: 2026-08-25
-updated: 2026-10-05
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: a5344a89063a2d19
+profile_at: 2026-11-27
+profile_body_sha: 9dce679dffbea7ea
+profile_inputs_sha: 031db827348fc03f
 ---
 
 # Jp Toppino
 
-## Role
+## Profile (kept current by janus-brain)
 
-Named by Andrew (PAG) on the 2026-08-25 call as PAG's president. No other source material corroborates or expands on this title.
+Named by Andrew (PAG) on the 25 Aug 2026 intro call as PAG's president. Reportedly built Secured Capital in Japan, which was later acquired and rebranded PAG Real Estate. No direct contact with Janus as of that date.
 
-## Org / affiliation
+- **Role:** President (as named by Andrew of PAG, 25 Aug 2026) · PAG
+- **Relationship to Janus Digital:** External contact — Senior figure at [[pag]], mentioned in passing by andrew-pag on the first PAG introduction call; no direct contact with Janus as of 2026-08-25
+- **Relevance:** Low — Mentioned only as background on PAG's leadership; no direct interaction with Janus yet, though PAG is a target account.
+- **Works on:** [[pag]] (PAG, target account)
+- **Latest interactions:**
+  - 2026-08-25 · [[2026-08-25-pag-private-equity-intro-real-estate-fit|PAG Private Equity Intro and Real Estate Fit]] — Named by Andrew as PAG's president and Secured Capital / PAG Real Estate founder
 
-[[pag]] (PAG), a multi-strategy fund managing roughly $55B AUM across private equity, real assets, private credit and public equity.
-
-## What they do
-
-According to Andrew's account, Jp Toppino built Secured Capital in Japan, which was later acquired and rebranded as PAG Real Estate — i.e. he has a founding/leadership history tied to PAG's real-estate business in Japan. No further detail on current remit or decision authority is available in the source.
-
-## Janus context
-
-As of 2026-08-25, Jp Toppino has no direct contact with Janus. He was mentioned only in passing by Andrew during the first introductory call between Bonaventure Wong (Janus Digital) and andrew-pag, as background on PAG's leadership and the Secured Capital / PAG Real Estate history. The meeting record shows no interaction between Jp Toppino and anyone at Janus.
-
-## Related
-
-- [[pag]] — the fund he reportedly leads as president
-- andrew-pag — the PAG contact who named him on this call
+_As of 2026-11-27, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

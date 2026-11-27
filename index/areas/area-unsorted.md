@@ -2,7 +2,7 @@
 type: index
 title: "Unsorted"
 slug: area-unsorted
-created: 2026-11-26
+created: 2026-11-27
 generated_by: janus-brain
 ---
 
@@ -99,7 +99,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-druul-rebranding|Druul Rebranding]] (project) — 4 meetings
 - [[index/topics/topic-intern-grad-program|Intern Grad Program]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-investor-white-paper|Investor White Paper]] (project) — 4 meetings
-- [[index/topics/topic-janus-mobile-ios-app|Janus Mobile Ios App]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-janus-platform-reit|Janus Platform Reit]] (project) — 3 meetings · 1 outcomes
 - [[index/topics/topic-janus-website-rebuild|Janus Website Rebuild]] (project) — 3 meetings · 1 lesson
 - [[index/topics/topic-reit-commercialization|Reit Commercialization]] (project) — 4 meetings
@@ -117,6 +116,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-infrastructure-migration|Infrastructure Migration]] (project) — 3 meetings
 - [[index/topics/topic-internship-program|Internship Program]] (project) — 1 question · 1 meeting · 1 lesson
 - [[index/topics/topic-iso-implementation|Iso Implementation]] (project) — 2 meetings · 1 outcomes
+- [[index/topics/topic-janus-mobile-ios-app|Janus Mobile Ios App]] (project) — 2 meetings · 1 outcomes
 - [[index/topics/topic-janus-website|Janus Website]] (project) — 2 meetings · 1 outcomes
 - [[index/topics/topic-korea-market-entry|Korea Market Entry]] (project) — 2 meetings · 1 outcomes
 - [[index/topics/topic-marketing-crm-selection|Marketing Crm Selection]] (project) — 3 meetings

@@ -30,6 +30,12 @@ unresolved_speakers: [unidentified-emmam]
 people_binding_sha: 5da7adbdfe46133f
 related: [certification-programme]
 reparse_requested: people-labels
+meeting_qa_at: 2026-11-27T08:18:12Z
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_count: 9
+meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
+meeting_qa_score: 0.8
+meeting_qa_version: 1
 digest_body_sha: 1740f596cc6f2516
 ---
 

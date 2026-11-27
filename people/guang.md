@@ -3,7 +3,7 @@ type: person
 title: Guang
 slug: guang
 created: 2026-05-22
-updated: 2026-11-06
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,31 +12,32 @@ related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-10-28-p-to
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 179424822e3eca51
+profile_at: 2026-11-27
+profile_body_sha: eb6a0459c8f9ad71
+profile_inputs_sha: ff6a77c5d6b6e720
 ---
 
 # Guang
 
-## Role
+## Profile (kept current by janus-brain)
 
-External prospective investor in Janus's Singapore entity — not a Janus employee or officer. Referred to once by the fuller name "Guang Ong." Sources describe him as the son of a former President of Singapore, head of the Singapore-China Trade Committee, and owner of a separate water-treatment membrane business that the Janus group has also been helping fund. He is well connected in Singapore government and civic circles: personal ties to the Minister of Sustainability and the Chief Sustainability Officer (former classmates), and a board seat at Nanyang Girls' High.
+External prospective investor in Janus Digital's Singapore entity, not a Janus employee. As of 29 Oct 2026 he is described as Singapore's sole anchor investor under Janus's market-entry template, with a USD 1 million floor to be structured as a convertible. He is also valued for his Singapore network, including access to the Green Mark certification committee.
 
-## What they do
+- **Role:** not stated in the sources (prospective investor; head of the Singapore-China Trade Committee) · External — Singapore investor, owner of a separate water-treatment membrane business
+- **Relationship to Janus Digital:** Investor — External prospective anchor investor in the Singapore SAFE/convertible round; relationship owned by [[joyce-woo]], deal terms handled by [[bonaventure-wong]]
+- **Relevance:** High — Anchor investor in the Singapore round and a door-opener for Singapore government and corporate contacts that support the market entry.
+- **Works on:** [[capital-raising]] (Singapore SAFE/convertible round); [[singapore-market-entry]] (investment and network); [[keppel]] (named as quickest link in); [[dr-fu]] (parallel investor in same round)
+- **Latest interactions:**
+  - 2026-08-27 · [[2026-08-27-singapore-ai-roundtable-planning|Singapore AI Roundtable Planning]] — listed as a tier-one invitee to the Singapore client roundtable; may bring a government representative
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
+  - 2026-07-10 · [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]]
+  - 2026-06-17 · [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]]
+  - 2026-06-17 · [[2026-06-17-druul-creative-work|Druul Creative Brand Work Review]] — Bonaventure to meet him in Singapore on the Friday; he wants to introduce other markets
+- **Open threads:**
+  - Singapore client roundtable: tier-one invitation and whether he brings a Singapore government representative ([[2026-08-27-singapore-ai-roundtable-planning]])
+  - Convertible structure for his USD 1 million floor, as part of the Singapore round ([[capital-raising]])
 
-Guang has been courted as an anchor investor in Janus's Singapore SAFE/convertible round since at least February 2026, when Bonaventure Wong was finalising the Singapore legal entity partly so Guang could be onboarded. As of the 2026-05-06 debrief he was assessed as roughly 95% committed and wanting an active role rather than a passive stake, with SGD 10M still to deploy and a likely minimum ticket around SGD 1M; by late May his committed amount was being discussed as roughly USD 2.5M as part of a SAFE round alongside Dr. Fu, targeting a June close, and he asked for an on-site Beijing visit before investing (tied to the parallel Dr. Jiang term-sheet trip). From July 2026 the deal stalled on percentage rather than ticket size: Bonaventure and Joyce read his hesitation as resistance to the 10 percent Janus was offering, and Joyce was told to stop proposing terms and require Guang to name his own and prove the money is his. As of 2026-09-18 he still had not named an amount or structure, and the team set a one-week deadline around his 26 September Singapore visit before planning instead around USD 1-2M of bridge debt. By 2026-09-28 he named a floor of USD 1 million, which Bonaventure decided to structure as a convertible rather than equity to avoid diluting the current valuation. By 2026-10-29, Guang is described as having become Singapore's sole anchor investor under Janus's market-entry template, credited with securing access to the Green Mark certification committee, where Janus is pushing to move building certification from a five-year to a monthly cadence.
-
-## How Janus interacts with them
-
-[[joyce-woo]] owns the relationship day to day; a personal-trust element is that Guang's father-in-law, Kim Leong, was Joyce's first boss at DBS Finance in 1982. [[bonaventure-wong]] is involved directly in deal terms, calls and in-person meetings during Singapore (and Beijing) visits. Beyond the investment itself, Guang is valued for his Singapore network rather than last-mile delivery: named as the quickest link into the [[keppel]] smart-city conversation and HDB cooling tender contacts, a target introduction to the NUS dean for model-benchmark university partnerships, and a potential source of follow-on Malaysian investors and co-investors (handled as a separate equity bucket from his Singapore stake, not Singapore P&L). He is a tier-one invitee to Janus's inaugural Singapore client roundtable, where his attendance is expected to add credibility and he may bring a Singapore government representative. He has also circulated the Janus white paper to Singapore's Minister of Sustainability and Technology through his personal relationship with that minister.
-
-## Related
-
-- [[joyce-woo]] — owns the Guang relationship and investor negotiation
-- [[bonaventure-wong]] — CEO negotiating deal terms and structure directly with Guang
-- [[capital-raising]] — the Singapore SAFE/convertible round Guang's ticket is part of
-- [[keppel]] — smart-city and HDB cooling relationship Guang was named as the quickest link into
-- [[dr-fu]] — parallel Singapore investor/co-investor discussed alongside Guang in the same round
-- [[singapore-market-entry]] — the wider market-entry effort his investment and regulatory network support
+_As of 2026-11-27, from 14 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

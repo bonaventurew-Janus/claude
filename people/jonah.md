@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-11-23-ceo-roundtable]
+sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-11-23-ceo-roundtable, 2026-10-27-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,6 +49,8 @@ Internal teammate (planned). The onboarding was raised as a this-week action ite
   - Evidence: ible for infrastructure and the person the hosting choice follows; heard also as John and Jonah - Concept: [[data-sovereignty]] — argued at length and defined differently by each s
 - [[2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`
   - Evidence: e model; Janus Business Plan - Owner reasoning: Bonaventure addressed someone heard as "Jonah", probably Jono, but the transcript is unclear. - Related existing tasks: Janus Busine
+- [[2026-10-27-ai-native-ceo]] — `sources/meetings/2026-10-27-ai-native-ceo.md`
+  - Evidence: es follow. The speaker's 'John' appears in the vault under that name and variants such as Jonah. | | Certain countries have privacy regulations on things like capturing people's me
 
 ---
 

@@ -6,8 +6,8 @@ created: 2026-08-10
 updated: 2026-08-10
 status: active
 confidence: low
-sources: [2026-08-10-permira-acrs-janus-platform-intro-call]
-related: []
+sources: [2026-08-10-permira-acrs-janus-platform-intro-call, sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md]
+related: [2026-08-10-permira-acrs-janus-platform-intro-call]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

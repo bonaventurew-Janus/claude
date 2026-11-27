@@ -27,6 +27,10 @@ original_title: Meet – Marketing -CEO
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: aed2b03b7be7e64a
+meeting_qa_at: 2026-11-27T08:18:12Z
+meeting_qa_score: 0.9
+meeting_qa_status: pass
+meeting_qa_version: 1
 digest_body_sha: e1e7602f33177b29
 ---
 

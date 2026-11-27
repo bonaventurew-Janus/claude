@@ -3,7 +3,7 @@ type: person
 title: Isao Inoue
 slug: isao-inoue
 created: 2026-08-27
-updated: 2026-10-05
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,33 +14,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: 8d96c626607a8735
+profile_at: 2026-11-27
+profile_body_sha: e5086f5b0476daf6
+profile_inputs_sha: f11d81b7189ed220
 ---
 
 # Isao Inoue
 
-## Role
+## Profile (kept current by janus-brain)
 
-Leads SoftBank's APAC business. He opened the 2026-08-27 [[softbank]] / [[shieldbase]] AI adoption seminar in Singapore, introducing SoftBank's ambition to be the world's number one artificial-super-intelligence platform provider. Note: the source transcribed his name inconsistently (Kisa/Kisao/Isao), which is why identity confidence on this entity is marked low.
+Leads SoftBank's APAC business and is an external contact of Janus Digital. As of 27 Aug 2026 he opened a SoftBank / Shieldbase AI adoption seminar in Singapore, presenting SoftBank's AI platform strategy before handing over to Diego of Shieldbase. No direct Janus engagement with him is recorded.
 
-## Org / affiliation
+- **Role:** Leads SoftBank's APAC business · SoftBank — APAC (SB Telecom Singapore)
+- **Relationship to Janus Digital:** External contact — SoftBank APAC; met only as a speaker at a public seminar on 27 Aug 2026, attended by [[bonaventure-wong]] as audience. His name was transcribed inconsistently (Kisa/Kisao/Isao), so identity confidence is low.
+- **Relevance:** Low — He is an external SoftBank speaker with no recorded Janus decisions, commitments or follow-ups; the seminar's value to Janus was competitive intelligence on vendor memory architectures.
+- **Works on:** [[softbank]] (leads its APAC business); [[shieldbase]] (SoftBank APAC co-sells with Shieldbase)
+- **Latest interactions:**
+  - 2026-08-27 · [[2026-08-27-softbank-shieldbase-ai-adoption-seminar|SoftBank Shieldbase AI Adoption Seminar]] — opened the seminar in Singapore before Diego's presentation
 
-[[softbank]], specifically the APAC arm (SB Telecom Singapore), which has been co-selling with [[shieldbase]] across APAC for more than a year.
-
-## What they do
-
-As of 2026-08-27, he is positioning SoftBank's AI platform strategy to an external audience: investment in [[openai]], the acquisition of ABB for physical AI, hyperscale AI data centres in the United States and France, and over a thousand enterprise AI deployments cited as proof points. He opened the session before handing off to Diego of Shieldbase, who delivered the main presentation and Q&A on enterprise AI proof-of-concept failure modes.
-
-## Janus context
-
-External contact, met at a public seminar rather than through a direct Janus engagement. [[bonaventure-wong]] attended the session as audience; no Janus decisions, commitments, or follow-up actions involving Isao Inoue specifically were recorded. The Janus-side takeaway from the session was competitive intelligence about vendor memory architectures, not a relationship with Inoue himself.
-
-## Related
-
-- [[softbank]]
-- [[shieldbase]]
-- [[openai]]
-- [[bonaventure-wong]]
+_As of 2026-11-27, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

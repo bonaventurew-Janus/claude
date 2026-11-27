@@ -28,6 +28,12 @@ original_title: Peter /Bonaventure
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e79c0cbb500ea607
+meeting_qa_at: 2026-11-27T08:18:12Z
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_count: 2
+meeting_qa_blocked_on: person_merge
+meeting_qa_score: 0.8
+meeting_qa_version: 1
 digest_body_sha: 0bd2bc6f9509cfb7
 ---
 

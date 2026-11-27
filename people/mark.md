@@ -3,7 +3,7 @@ type: person
 title: Mark
 slug: mark
 created: 2026-09-28
-updated: 2026-11-26
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,9 +14,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-profile_at: 2026-11-26
-profile_body_sha: 9db913f1e888c2e1
-profile_inputs_sha: 9258a10d50d95dbf
+profile_at: 2026-11-27
+profile_body_sha: 2ae9a99a513f8cc8
+profile_inputs_sha: e94233baed08a51a
 ---
 
 # Mark
@@ -32,13 +32,13 @@ Chairperson of the Singapore Business Federation (SBF), newly installed as of 28
 - **Latest interactions:**
   - 2026-11-17 · [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|Criterion Capital Intro and Pilot Scoping — 17 Nov 2026]]
   - 2026-11-02 · [[2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]]
+  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]]
   - 2026-09-11 · [[2026-09-11-marketing-competitive-analysis-criteria-format|Marketing Competitive Analysis Criteria and Format]]
   - 2026-09-11 · [[2026-09-11-bonaventure-andrew-competitor-comparison|Marketing Competitive Analysis Criteria and Format]]
-  - 2026-07-27 · [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion|Townhall: Knowledge Base, BIM Engine, Market Expansion]]
 - **Open threads:**
   - Local-shareholding restructuring deferred; Janus is repositioning as a 24-person global team with a Singapore office instead of pursuing SBF membership near term ([[singapore-market-entry]])
 
-_As of 2026-11-26, from 14 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-27, from 15 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -3,7 +3,7 @@ type: person
 title: Ryan Tan
 slug: ryan-tan
 created: 2026-08-27
-updated: 2026-09-15
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,8 +14,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-15
+profile_at: 2026-11-27
+profile_body_sha: 103cd4cf6dff7963
+profile_inputs_sha: ba4631c6ad4dad84
 ---
 # Ryan Tan
+
+## Profile (kept current by janus-brain)
+
+External contact at Temasek Trust, associated with its innovation fund. Janus Digital has named the fund as an introduction route into the wider Temasek cluster for its Singapore market entry. As of 27 Aug 2026 he had not responded to Janus's outreach.
+
+- **Role:** Not stated in the sources · Temasek Trust — innovation fund
+- **Relationship to Janus Digital:** External contact — Temasek Trust contact and prospective institutional partner for Janus Digital's Singapore entry; no formal title stated
+- **Relevance:** Medium — His innovation fund is the planned route into the Temasek cluster and a possible way to reach startups for the Singapore AI roundtable, but the approach is unanswered as of 27 Aug 2026.
+- **Works on:** [[temasek-trust]] (innovation fund contact); [[temasek]] (route into the Temasek cluster); [[keppel]] (part of the Temasek cluster)
+- **Latest interactions:**
+  - 2026-08-27 · [[2026-08-27-singapore-ai-roundtable-planning|Singapore AI Roundtable Planning]] — no response to outreach; another route into Temasek Trust being sought
+  - 2026-08-10 · recruitment meeting
+- **Open threads:**
+  - Find another route into Temasek Trust for a roundtable invite, since there has been no reply from him ([[2026-08-27-singapore-ai-roundtable-planning]])
+
+_As of 2026-11-27, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
