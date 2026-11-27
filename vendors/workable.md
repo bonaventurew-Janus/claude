@@ -6,8 +6,8 @@ created: 2026-09-02
 updated: 2026-09-02
 status: active
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-31-ai-native-ceo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md]
-related: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-31-ai-native-ceo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md, sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md]
+related: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-03-marketing-recruitment-rubric-screening-sync]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

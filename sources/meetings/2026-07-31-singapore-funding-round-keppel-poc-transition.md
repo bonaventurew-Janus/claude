@@ -28,6 +28,12 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1c1a31f1e0851217
 related: [funding-round, keppel-poc, finexis]
+meeting_qa_at: 2026-11-27T13:15:58Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 5
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
+meeting_qa_score: 0.82
 digest_body_sha: 8efe60a8286a7a36
 ---
 

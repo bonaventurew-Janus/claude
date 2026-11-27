@@ -3,7 +3,7 @@ type: person
 title: Incoming Cto
 slug: incoming-cto
 created: 2026-06-10
-updated: 2026-09-27
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,30 +12,34 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: b54e43014d67f3f2
+profile_at: 2026-11-27
+profile_body_sha: 44fe1ac40f440e19
+profile_inputs_sha: 3447133590906fbf
 ---
 
 # Incoming Cto
 
-This page tracks a role reference — "the incoming CTO" — used across several 2026 meetings before the appointment was fully confirmed. The evidence identifies this as the same individual already tracked (under differing transcript spellings) on [[john-austin]], [[jono-austin]], and [[jon-austin]]. Those three pages carry the substantive profile; this page should be treated as a pointer/alias pending human consolidation.
+## Profile (kept current by janus-brain)
 
-## Role
+Role reference for the incoming Chief Technology Officer of Janus Digital, who appears under the transcript spellings John, Jono and Jon Austin (see [[john-austin]], [[jono-austin]], [[jon-austin]]). As of Aug 2026 the IT/Operations team was expected to report to him from September, and he was set to work on hardening the Prime Radiant platform for production and GovCloud deployment.
 
-Chief Technology Officer (CTO) of Janus Digital, in transition from a remote/part-time arrangement to full-time as of the sources here. Name appears as "John Austin" (2026-08-10 IT/Ops meeting), "Jono Austin" (2026-08-24 CEO knowledge-platform meeting), and simply "the incoming CTO" (2026-06-10 Obsidian architecture walkthrough, 2026-07-30 AI Office budget session) — all four sources are consistent with a single person, not a still-vacant role.
+- **Role:** Chief Technology Officer (incoming) · Janus Digital — Technology
+- **Relationship to Janus Digital:** Employee — CTO, moving from a remote/part-time arrangement to full-time; IT/Operations expected to report to him from September 2026, pending confirmation after the Singapore meeting (as of 10 Aug 2026)
+- **Relevance:** High — Expected to take production ownership of the Prime Radiant memory system and to own the permission/authentication layer over the shared Obsidian vault.
+- **Works on:** [[prime-radiant]] (production ownership, hardening for production); [[hostinger]] (initial cloud host (Malaysia)); [[aws]] (long-term platform incl. GovCloud)
+- **Latest interactions:**
+  - 2026-08-24 · [[2026-08-24-ceo-knowledge-platform-commercialization|CEO Knowledge Platform Commercialization Strategy]] — named to harden the platform for production; architecture session planned
+  - 2026-08-10 · [[2026-08-10-it-ops-onboarding-payments-device-security|IT Ops Onboarding, Payments and Device Security]] — named as the CTO IT is expected to report to from September
+  - 2026-07-30 · [[2026-07-30-ai-office-budget-token-cost-forecast|AI Office Budget and Token Cost Forecast]] — his technology team to take production ownership of Prime Radiant
+  - 2026-06-17 · [[2026-06-17-it-meeting|IT Meeting]] — target architecture and IT headcount plan to sit under him
+  - 2026-06-17 · [[2026-06-17-dubai-it-infrastructure-procurement-review|Dubai IT Infrastructure and Procurement Review]] — needs a hosting target architecture to rebuild the platform UI by year end
+- **Open threads:**
+  - Platform architecture session with Jehad Altoutou so he can use the system hands-on before architecting the long-term platform ([[2026-08-24-ceo-knowledge-platform-commercialization]])
+  - Wrap the enterprise Obsidian vault with a permission and authentication layer for role-based access
+  - Confirmation of the IT/Operations reporting line from September, pending the Singapore meeting ([[2026-08-10-it-ops-onboarding-payments-device-security]])
+  - Scope and specification of engineering server infrastructure, driven by him once he joins ([[2026-06-09-it-meeting]])
 
-## Context
-
-As of 2026-08-10, the IT/Operations team was expected to start reporting to him as CTO from September, pending confirmation after a Singapore meeting. As of 2026-08-24, he (together with a FinTech-background full-stack engineer) was tasked with ruggedizing the Prime Radiant platform for production and GovCloud deployment, working alongside [[jehad-altoutou]] and [[michael-bruck]] on platform architecture. As of 2026-06-10, he was expected to wrap the Obsidian-based knowledge architecture with a permission/authentication layer for role-based access. As of 2026-07-30, the plan discussed was to shift the AI Office away from building departmental systems and hand production ownership of the [[prime-radiant]] memory system to his technology team as it moves toward becoming a commercial product.
-
-## Related
-
-- [[john-austin]] — same person, separate stub page (identity_confidence: low there; contains fuller BIM/infrastructure/AWS-ops detail)
-- [[jono-austin]] — same person, separate stub page (person_status: external there; contains 90-day-plan and CTO-sync detail)
-- [[jon-austin]] — same person, separate stub page (person_status: internal there; mostly "CTO update" meeting series)
-- [[prime-radiant]] — platform he is expected to take production ownership of
-- [[jehad-altoutou]] — platform-architecture session counterpart
-- [[michael-bruck]] — Prime Radiant/BIM scale and cloud-hosting consultation counterpart
-- [[bonaventure-wong]] — CEO; runs the recurring CTO-sync and IT/Ops check-ins referencing him
+_As of 2026-11-27, from 12 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-06-bms-ai-for-60-anson, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md, 2026-11-10-10-00-meeting-janus-equitix, 2026-11-18-black-stone-meeting-with-paul-wolpe, sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md]
-related: [2026-10-16-cbre-building-operations-platform-pitch, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-06-bms-ai-for-60-anson, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md, 2026-11-10-10-00-meeting-janus-equitix, 2026-11-18-black-stone-meeting-with-paul-wolpe, sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md, sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md]
+related: [2026-10-16-cbre-building-operations-platform-pitch, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-30-uk-property-pipeline-london-trip]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md]
-related: [2026-08-27-singapore-ai-roundtable-planning]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md, sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md]
+related: [2026-08-27-singapore-ai-roundtable-planning, 2026-07-31-singapore-funding-round-keppel-poc-transition]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

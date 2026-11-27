@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
+sources: [2026-04-10-wework-dubai-service-level-hvac-escalation, 2026-10-22-offboarding]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,3 +34,5 @@ External vendor-side contact at [[wework]], Janus's office-space provider. On 20
 ## Sources
 
 - [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`
+- [[2026-10-22-offboarding]] — `sources/meetings/2026-10-22-offboarding.md`
+  - Evidence: WeWork contact for Singapore or the UAE. The vendor page lists only Dubai-side contacts (Ganesh Rao, Salah Medhat) and no Janus-side account owner. | | In the UAE (Dubai) one WeWor

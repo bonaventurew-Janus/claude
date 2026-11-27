@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-16T14:21:35.744266+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: [green-mark, keppel]
+sources: [2026-07-30-platform-delivery-team-role-definitions, sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md]
+related: [green-mark, keppel, 2026-07-30-platform-delivery-team-role-definitions]
 ---
 
 # Which external certifications, such as Green Mark, should be mandatory prerequisites for the three delivery roles versus preferred specialisations?

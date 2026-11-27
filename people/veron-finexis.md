@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md]
+related: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-05

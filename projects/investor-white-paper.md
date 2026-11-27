@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-05-18-townhall-beijing-term-sheet-data-rating, sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md]
+related: [2026-08-03-marketing-ceo-white-paper-website-hiring]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

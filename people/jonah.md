@@ -3,7 +3,7 @@ type: person
 title: Jonah
 slug: jonah
 created: 2026-09-22
-updated: 2026-10-05
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,32 +14,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: fe775976796fdc97
+profile_at: 2026-11-27
+profile_body_sha: f93473386af6874c
+profile_inputs_sha: 333156c457387b42
 ---
 
 # Jonah
 
-Person stub. Surname not given in available sources.
+## Profile (kept current by janus-brain)
 
-## Role
+Infrastructure and cybersecurity lead planned to join Janus remotely from 1 October 2026; the hire is meant to take this function away from the core delivery team. In the 27 Oct 2026 CEO reviews, putting the Prime Radiant architecture in place was named as Jonah's mandate, though the vault suggests that speaker may have meant Jono Austin (heard as John or Jonah).
 
-Infrastructure and cybersecurity lead, joining Janus remotely from 1 October 2026 (as of the 2026-09-22 CEO finance review, this was a forward-looking onboarding plan rather than a confirmed start).
+- **Role:** Infrastructure and cybersecurity lead · Janus Digital
+- **Relationship to Janus Digital:** Employee — Internal hire, remote; planned start 1 Oct 2026 (as of the 22 Sep 2026 plan; the start is not confirmed in the sources). Surname not recorded.
+- **Relevance:** Medium — Owns infrastructure and cybersecurity, and was named in Oct 2026 as holding the Prime Radiant architecture mandate, but sources do not confirm the identity or the start.
+- **Latest interactions:**
+  - 2026-10-27 · [[2026-10-27-ceo-prime-radiant-hosting-ip-review|CEO Prime Radiant Hosting and IP Review — 27 Oct 2026]] — named as holding the Prime Radiant architecture mandate; may be Jono Austin
+  - 2026-10-27 · [[2026-10-27-ai-native-ceo|CEO AI-Native Review: Prime Radiant Cloud and Sovereignty — 27 Oct 2026]] — 'John' in the discussion matched to Jonah / Jono Austin on infrastructure and hosting
+- **Open threads:**
+  - Confirm whether the Jonah in the 27 Oct reviews is the infrastructure hire or [[jono-austin]], and that the 1 Oct start took place
+  - Prime Radiant hosting and data sovereignty architecture was left undecided at the 27 Oct 2026 reviews ([[2026-10-27-ai-native-ceo]])
 
-## Org / affiliation
-
-Janus (internal hire). Only a first name is recorded in the source; no prior employer or vendor affiliation is documented.
-
-## What they do
-
-Owns infrastructure and cybersecurity. The stated purpose of the hire is to decouple this function from the core delivery team, which at the time was a small, overstretched group holding most of the domain knowledge needed for delivery.
-
-## Janus context
-
-Internal teammate (planned). The onboarding was raised as a this-week action item by [[bonaventure-wong]] in the 2026-09-22 CEO-to-finance review, in the same meeting as the broader shift to remote-first hiring for delivery roles. No later meeting in the current sources confirms the 1 October start actually happened or describes Jonah's work after onboarding.
-
-## Related
-
-- No specific project, vendor, or decision links are established in current sources beyond the onboarding context above; revisit as more meetings reference Jonah directly.
+_As of 2026-11-27, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

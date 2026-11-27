@@ -3,7 +3,7 @@ type: person
 title: Jono Austin
 slug: jono-austin
 created: 2026-05-26
-updated: 2026-11-21
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,21 +14,21 @@ captured_by: bonaventure-wong
 person_status: external
 aliases: [jono@austin.tc]
 stub_filled_at: 2026-11-06
-profile_at: 2026-11-21
-profile_body_sha: 167c4f4f66d63a8c
-profile_inputs_sha: abbc48f4dd90c925
+profile_at: 2026-11-27
+profile_body_sha: 7b8d5b99a15d30a9
+profile_inputs_sha: f5c515694dc71b12
 ---
 
 # Jono Austin
 
 ## Profile (kept current by janus-brain)
 
-Australia-based technologist and ex-AWS principal architect, working with Janus Digital as its incoming CTO from outside the company. As of Oct 2026 he is named as responsible for infrastructure and hosting decisions, and he is the infrastructure counterpart on Prime Radiant platform architecture and the BIM data layer. He runs a recurring CTO sync with the CEO.
+Australia-based technologist and ex-AWS principal architect, working with Janus Digital as its incoming CTO from outside the company. As of Oct 2026 the vault names him as responsible for Prime Radiant infrastructure and hosting decisions, and as the infrastructure counterpart on platform architecture and the BIM data layer. He runs a recurring CTO sync with the CEO.
 
 - **Role:** Incoming CTO (external) · Janus Digital — CEO office / platform architecture
-- **Relationship to Janus Digital:** Advisor — External incoming CTO; main contact is [[bonaventure-wong]] (CEO). First met 11 May 2026; advisory line with the AI Office opened 11 Jun 2026.
-- **Relevance:** High — Named as the person Prime Radiant hosting and infrastructure choices follow, and as the infrastructure counterpart for platform architecture and BIM-scale data.
-- **Works on:** [[prime-radiant]] (hosting and multi-region architecture); [[keppel-poc]] (commercial strategy input in CTO syncs)
+- **Relationship to Janus Digital:** Advisor — External incoming CTO; main contact is [[bonaventure-wong]] (CEO). First met 11 May 2026; presented a first-90-day CTO plan on 26 May 2026; advisory line with the AI Office opened 11 Jun 2026.
+- **Relevance:** High — Prime Radiant hosting and infrastructure choices are described as following his advice, and he is the infrastructure counterpart for platform architecture and BIM-scale data.
+- **Works on:** [[prime-radiant]] (hosting and multi-region architecture); [[move-prime-radiant-off-laptops-to-aws]] (cloud move to AWS); [[bim-productisation]] (BIM data layer and commercial questions); [[keppel-poc]] (commercial input in CTO syncs)
 - **Latest interactions:**
   - 2026-09-08 · [[2026-09-08-ceo-platform-bim-productisation-strategy|CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026]] — attended; raised two open commercial questions on BIM
   - 2026-08-24 · recruitment meeting
@@ -40,7 +40,7 @@ Australia-based technologist and ex-AWS principal architect, working with Janus 
   - Advise with Michael Bruck on whether BIM-scale data needs a separate database layer ([[2026-09-15-bim-data-architecture-database-vs-prime-radiant]])
   - Hands-on platform architecture session with Jehad Altoutou and Michael Bruck before he architects the long-term platform ([[2026-08-24-ceo-knowledge-platform-commercialization]])
 
-_As of 2026-11-21, from 14 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-27, from 15 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

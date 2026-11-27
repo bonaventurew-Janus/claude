@@ -3,7 +3,7 @@ type: person
 title: Peter Lawyer
 slug: peter-lawyer
 created: 2026-08-17
-updated: 2026-11-04
+updated: 2026-11-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 579ee849dda4b048
+profile_at: 2026-11-27
+profile_body_sha: 8d6b40f954e933f7
+profile_inputs_sha: e0bd73880410f2d4
 ---
 
 # Peter Lawyer
 
-## Role
+## Profile (kept current by janus-brain)
 
-External legal counsel retained by Janus. No specific title, firm name, or practice area is given in the available source material.
+External lawyer retained by Janus Digital, not a Janus employee. As of 17 Aug 2026 he obtained compliance approval from Mubadala on Janus's behalf, clearing an objection that had blocked Janus from doing business with Mubadala. His name and firm are provisional, because the page says the source calls him only "Peter, the external lawyer".
 
-## Org / affiliation
+- **Role:** External legal counsel (no title stated in the sources) · External counsel to Janus Digital (firm not stated in the sources)
+- **Relationship to Janus Digital:** Advisor — Outside legal counsel retained by Janus; not a Janus employee; firm and start date not stated
+- **Relevance:** Medium — He cleared the Mubadala compliance objection, which affects Janus's ability to work with Mubadala, but no other engagement is documented.
+- **Works on:** [[mubadala]] (compliance approval for Janus)
+- **Latest interactions:**
+  - 2026-08-17 · [[2026-08-17-townhall-uk-investor-tour-singapore-keppel|Company Townhall: UK Investor Tour and Singapore Keppel Push]]
 
-Outside counsel to Janus (not a Janus employee). The source refers to him only as "Peter, the external lawyer" — note the page title likely derives from that description rather than a confirmed surname, so the identity here should be treated as provisional.
-
-## What they do
-
-As of 2026-08-17, he obtained compliance approval from [[mubadala]] on Janus's behalf, clearing an objection that had blocked Janus from doing business with Mubadala while Janus held an existing private-equity client relationship.
-
-## Janus context
-
-External counsel who surfaces in the 2026-08-17 company townhall covering the UK investor tour and the Singapore Keppel push, in the specific context of resolving a Mubadala compliance objection. No other engagements, ownership areas, or recurring role are documented yet.
-
-## Related
-
-- [[mubadala]] — compliance approval obtained for Janus, clearing a counterparty objection tied to a private-equity client conflict.
+_As of 2026-11-27, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

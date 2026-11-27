@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-06-11-meeting-discussion-with-jon, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-06-01-townhall, 2026-10-27-ceo-roundtable]
-related: []
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-06-11-meeting-discussion-with-jon, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-06-01-townhall, 2026-10-27-ceo-roundtable, sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

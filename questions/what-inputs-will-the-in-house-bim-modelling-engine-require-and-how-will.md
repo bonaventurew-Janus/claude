@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-16T14:21:35.743264+00:00"
 captured_by: bonaventure-wong
 raised_by:
-sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: []
+sources: [2026-07-30-platform-delivery-team-role-definitions, sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md]
+related: [2026-07-30-platform-delivery-team-role-definitions]
 people_review: pending
 ---
 

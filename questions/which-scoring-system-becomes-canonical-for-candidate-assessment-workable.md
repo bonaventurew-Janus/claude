@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-17T10:44:16.989808+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-08-03-marketing-recruitment-rubric-screening-sync]
-related: [workable]
+sources: [2026-08-03-marketing-recruitment-rubric-screening-sync, sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md]
+related: [workable, 2026-08-03-marketing-recruitment-rubric-screening-sync]
 ---
 
 # Which scoring system becomes canonical for candidate assessment - Workable's built-in AI or the in-house rubric engine?

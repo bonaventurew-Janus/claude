@@ -31,6 +31,12 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 5a9cf1092ca12335
 reparse_requested: people-labels
+meeting_qa_at: 2026-11-27T13:15:58Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 8
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_score: 0.72
 digest_body_sha: 014b105b56f611fc
 ---
 

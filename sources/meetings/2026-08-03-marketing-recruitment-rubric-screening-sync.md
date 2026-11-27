@@ -28,6 +28,12 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8d76b13400eaea06
 related: [claude]
+meeting_qa_at: 2026-11-27T13:15:58Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 3
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_score: 0.62
 digest_body_sha: 20d6e8de1a9f52b8
 ---
 

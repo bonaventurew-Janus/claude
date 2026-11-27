@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority]
-related: []
+sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md]
+related: [2026-08-03-marketing-ceo-white-paper-website-hiring]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
