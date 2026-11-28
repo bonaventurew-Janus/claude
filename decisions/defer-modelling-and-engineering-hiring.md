@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
-related: [deploy-thailand-contingency, starhill]
+sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md]
+related: [deploy-thailand-contingency, starhill, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

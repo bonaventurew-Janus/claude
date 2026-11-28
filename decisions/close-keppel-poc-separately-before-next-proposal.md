@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
+sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md]
 related: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, keppel-poc, keppel]
 audience: department
 captured_by: bonaventure-wong

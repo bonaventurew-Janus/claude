@@ -3,7 +3,7 @@ type: person
 title: Stacy Pwc
 slug: stacy-pwc
 created: 2026-08-14
-updated: 2026-11-04
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: 2d4542f75b1ed1d6
+profile_at: 2026-11-28
+profile_body_sha: a502555764c126d1
+profile_inputs_sha: 4153716abe9e7104
 ---
 
 # Stacy Pwc
 
-## Role
+## Profile (kept current by janus-brain)
 
-External candidate for the second marketing position on Andrew Soane's team (the marketing hire alongside the existing senior search described in [[head-of-marketing-hire]]). No internal title or Janus-side role; she is a job candidate, not a teammate.
+External candidate for the second marketing position on Andrew Soane's team. As of 14 Aug 2026 she was employed at PwC and had withdrawn from the marketing hire pipeline. She has no Janus-side role.
 
-## Org / affiliation
+- **Role:** External marketing candidate (no Janus role) · PwC (external)
+- **Relationship to Janus Digital:** Candidate — Candidate for the second marketing position on Andrew Soane's team; discussed in the 14 Aug 2026 recruitment review; withdrawn from the pipeline as of that date
+- **Relevance:** Low — No longer in the marketing hire pipeline as of 14 Aug 2026, so she has no current role in Janus Digital's work.
+- **Works on:** [[head-of-marketing-hire]] (marketing hire pipeline)
+- **Latest interactions:**
+  - 2026-08-14 · recruitment meeting
 
-As of 2026-08-14, employed at [[pwc]].
-
-## What they do
-
-Status: no source material yet — populate when context grows.
-
-## Janus context
-
-As of 2026-08-14, Stacy was one of two candidates who withdrew from the marketing hire pipeline during the recruitment review covered in [[2026-08-14-recruitment-commercial-ceo-marketing-hires]]; the group recorded her withdrawal as driven by flexibility concerns (the other withdrawal, Helen, cited a Dubai relocation). The pipeline reset that followed reframed the open marketing role around AI tool fluency rather than seniority, but the meeting notes do not say whether that reframing had any bearing on her decision.
-
-## Related
-
-- [[head-of-marketing-hire]] — the marketing hire pipeline she was withdrawn from
-- [[pwc]] — her employer at the time of the candidacy
+_As of 2026-11-28, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

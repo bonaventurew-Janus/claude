@@ -3,7 +3,7 @@ type: person
 title: Dr Fu
 slug: dr-fu
 created: 2026-05-22
-updated: 2026-09-20
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,10 +12,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-28
+profile_body_sha: 003dd64276cfbc2c
+profile_inputs_sha: a152858971251c2f
 ---
 # Dr Fu
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+
+## Profile (kept current by janus-brain)
+
+External Singapore contact of Janus Digital, described in the sources as a prospective investor and potential client. The sources describe the person variously as a family office with Australian agricultural assets, a water-company investor, and a prospective building owner and foundation client. Joyce Woo handles the Singapore relationship; as of 10 Aug 2026 she was due to meet and qualify them.
+
+- **Role:** not stated in the sources · External — Singapore (family office / water company / building owner, as variously described in the sources)
+- **Relationship to Janus Digital:** External contact — Prospective Singapore investor and potential client; not a Janus teammate. Joyce Woo leads the contact for the Singapore effort.
+- **Relevance:** Medium — Named as a prospective investor in the Singapore raise and as a possible client, and listed as a meeting target for the Singapore trip.
+- **Works on:** [[singapore-market-entry]] (Singapore investor and client pipeline); [[christina-ong]] (named alongside as investor-side contact); [[guang]] (co-mentioned Singapore investor)
+- **Latest interactions:**
+  - 2026-08-10 · [[2026-08-10-singapore-investor-client-trip-planning|Singapore Investor and Client Trip Planning]] — listed as a prospective investor and potential client Joyce will meet and qualify
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
+  - 2026-07-27 · [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026]] — described as a prospective building owner and foundation client, with no response yet
+  - 2026-05-12 · [[2026-05-12-singapore-ceo|Singapore - CEO]] — listed as a prospective investor, a family office with Australian agricultural assets
+  - 2026-05-11 · [[2026-05-11-meetingdiscussion-with-jon-austin-online|Meeting/Discussion with Jon Austin - (Online)]]
+- **Open threads:**
+  - Joyce Woo to meet and qualify Dr Fu as a prospective investor and client during the Singapore trip ([[2026-08-10-singapore-investor-client-trip-planning]])
+  - No response from Dr Fu as of 27 Jul 2026 ([[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]])
+
+_As of 2026-11-28, from 9 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

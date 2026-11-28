@@ -2,7 +2,7 @@
 type: index
 title: "Unsorted"
 slug: area-unsorted
-created: 2026-11-27
+created: 2026-11-28
 generated_by: janus-brain
 ---
 
@@ -32,11 +32,11 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-persagy-janus-transition|Persagy Janus Transition]] (project) — 2 decisions · 16 meetings · 3 lessons · 1 outcomes — newest decision: Application-security fixes take priority over functional work in the next delivery (2026-10-20)
 - [[index/topics/topic-singapore-entity-setup|Singapore Entity Setup]] (project) — 15 meetings · 6 lessons · 1 outcomes
 - [[index/topics/topic-janus-fundraising|Janus Fundraising]] (project) — 16 meetings · 4 lessons
+- [[index/topics/topic-keppel-south-central-poc|Keppel South Central POC (Keppel)]] (project) — 1 decision · 14 meetings · 1 lesson — newest decision: Close the Keppel POC against the BCA Green Mark scorecard (2026-07-13)
 - [[index/topics/topic-head-of-marketing-hire|Head Of Marketing Hire]] (project) — 13 meetings · 2 lessons
-- [[index/topics/topic-keppel-south-central-poc|Keppel South Central POC (Keppel)]] (project) — 1 decision · 13 meetings · 1 lesson — newest decision: Close the Keppel POC against the BCA Green Mark scorecard (2026-07-13)
+- [[index/topics/topic-engineer-certification-programme|Engineer Certification Programme]] (project) — 1 question · 11 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-singapore-hiring|Singapore Hiring]] (project) — 14 meetings
 - [[index/topics/topic-singapore-market|Singapore Market]] (project) — 1 decision · 8 questions · 5 meetings — newest decision: Stop running on one market and get Andrew opening doors across Asia (2026-10-12)
-- [[index/topics/topic-engineer-certification-programme|Engineer Certification Programme]] (project) — 1 question · 10 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-janus-real-asset-intelligence|Janus Real Asset Intelligence]] (project) — 1 question · 7 meetings · 3 lessons · 1 brief · 1 pulse
 - [[index/topics/topic-accessify|Accessify]] (project) — 4 questions · 7 meetings · 1 outcomes
 - [[index/topics/topic-bim-digital-twin|Bim Digital Twin]] (project) — 1 decision · 10 meetings — newest decision: The development roadmap is the physics model, BIM digital twin, operations product and… (2026-11-24)
@@ -49,6 +49,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-keppel-singapore-poc|Keppel Singapore Poc]] (project) — 8 meetings · 1 lesson
 - [[index/topics/topic-keppel-south-central|Keppel South Central]] (project) — 5 questions · 4 meetings
 - [[index/topics/topic-ai-native-infrastructure|Ai Native Infrastructure]] (project) — 1 question · 7 meetings
+- [[index/topics/topic-department-federation|Department Federation]] (project) — 7 meetings · 1 outcomes
 - [[index/topics/topic-fairfax-proposal|Fairfax Proposal]] (project) — 1 question · 7 meetings
 - [[index/topics/topic-jll-technology-partnership|Jll Technology Partnership]] (project) — 1 question · 7 meetings
 - [[index/topics/topic-keppel-urban-solutions|Keppel Urban Solutions]] (project) — 1 question · 7 meetings
@@ -59,7 +60,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-adia-wanda-pitch|Adia Wanda Pitch]] (project) — 7 meetings
 - [[index/topics/topic-brand-pillars-message-house|Brand Pillars Message House]] (project) — 4 meetings · 1 lesson · 1 brief · 1 outcomes
 - [[index/topics/topic-cayman-holding-company-setup|Cayman Holding Company Setup]] (project) — 1 decision · 5 meetings · 1 outcomes — newest decision: Cayman Island Holding Company Setup (2026-06-09)
-- [[index/topics/topic-department-federation|Department Federation]] (project) — 6 meetings · 1 outcomes
 - [[index/topics/topic-iso-compliance|Iso Compliance]] (project) — 7 meetings
 - [[index/topics/topic-iso-programme|Iso Programme]] (project) — 1 question · 5 meetings · 1 brief
 - [[index/topics/topic-janus-digital-website|Janus Digital Website]] (project) — 5 meetings · 1 lesson · 1 outcomes

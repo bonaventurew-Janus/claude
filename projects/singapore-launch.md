@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-05-18-marketing-ceo, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md, 2026-05-18-townhall-beijing-term-sheet-data-rating, sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md]
-related: [2026-05-25-townhall-singapore-launch-ai-tooling, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-05-18-marketing-ceo, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md, 2026-05-18-townhall-beijing-term-sheet-data-rating, sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md, sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md]
+related: [2026-05-25-townhall-singapore-launch-ai-tooling, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-29-country-head-commercial-sg-second-interview]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

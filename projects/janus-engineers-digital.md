@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-06-04-catch-up-am]
-related: []
+sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-06-04-catch-up-am, sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md]
+related: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27

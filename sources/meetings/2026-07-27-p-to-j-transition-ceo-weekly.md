@@ -28,6 +28,12 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 3b812a654f4e248d
 related: [p-to-j-transition, persagy, keppel]
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_version: 1
+meeting_qa_blocked_count: 9
+meeting_qa_score: 0.82
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-11-28T08:14:13Z
 digest_body_sha: 97870cd5c12fccf0
 ---
 

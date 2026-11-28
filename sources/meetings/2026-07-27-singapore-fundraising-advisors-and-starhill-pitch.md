@@ -28,6 +28,12 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
 related: [starhill]
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
+meeting_qa_version: 1
+meeting_qa_blocked_count: 9
+meeting_qa_score: 0.8
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-11-28T08:14:13Z
 digest_body_sha: c3abb37e0398becb
 ---
 

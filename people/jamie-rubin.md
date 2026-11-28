@@ -3,7 +3,7 @@ type: person
 title: Jamie Rubin
 slug: jamie-rubin
 created: 2026-02-06
-updated: 2026-09-25
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,33 +12,32 @@ related: [round-hill-uk-poc, jamie-ruben]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: 3b9f9b4e8402a341
+profile_at: 2026-11-28
+profile_body_sha: 8a743d3d48fc64bd
+profile_inputs_sha: d57fb1e106dd186d
 ---
 
 # Jamie Rubin
 
-## Role
+## Profile (kept current by janus-brain)
 
-External investor-side contact, not a Janus employee, teammate, or vendor. One source (2026-07-14) describes him as a "next-generation Reuben principal" and names him as the nephew brought along to a [[reuben-brothers]] meeting — i.e. part of the next generation of the Reuben/Ruben family behind Reuben Brothers, the UK investment family Janus has been courting for its UK round. [[simon-ruben]] (recorded elsewhere as "David & Simon Ruben, UK market investors for Janus expansion") appears repeatedly alongside Jamie in these same meetings as a family/firm counterpart, which is consistent with — though the sources never state outright — an uncle/nephew or senior/junior-principal relationship within the same investment family.
+External contact on the Reuben family investment side, described in one source as a next-generation principal at Reuben Brothers. Janus has treated him as a prospective UK-market investor since March 2026; as of 17 Aug 2026 he was named as the single anchor investor the CEO preferred for the UK round, still in due diligence.
 
-## Context
+- **Role:** not stated in the sources · Reuben Brothers (family investment vehicle), per one source; not a Janus employee
+- **Relationship to Janus Digital:** Investor — Prospective UK-market investor and counterpart of [[bonaventure-wong]]'s UK investor track; appears alongside [[simon-ruben]] in the same meetings; no round recorded as closed as of 17 Aug 2026
+- **Relevance:** High — Named as the preferred anchor investor for the UK round, which the [[round-hill-uk-poc]] opportunity depends on.
+- **Works on:** [[reuben-brothers]] (family investment vehicle); [[round-hill-uk-poc]] (UK POC gated on UK investment); [[simon-ruben]] (recurring counterpart)
+- **Latest interactions:**
+  - 2026-08-17 · recruitment meeting
+  - 2026-08-17 · [[2026-08-17-townhall-uk-investor-tour-singapore-keppel|Company Townhall: UK Investor Tour and Singapore Keppel Push]]
+  - 2026-05-11 · [[2026-05-11-townhall|Townhall]]
+  - 2026-04-13 · [[2026-04-13-marketing-onboarding-go-to-market-strategy|Marketing Onboarding and Go-to-Market Strategy]] — mentioned as a Reuben principal in a pitch-coaching context
+  - 2026-04-01 · [[2026-04-01-uk-second-market-plan-singapore-funding-close|UK Second Market Plan and Singapore Funding Close]] — identified as the UK relationship for the second-market plan
+- **Open threads:**
+  - UK round: anchor investor path versus a syndicate of smaller cheques; status open as of 17 Aug 2026
+  - Planned day with Jamie Rubin and Simon to unlock the UK presence ([[round-hill-uk-poc]])
 
-As of 2026-09-25, Jamie Rubin surfaces across five sourced meetings, all UK-investor-track business development run by [[bonaventure-wong]]:
-
-- 2026-02-06: a UK meeting with Jamie Rubin is booked for 8 March, alongside an Omani royal delegation meeting and Joyce Woo's Singapore investor-percentage work.
-- 2026-03-05: he is one of the prospective UK-market investors (with Richard Livingston, the Duke of Westminster, and "Simon and David") the CEO planned to meet on a March 19 UK trip, timed to the UK market-entry spin-out.
-- 2026-05-11: a day with Jamie Rubin and Simon is planned for early June, tied to unlocking the UK presence the [[round-hill-uk-poc]] opportunity is gated on.
-- 2026-07-14: flagged as the "Reuben Brothers / Jamie" meeting, aimed at bringing Keppel in for retrofitting; the meeting's own related-entities note frames Jamie as "the target of the consultancy play" — i.e. someone Janus wants to sell technology/consultancy engagement to, not just raise capital from.
-- 2026-08-17 (two same-day townhall sources): the CEO's preferred path to close the UK round "next month" is a single anchor investor, named as Jamie Rubin, still in due diligence at that point; the alternative under consideration was a syndicate of smaller (~$1m) cheques with a staged 25% exit. Neither source records the round as closed — status was open as of that date.
-
-No source states a formal title, firm name, or investment mandate for Jamie personally; he is consistently referenced by name only, in the context of the family/firm relationship above.
-
-## Related
-
-- Vendor: [[reuben-brothers]] — the family investment vehicle Janus has been courting for UK capital; Jamie is described as a next-generation principal there
-- Person: [[simon-ruben]] — recurring counterpart in the same meetings; sourced elsewhere as part of "David & Simon Ruben," the Reuben Brothers' UK investors — likely the same family as Jamie, not confirmed as uncle/nephew by any single source
-- Project: [[round-hill-uk-poc]] — UK POC gated on Janus securing UK investment/presence; a day with Jamie Rubin (and Simon) was planned as a step toward that
-- Person: [[jamie-ruben]] — duplicate stub (alternate ASR spelling of the same individual); should be merged/redirected here
+_As of 2026-11-28, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

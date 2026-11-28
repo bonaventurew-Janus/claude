@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-10-01-singapore-market-entry-advisory-meeting, sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md]
-related: [2026-10-01-singapore-market-entry-advisory-meeting]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-10-01-singapore-market-entry-advisory-meeting, sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md, sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md]
+related: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-07-16-country-head-commercial-sg-first-interview]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
