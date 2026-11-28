@@ -3,7 +3,7 @@ type: person
 title: Damian Rubin
 slug: damian-rubin
 created: 2026-07-31
-updated: 2026-09-30
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 14f397ec6a10e3bb
+profile_at: 2026-11-28
+profile_body_sha: 97fb4c204bdf0fe2
+profile_inputs_sha: 57e236c09c588132
 ---
 
 # Damian Rubin
 
-## Role
+## Profile (kept current by janus-brain)
 
-Not stated. Damian Rubin appears only once in the vault: as a single name inside a list of people Bonaventure Wong reported meeting during "his London week" (as of 2026-07-31). No title, team, or department is given.
+External contact whom Bonaventure Wong reported meeting during a London trip (as of 31 Jul 2026). His role and employer are not stated in the vault, and the source may or may not describe him as the Paul Smith chairman.
 
-## Org / affiliation
+- **Role:** not stated in the sources · not stated in the sources (affiliation unconfirmed)
+- **Relationship to Janus Digital:** External contact — Met once during Bonaventure Wong's London week, as of 31 Jul 2026; no confirmed employer, role or follow-up recorded
+- **Relevance:** Low — Named once among UK/Europe investor-courtship meetings, with no recorded ask, outcome or next step.
+- **Works on:** [[janus-uk-market-entry]] (UK/Europe outreach context only)
+- **Latest interactions:**
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
 
-Unconfirmed. The one source lists him in the same breath as [[richard-livingston]], "the Paul Smith chairman," and Round Hill's CIO. It is not established from the source whether "the Paul Smith chairman" describes Damian Rubin himself (i.e. he chairs the Paul Smith fashion brand) or is a separate, unnamed fourth person in the list — the source punctuation supports either reading. No "Paul Smith" or similar organization entity exists elsewhere in the vault to cross-check against, so no affiliation is asserted here.
-
-## What they do
-
-No source material describes his responsibilities, ownership areas, or decision authority.
-
-## Janus context
-
-As of 2026-07-31, Damian Rubin was one of the people Bonaventure Wong met during a London trip, reported to Joyce Woo alongside [[richard-livingston]] (who signalled a possible GBP 50 million deployment if he can "hold Europe"), the Paul Smith chairman, and Round Hill's CIO. That London week sits inside Janus's broader UK/Europe investor-courtship effort — the same effort in which Richard Livingston is tracked as a prospective local-entity partner/investor for [[janus-uk-market-entry]]. No outcome, follow-up, or specific ask tied to Damian Rubin is recorded; this is an external contact met once, with no confirmed employer, role, or next step.
-
-## Related
-
-- [[richard-livingston]] — named in the same London-week meeting list, in the context of UK/Europe investor courtship
+_As of 2026-11-28, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

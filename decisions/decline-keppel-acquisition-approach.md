@@ -6,8 +6,8 @@ created: 2026-06-26
 updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-26-peter-sawaqed-investor-legal-hire-call]
-related: [keppel-poc, keppel]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-26-peter-sawaqed-investor-legal-hire-call, sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md]
+related: [keppel-poc, keppel, 2026-07-14-cto-checkin-keppel-poc-market-priorities]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

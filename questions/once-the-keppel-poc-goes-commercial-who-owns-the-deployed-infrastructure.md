@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-22T08:15:48.081731+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities]
-related: [keppel-poc, keppel]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md]
+related: [keppel-poc, keppel, 2026-07-14-cto-checkin-keppel-poc-market-priorities]
 ---
 
 # Once the Keppel POC goes commercial, who owns the deployed infrastructure — Janus, Keppel, or the asset owner/operator?

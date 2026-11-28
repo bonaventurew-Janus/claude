@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-06-10-janus-obsidian-ai-architecture, 2026-10-22-meet-great-janus-digital-uk, 2026-10-19-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-06-10-janus-obsidian-ai-architecture, 2026-10-22-meet-great-janus-digital-uk, 2026-10-19-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md]
+related: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

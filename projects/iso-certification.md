@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-11-24-pag-rfp-discussion]
-related: []
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-11-24-pag-rfp-discussion, sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md]
+related: [2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27

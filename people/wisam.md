@@ -3,7 +3,7 @@ type: person
 title: Wisam
 slug: wisam
 created: 2026-07-10
-updated: 2026-09-24
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,33 +14,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 039de968ca74ca4d
+profile_at: 2026-11-28
+profile_body_sha: 348175abc34fb990
+profile_inputs_sha: 400babbd18b4ec11
 ---
 
 # Wisam
 
-## Role
+## Profile (kept current by janus-brain)
 
-Not stated in sources. Per the 2026-08-11 CTO update meeting, Wisam "is not on the roster," i.e. not listed as Janus staff, though the exact nature of the relationship (contractor, vendor-side contact, or informal collaborator) is not given.
+Contact supporting Janus Digital's Singapore market-entry logistics, mainly event and roundtable planning. As of July 2026 works on roundtable logistics with [[joyce-woo]] over Slack and is expected to execute the Artemis Grill booking for the Q4 Singapore event. As of 11 Aug 2026 is named, with [[sunshine-v]], as a Slack-reachable contact for the travel and expense policy.
 
-## Org / affiliation
+- **Role:** not stated in the sources · not stated in the sources (not on the Janus roster as of 11 Aug 2026)
+- **Relationship to Janus Digital:** External contact — Non-roster contact on the Singapore track; the exact arrangement (contractor, vendor-side or informal collaborator) is not stated in the sources
+- **Relevance:** Medium — Handles Singapore event and roundtable logistics, including the Artemis Grill booking for the Q4 event.
+- **Works on:** [[september-singapore-event]] (Singapore event planning); [[artemis-grill]] (venue booking)
+- **Latest interactions:**
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
+  - 2026-07-10 · [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]]
+  - 2026-05-12 · [[2026-05-12-finance|Finance Budget, Headcount & Capital Raise Review]]
+- **Open threads:**
+  - Written confirmation of the verbal green light for the Artemis Grill booking (as of 31 Jul 2026) ([[artemis-grill]])
 
-Unknown / not stated in sources.
-
-## What they do
-
-As of 2026-07-10, works Singapore roundtable logistics with [[joyce-woo]] over Slack, including recording setup. As of 2026-07-31, gave a verbal (not yet written) green light for booking Artemis Grill for the Q4 Singapore event, with the physical booking likely to be executed by Wisam. As of 2026-08-11, named alongside [[sunshine-v]] in HR as a Slack-reachable contact for Janus's travel and expense policy.
-
-## Janus context
-
-External or non-roster contact supporting Singapore market-entry logistics — event/roundtable planning and, jointly with HR, the travel and expense policy. Appears across three 2026 Singapore-track meetings (2026-07-10 CEO SG weekly roundtable, 2026-07-31 Singapore funding round/Keppel POC transition, 2026-08-11 CTO update).
-
-## Related
-
-- [[joyce-woo]]
-- [[artemis-grill]]
-- [[sunshine-v]]
-- [[september-singapore-event]]
+_As of 2026-11-28, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

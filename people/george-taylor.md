@@ -3,7 +3,7 @@ type: person
 title: George Taylor
 slug: george-taylor
 created: 2026-08-12
-updated: 2026-09-20
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,10 +15,34 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-28
+profile_body_sha: 423dab3b2d956732
+profile_inputs_sha: ab1cfcde69c9371d
 ---
 # George Taylor
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+
+## Profile (kept current by janus-brain)
+
+Head of investment banking at Morgan Stanley and an external adviser to Janus Digital. On 12 Aug 2026 he held a call with Bonaventure Wong on Janus's valuation, capital raising and IPO roadmap, and he is a route into Morgan Stanley's Asian family-office and real-estate investor network.
+
+- **Role:** Head of investment banking · Morgan Stanley
+- **Relationship to Janus Digital:** Advisor — External banker at [[morgan-stanley]], not a Janus employee; introduced to Bonaventure Wong by [[william-aitken]] (ACRS Capital)
+- **Relevance:** Medium — Advises on Janus's valuation and IPO roadmap and can connect Janus to Morgan Stanley's Asian family-office investors, and he has asked to be introduced to Persegi's Beijing leadership.
+- **Works on:** [[morgan-stanley]] (valuation and IPO advice); [[keppel]] (anchor shareholder candidate); [[persegi]] (Hong Kong IPO interest)
+- **Latest interactions:**
+  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — Planned Monday dinner near the Strand with him and Ewan Venters, as a route into the Crown Estate
+  - 2026-07-17 · [[2026-07-17-singapore-weekly-meeting|Singapore weekly Meeting]] — Noted as involved (IB) in the institutional/PE channel
+  - 2026-07-13 · [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners|Townhall: Morgan Stanley PE Partnership and New Joiners]]
+  - 2026-07-13 · [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026]]
+  - 2026-07-10 · [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]]
+- **Open threads:**
+  - He committed to convening a call with Kara Lee (head of real estate and hotels at Morgan Stanley) to map Asian family-office investor candidates (as of 12 Aug 2026) ([[kara-lee]])
+  - He asked to be personally introduced to Persegi's Beijing leadership; Bonaventure planned to connect him with Stanley Wang ([[persegi]])
+  - He has expressed interest in Morgan Stanley advising on Persegi's planned Hong Kong IPO ([[persegi]])
+
+_As of 2026-11-28, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

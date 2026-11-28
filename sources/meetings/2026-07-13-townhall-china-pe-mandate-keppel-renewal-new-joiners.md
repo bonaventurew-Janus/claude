@@ -6,36 +6,43 @@ slug: 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners
 created: 2026-07-13
 recorded_at: "2026-07-13T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, emma-mccall, jon-austin, matthew-s, henry-m, matthew-lai, sunshine-v, wissam-e, spike-z, dhyey-m, jdg-cr03]
+attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, unidentified-emma, unidentified-jona, matthew-s, henry-m, matthew-lai, sunshine-v, wissam-e, spike-z, dhyey-m, jdg-cr03]
 duration_min: 48
 fireflies_id: 01KWTBKH6K5VQ8GS16W22VP4CG
 fireflies_url: "https://app.fireflies.ai/view/01KWTBKH6K5VQ8GS16W22VP4CG"
-alternate_fireflies_ids: [01KXD1DQVJPMPMHPNHAV7TP1M9]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T13:18:06Z"
+parsed_at: "2026-11-28T13:29:52Z"
 parser_version: 6
-page_layout: 2
+page_layout: 5
 summary: Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update
 topics: [china pe mandate, wanda portfolio, keppel poc renewal, new joiner onboarding, singapore launch, sovereign fund lps, recruitment, morgan stanley pe partnership]
 decisions: [janus-leads-china-pe-mandate-sister-company-subcontracts, sell-client-owned-platform-powered-by-janus, partner-with-ex-morgan-stanley-apac-pe-team, engage-peter-sawat-as-legal-support]
 action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
+alternate_fireflies_ids: [01KXD1DQVJPMPMHPNHAV7TP1M9]
 people_review: pending
-speaker_resolution: inferred
-people_binding_sha: e571810881ceed18
-related: [keppel]
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-emma, unidentified-jona]
+people_binding_sha: 8291b9eda33d0b72
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_count: 7
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
+meeting_qa_at: 2026-11-28T13:14:11Z
+meeting_qa_score: 0.8
+meeting_qa_version: 1
 reparse_requested: people-labels
-digest_body_sha: cf43467a277201a9
+digest_body_sha: 83799f49c1f73d7e
+related: [keppel]
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026
 
-**Source:** Fireflies recording, 48 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[jehad-altoutou|Jehad Altoutou]], [[andrew-soane|Andrew Soane]], [[emma-mccall|Emma McCall]], [[jon-austin|Jona]], [[matthew-s|matthews@janusd.com]], [[henry-m|henrym@janusd.com]], [[matthew-lai|matthewl@janusd.com]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[spike-z|spikez@janusd.com]], [[dhyey-m|Dhyey Mehta]] and [[jdg-cr03|jdg-cr03@janusd.com]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 48 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[jehad-altoutou|Jehad Altoutou]], [[andrew-soane|Andrew Soane]], Unidentified speaker (unconfirmed: Emma McCall), Unidentified speaker (unconfirmed: Jona), [[matthew-s|matthews@janusd.com]], [[henry-m|henrym@janusd.com]], [[matthew-lai|matthewl@janusd.com]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[spike-z|spikez@janusd.com]], [[dhyey-m|Dhyey Mehta]] and [[jdg-cr03|jdg-cr03@janusd.com]]. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -47,18 +54,32 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - **Sell the client's own platform powered by Janus, not a Janus vendor product.** Keppel and Wanda engagements are positioned as the client's own platform powered by Janus, with Janus absorbing the technology responsibility rather than selling a vendor product. See sell-client-owned-platform-powered-by-janus.
 - **Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company.** Janus will work with the Morgan Stanley Asia-Pac private equity team that has just exited as a new private equity company, giving them the technology and platform while they open Asia-Pac family and institutional doors for Janus. See partner-with-ex-morgan-stanley-apac-pe-team.
 - **Bring on Peter Sawat for legal support.** Janus is taking on Peter Sawat, formerly global head of legal at Mubadala, to provide legal support on the institutional and private equity engagements, with only minor engagement details left to finalise. Not fully settled. See engage-peter-sawat-as-legal-support.
-- **Position engagements as the client's own platform, powered by Janus.** Janus will not be positioned as a vendor to Keppel and Wonder; each engagement is sold as the client's own platform, powered by Janus. Not fully settled. See client-owned-platform-powered-by-janus.
-- **Build the platform front end the same way as the live demos.** The dynamically generated, standalone demo approach used in the Wonder pitch becomes how Janus builds its platform front end, with the front end treated as interchangeable. Not fully settled. See live-generated-demos-as-platform-front-end-approach.
 
-## This week
+## Action items
 
-- [ ] **Source senior candidate referrals from incoming C-suite hires' networks.** Bonaventure argued that the budget AI frees up should be recycled into the best team in the world, and that every senior arrival brings a network Janus has not tapped, with the talent pool improving with each C-suite hire. Owner: Matthew Castro Da Silva.
-- [ ] **Finalise Peter Sawat's legal engagement terms.** The China PE mandate starts with an NDA and then a commercial and legal structure with a sovereign-LP-backed private equity owner, so the legal capability has to be in place before those documents move. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- **Get the NDA in place as the opening step of the China private equity engagement.** Owner: the team.
+### This week
+
+- [ ] **Source senior candidate referrals from incoming C-suite hires' networks.** Owner: Matthew Castro Da Silva. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The CEO's position is that AI-freed budget should be recycled into top talent and that every incoming C-suite hire brings an untapped network. Referral sourcing from those networks is treated as the highest-yield channel as Janus scales toward ten markets.
+  - Definition of done: A referral list exists naming candidates sourced from each incoming C-suite hire's network, with an owner and a next contact step per name.
+  - Depends / related: Depends on incoming C-suite hires making introductions, HR (Theresa Wong) for process, and the CEO for approval to approach senior names. Related to the Janus Digital hiring plan and Singapore hiring.
+  - Owner reasoning: Direct delegation by name from the CEO to Matthew Castro Da Silva, the talent acquisition specialist who introduced himself in the same meeting. assignee_slug is null only because he is not yet on the departments.yaml roster (first day); his vault person page is matthew-s.
+  - Parent task: janus-digital-hiring-plan
+  - Related existing tasks: Janus Digital hiring plan, Singapore hiring
+  - Search terms: candidate referrals, c-suite network, talent acquisition, Matthew Castro Da Silva, executive sourcing
+  - Evidence: So, Matthew, pick their brains and say, who else can we, within your lifeline of so many years, we can look at
+- [ ] **Finalise Peter Sawat's legal engagement terms.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: The China private equity mandate begins with an NDA and then a commercial and legal structure with a sovereign-LP-backed owner. Peter Sawat, formerly global head of legal at Mubadala, is the intended legal support and only minor engagement details remain open.
+  - Definition of done: Peter Sawat's engagement terms are agreed and he is formally engaged, able to act on the NDA and the China commercial structure.
+  - Depends / related: Depends on Peter Sawat and on the timing of the China PE NDA. Related to the Singapore market launch legal workstream and the Mubadala relationship.
+  - Owner reasoning: First-person commitment: Bonaventure says he has taken Peter on and that 'we' are finalising the remaining details. No one else is named as handling the engagement, so ownership sits with the CEO by default rather than by explicit assignment.
+  - Search terms: Peter Sawat, legal engagement, Mubadala legal, NDA, counsel onboarding
+  - Evidence: We're just finalizing some smaller details, but it'll be very, very good for him to kind of support us legally
+- **Get the NDA in place as the opening step of the China private equity engagement.** Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Hold the next discussion with the acquired management company's newly installed CFO and CCO, which the private equity owner has agreed to open up. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Work out a travel schedule to meet Joyce Woo and the other new joiners in person, and keep building the platform plan before shifting to execution. Owner: [[jon-austin|Jona]].
+- Work out a travel schedule to meet Joyce Woo and the other new joiners in person, and keep building the platform plan before shifting to execution. Owner: not confirmed. Raised by an unconfirmed speaker.
 
-## Longer horizon
+### Longer horizon
 
 - The China mall-portfolio transformation is scoped by the client as a two-to-three-year journey from reporting and business-process digitisation through automation to AI; Bonaventure believes the right counterpart team can compress it well below that. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Presence in roughly ten countries is the target operating footprint, because the clients Janus is winning are global rather than single-region and each presence unlocks another market to approach. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -67,13 +88,13 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - The client offering evolves toward bespoke learning built for each client's own employees and teams, on top of a knowledge base the AI keeps improving with a human in the loop to fine-tune it. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Internally the aim is to stop using third-party SaaS platforms altogether, replacing them with the company's own knowledge base and generated artefacts such as per-market investment decks. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - The eventual product line is AI agent services for private equity and fund delivery, aimed at the point where funds exit their assets. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Use Peter's Mubadala relationship to open a Mubadala engagement covering not only better management of assets, buildings and properties but ground-up transformation of internal processes and the tech stack. Owner: not confirmed. Horizon: quarter.
-- Build presence in roughly ten countries so Janus can serve global institutional clients instead of bringing them in without local coverage. Owner: not confirmed. Horizon: year.
-- Standardise on a client operating model where the client team stays thin and nimble, Janus carries the tech responsibility and workload as the AI-native partner, and the goal is client revenue growth without added headcount. Owner: not confirmed.
-- Take Wonder from manual and digitised processes (forms and PDFs) straight to an ingested memory plus AI model spanning every asset and person, rather than selling automation of the existing workflow. Owner: not confirmed. Horizon: quarter.
-- **Keep the client base focused on LP-scale institutions.** Sovereign wealth funds, pensions and infrastructure funds - and stay out of the small-client segment entirely. Owner: not confirmed.
 
-## Context
+## Blockers
+
+- Janus can open doors with global clients faster than it can establish local presence and people in their markets, which is why China execution had to be subcontracted to the sister company ('peasants' is a mistranscription of 'presence'). Blocks [[janus-global-expansion]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- A set of back-end issues around sensitivity has to be worked out before the discussion with the acquired company's CFO and CCO can go far, and Bonaventure has explicitly deferred it. Blocks [[wanda-poc]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - A private equity buyer acquired the management business and part of the asset itself from the sister company's long-standing China client, removed the incumbent CFO and CCO and imported replacements from other markets and industries, and is now re-screening every pre-handover vendor for leakage and for alternatives — which is exactly the opening Janus stepped into. (Bonaventure Wong)
 - The acquired management company manages over 500 shopping malls in China and Janus already has a PoC running with it, which is what made Janus credible as the new vendor on the transformation project. (Bonaventure Wong)
@@ -88,15 +109,6 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - Morgan Stanley's entire Asia-Pac private equity team exited and approached Janus about raising money in the Middle East; its leader ran Asia-Pac private equity for thirty years, and George Taylor, Morgan Stanley's Asia-Pac head of investment banking and a 38-year veteran, is supporting the process. (Bonaventure Wong)
 - The China sister company has built its own version of Janus's knowledge-base platform, and Henry M — who worked there previously — is the bridge between the two, working with Jon Austin's team on per-market deployments that are locally independent and completely decoupled. (Bonaventure Wong, not certain)
 - Bonaventure now generates market-specific investment decks on demand from the accumulated knowledge base and reports it also makes his email responses more detailed; the pattern is heavy work at the start followed by a fast payoff. (Bonaventure Wong, not certain)
-- **Blocked.** Janus can open doors with global clients faster than it can establish local presence and people in their markets, which is why China execution had to be subcontracted to the sister company ('peasants' is a mistranscription of 'presence'). Blocks [[janus-global-expansion]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** A set of back-end issues around sensitivity has to be worked out before the discussion with the acquired company's CFO and CCO can go far, and Bonaventure has explicitly deferred it. Blocks [[wanda-poc]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Keppel has renewed/extended the PoC from a legal perspective and invited Janus to the next step of opening up its portfolio, moving the relationship toward an on-the-ground commercial engagement. (speaker not confirmed)
-- Peter, head of Mubadala Legal globally with 15-20 years there and experience with Temasek, has come on board and is now based in Malaysia; he is expected to introduce Janus into Mubadala, and the engagement starts with an NDA. (speaker not confirmed, not certain)
-- **Janus is engaging two clients adjacent to the LP universe.** Sovereign funds, pensions and infrastructure funds described as the largest in the world - having deliberately left the small-client segment. (speaker not confirmed, not certain)
-- **Janus can now generate a dynamic, live, standalone client demo inside the meeting itself.** Bonaventure built the Wonder dashboard mock-up this way and showed asset values changing live - replacing a cycle that previously took two to three weeks of going back to developers before returning to the client. (speaker not confirmed)
-- **Wonder said it does not need the information in real time.** What it actually wants is new KPIs beyond its current 1-2% baseline improvement, and Janus's answer was to take as much data as possible and find the correlations. (speaker not confirmed, not certain)
-- Janus can bring these global clients but has no local presence in their markets, which makes country coverage rather than demand the current expansion constraint. (speaker not confirmed, not certain)
-- Janus cannot capture the roughly 30% upside its clients see, even though those clients are rethinking how they operate and how they pitch to their LPs over the next five to ten years on the back of this transformation. (speaker not confirmed, not certain)
 
 ## Open questions
 
@@ -104,13 +116,17 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - How can Janus participate in the private equity owner's roughly 30 percent upside rather than earning fees alone? (Bonaventure Wong)
 - Is the UAE a viable base for growing technical headcount, or should technical hiring move to the markets where Janus has presence? (Bonaventure Wong)
 - Who fills the chief commercial officer role, and should it be based in Singapore? (Bonaventure Wong)
-- What commercial relationship and term should Janus structure with Keppel once the renewed PoC moves to execution on the ground? (speaker not confirmed)
-- Who engages Keppel on the ground for the post-PoC phase, and what has to be lined up before the portfolio conversation? (speaker not confirmed)
-- What back-end architecture and data-sensitivity handling does Janus need before running institutional client data at scale? (speaker not confirmed)
 
-## Transcript
+## Topics
 
-Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KWTBKH6K5VQ8GS16W22VP4CG).
+- china pe mandate
+- wanda portfolio
+- keppel poc renewal
+- new joiner onboarding
+- singapore launch
+- sovereign fund lps
+- recruitment
+- morgan stanley pe partnership
 
 ## Related
 
@@ -132,7 +148,6 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Person: [[peter-sawat]] — former global head of legal at Mubadala, being taken on for legal support; not present
 - Person: [[george-taylor]] — Morgan Stanley Asia-Pac head of investment banking supporting the PE partnership; not present
 - Person: [[joyce-woo]] — named as the Keppel engagement counterpart and the person Jon Austin will meet in Singapore
-- Vendor: [[wonder]] — dashboard mock-up pitched to them; KPI and leapfrog-from-PDF discussion
 
 ## Tool mentions
 
@@ -145,8 +160,13 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
-- Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
-- Jona: inferred from context; currently `jon-austin`. Email jona@janusd.com is on no person page; jon-austin is the parser's choice.
+- Emma McCall: not identified. Curator/QA override: Fireflies labels him 'Jon Austin' and he introduces himself as John. jon-austin, john-austin, jono-austin and jono all exist, and the email is jona@. Curator should pick the canonical page before he i.
+- Jona: not identified. Curator/QA override: Fireflies labels him 'Jon Austin' and he introduces himself as John. jon-austin, john-austin, jono-austin and jono all exist, and the email is jona@. Curator should pick the canonical page before he i.
 - spikez@janusd.com: inferred from context; currently `spike-z`. Email spikez@janusd.com is on no person page; spike-z is the parser's choice.
+- Unattributed until confirmed: 2 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Transcript
+
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KWTBKH6K5VQ8GS16W22VP4CG).

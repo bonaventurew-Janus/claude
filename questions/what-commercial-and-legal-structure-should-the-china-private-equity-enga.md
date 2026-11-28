@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-17T10:44:15.321310+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
-related: []
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md]
+related: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 ---
 
 # What commercial and legal structure should the China private equity engagement take, covering execution responsibility and Janus's place in the owner's long-term strategy?

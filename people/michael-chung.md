@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
+sources: [sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-16-sit-nus-university-partnership-strategy]
 related: [endura, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
@@ -48,6 +48,8 @@ External contact; first seen in [[2026-10-29-janus-digital-korea-bonaventure-won
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
+- [[2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
+  - Evidence: ng that day with Andrew Hawkyard's partner. The first recorded Korea call is 29 Oct, with Michael Chung of Endura, and it does not date an earlier meeting. | | Andrew Hawkyard's pa
 
 ---
 

@@ -3,7 +3,7 @@ type: person
 title: Charles
 slug: charles
 created: 2026-02-19
-updated: 2026-09-20
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,8 +12,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-28
+profile_body_sha: 98f2d3688bda83b8
+profile_inputs_sha: 52d9e8ab4386bd5d
 ---
 # Charles
+
+## Profile (kept current by janus-brain)
+
+External contact known by first name only. As of July 2026 he facilitated an informal meeting in Bali between William and private-equity contacts. A separate February 2026 mention of a 'Charles' to approach Swedish family offices may or may not be the same person.
+
+- **Role:** not stated in the sources · not stated in the sources (external to Janus Digital)
+- **Relationship to Janus Digital:** External contact — External facilitator for the institutional/PE channel; no surname, employer or Janus role stated. Possibly two different people named Charles.
+- **Relevance:** Low — Facilitated one informal Bali meeting in the institutional/PE channel in July 2026; no ongoing role is stated.
+- **Latest interactions:**
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
+  - 2026-07-17 · [[2026-07-17-singapore-weekly-meeting|Singapore weekly Meeting]] — reported that Charles facilitated the informal Bali meeting with PE contacts
+  - 2026-07-16 · recruitment meeting
+- **Open threads:**
+  - Whether the Charles proposed for Swedish family-office outreach (Feb 2026) is the same person as the Bali facilitator is not established; no commitment had been made.
+
+_As of 2026-11-28, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

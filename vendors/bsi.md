@@ -6,8 +6,8 @@ created: 2026-07-15
 updated: 2026-09-26
 status: active
 confidence: low
-sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
-related: []
+sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md]
+related: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

@@ -3,7 +3,7 @@ type: person
 title: John Cto
 slug: john-cto
 created: 2026-07-10
-updated: 2026-09-27
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,39 +14,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: e4a44cc971630b57
+profile_at: 2026-11-28
+profile_body_sha: d89f0bc0477635c7
+profile_inputs_sha: 69e2d6cc1b92df04
 ---
 
 # John Cto
 
-## Role
+## Profile (kept current by janus-brain)
 
-John is a newly-started Chief Technology Officer, based in Australia. As of 2026-08-03, he sits on the technical/infrastructure side of Janus's operations, distinct from the "CEO side" of the Persagy-to-Janus transition team. His surname is not stated in any available source.
+Newly started Chief Technology Officer at Janus Digital, based in Australia (as of 10 Jul 2026). He is the sign-off point for Janus's own cloud infrastructure and delivery choices during the Persagy-to-Janus transition, including the test environment, phase-two hardening for Singapore and AWS spend decisions. His surname is not stated in the sources.
 
-## Org / affiliation
+- **Role:** Chief Technology Officer · Janus Digital — technology / infrastructure
+- **Relationship to Janus Digital:** Employee — Janus CTO based in Australia; treated as internal by the CEO side ([[bonaventure-wong]]); identity inferred from first name only; described as newly started on 10 Jul 2026
+- **Relevance:** High — Infrastructure counterpart who must agree the test environment, Singapore hardening scope and cloud-commitment choices in the P-to-J transition.
+- **Works on:** [[p-to-j-transition]] (transition programme counterpart); janus-takes-over-gen6-production-environment (test environment and hardening work); [[self-built-monitoring-instead-of-aws-cloudwatch]] (proposed the CloudWatch trial); [[no-upfront-payment-on-cloud-commitment-plans]] (to validate savings-plan options)
+- **Latest interactions:**
+  - 2026-08-03 · [[2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — infrastructure decisions to be checked with him
+  - 2026-07-20 · [[2026-07-20-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]]
+  - 2026-07-10 · [[2026-07-10-finance-budget-entity-structure-review|Finance Budget and Entity Structure Review]] — listed as newly started CTO in Australia
+  - 2026-06-01 · [[2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]]
+- **Open threads:**
+  - Agree the design of a dedicated test environment with Rosa Wu (none exists; changes go straight to production) ([[2026-08-03-p-to-j-transition-ceo-weekly-meeting]])
+  - Confirm scope and timing of the phase-two hardening and cloud-optimisation list for Singapore, to be sent by Rosa Wu ([[2026-08-03-p-to-j-transition-ceo-weekly-meeting]])
+  - Validate any no-upfront AWS savings-plan option before it is committed ([[no-upfront-payment-on-cloud-commitment-plans]])
 
-All three sources treat him as internal to Janus rather than a client or partner contact: Rosa Wu (infrastructure) needs to align internally with him on Janus's own AWS environment and delivery plans, and the CEO side (Bonaventure Wong) asks that infrastructure decisions be "checked with John first" — consistent with an internal reporting line rather than an external counterparty. No employer other than Janus is named in the evidence.
-
-## What they do
-
-He holds decision authority over Janus's cloud infrastructure and delivery choices: he must agree the design of a dedicated test environment (Janus currently has none — everything is deployed straight to production), he reviews and confirms scope/timing for phase-two system hardening and cloud optimisation work for Singapore, and he proposed switching on AWS CloudWatch for monitoring. He is also the person consulted before committing to any AWS savings-plan spend.
-
-## Janus context
-
-As of 2026-07-20 through 2026-08-03, John appears repeatedly in the weekly Persagy-to-Janus transition reviews as the counterpart Rosa Wu (infrastructure) must get sign-off from:
-- Rosa needs to agree the test-environment build with him (no test environment currently exists; changes go straight to production).
-- Rosa is to send him the phase-two hardening and cloud-optimisation list for Singapore for his confirmation.
-- He proposed the short-lived AWS CloudWatch monitoring trial (~US$300 spend before it was cancelled in favour of a self-built, Slack-wired monitoring stack), and Bonaventure Wong asked that any no-upfront AWS savings-plan option be validated with him before committing.
-In the 2026-07-10 finance/entity-structure review, he is separately confirmed as "newly started CTO based in Australia," with the note that his identity is inferred from first name only — the strongest identity caveat in the evidence.
-
-## Related
-
-- [[rosa-wu]] — infrastructure lead who must align with John on the test environment and Singapore hardening plan
-- [[bonaventure-wong]] — CEO-side sponsor who requires cloud-spend decisions to be checked with John
-- [[self-built-monitoring-instead-of-aws-cloudwatch]] — decision replacing the CloudWatch trial John proposed
-- [[no-upfront-payment-on-cloud-commitment-plans]] — savings-plan constraint John is to validate
-- janus-takes-over-gen6-production-environment — the infrastructure takeover his test-environment and hardening work depends on
-- [[p-to-j-transition]] — the wider Persagy-to-Janus transition programme in which all of the above sits
+_As of 2026-11-28, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -3,7 +3,7 @@ type: person
 title: Sammy Keppel
 slug: sammy-keppel
 created: 2026-07-31
-updated: 2026-09-26
+updated: 2026-11-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,9 +15,32 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
 stub_fill_body_sha: bf48ef72015053e0
+profile_at: 2026-11-28
+profile_body_sha: d4fb8cc09ba70cc6
+profile_inputs_sha: c9de6aa6184e5045
 ---
 
 # Sammy Keppel
+
+## Profile (kept current by janus-brain)
+
+Shanghai-based legacy contact at Keppel (client side, not a Janus employee). He has handled the paperwork for the original Keppel proof of concept by email, including the closure email recording the extension and the extension request. As of 3 Aug 2026, Janus is routing higher-level Keppel commercial and contract matters through the Singapore-based Keppel contacts instead.
+
+- **Role:** not stated in the sources · Keppel (Shanghai-based legacy contact)
+- **Relationship to Janus Digital:** Client — Keppel-side correspondent on the original POC; Janus contact is [[rosa-wu]]; attended the 25 Jun 2026 Keppel partnership introduction
+- **Relevance:** Low — He is the legacy email contact for the original Keppel POC closure and extension paperwork, while contract transfer and extension re-issue run through [[brian-keppel]] and [[joyce-woo]].
+- **Works on:** [[keppel-poc]] (original POC closure paperwork); [[keppel-poc-extension]] (requested the extension by email); [[keppel]] (client organisation)
+- **Latest interactions:**
+  - 2026-08-03 · [[2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — kept out of the Keppel contract transfer conversation at this stage
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
+  - 2026-07-20 · [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|CEO Day: Prime Radiant Enrolment, IT Ops and Keppel]] — to send the POC closure email confirming the extension
+  - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]] — attended the Keppel partnership introduction
+  - 2026-05-25 · [[2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Keppel-side contact scheduling the workshop and reporting its content upward
+- **Open threads:**
+  - Keppel POC extension to be re-issued by Keppel Singapore to Janus Digital Singapore instead of by him; Joyce Woo to email Brian Keppel
+  - Keppel contract transfer runs through Joyce Woo and Brian Keppel, not him ([[route-keppel-contract-transfer-through-joyce-and-brian]])
+
+_As of 2026-11-28, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

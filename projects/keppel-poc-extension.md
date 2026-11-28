@@ -7,8 +7,8 @@ updated: 2026-07-31
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief, 2026-11-23-ceo-roundtable, sources/meetings/2026-11-23-ceo-roundtable.md]
-related: [2026-11-23-ceo-roundtable]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-10-08-keppel-nda-ip-clause-deadlock-debrief, 2026-11-23-ceo-roundtable, sources/meetings/2026-11-23-ceo-roundtable.md, sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md]
+related: [2026-11-23-ceo-roundtable, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 audience: department
 captured_by: bonaventure-wong
 ---

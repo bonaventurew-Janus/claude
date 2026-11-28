@@ -7,8 +7,8 @@ updated: 2026-11-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md]
+related: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09

@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-11-06-bms-ai-for-60-anson, 2026-11-24-pag-rfp-discussion]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-11-06-bms-ai-for-60-anson, 2026-11-24-pag-rfp-discussion, sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
+related: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 ---
 # Wanda Poc
 

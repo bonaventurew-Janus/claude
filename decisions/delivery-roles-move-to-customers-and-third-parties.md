@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by:
-sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
-related: [client-enablement-delivery-model, certification-programme]
+sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model, sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md]
+related: [client-enablement-delivery-model, certification-programme, 2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
