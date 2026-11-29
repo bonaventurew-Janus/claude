@@ -6,8 +6,8 @@ created: 2026-06-11
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
-related: []
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md]
+related: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

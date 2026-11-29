@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-25-michael-riady-oue-reit-indonesia-intro, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md, 2026-10-26-singapore-update, sources/meetings/2026-10-26-singapore-update.md, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-25-michael-riady-oue-reit-indonesia-intro, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md, 2026-10-26-singapore-update, sources/meetings/2026-10-26-singapore-update.md, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-10-07-prepare-for-cbre-meeting]
 related: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-10-26-singapore-update]
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,4 @@ _As of 2026-11-26, from 6 sources. janus-brain keeps this section current from t
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
 - [[2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`
 - [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]] — `sources/meetings/2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline.md`
+- [[2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`

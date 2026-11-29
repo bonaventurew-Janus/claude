@@ -6,8 +6,8 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-12-druul-proposals-reit-bd, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-asia-reit-pipeline-keppel-key-account-review, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-12-druul-proposals-reit-bd, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-asia-reit-pipeline-keppel-key-account-review, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-16-p-to-j-transition-ceo-weekly, sources/meetings/2026-06-12-druul-proposals-reit-bd.md]
+related: [2026-06-12-druul-proposals-reit-bd]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

@@ -4,7 +4,7 @@ title: Christophe Lai Wai
 slug: christophe-lai-wai
 aliases: [Christophe Wai, Christophe, Christophe Lai Wai, christophe lai wai, christophe-lai-wai]
 created: 2026-09-11
-updated: 2026-11-02
+updated: 2026-11-29
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -13,8 +13,28 @@ auto_stub: true
 sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-09-call-with-christophe-wai-bonaventure-wong, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
 stub_filled_at: 2026-09-20
 related: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
+profile_at: 2026-11-29
+profile_body_sha: bbe4da494ba194c0
+profile_inputs_sha: 12a93e45fc570ff8
 ---
 # Christophe Lai Wai
+
+## Profile (kept current by janus-brain)
+
+Mauritius-based hotel executive who runs a hotel business and is not a Janus employee. On 9 Jun 2026 he discussed a phased, hybrid ISO-compliance and data-sovereignty consulting engagement with [[bonaventure-wong]], covering process documentation, Singapore on-ground support and later global rollout.
+
+- **Role:** Hotel executive (Mauritius); prospective external ISO-compliance consultant · External — own hotel business in Mauritius
+- **Relationship to Janus Digital:** External contact — Prospective external consultant to Janus Digital; primary counterpart is [[bonaventure-wong]]; no formal scope agreed as of the 9 Jun 2026 discussion
+- **Relevance:** Medium — Possible external consultant for the ISO documentation work ([[iso-compliance]]) supporting Janus's move toward Singapore and Asia, still at the scoping stage.
+- **Works on:** [[iso-compliance]] (phased ISO documentation engagement discussed)
+- **Latest interactions:**
+  - 2026-07-16 · recruitment meeting
+  - 2026-06-09 · [[2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026]]
+- **Open threads:**
+  - Bonaventure Wong to send a role brief and scope outline ([[iso-compliance]])
+  - Introduction to Michael Bruck (head of the AI office) for scope refinement ([[michael-bruck]])
+
+_As of 2026-11-29, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

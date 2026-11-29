@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [2026-10-07-longharbour-follow-up-discussion-janus-digital]
+sources: [2026-10-07-longharbour-follow-up-discussion-janus-digital, 2026-10-07-prepare-for-cbre-meeting]
 related: [long-harbour]
 audience: department
 captured_by: bonaventure-wong
@@ -67,6 +67,8 @@ External contact; first seen in [[2026-10-07-longharbour-follow-up-discussion-ja
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-10-07-longharbour-follow-up-discussion-janus-digital]] — `sources/meetings/2026-10-07-longharbour-follow-up-discussion-janus-digital.md`
+- [[2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`
+  - Evidence: ration of the fund (Bonaventure) | Unverified. Not in the vault. The vault has a stub for Christian Garcia at Long Harbour (asset management) that says his role is not stated in th
 
 ---
 

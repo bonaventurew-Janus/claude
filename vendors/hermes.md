@@ -6,8 +6,8 @@ created: 2026-06-11
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin]
-related: []
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md]
+related: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

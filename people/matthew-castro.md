@@ -3,7 +3,7 @@ type: person
 title: Matthew Castro
 slug: matthew-castro
 created: 2026-05-19
-updated: 2026-09-27
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,28 +12,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 92ecd1171211bc3d
+profile_at: 2026-11-29
+profile_body_sha: 3d63cbb9720601b2
+profile_inputs_sha: 714bfd6573ce85ab
 ---
 
 # Matthew Castro
 
-## Role
+## Profile (kept current by janus-brain)
 
-Talent acquisition specialist. Both sources give his fuller name as Matthew Castro Da Silva, and describe 2026-07-13 as his first day at Janus. He previously worked as the subject-matter expert for global technical recruitment at Baker Hughes, with recruiting experience covering business intelligence, data, embedded software and electronics.
+Talent acquisition specialist at Janus Digital; his first day was 13 Jul 2026. He previously worked as the subject-matter expert for global technical recruitment at Baker Hughes, recruiting across business intelligence, data, embedded software and electronics. Full name given in the sources: Matthew Castro Da Silva.
 
-## Context
+- **Role:** Talent acquisition specialist · Janus Digital — office-of-ceo department
+- **Relationship to Janus Digital:** Employee — Talent acquisition; joined 13 Jul 2026 and introduced himself at the company townhall that day; task delegated by [[bonaventure-wong]]
+- **Relevance:** Medium — Supports Janus's hiring as it scales toward a roughly ten-market footprint, starting with sourcing candidate referrals through the networks of incoming senior hires.
+- **Works on:** [[janus-digital-hiring-plan]] (hiring and sourcing)
+- **Latest interactions:**
+  - 2026-07-13 · [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026]]
+  - 2026-05-19 · recruitment meeting
+- **Open threads:**
+  - Mine the networks of incoming senior/C-suite hires for candidate referrals (delegated by the CEO at the 13 Jul 2026 townhall; acceptance not recorded) ([[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]])
 
-As of 2026-07-13, Matthew introduced himself at a company-wide townhall (captured in two overlapping Fireflies recordings of what appears to be the same event, alongside two other new joiners, [[henry-m]] and [[emma-mccall]]). In that same townhall, CEO [[bonaventure-wong]] directly delegated to him the task of mining the networks of incoming senior/C-suite hires for candidate referrals, framing it as the highest-yield sourcing channel as Janus scales its hiring toward a roughly ten-market operating footprint. The task-owner reasoning in both meeting notes treats this as a first-person CEO delegation rather than a confirmed acceptance by Matthew himself (he did not verbally accept on the recording, and it was his first day).
-
-Note: the vault already carries a separate, more detailed person page at [[matt-castro-da-silva]] built from the same two source meetings and the same full name ("Matthew Castro Da Silva") — this looks like the same individual captured as two distinct stubs and is a likely dedupe/merge candidate rather than two different people.
-
-## Related
-
-- [[matt-castro-da-silva]]
-- [[bonaventure-wong]]
-- [[henry-m]]
-- [[emma-mccall]]
-- [[janus-digital-hiring-plan]]
+_As of 2026-11-29, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md]
-related: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md, sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md]
+related: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

@@ -3,7 +3,7 @@ type: person
 title: Howard Morgan
 slug: howard-morgan
 created: 2026-02-09
-updated: 2026-09-20
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,8 +12,28 @@ related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-11-29
+profile_body_sha: fbefafc8eaf25469
+profile_inputs_sha: 337aac8cb1212ac5
 ---
 # Howard Morgan
+
+## Profile (kept current by janus-brain)
+
+External board member and investor contact, co-founder of Renaissance Technologies and its Medallion fund. He sits on the board of [[vatic-labs]] alongside [[li-deng]] and [[jehad-altoutou]]. Internally his name is used as a marker of Vatic's standing, and in April 2026 meeting notes he is quoted calling Vatic "Rentech 2.0".
+
+- **Role:** Board member, Vatic Labs; co-founder of Renaissance Technologies · External — Vatic Labs board; Renaissance Technologies (co-founder)
+- **Relationship to Janus Digital:** Investor — Not a Janus employee; sits on the board of [[vatic-labs]], one of Bonaventure Wong's board companies
+- **Relevance:** Medium — His Vatic Labs board seat and "Rentech 2.0" view anchor the Vatic value case and serve as a talent signal in Janus hiring and market conversations.
+- **Works on:** [[vatic-labs]] (board member)
+- **Latest interactions:**
+  - 2026-07-16 · recruitment meeting
+  - 2026-07-16 · interview
+  - 2026-05-11 · [[2026-05-11-meetingdiscussion-with-jon-austin-online|Meeting/Discussion with Jon Austin - (Online)]]
+  - 2026-05-01 · interview
+  - 2026-04-21 · interview
+
+_As of 2026-11-29, from 7 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

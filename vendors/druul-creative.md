@@ -6,8 +6,8 @@ created: 2026-06-10
 updated: 2026-06-11
 status: active
 confidence: medium
-sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-17-druul-creative-work.md]
-related: [druul-creative-brand-project, druul-concept-1-creative-direction, real-asset-intelligence-tagline, 2026-06-17-druul-creative-work]
+sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-17-druul-creative-work.md, sources/meetings/2026-06-12-druul-proposals.md, sources/meetings/2026-06-12-druul-proposals-reit-bd.md]
+related: [druul-creative-brand-project, druul-concept-1-creative-direction, real-asset-intelligence-tagline, 2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, 2026-06-12-druul-proposals-reit-bd]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

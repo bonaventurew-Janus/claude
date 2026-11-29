@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation]
-related: []
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-12-druul-proposals.md, sources/meetings/2026-06-12-druul-proposals-reit-bd.md]
+related: [2026-06-12-druul-proposals, 2026-06-12-druul-proposals-reit-bd]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

@@ -28,6 +28,12 @@ related: [2026-06-11-meeting-discussion-with-jon, ai-native]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: da191995ff515269
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-11-29T13:12:59Z
+meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
+meeting_qa_score: 0.8
+meeting_qa_blocked_count: 3
+meeting_qa_version: 1
 digest_body_sha: 4c65b675fdb051d0
 ---
 

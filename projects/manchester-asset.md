@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-08-round-hill-manchester-asset-brief, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: []
+sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-08-round-hill-manchester-asset-brief, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md]
+related: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27

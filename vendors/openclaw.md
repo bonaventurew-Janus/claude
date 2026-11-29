@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-04-27-it-ops-status-review, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-10-28-always-on-agent-infrastructure-challenges]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-04-27-it-ops-status-review, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-10-28-always-on-agent-infrastructure-challenges, sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
 ---
 # Openclaw
 

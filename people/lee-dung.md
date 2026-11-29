@@ -3,7 +3,7 @@ type: person
 title: Lee Dung
 slug: lee-dung
 created: 2026-02-06
-updated: 2026-09-25
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,35 +12,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: f5028880af3b8fb0
+profile_at: 2026-11-29
+profile_body_sha: e1ef0684b9570240
+profile_inputs_sha: ec167fdabb8ad229
 ---
 
 # Lee Dung
 
-## Role
+## Profile (kept current by janus-brain)
 
-As of 2026-09-25, no source confirms "Lee Dung" as a distinct, separately-identified individual. Every backlinking source describes a person matching the same profile — a former Microsoft global AI leader, later a Citadel global AI officer, now Chief AI Officer of Vatic Labs (also called "Vadec" in one source) — under three different ASR-garbled name spellings across the vault: "Lee Dung," "Li Dung," and "Li Deng." A companion page, [[li-deng]], already exists with the same biography and a longer source list (13 sources vs. 8 here), and its own sourcing already flags this exact duplicate concern.
+Chief AI Officer of Vatic Labs (also called Vadec in some sources), formerly a global AI leader at Microsoft and a global AI officer at Citadel. External advisor to Janus Digital on AI talent sourcing, through Tsinghua and an IEEE-linked network. As of 10 Jul 2026 the sources describe them as joining the Janus AI group board; no source confirms a completed appointment.
 
-## Org or affiliation
+- **Role:** Chief AI Officer, Vatic Labs (Vadec) · Vatic Labs / Vadec (external); advisor to Janus Digital
+- **Relationship to Janus Digital:** Advisor — External; advised on China and Singapore talent sourcing (Apr 2026) and described as joining the Janus AI group board (Jun-Jul 2026); formal appointment not confirmed in the sources. The page's name spelling may duplicate [[li-deng]].
+- **Relevance:** Medium — Their IEEE and Tsinghua networks are the planned recruiting route for Janus's physics research team under the Chief AI Officer, and they were proposed for a world-model evaluation panel.
+- **Works on:** [[vatic-labs]] (Chief AI Officer there); [[vadec]] (sister-company name used for Vatic Labs); [[tsinghua]] (AI research recruiting channel); [[howard-morgan]] (fellow Vatic Labs board member); [[li-deng]] (likely duplicate page)
+- **Latest interactions:**
+  - 2026-07-10 · [[2026-07-10-steve-gray-role-platform-strategy-equity|Steve Gray Role, Platform Strategy and Equity]] — named as the IEEE board connection for recruiting the physics research team
+  - 2026-06-05 · [[2026-06-05-stanley|PAG Access and World-Model Benchmark Panel — 5 Jun 2026]] — to be sent the world-model white paper and asked about joining the evaluation panel
+  - 2026-06-04 · [[2026-06-04-catch-up|Physical AI Pitch and Game-Dev Collaboration Catch-Up]] — named as Chief AI Officer at Vadec, asked to join the Janus AI group board
+  - 2026-04-21 · interview
+  - 2026-04-08 · [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit|CLO discussion]]
+- **Open threads:**
+  - Send Lee Dung the world-model white paper and ask whether they want to join the evaluation panel (owner: Dubai office room account, from 5 Jun 2026) ([[2026-06-05-stanley]])
+  - Confirm whether this page and li-deng are the same person and merge them if so ([[li-deng]])
+  - Formal appointment to the Janus AI group board is not confirmed in the sources ([[2026-06-04-catch-up]])
 
-Ex-Microsoft (global AI leadership role), ex-Citadel (global AI officer), currently Chief AI Officer at Vatic Labs, an Abu Dhabi-based agentic-AI trading platform on whose board [[howard-morgan]] (RenTec founder) also sits. Referred to in one source as an "AI board member" and elsewhere connected to an IEEE board network.
-
-## What they do
-
-Across sources, this name is associated with: introducing AI research recruiting channels through [[tsinghua]] University and a Beijing graduate academy (2026-02-06); advising on China/Singapore AI talent sourcing (2026-04-07); connecting Janus's physics research team to an IEEE-linked recruiting network (2026-07-10); and being formalized as a paid Janus advisor who introduced a 3D-modelling principal now being seated on the Janus advisory board (2026-09-14). One outlier source (2026-06-05) instead describes "Lee Dung" as a "Stanford academic" proposed for a world-model evaluation panel — a description that does not reconcile with the Microsoft/Citadel/Vatic Labs profile used everywhere else in these sources and is flagged here as unresolved rather than folded into the bio above.
-
-## Janus context
-
-Per the 2026-06-04 and 2026-07-10 sources, this person is described as "joining the Janus board" as Chief AI Officer of sister company Vadec/Vatic Labs. Per 2026-09-14, Bonaventure committed to formalizing them as a paid advisor. No source across either this page or [[li-deng]] documents a completed, formal appointment — the language stays at "joining" / "being formalized" / "unverified" throughout, including in pitch materials shown to prospective clients per [[li-deng]]'s own sourcing.
-
-## Related
-
-- [[li-deng]] — near-certain duplicate of this page; same Microsoft/Citadel/Vatic Labs biography, more sources, already carries a QA note recommending a person-merge decision (see `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`)
-- [[vatic-labs]] — the Abu Dhabi agentic-AI trading platform where this person is Chief AI Officer
-- [[vadec]] — sister-company name used interchangeably with Vatic Labs in one source
-- [[howard-morgan]] — fellow Vatic Labs board member cited alongside this person
-- [[tsinghua]] — AI-research recruiting network cited by this person
-- ahmed — Janus AI leadership figure this person has briefed/advised on talent strategy
+_As of 2026-11-29, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 
