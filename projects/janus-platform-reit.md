@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, finance-package-to-ceo, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
-related: []
+sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, finance-package-to-ceo, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b, sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md]
+related: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

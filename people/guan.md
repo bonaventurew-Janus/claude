@@ -3,7 +3,7 @@ type: person
 title: Guan
 slug: guan
 created: 2026-05-05
-updated: 2026-09-25
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,9 +13,33 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
 stub_fill_body_sha: 938816d82941163d
+profile_at: 2026-11-29
+profile_body_sha: 1d49f50e66e4b2df
+profile_inputs_sha: 35e3ea6f7cbce2cf
 ---
 
 # Guan
+
+## Profile (kept current by janus-brain)
+
+External prospective investor in Janus's ~US$5M Singapore fundraising round. Sits on a REIT board and has a business in Beijing. As of 17 Jul 2026 the team was waiting on his yes/no on moving forward.
+
+- **Role:** not stated in the sources (REIT board member; runs a business in Beijing) · External — prospective investor
+- **Relationship to Janus Digital:** Investor — Prospective investor in the Singapore round; not a Janus employee or officer. Main contact is [[joyce-woo]], with [[bonaventure-wong]] also involved. Early notes render the name as "Guang".
+- **Relevance:** Medium — One of the prospective investors in the Singapore round, and a possible source of Malaysian investor and client introductions and of a channel to Singapore's Chief Sustainability Officer; no commitment as of 17 Jul 2026.
+- **Works on:** guang-malaysia-separate-equity-bucket (Malaysia introductions handled separately from Singapore)
+- **Latest interactions:**
+  - 2026-07-17 · [[2026-07-17-singapore-weekly-meeting|Singapore weekly Meeting]] — Joyce to reach him for a yes/no; Bonaventure to send a courtesy reply
+  - 2026-05-18 · [[2026-05-18-marketing-ceo|Marketing -CEO]]
+  - 2026-05-12 · [[2026-05-12-singapore-ceo|Singapore - CEO]] — planned meeting dates with him for the week of 25 May
+  - 2026-05-06 · [[2026-05-06-singapore|Singapore]] — Joyce debriefed her dinner with him; he wants an active role
+  - 2026-05-05 · [[2026-05-05-singapore-market|Singapore Market]]
+- **Open threads:**
+  - Joyce Woo to reach Guan for a yes/no on moving forward ([[2026-07-17-singapore-weekly-meeting]])
+  - Bonaventure Wong to send Guan a courtesy reply once Joyce confirms ([[2026-07-17-singapore-weekly-meeting]])
+  - Open question: will he invest or stay engaged ([[2026-07-17-singapore-weekly-meeting]])
+
+_As of 2026-11-29, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

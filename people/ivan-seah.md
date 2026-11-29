@@ -3,7 +3,7 @@ type: person
 title: Ivan Seah
 slug: ivan-seah
 created: 2026-07-29
-updated: 2026-09-30
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,38 +14,24 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30
-stub_fill_body_sha: 5ab22e8debc45ec1
+profile_at: 2026-11-29
+profile_body_sha: a388298cf1da9d58
+profile_inputs_sha: 50996f3949412266
 ---
 
 # Ivan Seah
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Profile (kept current by janus-brain)
 
-## Role
+External candidate for the Country Head of Commercial, Singapore role at Janus; he had a second-round interview with Bonaventure Wong on 29 Jul 2026. At that time he worked at Handshakes. The vault holds no source newer than that interview.
 
-As of 2026-07-29, external candidate for the Country Head of Commercial, Singapore role at Janus — interviewed by Bonaventure Wong in a second-round interview.
+- **Role:** Candidate for Country Head of Commercial, Singapore (as of 29 Jul 2026) · Handshakes (external, as of 29 Jul 2026)
+- **Relationship to Janus Digital:** Candidate — External candidate for the Country Head of Commercial (SG) role; second interview with Bonaventure Wong on 29 Jul 2026; the page names [[joyce-woo]] (Janus Singapore CEO) as the next stage
+- **Relevance:** Low — He is an external candidate in the Singapore commercial hiring pipeline, and the vault has no later activity involving him.
+- **Latest interactions:**
+  - 2026-07-29 · interview
 
-## Org / affiliation
-
-At the time of the interview, Ivan Seah was at Handshakes, where S&P Global (his former employer) is a strategic investor; he described that company as mid-way through funding rounds toward an acquisition, close to done, which is why he was only then looking externally.
-
-## What they do
-
-During the interview, Ivan probed model/data residency and Janus's LLM provider strategy, and pushed to add a regulatory and government-grant route (citing Singapore grants that can roughly halve a customer's effective headcount cost) alongside direct enterprise selling. He and Bonaventure disagreed on commercial cycle length: Ivan projected a one-to-two-year enterprise sales and monetisation cycle versus Bonaventure's six-months-or-less view of POC-to-onboarding. Ivan's stated conditions for the role were real on-the-ground presence rather than permanently remote backing, and he flagged that a fully AI-delivered proposition is hard to sell to human buyers; he was otherwise comfortable with startup conditions and long timelines provided management shares the same horizon.
-
-## Janus context
-
-External candidate in the Country Head of Commercial (SG) hiring pipeline. As of 2026-07-29, the second interview closed with a decision to advance him to an in-person Singapore stage with [[joyce-woo]] (Janus Singapore CEO); Bonaventure demoed the [[keppel-south-central-poc]] BIM digital twin during the call. The interview also served to brief him on the live [[keppel]] engagement (a 70/30 outcome-based commercial joint venture with Keppel's urban solutions team) and on Janus Singapore's structure as a separate group-owned entity.
-
-## Related
-
-- [[joyce-woo]] — Janus Singapore CEO; named as the next interview stage for Ivan Seah
-- [[keppel]] — primary client relationship discussed at length in the interview
-- [[keppel-south-central-poc]] — live POC building whose BIM digital twin was demoed to Ivan
-- [[mas]] — regulator referenced in Ivan's regulatory/grant-route proposal
-- [[mapletree]] — target account named as a candidate for replicating the Keppel model
-- [[oue]] — target account named as a candidate for replicating the Keppel model
-- [[jll]] — global counterparty named as already in discussion
+_As of 2026-11-29, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

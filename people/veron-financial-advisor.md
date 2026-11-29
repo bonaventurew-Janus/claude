@@ -3,7 +3,7 @@ type: person
 title: Veron Financial Advisor
 slug: veron-financial-advisor
 created: 2026-07-27
-updated: 2026-11-06
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,35 +14,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06
-stub_fill_body_sha: 8baab5c2610a196d
+profile_at: 2026-11-29
+profile_body_sha: bb9ac8702cda443f
+profile_inputs_sha: 218442a595d77c32
 ---
 
 # Veron Financial Advisor
 
-## Role
+## Profile (kept current by janus-brain)
 
-Singapore-based financial adviser. Team lead is alex-financial-advisor. Exact title and firm name are not stated in the source.
+Singapore-based financial adviser at an external advisory practice, working with colleague Alex (team lead). As of 27 Jul 2026 they were the contact for two possible tracks with Janus: sourcing investors for a stake in [[janus-engineers-digital]] and a client-referral arrangement.
 
-## Org / affiliation
+- **Role:** Financial adviser (exact title not stated in the sources) · External — Singapore financial-advisory practice (firm name not stated)
+- **Relationship to Janus Digital:** External contact — Not a Janus employee; contact reached through [[joyce-woo]]; team lead is alex-financial-advisor
+- **Relevance:** Medium — Prospective fundraising intermediary and client-referral source for the Singapore raise, with the first meeting still being arranged as of 27 Jul 2026.
+- **Works on:** [[janus-engineers-digital]] (investor sourcing for a stake); [[lianhuat]] (knows the founder; referral route)
+- **Latest interactions:**
+  - 2026-07-27 · [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026]] — named as the adviser running the investor and referral conversation
+- **Open threads:**
+  - Referral arrangement Janus would offer Veron and Alex was still an open question as of 27 Jul 2026 ([[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]])
+  - First meeting with Veron and Alex to be led by [[joyce-woo]], with [[bonaventure-wong]] joining afterward
 
-External to Janus — a Singapore financial-advisory practice, not a Janus employee or department.
-
-## What they do
-
-As of 2026-07-27, Joyce Woo had already given Veron the latest Janus investor deck ahead of a planned meeting covering two tracks: (1) sourcing investors for a stake in [[janus-engineers-digital]], and (2) a prospective client-referral arrangement, since Veron knows the founder of [[lianhuat]] and the owner of the Hilton in Johor Bahru. Janus was prepared to discuss referral terms for any clients that relationship brings in.
-
-## Janus context
-
-External contact: prospective fundraising intermediary and client-referral source, reached through [[joyce-woo]]. Per the decision joyce-leads-first-adviser-meeting-alone, Joyce was to take the first meeting with Veron and Alex alone to preserve negotiating room, with [[bonaventure-wong]] joining only afterward. As of 2026-07-27 the specific referral terms Janus would offer Veron and Alex were still an open question.
-
-## Related
-
-- [[joyce-woo]]
-- [[bonaventure-wong]]
-- alex-financial-advisor
-- [[lianhuat]]
-- [[janus-engineers-digital]]
-- joyce-leads-first-adviser-meeting-alone
+_As of 2026-11-29, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

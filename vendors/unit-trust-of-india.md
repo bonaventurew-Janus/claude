@@ -6,8 +6,8 @@ created: 2026-07-10
 updated: 2026-07-10
 status: active
 confidence: low
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
-related: []
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md]
+related: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

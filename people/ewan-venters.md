@@ -3,7 +3,7 @@ type: person
 title: Ewan Venters
 slug: ewan-venters
 created: 2026-07-30
-updated: 2026-10-05
+updated: 2026-11-29
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,36 +14,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: 4d54f7cefe59cb19
+profile_at: 2026-11-29
+profile_body_sha: 0512da74287069f5
+profile_inputs_sha: a75003b9ff35067d
 ---
 
 # Ewan Venters
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Profile (kept current by janus-brain)
 
-## Role
+Chairman of Paul Smith, former head of Fortnum & Mason and head of the GREAT Britain Campaign. He is an external contact with no direct Janus relationship; as of 30 Jul 2026 he is a prospective introduction route into the [[crown-estate]] and, per that call, knew nothing about Janus.
 
-External contact, not a Janus employee. Chairman of Paul Smith and former head of Fortnum & Mason; also leads the UK's "GREAT" Britain campaign. As of 2026-07-30, [[william-aitken]] described him as reportedly close to the King, which is the basis for treating him as a possible route into the [[crown-estate]].
+- **Role:** Chairman, Paul Smith; head of the GREAT Britain Campaign · Paul Smith (chairman); formerly Fortnum & Mason; GREAT Britain Campaign
+- **Relationship to Janus Digital:** External contact — External to Janus Digital; relationship held by [[william-aitken]] of [[acrs-capital]]; no direct Janus interaction documented as of 2026-07-30
+- **Relevance:** Low — A prospective UK introduction target for the [[crown-estate]] within the UK property-owner pipeline, not an active relationship.
+- **Works on:** [[uk-market-entry]] (UK property-owner pipeline outreach); [[crown-estate]] (possible route in)
+- **Latest interactions:**
+  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — discussed as a route to the Crown Estate; Monday dinner planned
+- **Open threads:**
+  - William Aitken to brief Venters on Janus and seek a Crown Estate introduction (due 2026-08-03) ([[2026-07-30-uk-property-pipeline-london-trip]])
+  - Monday 7pm dinner near the Strand with George Taylor and Venters, Bonaventure Wong joining afterwards ([[george-taylor]])
 
-## Org / affiliation
-
-Paul Smith (chairman), formerly Fortnum & Mason (head), and head of the GREAT Britain Campaign. External to Janus — the relationship is held by [[william-aitken]] of [[acrs-capital]], not by anyone at Janus directly.
-
-## What they do
-
-Venters runs the GREAT Campaign and is reported to be close to the King, which is why Aitken and Bonaventure Wong see him as a potential introduction route into the [[crown-estate]] — considered a marquee UK showcase target in the property-owner pipeline. As of 2026-07-30, Venters has no existing knowledge of Janus; nothing in the vault yet documents a direct Janus interaction with him.
-
-## Janus context
-
-As of 2026-07-30, Venters is a prospective UK introduction target rather than an active relationship. The plan agreed on the call: [[william-aitken]] hosts a Monday 7pm dinner near the Strand with [[george-taylor]] and Venters, with Bonaventure Wong joining afterward for drinks; Aitken is tasked with briefing Venters on Janus and seeking a [[crown-estate]] introduction (due 2026-08-03). This sits inside the broader UK property-owner pipeline under [[uk-market-entry]].
-
-## Related
-
-- [[william-aitken]] — owns the relationship and the dinner invitation, tasked with briefing Venters on Janus and asking for a Crown Estate introduction
-- [[george-taylor]] — co-attendee of the planned Monday dinner near the Strand
-- [[crown-estate]] — the introduction target Venters is seen as a potential route into
-- [[uk-market-entry]] — the broader UK property-owner pipeline project this outreach belongs to
-- [[acrs-capital]] — William Aitken's firm running the UK outreach
+_As of 2026-11-29, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

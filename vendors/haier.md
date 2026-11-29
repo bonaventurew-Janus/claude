@@ -6,8 +6,8 @@ created: 2026-07-02
 updated: 2026-07-02
 status: active
 confidence: low
-sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md]
+related: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

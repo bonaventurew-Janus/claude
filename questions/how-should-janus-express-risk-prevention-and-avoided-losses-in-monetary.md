@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-17T10:44:10.843751+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
-sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md]
+related: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
 ---
 
 # How should Janus express risk prevention and avoided losses in monetary terms in client proposals when the avoided loss never actually occurs?

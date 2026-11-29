@@ -6,8 +6,8 @@ created: 2026-04-29
 updated: 2026-04-29
 status: active
 confidence: low
-sources: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-04-29-joyce-call]
-related: []
+sources: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-04-29-joyce-call, sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md]
+related: [2026-07-10-steve-gray-role-platform-strategy-equity]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

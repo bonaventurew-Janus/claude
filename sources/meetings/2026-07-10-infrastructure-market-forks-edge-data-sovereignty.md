@@ -29,6 +29,12 @@ speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
 related: [data-sovereignty]
 reparse_requested: people-labels
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.86
+meeting_qa_at: 2026-11-29T08:15:50Z
+meeting_qa_blocked_count: 4
+meeting_qa_version: 1
 digest_body_sha: d0e26269bd696a2a
 ---
 

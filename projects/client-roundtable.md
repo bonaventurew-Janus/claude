@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-10-28-cto-update-prime-radiant-cloud-it-spend]
-related: []
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md]
+related: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

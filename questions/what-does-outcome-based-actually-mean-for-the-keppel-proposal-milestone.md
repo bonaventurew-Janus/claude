@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-17T10:44:10.843751+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
-sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: [keppel, keppel-south-central]
+sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md]
+related: [keppel, keppel-south-central, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
 ---
 
 # What does 'outcome-based' actually mean for the Keppel proposal - milestone-gated fees on quantitative metrics, or a fixed share of the client's value uplift?
