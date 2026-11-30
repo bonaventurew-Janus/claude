@@ -34,6 +34,8 @@ meeting_qa_status: pass
 meeting_qa_at: 2026-11-20T12:40:48Z
 meeting_qa_score: 0.85
 meeting_qa_version: 1
+fact_checked_at: 2026-11-30
+fact_checked_claims: 5
 digest_body_sha: 777e1d9f77176243
 ---
 
@@ -63,7 +65,15 @@ Nothing about CBRE, the relationship or any agenda item was discussed, so the wh
 
 ## Fact-check
 
-The meeting parser listed no checkable claims.
+Claims from the meeting, checked against the vault on 30 Nov 2026.
+
+| Claim | Finding |
+|---|---|
+| The CBRE contact accepted the invite for the call, which was sent as a Google Meet invite rather than a Teams one (Speaker 1, unconfirmed) | Unverified. Not in the vault. No independent page records the invite being accepted or the platform it was sent on. The only mentions are in this meeting's own write-ups. |
+| The CBRE contact emailed just now asking to move the call (Speaker) | Unverified. Not in the vault. No vault page outside this meeting's own write-ups records the CBRE contact's email asking to move the call. Only the later pitch page shows the call took place on 16 October. |
+| The CBRE contact's email asked to put the call back to the same time on Friday (Speaker) | Unverified. Not in the vault. The wording of the CBRE contact's email is not recorded on any independent page. The 16 October pitch page shows the call was held that day, but it does not say what time was requested. |
+| The Friday the CBRE contact proposed is 16 October (2026), the Friday of the following week (Speaker) | Consistent with [[2026-10-16-cbre-building-operations-platform-pitch]]. A separate page for the CBRE pitch call records it as recorded on 2026-10-16, which was the Friday of the week after 7 October. That matches the date given for the rescheduled call. |
+| The rescheduled CBRE call is from 12 noon to 1 pm in the CBRE contact's time (Speaker 1, unconfirmed) | Unverified. Not in the vault. No independent page states the call's local start and end time or the CBRE contact's time zone. The 16 October pitch page only gives a recording start of 11:00 UTC. |
 
 ## Topics
 

@@ -7,8 +7,8 @@ updated: 2026-11-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-05-stanley, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
-related: []
+sources: [2026-06-05-stanley, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, sources/meetings/2026-06-05-stanley.md]
+related: [2026-06-05-stanley]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-06

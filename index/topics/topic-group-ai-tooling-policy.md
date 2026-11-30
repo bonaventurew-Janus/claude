@@ -2,7 +2,7 @@
 type: index
 title: "Group Ai Tooling Policy"
 slug: topic-group-ai-tooling-policy
-created: 2026-11-19
+created: 2026-11-30
 generated_by: janus-brain
 ---
 
@@ -30,7 +30,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics|AI Native CEO: Decision Layer and Value Metrics — 9 Nov 2026]] — Michael Bruck is steering Prime Radiant from a knowledge store toward a decision and judgement layer, and Jehad Altoutou's Epistemic… · 2026-11-09
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
-- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy instead of letting each office pick its own tools or trade… · 2026-01-05
+- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy, with Fireflies as the standard for recording and capture, instead… · 2026-01-05
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 
 ## Lessons

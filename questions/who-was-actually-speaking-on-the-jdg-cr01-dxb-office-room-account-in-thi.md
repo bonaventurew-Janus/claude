@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-02T03:07:11.405922+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-06-05-stanley]
-related: [fireflies, data-rating]
+sources: [2026-06-05-stanley, sources/meetings/2026-06-05-stanley.md]
+related: [fireflies, data-rating, 2026-06-05-stanley]
 ---
 
 # Who was actually speaking on the jdg-cr01 DXB Office room account in this meeting?

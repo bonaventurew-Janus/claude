@@ -6,7 +6,7 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 confidence: low
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-10-20-jd-build-process, sources/meetings/2026-10-20-jd-build-process.md]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-10-20-jd-build-process, sources/meetings/2026-10-20-jd-build-process.md, 2026-11-30-ceo-roundtable]
 related: [2026-10-20-jd-build-process]
 audience: department
 captured_by: bonaventure-wong
@@ -34,3 +34,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
 - [[sources/meetings/2026-10-20-jd-build-process|2026-10-20-jd-build-process]] — `sources/meetings/2026-10-20-jd-build-process.md`
+- [[sources/meetings/2026-11-30-ceo-roundtable|2026-11-30-ceo-roundtable]] — `sources/meetings/2026-11-30-ceo-roundtable.md`

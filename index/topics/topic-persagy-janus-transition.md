@@ -2,7 +2,7 @@
 type: index
 title: "Persagy Janus Transition"
 slug: topic-persagy-janus-transition
-created: 2026-11-19
+created: 2026-11-30
 generated_by: janus-brain
 ---
 
@@ -33,11 +33,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — Bonaventure Wong and Steve, a US-based games and film technologist, held a 76-minute catch-up that turned into a substantive exchange on AI… · 2026-06-04
 - [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
 - [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family Office Partner Pitch — 5 Mar 2026]] — Janus asked Zaid Al-Qaimi of Patrimium, a multi-family office, to find families in his network who will take the exclusive local-partner… · 2026-03-05
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong split the Persagy-to-Janus transition into two owned tracks, product and platform and code on one side, training and… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong is splitting the Persagy-to-Janus (P to J) transition into two owned tracks, technology (product, platform and code) and… · 2026-02-17
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026]] — Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global… · 2026-01-08
 - [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|Singapore Country Head Onboarding and Launch Plan — 5 Jan 2026]] — Joyce Woo will join as Janus Digital's Singapore country head on terms Bonaventure Wong can agree and paper now, but with an official start… · 2026-01-05
-- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy instead of letting each office pick its own tools or trade… · 2026-01-05
+- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy, with Fireflies as the standard for recording and capture, instead… · 2026-01-05
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01
 
 ## Lessons

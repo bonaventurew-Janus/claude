@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-02T03:07:11.787328+00:00"
 captured_by: bonaventure-wong
 raised_by: christophe-lai-wai
-sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
-related: []
+sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
+related: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
 updated: 2026-10-02
 resolved_at: 2026-10-02
 resolved_by: evolution-pass

@@ -3,7 +3,7 @@ type: person
 title: Tom France
 slug: tom-france
 created: 2026-03-25
-updated: 2026-09-25
+updated: 2026-11-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,9 +14,32 @@ captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-25
 stub_fill_body_sha: 12b0aae9db214147
+profile_at: 2026-11-30
+profile_body_sha: 79a17a5deeda7313
+profile_inputs_sha: e40f423443ea632c
 ---
 
 # Tom France
+
+## Profile (kept current by janus-brain)
+
+Head of UK/Ireland acquisitions and European development at Round Hill Capital, and the Round Hill contact evaluating the Janus platform for Fairfax, a two-block Manchester build-to-rent asset. First met Janus on 2026-03-25 through an introduction from William Aitken of ACRS Capital. As of 2026-06-11 Janus was routing further Round Hill contact through Michael Bickford.
+
+- **Role:** Head of UK/Ireland acquisitions and European development · Round Hill Capital
+- **Relationship to Janus Digital:** Client — External Round Hill Capital contact for the Fairfax proof of concept; not a Janus employee; introduced to Janus on 2026-03-25
+- **Relevance:** Medium — Main Round Hill contact for the Fairfax proposal, though as of 2026-06-11 the engagement was slowed and routed via Michael Bickford.
+- **Works on:** [[round-hill-proposal]] (Round Hill Capital proposal); fairfax-near-term-modelling-scoped-to-opex-and-energy (Fairfax value case scoped to OPEX and energy); drop-year-one-maintenance-savings-from-fairfax-case (year-one maintenance savings dropped)
+- **Latest interactions:**
+  - 2026-10-07 · [[2026-10-07-longharbour-follow-up-discussion-janus-digital|Long Harbour Platform Demo and POC Terms — 7 Oct 2026]] — Long Harbour demo notes cross-check Janus's savings claims against what was said to him in March
+  - 2026-06-11 · [[2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — Internal meeting: he asked for evidence of cost cuts before a discovery call; Janus to engage via Michael Bickford
+  - 2026-06-10 · [[2026-06-10-round-hill-fairfax-noi-proposal-review|Round Hill Fairfax NOI Proposal Review]] — Andrew Soane presented the Fairfax NOI proposal to him; he raised occupancy and warranty concerns
+  - 2026-03-25 · [[2026-03-25-round-hill-capital-uk-market-entry-pitch|Round Hill Capital UK Market Entry Pitch]] — Pitch to him and Ollie Bowring; he asked for a written Fairfax proposal
+  - 2026-03-25 · [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc|Round Hill Capital Platform Demo and Fairfax POC]] — Live platform demo; a written proposal was the gate to a Fairfax test case
+- **Open threads:**
+  - Email Michael Bickford to reposition the Round Hill proposal around OPEX protection, since Tom France wants evidence of cost cuts before a discovery call ([[2026-06-11-fairfax-round-hill-keppel-poc-strategy]])
+  - Send the Fairfax NOI proposal deck to Tom France (due 2026-06-10), as he could not review the modelling detail live ([[2026-06-10-round-hill-fairfax-noi-proposal-review]])
+
+_As of 2026-11-30, from 7 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-08-marketing-ceo, 2026-06-10-janus-obsidian-ai-architecture]
-related: []
+sources: [2026-06-08-marketing-ceo, 2026-06-10-janus-obsidian-ai-architecture, sources/meetings/2026-06-08-marketing-ceo.md]
+related: [2026-06-08-marketing-ceo]
 captured_by: claude
 ---
 

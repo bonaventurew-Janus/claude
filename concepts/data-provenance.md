@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-08-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-05-stanley]
-related: [keppel-partnership]
+sources: [2026-06-08-ai-native-ceo, 2026-06-05-stanley, sources/meetings/2026-06-08-ai-native-ceo.md]
+related: [keppel-partnership, 2026-06-08-ai-native-ceo]
 captured_by: claude
 ---
 

@@ -2,7 +2,7 @@
 type: index
 title: "Persagy"
 slug: topic-persagy
-created: 2026-11-13
+created: 2026-11-30
 generated_by: janus-brain
 ---
 
@@ -68,11 +68,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp|P to J Transition CEO Weekly Meeting]] — Bonaventure Wong and the Dubai office (Rosa Wu and Euclid Wong, both recorded under the shared jdg-cr02 DXB Office room label) ran the… · 2026-06-09
 - [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
 - [[sources/meetings/2026-05-20-adia-wanda|ADIA / Wanda Investment Committee Pack Review]] — Bonaventure Wong and Andrew Soane walked through the two halves of the combined ADIA / Wanda pitch pack: the Persagy engineering deck… · 2026-05-20
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong split the Persagy-to-Janus transition into two owned tracks, product and platform and code on one side, training and… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong is splitting the Persagy-to-Janus (P to J) transition into two owned tracks, technology (product, platform and code) and… · 2026-02-17
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover|P to J Transition: Technical Team and Code Handover — 6 Jan 2026]] — Bonaventure Wong signed off the first concrete shape of the Persagy-to-Janus transition: four Persagy delivery staff move to Dubai on the… · 2026-01-06
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
-- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy instead of letting each office pick its own tools or trade… · 2026-01-05
+- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy, with Fireflies as the standard for recording and capture, instead… · 2026-01-05
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01
 - [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|Janus Digital Global Singapore Rollout Strategy]] — Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan for the following week in Singapore and then through the… · 2025-12-02
 - [[sources/meetings/2025-11-25-janus-digital-group-meeting|Janus Digital Group Meeting]] — A two-hour leadership session covering compensation and cash, global HR policy architecture, market expansion sequencing, and the client… · 2025-11-25

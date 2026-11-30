@@ -2,7 +2,7 @@
 type: index
 title: "Gemini"
 slug: topic-gemini
-created: 2026-11-18
+created: 2026-11-30
 generated_by: janus-brain
 ---
 
@@ -72,7 +72,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026]] — Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global… · 2026-01-08
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
-- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy instead of letting each office pick its own tools or trade… · 2026-01-05
+- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy, with Fireflies as the standard for recording and capture, instead… · 2026-01-05
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 - [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|Janus Digital Transition and Singapore Trip Sync]] — Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK' (addressed in the room as 'Sue') used this call to line up… · 2025-12-08

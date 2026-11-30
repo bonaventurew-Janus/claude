@@ -3,7 +3,7 @@ type: person
 title: Sean Pang
 slug: sean-pang
 created: 2026-06-25
-updated: 2026-10-05
+updated: 2026-11-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,35 +15,25 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-10-05
-stub_fill_body_sha: e4266493c6783f40
+profile_at: 2026-11-30
+profile_body_sha: b5fdc18231394ab8
+profile_inputs_sha: b20f8f2bf12dcc33
 ---
 
 # Sean Pang
 
-## Role
+## Profile (kept current by janus-brain)
 
-Operational excellence function at Keppel, per the meeting summary, which lists Sean Pang among the senior Keppel Real Estate / Keppel Urban Solutions attendees as "Sean Pang (operational excellence)". No more specific title is given in the source.
+Operational excellence representative at Keppel Real Estate and Keppel Urban Solutions. He attended the 25 Jun 2026 introduction meeting between Janus Digital leadership and Keppel's senior team. The sources record no statement or action item attributed to him individually.
 
-## Org / affiliation
+- **Role:** Operational excellence (no more specific title stated in the sources) · Keppel Real Estate / Keppel Urban Solutions
+- **Relationship to Janus Digital:** Client — External Keppel counterparty contact; part of the senior Keppel delegation led by [[wong-liang]]; first met Janus leadership on 25 Jun 2026
+- **Relevance:** Low — Attended the Keppel introduction meeting as the operational excellence contact, but no responsibility or decision authority is established beyond that function as of 25 Jun 2026.
+- **Works on:** [[keppel-south-central-poc]] (Keppel South Central PoC context); [[keppel-key-account]] (Keppel key account)
+- **Latest interactions:**
+  - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]] — Attended as Keppel's operational excellence representative
 
-Keppel Real Estate and Keppel Urban Solutions. Attended as part of the senior Keppel delegation led by [[wong-liang]], alongside Bryan Ong (digital), Shaw Xiao (China digital), [[chern-shiong-ng]], Sammie Zheng and [[diva-zhang]].
-
-## What they do
-
-The source tags Sean Pang's function as operational excellence but does not record any statement, finding, or action item attributed to him individually; the substantive discussion in this meeting was carried by Wong Liang Kit for Keppel and Bonaventure Wong for Janus Digital. As of 2026-06-25, no specific responsibility or decision authority beyond that functional tag is established.
-
-## Janus context
-
-External Keppel counterparty contact. Attended the 2026-06-25 first full introduction meeting between Janus Digital leadership ([[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]]) and Keppel's senior team, in which Keppel asked Janus to convert the [[keppel-south-central-poc]] into an outcome-based commercial proposal (keppel-south-central-as-outcome-based-pilot) and the two sides agreed to execute a mutual NDA under Singapore law (keppel-nda-executed-under-singapore-law) before opening their full technology stacks.
-
-## Related
-
-- [[keppel]]
-- [[keppel-south-central-poc]]
-- [[keppel-key-account]]
-- keppel-south-central-as-outcome-based-pilot
-- [[wong-liang]]
-- [[bonaventure-wong]]
+_As of 2026-11-30, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

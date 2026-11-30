@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-02T03:07:11.787328+00:00"
 captured_by: bonaventure-wong
 raised_by: christophe-lai-wai
-sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
-related: [data-rating]
+sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
+related: [data-rating, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
 ---
 
 # Does an internationally recognised 'data rating' standard or KPI already exist in the ISO or AI standards world, and if not should Janus work with standards bodies to create one?

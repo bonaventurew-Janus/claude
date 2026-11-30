@@ -2,7 +2,7 @@
 type: index
 title: "Fireflies"
 slug: topic-fireflies
-created: 2026-11-19
+created: 2026-11-30
 generated_by: janus-brain
 ---
 
@@ -150,7 +150,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|Greece Market Entry Call with Christos Vlachos]] — Bonaventure Wong used this 35-minute call with Christos Vlachos, an external contact in Greece, to brief him on the company's state and… · 2026-02-09
 - [[sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore|Citadel CDD Session - Janus Digital Singapore — 30 Jan 2026]] — Citadel Corporate Services could not run the client due diligence identity check for Janus Digital Singapore: Bonaventure Wong did not have… · 2026-01-30
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
-- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy instead of letting each office pick its own tools or trade… · 2026-01-05
+- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital will run one group-wide AI tool set under a single policy, with Fireflies as the standard for recording and capture, instead… · 2026-01-05
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 - [[sources/meetings/2025-11-25-janus-digital-group-meeting|Janus Digital Group Meeting]] — A two-hour leadership session covering compensation and cash, global HR policy architecture, market expansion sequencing, and the client… · 2025-11-25
 - [[sources/meetings/2025-11-17-janus-digital-group-meeting|Janus Digital Leadership Group Meeting]] — Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE with Michael Bruck, Euclid Wong, Rosa Wu and Sue Lynn Koo,… · 2025-11-17

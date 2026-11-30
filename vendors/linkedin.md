@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-04-townhall, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-19-hr-weekly, 2026-06-16-ai-native-ceo, 2026-05-25-townhall-singapore-launch-ai-tooling]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-04-townhall, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-19-hr-weekly, 2026-06-16-ai-native-ceo, 2026-05-25-townhall-singapore-launch-ai-tooling, sources/meetings/2026-06-08-marketing-ceo.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-06-08-marketing-ceo]
 ---
 # Linkedin
 

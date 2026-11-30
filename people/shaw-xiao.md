@@ -3,7 +3,7 @@ type: person
 title: Shaw Xiao
 slug: shaw-xiao
 created: 2026-06-25
-updated: 2026-11-04
+updated: 2026-11-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,32 +15,25 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-11-04
-stub_fill_body_sha: da088c4ce4e684f2
+profile_at: 2026-11-30
+profile_body_sha: 11bf6df83b773c82
+profile_inputs_sha: b20f8f2bf12dcc33
 ---
 
 # Shaw Xiao
 
-## Role
+## Profile (kept current by janus-brain)
 
-China digital lead on the Keppel team, per the attendee description in the 2026-06-25 introduction meeting (listed alongside Bryan Ong for digital and Sean Pang for operational excellence).
+China digital lead on the Keppel team, named as an attendee of the 25 Jun 2026 introduction meeting between Janus Digital leadership and Keppel Real Estate / Keppel Urban Solutions. No statements or action items are attributed to them in the available sources.
 
-## Org / affiliation
+- **Role:** China digital lead (Keppel) · Keppel (Keppel Real Estate / Keppel Urban Solutions)
+- **Relationship to Janus Digital:** Client — External contact on the Keppel counterparty team, part of the senior delegation led by [[wong-liang]]; first seen 25 Jun 2026
+- **Relevance:** Low — Keppel attendee with a China digital remit; their specific role in the Keppel South Central POC or the wider key-account work is not yet documented.
+- **Works on:** [[keppel]] (Keppel key account); [[keppel-south-central-poc]] (POC discussed at introduction meeting)
+- **Latest interactions:**
+  - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]] — attended as Keppel's China digital lead
 
-Keppel (Keppel Real Estate / Keppel Urban Solutions). Part of the senior Keppel delegation led by [[wong-liang]] at the first introduction meeting with Janus Digital leadership.
-
-## What they do
-
-As of 2026-06-25, no statements, findings, or action items in the available source are attributed directly to Shaw Xiao. They are named only as an attendee with a "China digital" remit on the Keppel side; the meeting's substantive points (outcome-based pricing, the Keppel South Central POC, the Singapore-law NDA) were voiced by [[wong-liang]] and bryan-ong.
-
-## Janus context
-
-External contact — part of the Keppel counterparty team in the first full introduction between Janus Digital and Keppel Real Estate / Keppel Urban Solutions. The meeting covered converting the [[keppel-south-central-poc]] into an outcome-based proposal and launched the broader [[keppel]] key-account relationship; Shaw Xiao's specific role in those workstreams is not yet documented.
-
-## Related
-
-- [[keppel]]
-- [[keppel-south-central-poc]]
-- [[wong-liang]]
+_As of 2026-11-30, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 
