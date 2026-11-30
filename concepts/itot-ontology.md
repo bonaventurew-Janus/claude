@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-prepare-for-cbre-meeting]
-related: []
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-prepare-for-cbre-meeting, sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 ---
 

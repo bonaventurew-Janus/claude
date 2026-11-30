@@ -35,6 +35,8 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-11-21T08:15:32Z
 meeting_qa_status: pass
 meeting_qa_score: 0.88
+fact_checked_at: 2026-11-30
+fact_checked_claims: 2
 digest_body_sha: e830a9d2e026518d
 ---
 
@@ -76,7 +78,12 @@ Nothing was pitched and nothing was argued; the recording is two minutes of Bona
 
 ## Fact-check
 
-The meeting parser listed no checkable claims.
+Claims from the meeting, checked against the vault on 30 Nov 2026.
+
+| Claim | Finding |
+|---|---|
+| The CBRE contact emailed asking to move the call to the same time on Friday 16 October (William) | Consistent with [[2026-10-07-prepare-for-cbre-meeting]], [[2026-10-16-cbre-building-operations-platform-pitch]]. The 7 October preparation page says the CBRE call planned for that afternoon was moved by CBRE to 16 October. The 16 October pitch page records the JANUS x CBRE call as held that day (recorded 2026-10-16, 11:00Z), so the reschedule did happen. No page holds the email itself, so the exact wording of the request is not confirmed. |
+| The call slot is noon to one o'clock in the CBRE contact's local time (Bonaventure) | Unverified. Not in the vault. No vault page records the slot as noon to one o'clock, or where the CBRE contact is based. The 16 October meeting page gives only a recording time of 11:00Z and a 29-minute duration, and the CBRE vendor page is an empty stub. |
 
 ## Topics
 

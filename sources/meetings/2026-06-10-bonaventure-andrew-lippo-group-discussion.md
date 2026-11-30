@@ -27,11 +27,11 @@ original_title: Bonaventure / Andrew - Lippo Group discussion
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c02916395e92ecd4
-meeting_qa_at: 2026-11-07T08:32:10Z
-meeting_qa_blocked_count: 4
-meeting_qa_score: 0.85
+meeting_qa_at: 2026-11-30T08:16:12Z
+meeting_qa_blocked_count: 7
+meeting_qa_score: 0.82
 meeting_qa_status: awaiting-curator
-meeting_qa_blocked_on: "other, person_merge, topic_merge"
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
 related: [lippo, lippo-group, starhill-global-capital, ytl-corporation, bitdeer]
 digest_body_sha: 2ce6c452ae804dd5

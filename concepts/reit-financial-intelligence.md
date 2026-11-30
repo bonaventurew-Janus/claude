@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, sgreit-starhill-global-reit-real-time-financial-data-flow-de]
-related: []
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, sgreit-starhill-global-reit-real-time-financial-data-flow-de, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
+related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 captured_by: claude
 ---
 

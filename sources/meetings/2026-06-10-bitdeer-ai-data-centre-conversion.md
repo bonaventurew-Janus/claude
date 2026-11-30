@@ -28,11 +28,11 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2, speaker-3]
 people_binding_sha: 97d694e97ebba27d
-meeting_qa_at: 2026-11-07T08:32:10Z
-meeting_qa_blocked_count: 1
-meeting_qa_score: 0.91
+meeting_qa_at: 2026-11-30T08:16:12Z
+meeting_qa_blocked_count: 5
+meeting_qa_score: 0.9
 meeting_qa_status: awaiting-curator
-meeting_qa_blocked_on: other
+meeting_qa_blocked_on: "other, person_merge"
 meeting_qa_version: 1
 related: [bitdeer]
 digest_body_sha: d4691e2a08299225

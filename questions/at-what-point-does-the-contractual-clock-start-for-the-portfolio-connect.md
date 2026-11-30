@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-02T03:07:14.019274+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
+related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 ---
 
 # At what point does the contractual clock start for the portfolio connection window that triggers the penalty: at signature, at the start of the POC, or at POC completion?

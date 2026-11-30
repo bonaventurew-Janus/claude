@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: [bonaventure-wong, adia, keppel]
+sources: [2026-04-08-cco-interview-brian-mort-first-round, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
+related: [bonaventure-wong, adia, keppel, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
 confidence: high
 ---
 

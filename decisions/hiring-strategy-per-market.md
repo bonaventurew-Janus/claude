@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
-related: [separate-entity-budgets, focus-singapore-primary-market]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md]
+related: [separate-entity-budgets, focus-singapore-primary-market, 2026-06-10-strategic-planning-marketing-recruitment]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

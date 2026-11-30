@@ -6,8 +6,8 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2025-12-02-janus-digital-global-singapore-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-02-09-greece-market-entry-christos-vlachos, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: []
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2025-12-02-janus-digital-global-singapore-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-02-09-greece-market-entry-christos-vlachos, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
+related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

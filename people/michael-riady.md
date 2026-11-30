@@ -3,7 +3,7 @@ type: person
 title: Michael Riady
 slug: michael-riady
 created: 2026-08-12
-updated: 2026-11-26
+updated: 2026-11-30
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,32 +14,32 @@ related: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-10-26-singapore-update]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
-profile_at: 2026-11-26
-profile_body_sha: 6deea0c191d1cc9d
-profile_inputs_sha: e095aed2c078e56d
+profile_at: 2026-11-30
+profile_body_sha: 6003d59fbc34d189
+profile_inputs_sha: c4792128d6973d6c
 ---
 
 # Michael Riady
 
 ## Profile (kept current by janus-brain)
 
-Indonesia-based real-estate and AI investor and a principal of the Riady family's Lippo Group, who acts as an external warm-introduction contact for Janus Digital. He brokered the introduction to OUE REIT in Singapore; as of 26 Oct 2026 that thread is stalled and he is the named escalation route. He also advises a Morgan Stanley-linked private-equity spinout on AI strategy.
+Indonesia-based real-estate and AI investor and a principal of the Riady family's Lippo Group. He is an external warm-introduction contact for Janus Digital and brokered the introduction to OUE REIT in Singapore, which led to the 3 Sep 2026 OUE pitch. As of 26 Oct 2026 the OUE thread was stalled and he was the named escalation route. He also advises a Morgan Stanley-linked private-equity spinout on AI strategy.
 
-- **Role:** Not stated in the sources (principal of the Riady family / Lippo Group; real-estate and AI investor) · Lippo Group (Riady family); external to Janus Digital
+- **Role:** not stated in the sources (principal of the Riady family / Lippo Group; real-estate and AI investor) · Lippo Group (Riady family); external to Janus Digital
 - **Relationship to Janus Digital:** External contact — External introduction broker, not a client, vendor or employee; the relationship is owned by [[bonaventure-wong]]
-- **Relevance:** Medium — He is the route into OUE REIT for the Singapore proof of concept and the possible Indonesia entry through the Riady family, but the OUE thread is stalled as of 26 Oct 2026 and no Indonesia deal has closed.
+- **Relevance:** Medium — He is the route into OUE REIT for the Singapore proof of concept and a possible Indonesia entry through the Riady family, but the OUE thread was stalled as of 26 Oct 2026 and no Indonesia deal has closed.
 - **Works on:** [[oue]] (brokered the OUE REIT introduction); [[lippo-group]] (Riady family conglomerate); [[endura-private-equity]] (advises on AI strategy); [[should-janus-enter-the-indonesian-market-through-the-riady-family-their]] (open Indonesia entry question)
 - **Latest interactions:**
-  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — his page matched to the Endora/Endura private-equity spinout mentioned in the town hall
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — his page was matched to the Endora/Endura private-equity spinout mentioned in the town hall
+  - 2026-10-07 · [[2026-10-07-prepare-for-cbre-meeting|CBRE Pitch Prep and IP Disclosure Guardrails — 7 Oct 2026]] — his 25 Aug call is the origin of the OUE introduction cited in the CBRE prep
   - 2026-09-21 · [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — OUE, reached via him, asked Janus back for 30 Sep; Bonaventure owns the relationship
   - 2026-08-31 · recruitment meeting
   - 2026-08-10 · recruitment meeting
-  - 2026-07-20 · [[2026-07-20-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]]
 - **Open threads:**
   - Possible escalation to OUE through Michael Riady if OUE stays silent; the OUE decision-maker is still unconfirmed (as of 26 Oct 2026) ([[oue]])
   - Whether Janus enters Indonesia through the Riady family, and on what basis, is still open ([[should-janus-enter-the-indonesian-market-through-the-riady-family-their]])
 
-_As of 2026-11-26, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-30, from 7 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

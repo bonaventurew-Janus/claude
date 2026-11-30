@@ -6,8 +6,8 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-09-14-ceo-roundtable, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-08-cco-interview-brian-mort-first-round, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction]
-related: []
+sources: [2026-09-14-ceo-roundtable, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-08-cco-interview-brian-mort-first-round, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md]
+related: [2026-06-10-bitdeer-ai-data-centre-conversion]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

@@ -6,8 +6,8 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
+related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

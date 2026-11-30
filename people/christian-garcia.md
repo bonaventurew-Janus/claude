@@ -3,7 +3,7 @@ type: person
 title: Christian Garcia
 slug: christian-garcia
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -18,9 +18,9 @@ kind: external
 identity_source: fireflies-label
 first_seen: 2026-10-07-longharbour-follow-up-discussion-janus-digital
 organization: long-harbour
-profile_at: 2026-11-25
-profile_body_sha: ddaaa445629a20ab
-profile_inputs_sha: a1b9bcce9048d4f9
+profile_at: 2026-11-30
+profile_body_sha: e6f3f91baf8ab6cc
+profile_inputs_sha: 57dbb03c7cd5222f
 ---
 
 # Christian Garcia
@@ -36,12 +36,13 @@ External contact at Long Harbour, an asset management firm. He attended the 7 Oc
 - **Relevance:** Medium — Long Harbour participant in the open proof-of-concept discussion, which is waiting on an information pack and one building's data.
 - **Works on:** [[long-harbour]] (Long Harbour proof-of-concept discussion)
 - **Latest interactions:**
+  - 2026-10-07 · [[2026-10-07-prepare-for-cbre-meeting|CBRE Pitch Prep and IP Disclosure Guardrails — 7 Oct 2026]] — mentioned in pitch prep; his role at Long Harbour was noted as unverified in the vault
   - 2026-10-07 · [[2026-10-07-longharbour-follow-up-discussion-janus-digital|Long Harbour Platform Demo and POC Terms — 7 Oct 2026]] — attended the platform demo and POC terms discussion
 - **Open threads:**
   - Long Harbour asked for an information pack before taking the proposal to a wider internal forum (as of 7 Oct 2026) ([[2026-10-07-longharbour-follow-up-discussion-janus-digital]])
   - Retrofit spend per asset cannot be sized until Long Harbour hands over data for one building (as of 7 Oct 2026) ([[2026-10-07-longharbour-follow-up-discussion-janus-digital]])
 
-_As of 2026-11-25, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-11-30, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

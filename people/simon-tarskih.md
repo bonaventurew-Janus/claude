@@ -3,7 +3,7 @@ type: person
 title: Simon Tarskih
 slug: simon-tarskih
 created: 2026-06-04
-updated: 2026-09-25
+updated: 2026-11-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,9 +13,32 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
 stub_fill_body_sha: e773637c79fe8090
+profile_at: 2026-11-30
+profile_body_sha: 7e7ea8a6387fe6df
+profile_inputs_sha: 61bf45ead50be763
 ---
 
 # Simon Tarskih
+
+## Profile (kept current by janus-brain)
+
+Head of ISO and management-systems lead who built Janus's ISO certification programme from spring 2026, reporting to CEO [[bonaventure-wong]]. He ran department-by-department process documentation sessions and worked with the AI Office on an AI-native ISO skill. Facts here are as of the latest sources (June 2026).
+
+- **Role:** Head of ISO / management-systems lead · Janus Digital — Office of the CEO (ISO programme)
+- **Relationship to Janus Digital:** Employee — Head of ISO reporting to [[bonaventure-wong]]; joined as an external ISO consultant (role assessment 27 Mar 2026), then offered the role and relocated to Dubai
+- **Relevance:** Medium — Led the ISO documentation programme (41 processes defined by 19 May 2026), which ties to Keppel's ISO vendor-onboarding requirements; the sources are from spring 2026.
+- **Works on:** [[iso-programme]] (ISO programme lead); [[iso-compliance]] (certification workstream); [[keppel]] (ISO requirements drive urgency); [[draw-io]] (recommended for process diagrams); [[rosa-wu]] (piloted source-first documentation)
+- **Latest interactions:**
+  - 2026-06-29 · [[2026-06-29-townhall-keppel-win-global-rollout|Townhall: Keppel Win and Global Rollout]]
+  - 2026-06-24 · recruitment meeting
+  - 2026-06-17 · [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]]
+  - 2026-06-08 · recruitment meeting
+  - 2026-06-01 · [[2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]]
+- **Open threads:**
+  - ISO skill release was pending his confirmation of the ISO processes (as of 18 May 2026) ([[2026-05-18-ai-native-ceo]])
+  - To review technical aspects of the data transfer / privacy agreement for the Singapore setup (as of 4 Jun 2026) ([[2026-06-04-singapore-setup-in-a-box]])
+
+_As of 2026-11-30, from 30 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
