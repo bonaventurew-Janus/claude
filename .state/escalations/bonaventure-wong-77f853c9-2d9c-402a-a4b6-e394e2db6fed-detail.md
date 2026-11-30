@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-11-30T08:32:08Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-11-30T13:34:56Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-1154 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+1154 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (237; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (237; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+6 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -95,7 +95,7 @@ Pages (2; the first 2 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-165 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+165 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (119; the first 60 shown):
 
@@ -162,7 +162,7 @@ Pages (119; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-49 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+49 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (33; the first 49 shown):
 
@@ -218,7 +218,7 @@ Pages (33; the first 49 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-14 time(s), 0 fixed by the machine; 2026-11-29T13:25 to 2026-11-30T08:25 UTC.
+21 time(s), 0 fixed by the machine; 2026-11-30T08:25 to 2026-11-30T13:29 UTC.
 
 What the machine logged:
 
@@ -230,7 +230,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2026-11-29T13:25 to 2026-11-30T08:26 UTC.
+18 time(s), 0 fixed by the machine; 2026-11-30T08:25 to 2026-11-30T13:30 UTC.
 
 What the machine logged:
 
@@ -242,7 +242,7 @@ What the machine logged:
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-7 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+7 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (7; the first 7 shown):
 
@@ -256,7 +256,7 @@ Pages (7; the first 7 shown):
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -266,7 +266,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-11-29T13:00 to 2026-11-30T08:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T08:00 to 2026-11-30T13:00 UTC.
 
 What the machine logged:
 
@@ -274,38 +274,16 @@ What the machine logged:
 
 ### Claude's login on the laptop ends within 3 days, or has ended
 
-2 time(s), 0 fixed by the machine; 2026-11-29T13:01 to 2026-11-30T08:01 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T08:01 to 2026-11-30T13:01 UTC.
 
 What the machine logged:
 
 - the Claude Code login on this machine ends 2026-12-02 12:04 UTC (in 2 days) — A Claude Code login has a fixed end date, and renewing it does not move that date. Once it passes, the Claude steps of every scheduled sync on this machine fail. Before then, open PowerShell and run: claude auth login (then sign in in the browser window it opens).
-
-### Meeting notes waiting for a curator decision
-
-2 time(s), 0 fixed by the machine; 2026-11-29T13:05 to 2026-11-30T08:05 UTC.
-
-What the machine logged:
-
-- 165 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
-- 166 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
-
-### Same-day meeting pages that may be duplicates
-
-2 time(s), 0 fixed by the machine; 2026-11-29T13:05 to 2026-11-30T08:05 UTC.
-
-What the machine logged:
-
-- 22 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
-
-### A person profile was not written: it named something private
-
-2 time(s), 0 fixed by the machine; 2026-11-29T13:24 to 2026-11-30T08:25 UTC.
-
-What the machine logged: kept on the machine (a privacy or security finding).
+- the Claude Code login on this machine ends 2026-12-02 12:04 UTC (in 47 hours) — A Claude Code login has a fixed end date, and renewing it does not move that date. Once it passes, the Claude steps of every scheduled sync on this machine fail. Before then, open PowerShell and run: claude auth login (then sign in in the browser window it opens).
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-11-29T13:24 to 2026-11-30T08:25 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T08:25 to 2026-11-30T13:29 UTC.
 
 What the machine logged:
 
@@ -313,7 +291,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-11-29T13:25 to 2026-11-30T08:26 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T08:26 to 2026-11-30T13:30 UTC.
 
 What the machine logged:
 
@@ -321,7 +299,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-11-29T13:26 to 2026-11-30T08:27 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T08:27 to 2026-11-30T13:31 UTC.
 
 What the machine logged:
 
@@ -329,15 +307,45 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-2 time(s), 0 fixed by the machine; 2026-11-29T13:29 to 2026-11-30T08:31 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-30T08:31 to 2026-11-30T13:34 UTC.
 
 What the machine logged:
 
 - Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
 
+### Meeting notes waiting for a curator decision
+
+1 time(s), 0 fixed by the machine; 2026-11-30T08:05 UTC.
+
+What the machine logged:
+
+- 166 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
+
+### Same-day meeting pages that may be duplicates
+
+1 time(s), 0 fixed by the machine; 2026-11-30T08:05 UTC.
+
+What the machine logged:
+
+- 22 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
+
+### A person profile was not written: it named something private
+
+1 time(s), 0 fixed by the machine; 2026-11-30T08:25 UTC.
+
+What the machine logged: kept on the machine (a privacy or security finding).
+
+### Meeting speakers not confirmed
+
+1 time(s), 0 fixed by the machine; 2026-11-30T13:08 UTC.
+
+What the machine logged:
+
+- people review needed on 10 meeting(s): speakers not confirmed — 2026-01-05 Group AI Tooling Policy and Keppel Transition; 2026-02-17 P-to-J Transition CEO Weekly; 2026-06-09 Dubai IT M365 Licensing and Budget Review; 2026-06-09 P to J Transition CEO Weekly; 2026-06-25 Steve Gray CPO Role and Data Platform Strategy; 2026-07-06 AI Native CEO: Alexandria Shared Knowledge Vault; 2026-07-07 PAG Wanda C
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -345,7 +353,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -353,7 +361,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -365,7 +373,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-11-30T08:31 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-30T13:34 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -379,7 +387,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-11-29T13:01 to 2026-11-30T08:01 UTC.
+2 time(s), 2 fixed by the machine; 2026-11-30T08:01 to 2026-11-30T13:01 UTC.
 
 What the machine logged:
 
@@ -388,3 +396,11 @@ What the machine logged:
 Pages (1):
 
 - `connector:monday`
+
+### A meeting's parser credited the wrong person, and it was corrected
+
+1 time(s), 1 fixed by the machine; 2026-11-30T13:08 UTC.
+
+What the machine logged:
+
+- parser named the wrong person 3 time(s); corrected before writing — 2026-06-09 P to J Transition CEO Weekly: <person> DXB Office is <person>, not <person>; 2026-07-13 Townhall: China PE Mandate, Keppel Renewal, New Joiners: <email> is matthew-s, not <person>; 2026-07-13 Townhall: China PE Mandate, Keppel Renewal, New Joiners: <email> is <person>, not <person>
