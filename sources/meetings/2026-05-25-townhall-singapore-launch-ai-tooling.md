@@ -6,7 +6,7 @@ slug: 2026-05-25-townhall-singapore-launch-ai-tooling
 created: 2026-05-25
 recorded_at: "2026-05-25T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [jdg-cr03-dxb-office, joyce-woo, rosa-wu, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, unidentified-myjwoo, sunshine-v, wissam-e, jdg-cr01, jonathan-z, lysander-liu, unidentified-spikez, jdg-cr03, mariam-mahmood, ann-greed, jehad-altoutou, simon-tarskih, andrew-soane, andrey-timokhov]
+attendees: [jdg-cr03-dxb-office, joyce-woo, rosa-wu, euclid-wong, theresa-wong, unidentified-michael, bonaventure-wong, unidentified-myjwoo, sunshine-v, wissam-e, jdg-cr01, jonathan-z, lysander-liu, unidentified-spikez, jdg-cr03, mariam-mahmood, ann-greed, jehad-altoutou, simon-tarskih, andrew-soane, andrey-timokhov]
 duration_min: 79
 fireflies_id: 01KSEVE2J8Z4SXMJH648ECSM0B
 fireflies_url: "https://app.fireflies.ai/view/01KSEVE2J8Z4SXMJH648ECSM0B"
@@ -15,7 +15,7 @@ departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, trai
 dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-16T10:17:15Z"
+parsed_at: "2026-12-01T13:26:31Z"
 parser_version: 6
 page_layout: 5
 summary: "Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market conversations; a skeleton Singapore office stands up by the beginning of June and Joyce Woo is the receiving side for the department-by-department 'setup in a b"
@@ -28,24 +28,24 @@ related: [2026-05-25-pj-meeting, singapore-launch]
 child_meetings: [2026-05-25-pj-meeting]
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-myjwoo, unidentified-spikez]
+unresolved_speakers: [unidentified-michael, unidentified-myjwoo, unidentified-spikez]
 merged_speaker_ids: [jdg-cr03 DXB Office (jdg-cr03@janusd.com)]
-people_binding_sha: 5acca5722b79213f
-meeting_qa_at: 2026-11-07T08:32:10Z
+people_binding_sha: ccc419b0d8d8fc23
+meeting_qa_at: 2026-12-01T13:15:05Z
 meeting_qa_blocked_count: 8
-meeting_qa_score: 0.6
+meeting_qa_score: 0.78
 meeting_qa_status: awaiting-curator
-meeting_qa_blocked_on: ambiguous_source
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_version: 1
 fact_checked_at: 2026-11-19
 fact_checked_claims: 12
 reparse_requested: people-labels
-digest_body_sha: 4192a5322683b5fb
+digest_body_sha: 51e3e314ec6b6aaf
 ---
 
 # Townhall: Singapore Launch and AI Tooling — 25 May 2026
 
-**Source:** Fireflies recording, 79 minutes, with [[jdg-cr03-dxb-office|jdg-cr03 DXB Office]], [[joyce-woo|Joyce Woo]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[bonaventure-wong|Bonaventure Wong]], Unidentified speaker (unconfirmed), [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[jdg-cr01|jdg-cr01@janusd.com]], [[jonathan-z|jonathanz@janusd.com]], [[lysander-liu|Lysander Liu]], Unidentified speaker (unconfirmed), [[jdg-cr03|jdg-cr03@janusd.com]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[jehad-altoutou|Jehad Altoutou]], [[simon-tarskih|Simon Tarskih]], [[andrew-soane|Andrew Soane]] and [[andrey-timokhov|Andrey Timokhov]]. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 79 minutes, with [[jdg-cr03-dxb-office|jdg-cr03 DXB Office]], [[joyce-woo|Joyce Woo]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael Bruck), [[bonaventure-wong|Bonaventure Wong]], Unidentified speaker (unconfirmed), [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[jdg-cr01|jdg-cr01@janusd.com]], [[jonathan-z|jonathanz@janusd.com]], [[lysander-liu|Lysander Liu]], Unidentified speaker (unconfirmed), [[jdg-cr03|jdg-cr03@janusd.com]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[jehad-altoutou|Jehad Altoutou]], [[simon-tarskih|Simon Tarskih]], [[andrew-soane|Andrew Soane]] and [[andrey-timokhov|Andrey Timokhov]]. Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -247,7 +247,7 @@ Claims from the meeting and the open questions it raised, checked against primar
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - jdg-cr03 DXB Office (jdg-cr03@janusd.com): Fireflies gives this name to more than one voice; currently `jdg-cr03-dxb-office`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+- Michael Bruck: not identified. Curator/QA override: Shared conference-room account carrying every voice in the Dubai room, so no statement, decision or action from it can be bound to one person.; Invite address andrews@ matches, but the transcript says.
 - A speaker: not identified. Email myjwoo@gmail.com is on no person page.
 - A speaker: not identified. Email spikez@janusd.com is on no person page.
 

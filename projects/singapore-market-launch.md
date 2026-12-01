@@ -7,8 +7,8 @@ updated: 2026-09-28
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-03-singapore-mas-pathfin-ai-programme, sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md]
-related: [2026-05-26-90-day-plan-presentation-jon-austin]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-03-singapore-mas-pathfin-ai-programme, sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md, sources/meetings/2026-05-22-stanley.md]
+related: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-stanley]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28

@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-02T03:07:10.309510+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-05-24-global-commercial-structure-country-hiring]
-related: []
+sources: [2026-05-24-global-commercial-structure-country-hiring, sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md]
+related: [2026-05-24-global-commercial-structure-country-hiring]
 ---
 
 # How should Janus convey what it does to senior candidates and recruiters who have not had a direct conversation with the founder?

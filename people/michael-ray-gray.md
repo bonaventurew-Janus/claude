@@ -3,7 +3,7 @@ type: person
 title: Michael Ray Gray
 slug: michael-ray-gray
 created: 2026-06-16
-updated: 2026-09-28
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: 89111fe792a4a2ce
+profile_at: 2026-12-01
+profile_body_sha: 85642cab7bece9ec
+profile_inputs_sha: cad00c06ea979ab0
 ---
 
 # Michael Ray Gray
 
-## Role
+## Profile (kept current by janus-brain)
 
-No source material yet — populate when context grows. The single mention does not give a title, team, or department.
+External contact who came up once, in the 16 Jun 2026 Asia REIT pipeline review, as a possible route to the person running the OUE-related business. No title, company or direct Janus engagement is stated in the sources.
 
-## Org / affiliation
+- **Role:** not stated in the sources · not stated in the sources
+- **Relationship to Janus Digital:** External contact — Not on the Janus roster; mentioned in the 2026-06-16 pipeline review as a possible introducer into the [[oue]] business
+- **Relevance:** Low — Only a possible introduction route to the [[oue]] business has been mentioned; he owns no Janus project or decision.
+- **Works on:** [[oue]] (possible introduction to the business)
+- **Latest interactions:**
+  - 2026-06-16 · [[2026-06-16-asia-reit-pipeline-keppel-key-account-review|Asia REIT Pipeline and Keppel Key Account Review]] — named as a possible introducer to the OUE-related business
+- **Open threads:**
+  - Possible introduction to the OUE-related business: no follow-up recorded in the sources ([[oue]])
 
-Not clearly established. The one mention places him in the family network around the Star Hill / Keppel / OUE relationship discussed in the 2026-06-16 Asia REIT pipeline review, but no company or formal affiliation is stated.
-
-## What they do
-
-As of 2026-06-16, the only grounded fact is that the meeting participants described him as "the grandson who will introduce his cousin running the OUE-related business" ([[oue]] — the Indonesia-route vendor owned by LI Capital). No other responsibilities or activities are attested.
-
-## Janus context
-
-He surfaced once, in [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]], as a connector for a possible introduction into the [[oue]] business via his cousin. No direct Janus engagement, project ownership, or decision authority is documented.
-
-## Related
-
-- [[oue]] — the business his cousin reportedly runs, which he is positioned to introduce.
+_As of 2026-12-01, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

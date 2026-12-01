@@ -3,7 +3,7 @@ type: person
 title: Andrew Hawkyard
 slug: andrew-hawkyard
 created: 2026-08-24
-updated: 2026-11-25
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,9 +14,9 @@ related: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-25
-profile_body_sha: b12259d5ac6e6368
-profile_inputs_sha: f9327776187b3070
+profile_at: 2026-12-01
+profile_body_sha: aa8585bf7a370071
+profile_inputs_sha: 820d17757ea2aa77
 ---
 # Andrew Hawkyard
 
@@ -24,24 +24,24 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Profile (kept current by janus-brain)
 
-Principal driving AI strategy at Endura, a Morgan Stanley private equity vehicle, and Janus Digital's external point of contact there. As of 26 Aug 2026 he had agreed to make Janus the technology partner delivering Endura's AI strategy and is taking the Janus AI white paper to LPs in Asia. As of 16 Oct 2026 a partner of his, a former head of the Korea business, was set to meet Janus about a Korean pilot.
+Principal driving AI strategy at Endura, a Morgan Stanley private equity vehicle, and Janus Digital's external point of contact there. As of 26-27 Aug 2026 he had agreed to make Janus the technology partner delivering Endura's AI strategy and was taking the Janus AI white paper to LPs in Asia. As of 16 Oct 2026 a partner of his, a former head of the Korea business, was set to meet Janus about a Korean pilot.
 
 - **Role:** Principal driving AI strategy at Endura (exact title not stated in the sources) · Endura (Morgan Stanley private equity vehicle)
 - **Relationship to Janus Digital:** Partner — External contact at Endura, Janus's AI-strategy delivery partner as of 26 Aug 2026; works with [[bonaventure-wong]]; commercial economics were still to be defined as of 26 Aug 2026
 - **Relevance:** High — Endura's contact for the Janus partnership, carrying the Janus AI white paper to LPs in Taiwan, Korea and Thailand and opening a Korean pilot lead.
 - **Works on:** [[endura]] (Endura AI strategy partnership); [[morgan-stanley]] (LP outreach context)
 - **Latest interactions:**
+  - 2026-11-30 · [[2026-11-30-ceo-roundtable|CEO Roundtable Weekly Sync — 30 Nov 2026]] — Endura technology-partner status discussed; the source flags the chairman/C-suite agreement as unverified, only his own agreement is recorded elsewhere
   - 2026-10-16 · [[2026-10-16-sit-nus-university-partnership-strategy|SIT and NUS University Partnership Strategy — 16 Oct 2026]] — his partner, a former Korea head, to meet Janus about a Korean pilot
-  - 2026-10-07 · [[2026-10-07-prepare-for-cbre-meeting|CBRE Pitch Prep and IP Disclosure Guardrails — 7 Oct 2026]] — named as the chairman Andrew was asked to approach on a stalled opportunity
+  - 2026-10-07 · [[2026-10-07-prepare-for-cbre-meeting|CBRE Pitch Prep and IP Disclosure Guardrails — 7 Oct 2026]] — surname spoken as the chairman to approach on a stalled prospect; linkage unverified
   - 2026-08-27 · [[2026-08-27-singapore-ai-roundtable-planning|Singapore AI Roundtable Planning]] — tier-one roundtable invitee; reported as Janus's technology partner and LP pitch contact
   - 2026-08-26 · [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|CEO/Marketing: Client One-Pagers and Roundtable Topic]] — Janus selected as Endura partner; white paper to LPs; memory-layer view
-  - 2026-08-24 · recruitment meeting
 - **Open threads:**
-  - Korean market meeting: his partner, a former head of the Korea business, interested in onboarding Janus as a pilot test (owner: Bonaventure Wong, as of 16 Oct 2026) ([[2026-10-16-sit-nus-university-partnership-strategy]])
+  - Korean market meeting: his partner, a former head of the Korea business, interested in onboarding Janus as a pilot test (owner: Bonaventure Wong, as of 16 Oct 2026; outcome not in the sources) ([[2026-10-16-sit-nus-university-partnership-strategy]])
   - Confirm his attendance at the Singapore AI roundtable (action for Bonaventure Wong, as of 27 Aug 2026; outcome not in the sources) ([[2026-08-27-singapore-ai-roundtable-planning]])
   - Commercial economics of the Endura partnership still to be worked out (as of 26 Aug 2026) ([[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]])
 
-_As of 2026-11-25, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-01, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

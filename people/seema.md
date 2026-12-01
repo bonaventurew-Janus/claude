@@ -3,7 +3,7 @@ type: person
 title: Seema
 slug: seema
 created: 2026-05-11
-updated: 2026-09-27
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,32 +12,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: 71bab65f942cf311
+profile_at: 2026-12-01
+profile_body_sha: 54bf533f91d73661
+profile_inputs_sha: 26aa6879563fa53e
 ---
 
 # Seema
 
-## Role
+## Profile (kept current by janus-brain)
 
-Prospective chief legal officer for Janus Digital. She never joined Janus.
+Was named in May 2026 as Janus Digital's incoming chief legal officer, expected to start on 1 July 2026, but did not join Janus. As of 17 Jun 2026 she works at her own company, where she is COO.
 
-## Org or affiliation
+- **Role:** Prospective chief legal officer for Janus Digital (did not join); COO at her own company as of 17 Jun 2026 · External — her own company (unnamed in the sources)
+- **Relationship to Janus Digital:** External contact — Was to be Janus's chief legal officer from 1 Jul 2026; did not join, so she has no role at Janus as of 17 Jun 2026
+- **Relevance:** Low — She is not at Janus, but the legal and corporate-setup work she was to lead for the company-in-a-box template is still without an owner.
+- **Works on:** [[company-in-a-box]] (legal review of the NDA and templates checklist, not taken up)
+- **Latest interactions:**
+  - 2026-06-17 · [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]]
+  - 2026-06-03 · [[2026-06-03-singapore-mas-pathfin-ai-programme|Singapore MAS Pathfin.AI Programme]] — named in the Singapore capacity plan as starting on 1 July
+  - 2026-05-11 · [[2026-05-11-townhall|Townhall]]
+- **Open threads:**
+  - The legal and corporate-setup review for company-in-a-box has no owner now that she is not joining ([[company-in-a-box]])
 
-As of 2026-06-17, she works at her own company (unnamed in the sources), where she was promoted to COO during the course of Janus's hiring process.
-
-## What they do
-
-She was slated to lead Janus's legal and corporate-setup review, including the "setup in the box" template (NDAs and standard documents) that Joyce Woo was building for the Singapore entity, before she declined the offer.
-
-## Janus context
-
-On 2026-05-11, Seema was named as Janus's incoming chief legal officer, expected to start 2026-07-01, with Bonaventure Wong tasked to route the compiled [[company-in-a-box]] checklist (NDA and templates) to her for review so it could become the main template. By the 2026-06-17 townhall, after a two-month wait, she declined the offer: restructuring at her employer led to her promotion to COO there instead, which removed the intended legal and corporate cover for [[company-in-a-box]] and, alongside Simon Tarskih's departure, left the legal and ISO workstreams without an owner.
-
-## Related
-
-- [[company-in-a-box]]
-- [[bonaventure-wong]]
-- [[joyce-woo]]
+_As of 2026-12-01, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

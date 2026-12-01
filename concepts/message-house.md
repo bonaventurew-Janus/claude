@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-brand-message-house-final-05-06-26, janus-digital-internal-messaging-guide-v1-0-19-6-26]
-related: []
+sources: [janus-brand-message-house-final-05-06-26, janus-digital-internal-messaging-guide-v1-0-19-6-26, sources/meetings/2026-05-22-jng-yeau-gid.md]
+related: [2026-05-22-jng-yeau-gid]
 captured_by: claude
 ---
 

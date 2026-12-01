@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-12-finance, 2026-05-19-hr-weekly, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-11-10-finance-cash-runway-bridge-financing]
-related: []
+sources: [2026-05-12-finance, 2026-05-19-hr-weekly, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-11-10-finance-cash-runway-bridge-financing, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md]
+related: [2026-05-25-townhall-singapore-launch-ai-tooling]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27

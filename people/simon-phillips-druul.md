@@ -3,7 +3,7 @@ type: person
 title: Simon Phillips
 slug: simon-phillips-druul
 created: 2026-06-10
-updated: 2026-09-25
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,27 +13,30 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: 4c84e4289b2b18e1
+profile_at: 2026-12-01
+profile_body_sha: ae2e74a0b00e6edd
+profile_inputs_sha: 5519df4b2d35bafd
 ---
 
 # Simon Phillips
 
-## Role
+## Profile (kept current by janus-brain)
 
-Representative at [[druul-creative|Druul Creative]], the external brand and creative agency engaged by Janus Digital. No specific job title is given in sources; he is consistently named alongside [[stuart-anthony|Stuart Anthony]] as one of Druul's two points of contact on the Janus engagement.
+Brand strategist at Druul Creative, the external agency engaged for the Janus Digital rebrand. With Stuart Anthony he presented Druul's first brand concepts to Bonaventure Wong and Andrew Soane on 10 Jun 2026. The latest source is dated 12 Jun 2026.
 
-## Context
+- **Role:** Brand strategist · Druul Creative (external agency to Janus Digital)
+- **Relationship to Janus Digital:** Vendor contact — Druul Creative contact on the Janus brand engagement, alongside [[stuart-anthony]]; Janus-side contacts are [[andrew-soane]] and [[bonaventure-wong]]
+- **Relevance:** Medium — One of Druul's two points of contact on the Janus rebrand, whose input is needed on the logo lockup and the concept feedback round (as of 12 Jun 2026).
+- **Works on:** [[druul-rebranding]] (Janus rebrand engagement); [[druul-creative-brand-project]] (brand project workstream); [[druul-creative]] (the agency he represents)
+- **Latest interactions:**
+  - 2026-06-12 · [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — named as a Druul brand specialist whose view is wanted on the logo lockup and the consolidated feedback round
+  - 2026-06-10 · [[2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — presented Druul's first brand concepts with Stuart Anthony; owned the action to send the Miro creative board link
+- **Open threads:**
+  - Send the Miro creative board link to Bonaventure Wong and Andrew Soane (due 10 Jun 2026); completion is not recorded in the sources. ([[2026-06-10-druul-creative-presentation]])
+  - Written recommendation from Druul's brand specialists (Simon Phillips and Stuart Anthony) on the logo lockup form, as of 12 Jun 2026. ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
+  - Revised concept round from Druul following Janus's consolidated feedback, confirmed for the week after 12 Jun 2026. ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
 
-Simon Phillips is external to Janus — a Druul Creative counterparty, not a Janus employee. As of 2026-06-10, he and Stuart Anthony presented Druul's brand identity work to [[bonaventure-wong|Bonaventure Wong]] (Global CEO) and [[andrew-soane|Andrew Soane]] (CMO): two creative brand routes plus Druul's AI-powered competitive-analysis tool ("Brand Gap"), benchmarking Janus against direct competitors and Bloomberg. This sits inside the wider Druul Creative branding engagement, whose scope covers competitive analysis, brand strategy, a visual identity system, messaging, and internal messaging guidelines (see [[druul-rebranding]] and [[druul-creative-brand-project]]). Janus's side of the relationship runs through Andrew Soane as facilitator and Bonaventure Wong as curator/approver; Simon Phillips shows up in meeting transcripts and follow-up presentation materials tied to this engagement, but sources do not attribute specific decisions or written positions to him individually.
-
-## Related
-
-- [[druul-creative]] — the agency he represents
-- [[stuart-anthony]] — fellow Druul Creative contact on the engagement
-- [[andrew-soane]] — Janus-side facilitator of the Druul relationship
-- [[bonaventure-wong]] — Janus-side curator/approver
-- [[druul-rebranding]] — the project this engagement sits under
-- [[druul-creative-brand-project]] — the brand project workstream
+_As of 2026-12-01, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

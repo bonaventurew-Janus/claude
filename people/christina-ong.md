@@ -7,8 +7,8 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
-related: [keppel-poc]
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, sources/meetings/2026-05-22-stanley.md]
+related: [keppel-poc, 2026-05-22-stanley]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20

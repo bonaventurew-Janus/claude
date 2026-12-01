@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-01T01:13:49.541364+00:00"
 captured_by: bonaventure-wong
 raised_by: andrey-timokhov
-sources: [2026-05-25-it-meeting]
-related: [fireflies, prime-radiant]
+sources: [2026-05-25-it-meeting, sources/meetings/2026-05-25-it-meeting.md]
+related: [fireflies, prime-radiant, 2026-05-25-it-meeting]
 ---
 
 # Does Fireflies grant recording access to people invited to a meeting via a group, or only to individually listed participants?

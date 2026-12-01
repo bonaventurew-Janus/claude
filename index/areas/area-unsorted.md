@@ -32,7 +32,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-janus-digital-hiring-plan|Janus Digital Hiring Plan]] (project) — 17 meetings · 4 lessons
 - [[index/topics/topic-singapore-entity-setup|Singapore Entity Setup]] (project) — 14 meetings · 6 lessons · 1 outcomes
 - [[index/topics/topic-janus-fundraising|Janus Fundraising]] (project) — 16 meetings · 4 lessons
-- [[index/topics/topic-keppel-south-central-poc|Keppel South Central POC (Keppel)]] (project) — 1 decision · 14 meetings · 1 lesson — newest decision: Close the Keppel POC against the BCA Green Mark scorecard (2026-07-13)
+- [[index/topics/topic-keppel-south-central-poc|Keppel South Central POC (Keppel)]] (project) — 1 decision · 15 meetings · 1 lesson — newest decision: Close the Keppel POC against the BCA Green Mark scorecard (2026-07-13)
 - [[index/topics/topic-head-of-marketing-hire|Head Of Marketing Hire]] (project) — 13 meetings · 2 lessons
 - [[index/topics/topic-engineer-certification-programme|Engineer Certification Programme]] (project) — 1 question · 11 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-singapore-hiring|Singapore Hiring]] (project) — 14 meetings
@@ -64,13 +64,13 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-iso-programme|Iso Programme]] (project) — 1 question · 5 meetings · 1 brief
 - [[index/topics/topic-janus-digital-website|Janus Digital Website]] (project) — 5 meetings · 1 lesson · 1 outcomes
 - [[index/topics/topic-park-tower-knightsbridge-poc|Park Tower Knightsbridge Poc]] (project) — 7 meetings
+- [[index/topics/topic-round-hill-uk-poc|Round Hill Uk Poc]] (project) — 7 meetings
 - [[index/topics/topic-china-rd-team|China Rd Team]] (project) — 1 decision · 4 meetings · 1 outcomes — newest decision: Hold the China source-code handover until the restructuring is done (2026-10-19)
 - [[index/topics/topic-company-budget-forecast|Company Budget Forecast]] (project) — 5 meetings · 1 outcomes
 - [[index/topics/topic-company-in-a-box|Company In A Box]] (project) — 6 meetings
 - [[index/topics/topic-iso-certification|Iso Certification]] (project) — 3 questions · 3 meetings
 - [[index/topics/topic-janus-global-expansion|Janus Global Expansion]] (project) — 6 meetings
 - [[index/topics/topic-keppel-bim-certification|Keppel Bim Certification]] (project) — 1 question · 4 meetings · 1 pulse
-- [[index/topics/topic-round-hill-uk-poc|Round Hill Uk Poc]] (project) — 6 meetings
 - [[index/topics/topic-training-modules|Training Modules]] (project) — 5 meetings · 1 outcomes
 - [[index/topics/topic-uk-entity-setup|Uk Entity Setup]] (project) — 5 meetings · 1 lesson
 - [[index/topics/topic-wanda-poc|Wanda Poc]] (project) — 6 meetings

@@ -6,8 +6,8 @@ created: 2026-05-22
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-05-22-stanley, 2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+sources: [2026-05-22-stanley, 2026-06-10-bitdeer-ai-data-centre-conversion, sources/meetings/2026-05-22-stanley.md]
+related: [2026-05-22-stanley]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

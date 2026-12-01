@@ -6,8 +6,8 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-07-29-country-head-commercial-sg-second-interview, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-25-townhall-singapore-launch-ai-tooling]
-related: []
+sources: [2026-07-29-country-head-commercial-sg-second-interview, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-25-townhall-singapore-launch-ai-tooling, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md]
+related: [2026-05-25-townhall-singapore-launch-ai-tooling]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

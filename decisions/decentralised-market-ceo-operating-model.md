@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md]
-related: [bonaventure-wong, 2026-08-11-finance-dubai-lease-exit-payroll-release]
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md, sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md]
+related: [bonaventure-wong, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-05-24-global-commercial-structure-country-hiring]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
