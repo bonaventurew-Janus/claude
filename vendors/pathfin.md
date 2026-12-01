@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-03-singapore-mas-pathfin-ai-programme]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-03-singapore-mas-pathfin-ai-programme, sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-05-26-90-day-plan-presentation-jon-austin]
 ---
 # Pathfin
 

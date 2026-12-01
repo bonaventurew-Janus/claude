@@ -4,7 +4,7 @@ title: Ann Greed
 slug: ann-greed
 aliases: [anng@janusd.com, Ann Greed, anng]
 created: 2026-06-03
-updated: 2026-11-17
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,33 +13,34 @@ related: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-17
-profile_body_sha: bde06d2905ff6d59
-profile_inputs_sha: 767ae295c2e5e3fd
+profile_at: 2026-12-01
+profile_body_sha: c87a6392c8d2280b
+profile_inputs_sha: c02a4edfb60f118b
 ---
 # Ann Greed
 
 ## Profile (kept current by janus-brain)
 
-Financial Controller at Janus Digital, and the operational owner of the finance stack (Xero, Airwallex, the company budget/forecast workbook). She works with Bonaventure Wong on the regular Finance sessions covering entity structure, funding and cash flow. She is also the finance approver for other departments' vendor, licence and card requests.
+Financial Controller at Janus Digital and the operational owner of the finance stack: the Xero accounting close, the Airwallex bank-feed and card setup, and the company budget/forecast workbook. She holds regular Finance sessions with Bonaventure Wong on entity structure, funding and cash flow, and is the finance approver for other departments' vendor, licence and card requests.
 
 - **Role:** Financial Controller · Janus Digital — Finance
-- **Relationship to Janus Digital:** Employee — Finance, working with the CEO/CFO function (Bonaventure Wong); internal teammate
+- **Relationship to Janus Digital:** Employee — Finance, working with the CEO/CFO function ([[bonaventure-wong]]); internal teammate
 - **Relevance:** High — Owns the Xero/Airwallex accounting setup, the budget/forecast workbook and finance-side approvals for vendors, cards and licences across departments.
 - **Works on:** [[xero]] (month-end close, entity structure); [[airwallex]] (bank feed, cards, bill import); [[company-budget-forecast]] (authors the budget workbook); [[capital-raising]] (capital raise bookkeeping); [[wework]] (office invoice follow-up); [[kpmg]] (NDA logistics)
 - **Latest interactions:**
+  - 2026-11-30 · [[2026-11-30-ceo-roundtable|CEO Roundtable Weekly Sync — 30 Nov 2026]] — listed among the attendees of the weekly roundtable
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among the attendees of the town hall
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — on the invitee list; the roundtable was replaced by a town hall
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
   - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — listed among the attendees
-  - 2026-10-22 · [[2026-10-22-offboarding|Offboarding Process and Cost Leakage — 22 Oct 2026]] — on the invitee list but absent; named as the finance side chasing the Airwallex contact
-  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
-  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — listed among the attendees of the company showcase
 - **Open threads:**
-  - Chase the WeWork office invoice (as of the page's last update) ([[wework]])
+  - Chase the WeWork office invoice ([[wework]])
   - Coordinate the KPMG NDA logistics ([[kpmg]])
   - Allocate the Singapore AWS cost with a 90/10 split ([[aws]])
-  - Finance approval of Airwallex card limits for vendor subscriptions (e.g. the Monday.com Pro upgrade), as raised on 20 Jul 2026 ([[airwallex]])
+  - Finance approval of Airwallex card limits for vendor subscriptions, e.g. the Monday.com Pro upgrade (raised 20 Jul 2026) ([[airwallex]])
+  - Reconcile the 3.5M capital injection once the HNB bank statement arrives from Bonaventure (raised 10 Jul 2026) ([[2026-07-10-finance-budget-entity-structure-review]])
 
-_As of 2026-11-17, from 55 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-01, from 58 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

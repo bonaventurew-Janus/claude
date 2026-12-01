@@ -4,7 +4,7 @@ title: Jehad Altoutou
 slug: jehad-altoutou
 aliases: [jehada@janusd.com, jehada]
 created: 2026-05-19
-updated: 2026-11-24
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,9 +13,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-24
-profile_body_sha: aa92ae8765d5c853
-profile_inputs_sha: 6494348e3d4dbf1b
+profile_at: 2026-12-01
+profile_body_sha: 35af772d6bd69a8a
+profile_inputs_sha: fbc9212f4d3b9404
 ---
 # Jehad Altoutou
 
@@ -40,7 +40,7 @@ Engineer in Janus Digital's AI Office in Dubai, working with [[michael-bruck]] o
   - Run the longer-term platform architecture session with Jono Austin ([[2026-08-24-ceo-knowledge-platform-commercialization]])
   - Progress the Lucena client onboarding ([[lucena]])
 
-_As of 2026-11-24, from 63 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-01, from 64 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-10-16-sit-nus-university-partnership-strategy, 2026-10-07-prepare-for-cbre-meeting, 2026-10-07-finance-01m48cfb, sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-10-16-sit-nus-university-partnership-strategy, 2026-10-07-prepare-for-cbre-meeting, 2026-10-07-finance-01m48cfb, sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md, 2026-11-30-ceo-roundtable]
 related: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
 audience: department
 captured_by: bonaventure-wong
@@ -77,3 +77,5 @@ External partner-turned-advocate: Endura's AI-strategy delivery partner and an L
 - [[2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
 - [[2026-10-07-prepare-for-cbre-meeting]] — `sources/meetings/2026-10-07-prepare-for-cbre-meeting.md`
 - [[2026-10-07-finance-01m48cfb]] — `sources/meetings/2026-10-07-finance-01m48cfb.md`
+- [[2026-11-30-ceo-roundtable]] — `sources/meetings/2026-11-30-ceo-roundtable.md`
+  - Evidence: ed to be technology partner. The 2026-08-27 roundtable planning meeting records only that Andrew Hawkyard agreed to make Janus the technology partner for Endura's AI strategy. No e

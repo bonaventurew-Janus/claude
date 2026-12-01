@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, recording-102-transcript, 2026-06-01-townhall]
-related: []
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, recording-102-transcript, 2026-06-01-townhall, sources/meetings/2026-06-01-townhall.md]
+related: [2026-06-01-townhall]
 captured_by: claude
 ---
 

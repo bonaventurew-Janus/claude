@@ -30,6 +30,12 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Andrew Soane]
 people_binding_sha: 8f4c4097de7b5ea2
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_version: 1
+meeting_qa_score: 0.8
+meeting_qa_at: 2026-12-01T11:41:07Z
+meeting_qa_blocked_count: 4
 digest_body_sha: ca82efb2b5f13a82
 ---
 

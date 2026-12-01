@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-06-02-round-hill-capital-next-steps]
-related: []
+sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-06-02-round-hill-capital-next-steps, sources/meetings/2026-06-02-round-hill-capital-next-steps.md]
+related: [2026-06-02-round-hill-capital-next-steps]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

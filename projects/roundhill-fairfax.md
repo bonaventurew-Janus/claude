@@ -7,8 +7,8 @@ updated: 2026-09-30
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
-related: []
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, sources/meetings/2026-06-02-round-hill-capital-next-steps.md]
+related: [2026-06-02-round-hill-capital-next-steps]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30

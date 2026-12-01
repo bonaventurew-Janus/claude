@@ -2,7 +2,7 @@
 type: index
 title: "Unsorted"
 slug: area-unsorted
-created: 2026-11-30
+created: 2026-12-01
 generated_by: janus-brain
 ---
 
@@ -107,7 +107,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-september-singapore-event|September Singapore Event]] (project) — 1 question · 2 meetings · 1 outcomes
 - [[index/topics/topic-singapore-entity-spin-up|Singapore Entity Spin Up]] (project) — 1 meeting · 3 outcomess
 - [[index/topics/topic-south-point-poc|South Point Poc]] (project) — 1 question · 3 meetings
-- [[index/topics/topic-blackstone-europe-poc|Three European assets POC (Blackstone)]] (project) — 4 meetings
 - [[index/topics/topic-wanda-pilot|Wanda Pilot]] (project) — 1 question · 3 meetings
 - [[index/topics/topic-wanda-project|Wanda Project]] (project) — 4 meetings
 - [[index/topics/topic-white-label-programme|White Label Programme]] (project) — 1 question · 2 meetings · 1 outcomes
@@ -127,6 +126,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-reit-commercialisation|Reit Commercialisation]] (project) — 3 meetings
 - [[index/topics/topic-russia-market-entry|Russia Market Entry]] (project) — 2 meetings · 1 outcomes
 - [[index/topics/topic-singapore-marketing-launch|Singapore Marketing Launch]] (project) — 3 meetings
+- [[index/topics/topic-blackstone-europe-poc|Three European assets POC (Blackstone)]] (project) — 3 meetings
 - [[index/topics/topic-three-million-safe-raise|Three Million Safe Raise]] (project) — 1 meeting · 1 lesson · 1 outcomes
 - [[index/topics/topic-training-environment|Training Environment]] (project) — 3 meetings
 - [[index/topics/topic-wanda-portfolio|Wanda Portfolio]] (project) — 3 meetings

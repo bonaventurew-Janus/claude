@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-01T01:13:53.720520+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-06-01-townhall]
-related: []
+sources: [2026-06-01-townhall, sources/meetings/2026-06-01-townhall.md]
+related: [2026-06-01-townhall]
 ---
 
 # Does Janus need on-site or regional IT presence in each market, or can user support be delivered remotely from a central team?

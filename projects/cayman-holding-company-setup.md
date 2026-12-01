@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-22-meet-great-janus-digital-uk, 2026-10-20-cto-update, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md]
-related: [2026-11-16-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-22-meet-great-janus-digital-uk, 2026-10-20-cto-update, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-11-16-p-to-j-transition-ceo-weekly-meeting.md, sources/meetings/2026-06-03-nelsons-legal.md]
+related: [2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-03-nelsons-legal]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, competitor-analysis-non-traditional-ai, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-04-21-marketing-brand-positioning-messaging]
-related: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
+sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, competitor-analysis-non-traditional-ai, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-04-21-marketing-brand-positioning-messaging, sources/meetings/2026-06-03-nelsons-legal.md]
+related: [2026-08-25-asset-owner-bd-call-singapore-indonesia, 2026-06-03-nelsons-legal]
 captured_by: claude
 ---
 

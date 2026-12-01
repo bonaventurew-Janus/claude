@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-11-30T13:08:49.519553+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-11-30-ceo-roundtable]
-related: [prime-radiant, assessify]
+sources: [2026-11-30-ceo-roundtable, sources/meetings/2026-11-30-ceo-roundtable.md]
+related: [prime-radiant, assessify, 2026-11-30-ceo-roundtable]
 ---
 
 # Should Prime Radiant be proven on the Assessify stack first, and how should it be sequenced against the new primary stack on AWS?

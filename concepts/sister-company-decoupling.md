@@ -9,8 +9,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, janus-knowledge-handover, 2026-10-20-cto-update]
-related: []
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, janus-knowledge-handover, 2026-10-20-cto-update, sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md]
+related: [2026-05-26-90-day-plan-presentation-jon-austin]
 ---
 
 # Sister Company Decoupling

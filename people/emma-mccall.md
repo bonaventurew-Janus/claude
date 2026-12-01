@@ -3,7 +3,7 @@ type: person
 title: Emma McCall
 slug: emma-mccall
 created: 2026-06-03
-updated: 2026-11-13
+updated: 2026-12-01
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,27 +13,27 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-11-06
-profile_at: 2026-11-13
-profile_body_sha: 7d09fefc017c4870
-profile_inputs_sha: dac66795808a2582
+profile_at: 2026-12-01
+profile_body_sha: 675309f7c633aa8f
+profile_inputs_sha: d6633e9720732342
 ---
 
 # Emma McCall
 
 ## Profile (kept current by janus-brain)
 
-Head of Training and Certifications at Janus Digital since 29 June 2026. She owns the training and certification programme, covering internal onboarding modules and a client-facing certification product pitched to prospects such as Keppel. As of late October 2026 she was taking over certification production tooling and building a baseline learning module.
+Head of Training and Certifications at Janus Digital since 29 June 2026. She owns the training and certification programme: internal onboarding modules and a client-facing certification product pitched to prospects such as Keppel. As of late October 2026 she had taken over certification production tooling and was building a baseline learning module; she attended the CEO roundtable on 30 Nov 2026.
 
 - **Role:** Head of Training and Certifications · Janus Digital — Training and Certifications
 - **Relationship to Janus Digital:** Employee — Training and Certifications; recurring CEO sync with [[bonaventure-wong]]; joined 29 Jun 2026 after nine years in training and certification at [[honeywell]]
-- **Relevance:** High — Owns the certification programme that the CEO wants usable by Keppel or another client by end of January and the training content that feeds Prime Radiant.
-- **Works on:** [[certification-programme]] (owns the programme end to end); [[prime-radiant]] (learning modules and SME knowledge-map sessions); [[keppel]] (certification pitched as differentiator)
+- **Relevance:** High — Owns the certification programme the CEO wants usable by Keppel or another client by end of January, and the training content that feeds Prime Radiant.
+- **Works on:** [[certification-programme]] (owns the programme end to end); [[prime-radiant]] (learning modules, SME knowledge-map sessions); [[keppel]] (certification pitched as differentiator)
 - **Latest interactions:**
+  - 2026-11-30 · [[2026-11-30-ceo-roundtable|CEO Roundtable Weekly Sync — 30 Nov 2026]] — attended the weekly CEO roundtable
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — attended the company town hall
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — on the attendee list; the roundtable was switched to a town hall
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
-  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — certification module production split and trial module release assigned to her
-  - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
-  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — session handed over to her for training and certification
-  - 2026-10-16 · [[2026-10-16-sit-nus-university-partnership-strategy|SIT and NUS University Partnership Strategy — 16 Oct 2026]] — her certification design feeds the university approach
+  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — certification module production split and DS004 trial module release assigned to her
 - **Open threads:**
   - Agree the certification module production split with Michael Bruck and Jehad Altoutou (owner not certain, due 27 Oct) ([[2026-10-27-ceo-roundtable]])
   - Release the DS004 trial module to the internal trial-user group (owner not certain, due 6 Nov) ([[2026-10-27-ceo-roundtable]])
@@ -41,7 +41,7 @@ Head of Training and Certifications at Janus Digital since 29 June 2026. She own
   - Write job descriptions for the three client-side certification personas ([[certification-programme]])
   - Confirm the certification timeline once baseline production data from the first full module exists ([[certification-programme]])
 
-_As of 2026-11-13, from 51 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-01, from 54 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

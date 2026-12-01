@@ -36,8 +36,8 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.93
 meeting_qa_blocked_on: other
 meeting_qa_blocked_count: 2
-digest_body_sha: e8605510e3eab80a
 related: [group-ai-tooling-policy, keppel, fireflies]
+digest_body_sha: e8605510e3eab80a
 ---
 
 # Group AI Tooling Policy and Keppel Transition — 5 Jan 2026

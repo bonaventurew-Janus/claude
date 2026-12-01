@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-10-01T01:13:56.706329+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: [pathfin]
+sources: [2026-06-03-singapore-mas-pathfin-ai-programme, sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md]
+related: [pathfin, 2026-06-03-singapore-mas-pathfin-ai-programme]
 ---
 
 # How should Janus proceed with the MAS Pathfin.AI application given that it cannot name a client in production today?

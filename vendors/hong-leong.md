@@ -6,8 +6,8 @@ created: 2026-06-03
 updated: 2026-10-02
 status: active
 confidence: low
-sources: [2026-06-03-singapore-mas-pathfin-ai-programme, 2026-01-05-singapore-country-head-onboarding-launch-plan]
-related: []
+sources: [2026-06-03-singapore-mas-pathfin-ai-programme, 2026-01-05-singapore-country-head-onboarding-launch-plan, sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md]
+related: [2026-06-03-singapore-mas-pathfin-ai-programme]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
