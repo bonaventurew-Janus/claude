@@ -3,7 +3,7 @@ type: person
 title: jonathanz@janusd.com
 slug: jonathan-z
 created: 2026-05-04
-updated: 2026-09-26
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,26 +13,27 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 stub_filled_at: 2026-09-26
-stub_fill_body_sha: 5bf0f71a4614b103
+profile_at: 2026-12-02
+profile_body_sha: a8c9e70e986438fa
+profile_inputs_sha: d4a76b27425bad5a
 ---
 
 # jonathanz@janusd.com
 
-## Role
+## Profile (kept current by janus-brain)
 
-As of 2026-05-04, jonathan-z (jonathanz@janusd.com) was an internal Janus Digital employee attached to the Office of the CEO department. No title, team, or seniority is stated in either available source. He is recorded as a departing employee as of the 2026-05-04 company townhall.
+Janus Digital employee attached to the Office of the CEO department. The sources state no title, team or remit; he appears as a named attendee of the company townhalls on 4 and 11 May 2026.
 
-## What they do
+- **Role:** not stated in the sources · Janus Digital — Office of the CEO
+- **Relationship to Janus Digital:** Employee — Office of the CEO department; no reporting line or start date stated (as of 4 May 2026)
+- **Relevance:** Low — No project, account or decision is attributed to him in the available sources.
+- **Latest interactions:**
+  - 2026-05-25 · [[2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]]
+  - 2026-05-18 · [[2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]]
+  - 2026-05-11 · [[2026-05-11-townhall|Townhall]]
+  - 2026-05-04 · [[2026-05-04-townhall|Townhall]]
 
-No source describes his remit or day-to-day work. The only substantive fact across both townhalls: at the 2026-05-04 townhall, the CEO praised his farewell message. Otherwise he appears only as a name on the attendee list for the 2026-05-04 and 2026-05-11 townhalls, with no comments, tasks, decisions, or contributions attributed to him.
-
-## How Janus interacts with them
-
-As of 2026-05-04, the relationship was ending rather than ongoing — the group's interaction with him was a send-off (a praised farewell message) rather than active collaboration. He is still listed among attendees a week later at the 2026-05-11 townhall, but the source gives no indication of continued involvement or work expected from him; this may simply reflect a lingering meeting-invite list rather than active participation.
-
-## Related
-
-No projects, decisions, or vendors are attributed to him in the available sources — nothing to link honestly.
+_As of 2026-12-02, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

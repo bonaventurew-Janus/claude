@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-09-dubai-office-microsoft-license-approval, hold-further-it-procurement-pending-three-rfq-review, rfq-minimum-three-quotes, design-agency-rfq-three-quotes]
-related: []
+sources: [2026-04-09-dubai-office-microsoft-license-approval, hold-further-it-procurement-pending-three-rfq-review, rfq-minimum-three-quotes, design-agency-rfq-three-quotes, sources/meetings/2026-05-19-hr-weekly.md]
+related: [2026-05-19-hr-weekly]
 captured_by: claude
 ---
 

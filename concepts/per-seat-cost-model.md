@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-09-it-meeting, it-budget-built-from-per-seat-cost-and-headcount, budget-first-sheet, it-budget-planned-globally-first, sources/meetings/2026-06-09-it-meeting.md, sources/meetings/2026-05-19-it-meeting.md]
-related: [2026-06-09-it-meeting, 2026-05-19-it-meeting]
+sources: [2026-06-09-it-meeting, it-budget-built-from-per-seat-cost-and-headcount, budget-first-sheet, it-budget-planned-globally-first, sources/meetings/2026-06-09-it-meeting.md, sources/meetings/2026-05-19-it-meeting.md, sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md]
+related: [2026-06-09-it-meeting, 2026-05-19-it-meeting, 2026-05-14-m365-licenses-invoice-approval-request]
 captured_by: claude
 ---
 

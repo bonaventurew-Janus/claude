@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-18-marketing-ceo, 2026-10-16-sit-nus-university-partnership-strategy]
+sources: [2026-05-18-marketing-ceo, 2026-10-16-sit-nus-university-partnership-strategy, sources/meetings/2026-05-18-marketing-ceo.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-05-18-marketing-ceo]
 ---
 # Business Times
 

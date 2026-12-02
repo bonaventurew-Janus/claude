@@ -3,7 +3,7 @@ type: person
 title: Eugene Goh
 slug: eugene-goh
 created: 2026-04-29
-updated: 2026-09-25
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,22 +12,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: 388342fad2baa1af
+profile_at: 2026-12-02
+profile_body_sha: a6490c85b765348d
+profile_inputs_sha: 3098ba8b308fd44b
 ---
 
 # Eugene Goh
 
-## Role
+## Profile (kept current by janus-brain)
 
-As of 2026-04-29, MAS (Monetary Authority of Singapore) Deputy Director, Financial Infrastructure & AI Office. Multiple internal handover notes describe him as heading MAS's AI initiative.
+Deputy Director, Financial Infrastructure & AI Office at the Monetary Authority of Singapore (MAS), as of 29 Apr 2026, and described in Janus notes as heading MAS's AI initiative. He sent Janus the MAS Pathfin.AI programme form. [[joyce-woo]] fronts the relationship with him for Janus.
 
-## Context
+- **Role:** Deputy Director, Financial Infrastructure & AI Office (as of 2026-04-29) · Monetary Authority of Singapore (MAS) — AI initiative
+- **Relationship to Janus Digital:** External contact — Regulatory/government contact at MAS, not a Janus teammate; an existing relationship for Janus leadership, owned by [[joyce-woo]] since 3 Jun 2026
+- **Relevance:** Medium — His guidance on MAS's Pathfin.AI programme, which he sent Janus, bears on whether Janus's Singapore application proceeds without a live client.
+- **Works on:** joyce-woo-fronts-mas-pathfin-relationship (MAS Pathfin.AI relationship)
+- **Latest interactions:**
+  - 2026-06-03 · [[2026-06-03-singapore-mas-pathfin-ai-programme|Singapore MAS Pathfin.AI Programme]] — Joyce Woo took ownership of the relationship and planned to meet him on 4 or 5 June
+  - 2026-04-29 · [[2026-04-29-joyce-call|Joyce call]]
+- **Open threads:**
+  - Joyce Woo to meet him at MAS for guidance on the Pathfin.AI application (due 2026-06-05); the outcome is not in the sources ([[2026-06-03-singapore-mas-pathfin-ai-programme]])
 
-External contact — a regulatory/government relationship, not an internal teammate. Handover notes describe him as an "existing relationship" for Janus leadership. During [[joyce-woo]]'s onboarding call (2026-04-29), the group flagged reaching out to Eugene Goh as a near-term action for Joyce as she takes up the Singapore CEO role, placing him within Janus's broader Singapore ecosystem/regulatory contact network. No source material describes any direct project work, deal, or decision involving him — the relationship is noted as existing/being reactivated but not detailed further.
-
-## Related
-
-- [[joyce-woo]] — tasked with reaching out to Eugene Goh as part of Singapore activation.
+_As of 2026-12-02, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

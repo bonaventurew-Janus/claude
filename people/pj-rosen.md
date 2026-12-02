@@ -3,7 +3,7 @@ type: person
 title: Pj Rosen
 slug: pj-rosen
 created: 2026-05-19
-updated: 2026-10-02
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,28 +12,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-10-02
-stub_fill_body_sha: b2d6483dc6a20e78
+profile_at: 2026-12-02
+profile_body_sha: 95195e295ab9a35d
+profile_inputs_sha: f8fdcb17145f552a
 ---
 
 # Pj Rosen
 
-## Role
+## Profile (kept current by janus-brain)
 
-Referred to in sources as "the trainer" and, once, as "Rosa (PJ Rosen)." No employer or formal title is stated. The 2026-05-19 ISO discussion frames her as someone not yet fully onboard — Bonaventure Wong talks about locking down the process/management system "before the trainer (PJ Rosen) comes on" — consistent with an incoming or newly-engaged external trainer rather than an established Janus employee.
+Referred to in the sources as the trainer, and once as "Rosa (PJ Rosen)". As of 19 May 2026 the sources describe the trainer as not yet on board and chosen as the pilot for the source-first ISO documentation approach. No later sources are available.
 
-## Context
+- **Role:** Trainer (title not stated in the sources) · Janus Digital — employer or engagement type not stated in the sources
+- **Relationship to Janus Digital:** Other — Described as the trainer who was to come on after the process and management system is locked down (as of 19 May 2026); employment status not stated
+- **Relevance:** Medium — Named as the pilot subject for the source-first ISO documentation approach, which feeds the ISO AI management system work.
+- **Works on:** pilot-source-approach-with-rosa (pilot subject of the decision); source-first-iso-rollout (pilot feeds this rollout); standardize-input-output-capsule (pilot feeds this initiative)
+- **Latest interactions:**
+  - 2026-05-19 · [[2026-05-19-iso-discussion|ISO Discussion]] — named as the pilot for the source-first approach; process to be locked down before the trainer comes on
+- **Open threads:**
+  - As of 19 May 2026, Simon Tarskih was to work with her through the week on where process sources come from; current status not in the sources ([[2026-05-19-iso-discussion]])
 
-As of 2026-05-19, Simon Tarskih (the ISO consultant documenting Janus's 41 defined processes) found that [[michael-bruck]] and [[jehad-altoutou]] struggled to grasp the process material, while Rosa/PJ Rosen understood it faster in a prior small meeting. The resulting decision, pilot-source-approach-with-rosa, was to trial the new "source-first" ISO documentation approach with her this week instead of relying on Michael and Jihad, who were judged too busy building to effectively help others understand the system. Simon was tasked with working with her through the week on identifying where sources come from, as part of the broader source-first-iso-rollout and standardize-input-output-capsule initiatives.
-
-Note: the source transcript identifies this person only by the first name "Rosa" plus the surname "Rosen" (combined once as "Rosa (PJ Rosen)"). This is a different surname from the separately-documented internal Dubai operations lead [[rosa-wu]], and the ISO-discussion source describes PJ Rosen as still "coming on" as a trainer rather than as an established, deeply embedded internal lead — the two are kept as distinct entities here rather than assumed to be the same "Rosa."
-
-## Related
-
-- [[simon-tarskih]] — ISO consultant who ran the pilot with her and reported back on her relative understanding
-- [[michael-bruck]] — technical lead who, alongside Jihad, found the process material hard to understand, prompting the switch to piloting with her instead
-- [[jehad-altoutou]] — the other technical lead in the same comparison
-- pilot-source-approach-with-rosa — the decision naming her as the pilot subject
-- source-first-iso-rollout, standardize-input-output-capsule — the ISO initiatives her pilot work feeds
+_As of 2026-12-02, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-01-05-singapore-country-head-onboarding-launch-plan, sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md]
-related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-01-05-singapore-country-head-onboarding-launch-plan, sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md, sources/meetings/2026-05-19-finance.md]
+related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-05-19-finance]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

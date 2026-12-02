@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-08-ai-native-ceo, 2026-06-11-ai-native-stack-intro-jono-austin]
+sources: [2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, sources/meetings/2026-05-18-ai-native-ceo.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-05-18-ai-native-ceo]
 ---
 # Claude Cowork
 

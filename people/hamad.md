@@ -3,7 +3,7 @@ type: person
 title: Hamad
 slug: hamad
 created: 2026-08-12
-updated: 2026-09-24
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,33 +14,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: f00a4b4981077a0a
+profile_at: 2026-12-02
+profile_body_sha: f1830a4fba3c4fea
+profile_inputs_sha: 6cadc271b3847404
 ---
 
 # Hamad
 
-## Role
+## Profile (kept current by janus-brain)
 
-Full name Hamad Saeed Al Badi (AlDhaheri). He is a co-founder of Janus alongside [[bonaventure-wong]] — every internal handover note that lists company leadership (`janus-project-handover`, `janus-knowledge-handover`, `janus-thread-handoff`) names him as Co-Founder, and Janus Digital job descriptions describe the company as "Founded by Hamad Saeed Al Badi and Bonaventure Wong." Separately, his professional bio identifies him as Director of the Central Investment Services Department at the Abu Dhabi Investment Authority (ADIA), a role he has held as part of a 29-year career at ADIA overseeing direct and indirect global investments.
+Co-founder of Janus alongside [[bonaventure-wong]], listed in the company's handover notes as Co-Founder. He was manager of record for the Janus Digital UAE entity until about 27 Feb 2026. In his separate professional role he is Director of the Central Investment Services Department at the Abu Dhabi Investment Authority.
 
-## Org / affiliation
+- **Role:** Co-Founder (non-operating); Director, Central Investment Services Department at ADIA (external role) · Janus (co-founder); Abu Dhabi Investment Authority (external, sovereign fund)
+- **Relationship to Janus Digital:** Other — Co-founder of Janus with [[bonaventure-wong]]; not active in day-to-day operations per the sources; UAE government-side contact on the ADIA investor/channel relationship
+- **Relevance:** Medium — Founding figure and government-side relationship anchor for the ADIA connection, but the sources show no day-to-day involvement in Janus operations, client work or product decisions.
+- **Works on:** [[abu-dhabi-investment-authority]] (his employer; investor/channel relationship); [[the-executive-centre]] (Dubai office lease-exit matter naming him as former entity manager)
+- **Latest interactions:**
+  - 2026-03-05 · [[2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026]]
+- **Open threads:**
+  - [[ann-greed]] was tasked with briefing him that the August 2026 collection notice from the landlord's counsel names the company, not him personally, since the updated trade licence names the current manager ([[ann-greed]])
 
-Dual affiliation: Janus co-founder (internal, non-operating) and, in his day job, a senior ADIA executive (external, sovereign-fund). Handover notes list him specifically as the "UAE government contact" side of the ADIA investor/channel relationship, distinct from the China-PE contact (Lei Hao) on the same account.
-
-## What they do
-
-His primary documented function in the sources is as a namesake/founding figure and a government-side relationship anchor rather than a day-to-day operator: he was the manager of record for the Janus Digital UAE entity until roughly 27 February 2026, and travelled to Singapore relaying a chairman's request to meet in Hong Kong during the December 2025 Persagy-to-Janus transition sync. In an August 2026 dispute over exiting the Dubai Executive Centre office lease, the landlord's counsel issued a notarised collection notice naming him as the entity's then-manager; Ann Greed was tasked with briefing him that the notice names the company rather than him personally and that he carries no personal exposure, since the updated trade licence now names the current manager.
-
-## Janus context
-
-Hamad is named at the top of Janus's internal leadership roster as co-founder, and the ADIA connection is listed among Janus's investor/channel relationships. Beyond the founding reference and the 2026 lease-exit matter, the sources do not show him active in day-to-day Janus operations, client work or product decisions — his footprint is almost entirely in company-history and governance documents rather than meeting participation.
-
-## Related
-
-- [[bonaventure-wong]] — co-founded Janus with him
-- [[abu-dhabi-investment-authority]] — his employer; Janus investor/channel relationship
-- [[the-executive-centre]] — landlord in the 2026 Dubai lease-exit dispute that named him as former UAE entity manager
-- [[ann-greed]] — tasked with briefing him on the lease-notice exposure question
+_As of 2026-12-02, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-18-ai-native-ceo, 2026-11-25-commercial-hub-poc-playbook-walkthrough]
+sources: [2026-05-18-ai-native-ceo, 2026-11-25-commercial-hub-poc-playbook-walkthrough, sources/meetings/2026-05-18-ai-native-ceo.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-05-18-ai-native-ceo]
 ---
 # Google Shared Drive
 

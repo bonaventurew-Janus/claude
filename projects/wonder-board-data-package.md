@@ -7,8 +7,8 @@ updated: 2026-11-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-14-adia, sources/meetings/2026-05-20-adia-wanda.md]
-related: [2026-05-20-adia-wanda]
+sources: [2026-05-14-adia, sources/meetings/2026-05-20-adia-wanda.md, sources/meetings/2026-05-14-adia.md]
+related: [2026-05-20-adia-wanda, 2026-05-14-adia]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-09
