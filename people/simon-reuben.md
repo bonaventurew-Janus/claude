@@ -3,7 +3,7 @@ type: person
 title: Simon Reuben
 slug: simon-reuben
 created: 2026-04-13
-updated: 2026-09-28
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,33 +14,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: 916a9054e5453082
+profile_at: 2026-12-02
+profile_body_sha: beda76f5aed482bd
+profile_inputs_sha: 067adf6147674a2a
 ---
 
 # Simon Reuben
 
-## Role
+## Profile (kept current by janus-brain)
 
-Principal at [[reuben-brothers]], the UK/Europe real-estate investment family.
+Principal at Reuben Brothers, the UK/Europe real-estate investment family, and an external investor-prospect contact for Janus Digital. He met William and proposed a POC plus a European investment. As of 13 Apr 2026, Reuben Brothers was one of two candidate UK/Europe capital partners under evaluation.
 
-## Org / affiliation
+- **Role:** Principal, Reuben Brothers · Reuben Brothers (external)
+- **Relationship to Janus Digital:** Partner — External investor-prospect contact at [[reuben-brothers]]; William leads the pitch for Janus. Named in June 2026 meetings as one of the two Reuben brothers investing in the UK market.
+- **Relevance:** Medium — Reuben Brothers is a candidate UK/Europe capital partner for Janus, with the scope of a POC still unresolved as of 13 Apr 2026.
+- **Works on:** [[reuben-brothers]] (family investment vehicle, prospect partner)
+- **Latest interactions:**
+  - 2026-06-04 · [[2026-06-04-catch-up|Physical AI Pitch and Game-Dev Collaboration Catch-Up]] — named as one of the two Reuben brothers investing in the UK market
+  - 2026-06-04 · [[2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — named as one of the Reuben brothers, investors for the UK market
+  - 2026-04-13 · [[2026-04-13-marketing-onboarding-go-to-market-strategy|Marketing Onboarding and Go-to-Market Strategy]] — met William and proposed a POC plus European investment
+- **Open threads:**
+  - What a POC would concretely mean for Reuben Brothers was unresolved as of 13 Apr 2026, with UK visa issues blocking the delivery team from travelling ([[2026-04-13-marketing-onboarding-go-to-market-strategy]])
 
-[[reuben-brothers]].
-
-## What they do
-
-Met with William (Janus's UK/Europe lead courting the family) and proposed a POC plus a European investment — the family reportedly offered 50 million for the whole of Europe, which Bonaventure deliberately narrowed to a UK-only scope.
-
-## Janus context
-
-External investor-prospect contact. As of the 2026-04-13 source, Reuben Brothers is one of two candidate UK/Europe capital partners under evaluation (the other being Richard Livingston/Round Hill), with partner reputation rather than capital size as the stated selection criterion. What a 'POC' would concretely mean for Reuben Brothers was still unresolved, complicated by UK visa issues blocking the existing delivery team from travelling.
-
-## Related
-
-- [[reuben-brothers]] — the family investment vehicle he is a principal of
-- [[william]] — leads the Reuben Brothers and Round Hill pitches for Janus
-- [[david-reuben]] — fellow Reuben Brothers principal, attended the same meeting in person
-- [[jamie-rubin]] — younger, more socially active Reuben principal, distinguished in the source from the older principals
+_As of 2026-12-02, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-19-iso-discussion, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+sources: [2026-05-19-iso-discussion, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-04-13-marketing-onboarding-go-to-market-strategy, sources/meetings/2026-05-19-it-meeting.md]
+related: [2026-05-19-it-meeting]
 captured_by: claude
 ---
 

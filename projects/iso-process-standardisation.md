@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-16-ai-native-ceo]
-related: []
+sources: [2026-06-16-ai-native-ceo, sources/meetings/2026-05-19-iso-discussion.md]
+related: [2026-05-19-iso-discussion]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

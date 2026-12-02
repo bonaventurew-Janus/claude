@@ -3,7 +3,7 @@ type: person
 title: Stanley Wang
 slug: stanley-wang
 created: 2026-02-06
-updated: 2026-09-20
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,8 +14,31 @@ captured_by: bonaventure-wong
 person_status: external
 aliases: [stanleyw@71capital.ae, stanley jang, stanley-jang]
 stub_filled_at: 2026-09-20
+profile_at: 2026-12-02
+profile_body_sha: 0e021c13bc897904
+profile_inputs_sha: d2d6d37a72b66c24
 ---
 # Stanley Wang
+
+## Profile (kept current by janus-brain)
+
+External contact on the 71 Capital / Persige side who appears in Janus meetings on the Wanda pilot, investor access (PAG, ADIA) and a China REITs and world-model benchmarking effort with Tsinghua. The sources do not settle whether the 71 Capital contact (stanleyw@71capital.ae) and the Beijing-side Persige lead are the same person.
+
+- **Role:** not stated in the sources · 71 Capital / Persige (affiliation unconfirmed; may be two different people)
+- **Relationship to Janus Digital:** Partner — External counterparty on the Persige/71 Capital side; no Janus reporting line. Identity across 71 Capital and Persige unresolved as of 2026-08-12.
+- **Relevance:** Medium — Counterparty on the Wanda pilot and investor-access work (PAG, ADIA), and the Janus CEO's planned Morgan Stanley valuation discussions depend on an introduction to a Persige lead in Beijing.
+- **Works on:** [[persige]] (Wanda pilot and go-to-market counterparty); [[71-capital]] (affiliation of the 71capital.ae contact); [[adia]] (target investor for platform positioning); [[tsinghua]] (China REITs benchmarking partner)
+- **Latest interactions:**
+  - 2026-06-05 · [[2026-06-05-stanley|PAG Access and World-Model Benchmark Panel — 5 Jun 2026]] — call on PAG access and a joint world-model benchmark panel, with Rosa Wu
+  - 2026-06-01 · [[2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]]
+  - 2026-05-25 · [[2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — mentioned as expected to drive the group to the Friday site visit
+  - 2026-05-08 · [[2026-05-08-stanley-meeting|Stanley meeting]] — short call with the Janus CEO, logged for record only
+- **Open threads:**
+  - Read Stanley Wang's world-model white paper and share it with Lee Dung (action from the 5 Jun 2026 call) ([[2026-06-05-stanley]])
+  - Compare Janus's AI-native tooling with Stanley's ontology-first data structure, with Rosa Wu ([[2026-06-05-stanley]])
+  - Verify whether the 71 Capital contact and the Persige Beijing contact are the same person before treating them as one record
+
+_As of 2026-12-02, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

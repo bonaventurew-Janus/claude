@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, recording-102-transcript, 2026-06-04-catch-up-am]
-related: []
+sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, recording-102-transcript, 2026-06-04-catch-up-am, sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md]
+related: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 captured_by: claude
 ---
 

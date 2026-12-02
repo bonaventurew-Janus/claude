@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

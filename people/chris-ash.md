@@ -3,7 +3,7 @@ type: person
 title: Chris Ash
 slug: chris-ash
 created: 2026-06-11
-updated: 2026-09-28
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: b13cf0697720a3e9
+profile_at: 2026-12-02
+profile_body_sha: 1b7d4c8d4dfaf735
+profile_inputs_sha: f723394dbb99894e
 ---
 
 # Chris Ash
 
-## Role
+## Profile (kept current by janus-brain)
 
-Not stated beyond a single identifying phrase: a contact at MOX who introduced Michael Bruck into the network that eventually led to Janus.
+Contact at MOX who introduced [[michael-bruck]] into the professional network that eventually led to Michael's involvement with Janus. He is mentioned only in passing in one meeting (11 Jun 2026) and does not appear as a participant in any Janus meeting.
 
-## Org / affiliation
+- **Role:** not stated in the sources · MOX (external to Janus Digital)
+- **Relationship to Janus Digital:** External contact — External contact at MOX; indirect connection to Janus through the introduction of [[michael-bruck]]
+- **Relevance:** Low — Only an indirect, historical link to Janus as the person who made the introduction; no current work or decisions with Janus are recorded.
+- **Latest interactions:**
+  - 2026-06-11 · [[2026-06-11-meeting-discussion-with-jon|AI-Native Strategy Discussion with Jono Austin]] — named as the MOX contact who introduced Michael into the network that led to Janus
+  - 2026-06-11 · [[2026-06-11-ai-native-stack-intro-jono-austin|AI-Native Stack Intro with Jono Austin]]
 
-MOX (referenced in the source only by name; no vendor page exists yet and no further detail on the company is given).
-
-## What they do
-
-Not stated in the source beyond having made the introduction described above.
-
-## Janus context
-
-External, indirect: he does not appear as a participant in any Janus meeting. He is cited only in passing as the person who connected [[michael-bruck]] into the professional network that ultimately led to Michael's involvement with Janus.
-
-## Related
-
-- [[michael-bruck]] — the person he introduced into the network that led to Janus
+_As of 2026-12-02, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

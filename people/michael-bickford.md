@@ -3,7 +3,7 @@ type: person
 title: Michael Bickford
 slug: michael-bickford
 created: 2026-04-08
-updated: 2026-09-20
+updated: 2026-12-02
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,8 +12,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-12-02
+profile_body_sha: a1359f42d14dd44a
+profile_inputs_sha: bbdda7300130fbab
 ---
 # Michael Bickford
+
+## Profile (kept current by janus-brain)
+
+Chairman and CEO of [[round-hill-capital]], a UK real estate fund described as roughly GBP 50B under management. External contact and prospective client, investor and partner for Janus's UK market entry, centred on a pre-POC around the fund's Manchester apartment building. As of 11 Jun 2026 no deal, investment or signed POC had closed.
+
+- **Role:** Chairman/CEO, Round Hill Capital · Round Hill Capital (UK real estate fund)
+- **Relationship to Janus Digital:** External contact — Not a Janus employee; relationship held by Bonaventure Wong. Prospective client, investor and partner for the UK expansion; first surfaced 8 Apr 2026.
+- **Relevance:** Medium — Owner-level contact for the Round Hill / Fairfax proposal and the Manchester asset, and a named prospect in the UK expansion pipeline, though engagement is still at the pre-POC stage.
+- **Works on:** [[round-hill-capital]] (fund he chairs; Janus prospect); [[manchester-asset]] (Manchester apartment pre-POC); [[uk-market-entry]] (UK expansion pipeline)
+- **Latest interactions:**
+  - 2026-06-11 · [[2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — action to email him to reposition the Round Hill proposal around OPEX protection
+  - 2026-06-10 · [[2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review — 10 Jun 2026]] — named as the Roundhill GP to approach about investing
+  - 2026-06-05 · [[2026-06-05-round-hill-fairfax-revised-deck|Round Hill / Fairfax Revised Deck Review]] — second audience for the revised deck; must decide whether he participates alongside Janus
+  - 2026-05-14 · [[2026-05-14-adia|ADIA]] — referenced as a comparable AI-and-fundraising example
+  - 2026-05-11 · [[2026-05-11-simar-bonaventure|Simar - Bonaventure]] — described as a UK prospect and personal investor with a Manchester POC opportunity
+- **Open threads:**
+  - Bonaventure Wong to email him to reposition the Round Hill proposal around OPEX protection (as of 11 Jun 2026) ([[2026-06-11-fairfax-round-hill-keppel-poc-strategy]])
+  - Whether he participates alongside Janus, after the technical due diligence on the Round Hill / Fairfax proposal (as of 5 Jun 2026) ([[2026-06-05-round-hill-fairfax-revised-deck]])
+  - Manchester POC is blocked until Janus has UK funding, presence and a local startup (as of 11 May 2026) ([[manchester-asset]])
+
+_As of 2026-12-02, from 10 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

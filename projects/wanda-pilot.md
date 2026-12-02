@@ -7,11 +7,11 @@ updated: 2026-09-06
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning, janus-brand-message-house-final-05-06-26, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-05-20-adia-wanda]
+sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning, janus-brand-message-house-final-05-06-26, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-05-20-adia-wanda, sources/meetings/2026-05-20-adia-wanda.md]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
-related: [wanda-group, wanda-project, janus-oue-reit-value-brief-aug-2026]
+related: [wanda-group, wanda-project, janus-oue-reit-value-brief-aug-2026, 2026-05-20-adia-wanda]
 ---
 # Wanda Pilot
 
