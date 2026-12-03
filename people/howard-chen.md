@@ -4,7 +4,7 @@ title: Howard Chen
 slug: howard-chen
 created: 2026-11-24
 updated: 2026-11-25
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium
