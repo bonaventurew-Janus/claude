@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-03T13:10:11Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-04T08:10:03Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-1154 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+1154 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (237; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (237; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Claude is signed out on the laptop
 
-2 time(s), 0 fixed by the machine; 2026-12-03T08:04 to 2026-12-03T13:03 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-03T13:03 to 2026-12-04T08:03 UTC.
 
 What the machine logged:
 
@@ -94,7 +94,7 @@ What the machine logged:
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -103,7 +103,7 @@ Pages (2; the first 2 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-165 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+165 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (119; the first 60 shown):
 
@@ -170,7 +170,7 @@ Pages (119; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-49 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+49 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (33; the first 49 shown):
 
@@ -226,7 +226,7 @@ Pages (33; the first 49 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-21 time(s), 0 fixed by the machine; 2026-12-02T13:16 to 2026-12-03T13:05 UTC.
+14 time(s), 0 fixed by the machine; 2026-12-03T13:05 to 2026-12-04T08:05 UTC.
 
 What the machine logged:
 
@@ -238,7 +238,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-18 time(s), 0 fixed by the machine; 2026-12-02T13:16 to 2026-12-03T13:05 UTC.
+12 time(s), 0 fixed by the machine; 2026-12-03T13:05 to 2026-12-04T08:05 UTC.
 
 What the machine logged:
 
@@ -250,7 +250,7 @@ What the machine logged:
 
 ### A meeting was held for the next sync
 
-10 time(s), 0 fixed by the machine; 2026-12-03T08:04 to 2026-12-03T13:03 UTC.
+10 time(s), 0 fixed by the machine; 2026-12-03T13:03 to 2026-12-04T08:03 UTC.
 
 What the machine logged:
 
@@ -262,7 +262,7 @@ What the machine logged:
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-9 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+9 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (9; the first 9 shown):
 
@@ -276,33 +276,9 @@ Pages (9; the first 9 shown):
 - `outputs/meeting-brief-2026-12-01.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-02.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 
-### Obsidian Git pulls with Merge instead of Rebase
-
-3 time(s), 0 fixed by the machine; 2026-12-02T13:16 to 2026-12-03T13:05 UTC.
-
-What the machine logged:
-
-- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
-
-### Two pages may be one meeting recorded twice
-
-3 time(s), 0 fixed by the machine; 2026-12-02T13:16 to 2026-12-03T13:05 UTC.
-
-What the machine logged:
-
-- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
-
-### Meeting pages credit the wrong person
-
-3 time(s), 0 fixed by the machine; 2026-12-02T13:18 to 2026-12-03T13:06 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
-
 ### Pages cite a meeting that does not exist
 
-3 time(s), 0 fixed by the machine; 2026-12-02T13:22 to 2026-12-03T13:09 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-03T08:13 to 2026-12-04T08:09 UTC.
 
 What the machine logged:
 
@@ -310,7 +286,7 @@ What the machine logged:
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -320,7 +296,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-03T08:00 to 2026-12-03T13:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-03T13:00 to 2026-12-04T08:00 UTC.
 
 What the machine logged:
 
@@ -328,15 +304,39 @@ What the machine logged:
 
 ### A sync ran without Claude
 
-2 time(s), 0 fixed by the machine; 2026-12-03T08:06 to 2026-12-03T13:05 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-03T13:05 to 2026-12-04T08:05 UTC.
 
 What the machine logged:
 
 - degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=1). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
 
+### Obsidian Git pulls with Merge instead of Rebase
+
+2 time(s), 0 fixed by the machine; 2026-12-03T13:05 to 2026-12-04T08:05 UTC.
+
+What the machine logged:
+
+- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Two pages may be one meeting recorded twice
+
+2 time(s), 0 fixed by the machine; 2026-12-03T13:05 to 2026-12-04T08:05 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
+
+### Meeting pages credit the wrong person
+
+2 time(s), 0 fixed by the machine; 2026-12-03T13:06 to 2026-12-04T08:06 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -344,7 +344,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -352,7 +352,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -364,7 +364,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-03T13:09 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-04T08:09 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -378,11 +378,10 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-03T08:01 to 2026-12-03T13:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-03T13:00 to 2026-12-04T08:00 UTC.
 
 What the machine logged:
 
-- required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: none
 - required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: <person>
 
 Pages (1):
