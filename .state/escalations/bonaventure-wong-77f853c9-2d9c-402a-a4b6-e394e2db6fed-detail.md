@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-06T13:10:21Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-07T08:07:46Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-1154 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+1154 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (237; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (237; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Claude is signed out on the laptop
 
-2 time(s), 0 fixed by the machine; 2026-12-06T08:04 to 2026-12-06T13:04 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-06T13:04 to 2026-12-07T08:01 UTC.
 
 What the machine logged:
 
@@ -94,7 +94,7 @@ What the machine logged:
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -103,7 +103,7 @@ Pages (2; the first 2 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-165 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+165 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (119; the first 60 shown):
 
@@ -170,7 +170,7 @@ Pages (119; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-49 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+49 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (33; the first 49 shown):
 
@@ -226,7 +226,7 @@ Pages (33; the first 49 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-14 time(s), 0 fixed by the machine; 2026-12-06T08:05 to 2026-12-06T13:05 UTC.
+14 time(s), 0 fixed by the machine; 2026-12-06T13:05 to 2026-12-07T08:02 UTC.
 
 What the machine logged:
 
@@ -238,7 +238,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2026-12-06T08:05 to 2026-12-06T13:05 UTC.
+12 time(s), 0 fixed by the machine; 2026-12-06T13:05 to 2026-12-07T08:02 UTC.
 
 What the machine logged:
 
@@ -248,23 +248,11 @@ What the machine logged:
 - meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
 - meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
 
-### A meeting was held for the next sync
-
-10 time(s), 0 fixed by the machine; 2026-12-06T08:04 to 2026-12-06T13:04 UTC.
-
-What the machine logged:
-
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M8RM3XDVVXMEH4KTJDQRBB8R transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7KVM7QT0606H1HKTZ1DD5GV transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7HP9MWH0PN221TPAT5ZXRSZ transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7QK857KMN4JWJ178WJDFWJ0 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7MW6M7AS20NPH9FGFWHEMBS transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-
 ### Pages with no properties block [lint: frontmatter_present]
 
-10 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+11 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
-Pages (10; the first 10 shown):
+Pages (11; the first 11 shown):
 
 - `outputs/meeting-brief-2026-11-10.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-11-16.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
@@ -276,10 +264,23 @@ Pages (10; the first 10 shown):
 - `outputs/meeting-brief-2026-12-01.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-02.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-05.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+- `outputs/meeting-brief-2026-12-07.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+
+### A meeting was held for the next sync
+
+5 time(s), 0 fixed by the machine; 2026-12-06T13:04 UTC.
+
+What the machine logged:
+
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M8RM3XDVVXMEH4KTJDQRBB8R transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7KVM7QT0606H1HKTZ1DD5GV transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7HP9MWH0PN221TPAT5ZXRSZ transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7QK857KMN4JWJ178WJDFWJ0 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M7MW6M7AS20NPH9FGFWHEMBS transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 
 ### Weekly report written without its AI part: Claude signed out
 
-3 time(s), 0 fixed by the machine; 2026-12-05T13:11 to 2026-12-06T13:09 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-06T08:10 to 2026-12-07T08:07 UTC.
 
 What the machine logged:
 
@@ -287,7 +288,7 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-3 time(s), 0 fixed by the machine; 2026-12-05T13:11 to 2026-12-06T13:10 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-06T08:10 to 2026-12-07T08:07 UTC.
 
 What the machine logged:
 
@@ -295,7 +296,7 @@ What the machine logged:
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -305,7 +306,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-06T08:00 to 2026-12-06T13:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-06T13:00 to 2026-12-07T08:00 UTC.
 
 What the machine logged:
 
@@ -313,7 +314,7 @@ What the machine logged:
 
 ### A sync ran without Claude
 
-2 time(s), 0 fixed by the machine; 2026-12-06T08:05 to 2026-12-06T13:05 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-06T13:05 to 2026-12-07T08:02 UTC.
 
 What the machine logged:
 
@@ -321,7 +322,7 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-12-06T08:05 to 2026-12-06T13:05 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-06T13:05 to 2026-12-07T08:02 UTC.
 
 What the machine logged:
 
@@ -329,7 +330,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-12-06T08:06 to 2026-12-06T13:05 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-06T13:05 to 2026-12-07T08:03 UTC.
 
 What the machine logged:
 
@@ -337,15 +338,23 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-12-06T08:07 to 2026-12-06T13:06 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-06T13:06 to 2026-12-07T08:04 UTC.
 
 What the machine logged:
 
 - 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
+### The meeting backlog could not be counted
+
+1 time(s), 0 fixed by the machine; 2026-12-07T08:01 UTC.
+
+What the machine logged:
+
+- Fireflies backlog probe failed — See <path-class:external>
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -353,7 +362,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -361,7 +370,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -373,7 +382,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-06T13:10 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-07T08:07 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -387,7 +396,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-06T08:00 to 2026-12-06T13:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-06T13:00 to 2026-12-07T08:00 UTC.
 
 What the machine logged:
 
