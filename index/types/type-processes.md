@@ -2,7 +2,7 @@
 type: index
 title: "Processes"
 slug: type-processes
-created: 2026-11-10
+created: 2026-10-21
 generated_by: janus-brain
 ---
 

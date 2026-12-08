@@ -12,7 +12,7 @@ related: [2026-08-03-marketing-ceo-white-paper-website-hiring]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
-stub_fill_body_sha: 2f6805cfdb7921ab
+stub_fill_body_sha: 0fce4c4c56691321
 ---
 
 # Investor White Paper
@@ -23,9 +23,9 @@ The investor white paper is Janus's primary fundraising and positioning document
 
 ## Key decisions
 
-- white-paper-drop-pag-wanda-case-study — Rewrite the Section 5 case study away from the PAG acquisition of Wanda toward the public-domain Blackstone-Hilton deal, removing a relationship risk with an active investor target.
-- position-as-domain-specialist-not-platform-builder — Keep the paper anchored on Janus as a domain specialist with scale, not a generalist AI platform, so it doesn't drift into generic M&A-plus-AI territory.
-- white-paper-ai-production-value-framing — Reframe the narrative around the gap between unproven AI value and what buyers can currently quantify, rather than claiming proven valuation uplift.
+- [[white-paper-drop-pag-wanda-case-study]] — Rewrite the Section 5 case study away from the PAG acquisition of Wanda toward the public-domain Blackstone-Hilton deal, removing a relationship risk with an active investor target.
+- [[position-as-domain-specialist-not-platform-builder]] — Keep the paper anchored on Janus as a domain specialist with scale, not a generalist AI platform, so it doesn't drift into generic M&A-plus-AI territory.
+- [[white-paper-ai-production-value-framing]] — Reframe the narrative around the gap between unproven AI value and what buyers can currently quantify, rather than claiming proven valuation uplift.
 
 ## Status
 

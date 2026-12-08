@@ -6,14 +6,13 @@ created: 2026-04-09
 updated: 2026-04-09
 departments: [office-of-ceo]
 status: resolved
-owner: []
-decided_by: []
-sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+owner: bonaventure-wong
+decided_by: bonaventure-wong
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md]
+related: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
-attribution: unconfirmed-speaker
 ---
 
 # Marketing scope sits centrally with Andrew; country CEOs are ambassadors, not marketing owners
@@ -32,7 +31,15 @@ Bonaventure is currently acting country CEO for every market himself and wants t
 
 ## When
 
-2026-04-09 · meeting [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] · decided by an unconfirmed speaker
+2026-04-09 · meeting [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] · decided by [[bonaventure-wong]]
+
+## Implications
+
+- (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`ded by an unconfirmed speaker
 
 ## Implications
 
