@@ -1,0 +1,44 @@
+---
+sensitivity: dept
+type: project
+title: Singapore Reit Expansion
+slug: singapore-reit-expansion
+created: 2026-06-16
+updated: 2026-06-16
+status: active
+owner: bonaventure-wong
+departments: []
+sources: []
+related: []
+audience: department
+captured_by: bonaventure-wong
+sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=unset"
+---
+# Singapore Reit Expansion
+
+Project stub. Replace this notice with real content as the project develops.
+
+## Goal
+
+(What outcome does this project drive? One paragraph.)
+
+## Key decisions
+
+(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+
+## Status
+
+- (planning | active | on-hold | shipped | archived) — current snapshot
+- (Recent milestones, blockers)
+
+## Open questions
+
+- (Things the owner needs to resolve.)
+
+## Related projects
+
+- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+---
+
+Archived by orphan curator: isolated empty project stub
