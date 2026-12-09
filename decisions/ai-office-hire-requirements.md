@@ -1,0 +1,41 @@
+---
+type: decision
+title: "Hire requirements: ~2yrs, CS/SWE degree, coding + AI tooling"
+slug: ai-office-hire-requirements
+created: 2026-02-18
+updated: 2026-02-18
+departments: [office-of-ceo]
+status: resolved
+owner: michael-bruck
+decided_by: bonaventure-wong
+sources: [2026-02-18-hiring-for-ai-native-office]
+related: [michael-bruck]
+audience: department
+captured_by: bonaventure-wong
+confidence: high
+---
+# Hire requirements: ~2yrs, CS/SWE degree, coding + AI tooling
+
+## Decision
+
+The hire must have roughly two years of experience, a computer science or software engineering degree, and be comfortable writing Python/JavaScript and using Cursor and AI coding tools.
+
+## Why
+
+A CS graduate will already have substantial coding experience from university, and the role centers on using AI tooling hands-on rather than LLM research or training. Fine-tuning is tabled for later, not an initial requirement.
+
+## Evidence
+
+> Bonaventure Wong: prerequisite is computer science as a degree or engineering. Michael Bruck: Software engineering. Computer science. Yes, that's right.
+
+## When
+
+2026-02-18 · meeting [[2026-02-18-hiring-for-ai-native-office]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
+
+## Implications
+
+- (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
