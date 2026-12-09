@@ -1,3 +1,7 @@
 {
-  "showRibbon": true
+  "accentColor": "",
+  "cssTheme": "",
+  "theme": "obsidian",
+  "showRibbon": true,
+  "baseFontSizeAction": true
 }
