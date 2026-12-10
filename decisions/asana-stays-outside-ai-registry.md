@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: [bonaventure-wong, michael-bruck, asana]
+related: [bonaventure-wong, michael-bruck, asana, ai-registry]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Michael raised Asana as a registry edge case: the AI Office uses it for the syst
 
 ## Sources
 
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

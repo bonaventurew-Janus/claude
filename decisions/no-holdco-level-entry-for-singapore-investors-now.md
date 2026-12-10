@@ -39,4 +39,4 @@ Bonaventure's reasoning was structural rather than relational: the capital is ne
 
 ## Sources
 
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

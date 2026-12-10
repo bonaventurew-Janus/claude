@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ AutoCAD/Revit already dominate 3D geometry and Janus has no intent to compete th
 
 ## Sources
 
-- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`

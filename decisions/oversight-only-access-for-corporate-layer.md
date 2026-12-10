@@ -38,4 +38,4 @@ There was a live argument about whether a corporate viewer has the right to look
 
 ## Sources
 
-- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
+- [[sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity|2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`

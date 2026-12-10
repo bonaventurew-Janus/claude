@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]
-related: []
+related: [keppel, singapore-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Peter brings the Keppel and Temasek introductions Janus needs for Singapore entr
 
 ## Sources
 
-- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+- [[sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring|2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`

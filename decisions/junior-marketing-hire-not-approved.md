@@ -39,4 +39,4 @@ Ann raised the hire because she did not know whether it had a go-ahead, and Bona
 
 ## Sources
 
-- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
+- [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

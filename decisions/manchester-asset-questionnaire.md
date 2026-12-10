@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-round-hill-manchester-asset-brief]
-related: [round-hill-capital, uk-expansion]
+related: [round-hill-capital, uk-expansion, round-hill, manchester-asset]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The team has an evaluation structure for apartment operating income and cost but
 
 ## Sources
 
-- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`
+- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

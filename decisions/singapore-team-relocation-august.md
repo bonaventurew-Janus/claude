@@ -40,4 +40,4 @@ Singapore is the primary near-term market; funding expected by end of June clear
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting|2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
 sources: [2026-05-04-townhall]
-related: []
+related: [iso-9001]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The company needs ISO 9001 (its first management system) to prove itself in new 
 
 ## Sources
 
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[sources/meetings/2026-05-04-townhall|2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

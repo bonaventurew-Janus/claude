@@ -9,7 +9,7 @@ status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: [crm, twenty]
+related: [crm, twenty, salesforce, hubspot, twenty-crm]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Twenty is flexible, headless-capable, fully open-source with good code quality, 
 
 ## Sources
 
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon|2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

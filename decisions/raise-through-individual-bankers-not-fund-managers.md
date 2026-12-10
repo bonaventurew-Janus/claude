@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+related: [71-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Fund managers carry their own compliance processes that slow and complicate a pe
 
 ## Sources
 
-- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

@@ -3,7 +3,7 @@ type: pulse
 title: "September 2026 — Office of CEO"
 slug: 2026-09-september
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-10
 period: 2026-09
 period_start: 2026-09-01
 period_end: 2026-09-30
@@ -15,32 +15,32 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 32
-decisions_count: 3
+decisions_count: 121
 meetings_count: 45
 meeting_hours: 38.8
-outputs_count: 3
+outputs_count: 9
 generated_by: janus-brain
 ---
 
 # September 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **45** meetings (38.8 h) · **3** decisions (2 with no recorded decider) · **3** outputs · **32** highlights across 4 weekly report(s)
+> **45** meetings (38.8 h) · **121** decisions (45 with no recorded decider) · **9** outputs · **32** highlights across 4 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 31 Aug – 6 Sep | 13 | 0 | 2 | [[2026-08-31 - Week 36\|Week 36]] |
-| 7 Sep – 13 Sep | 14 | 1 | 0 | [[2026-09-07 - Week 37\|Week 37]] |
-| 14 Sep – 20 Sep | 11 | 1 | 0 | [[2026-09-14 - Week 38\|Week 38]] |
-| 21 Sep – 27 Sep | 7 | 1 | 1 | [[2026-09-21 - Week 39\|Week 39]] |
+| 31 Aug – 6 Sep | 13 | 46 | 5 | [[2026-08-31 - Week 36\|Week 36]] |
+| 7 Sep – 13 Sep | 14 | 17 | 1 | [[2026-09-07 - Week 37\|Week 37]] |
+| 14 Sep – 20 Sep | 11 | 30 | 2 | [[2026-09-14 - Week 38\|Week 38]] |
+| 21 Sep – 27 Sep | 7 | 28 | 1 | [[2026-09-21 - Week 39\|Week 39]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 45 (38.8 h) | 1 | 2 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 45 (38.8 h) | 62 | 8 |
 | [[joyce-woo\|Joyce Woo]] | 4 | 24 (27.3 h) | 0 | 0 |
 
 ## Highlights
@@ -305,6 +305,12 @@ _[[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]]_
 
 ## Outputs
 
+- [[verify-agent-sources-render-for-humans|Agent-fetched sources must render for humans, not just for the crawler]] — lesson
+- [[run-agents-where-you-can-observe-them|Unobserved local agents drift; run them where you can watch them]] — lesson
+- [[reopen-stalled-accounts-via-senior-geography|Re-enter a stalled account through a more senior office in another geography]] — lesson
 - [[poc-economics-stated-in-full-to-two-prospects|POC economics stated in full to two Singapore prospects on the same day]] — pulse
 - [[janus-architect-subscription-structure|Janus Digital for Architects — Subscription Structure]] — brief
+- [[asset-manager-data-sources-are-mostly-common|Asset-manager data sources are ~80 percent common, so POC learning is reusable inventory]] — lesson
+- [[singapore-q4-hiring-is-structurally-gated|Singapore Q4 hiring is structurally gated by notice periods and the 13th month]] — lesson
+- [[free-pocs-are-a-capital-programme|Free POCs are a capital programme, not a sales tactic]] — lesson
 - [[fifth-dimension-competitive-analysis|Fifth Dimension AI — they sell the decision, we sell the data under it (competitive analysis)]] — brief

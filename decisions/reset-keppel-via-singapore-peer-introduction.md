@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: []
+related: [keppel-relationship, keppel, keppel-reit]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The current contact's remit is China, so he cannot carry the Singapore opportuni
 
 ## Sources
 
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

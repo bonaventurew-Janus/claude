@@ -40,4 +40,4 @@ The CEO corrected himself mid-discussion and settled the order: London is close 
 
 ## Sources
 
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

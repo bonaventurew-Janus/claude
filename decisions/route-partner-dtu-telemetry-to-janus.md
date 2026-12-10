@@ -38,4 +38,4 @@ Hummingbird buys hardware from the technology provider but is not obliged to use
 
 ## Sources
 
-- [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
+- [[sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark|2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`

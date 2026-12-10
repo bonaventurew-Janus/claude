@@ -38,4 +38,4 @@ App Store provenance and data residency are both at stake, and VPN-based uploads
 
 ## Sources
 
-- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-25-janus-digital-group-meeting|2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`

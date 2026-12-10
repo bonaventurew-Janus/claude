@@ -38,4 +38,4 @@ Bonaventure is flying constantly across Singapore, Malaysia, the UK and Spain ov
 
 ## Sources
 
-- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
+- [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0|2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`

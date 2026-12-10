@@ -22,7 +22,7 @@ Keep using Xero rather than switching tools, and find a way to make the entity i
 
 ## Why
 
-Manual reconciliation and itemisation take too much time and would force a 2026-06-09-finance headcount. Rather than change accounting systems, Ann will figure out how to automate the work within Xero/Airwallex.
+Manual reconciliation and itemisation take too much time and would force a finance headcount. Rather than change accounting systems, Ann will figure out how to automate the work within Xero/Airwallex.
 
 ## Evidence
 
@@ -38,5 +38,5 @@ Manual reconciliation and itemisation take too much time and would force a 2026-
 
 ## Sources
 
-- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
-- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
+- [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[sources/meetings/2026-05-19-finance|2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-17-it-meeting]
-related: [cancel-personal-m365-licences, no-petty-cash-weekly-requests, drop-gnomey-leave-app, defer-major-infra-to-august]
+related: [cancel-personal-m365-licences, no-petty-cash-weekly-requests, drop-gnomey-leave-app, defer-major-infra-to-august, logmein]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Two existing licences are used by IT and by Lysander's team; the third covers th
 
 ## Sources
 
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[sources/meetings/2026-06-17-it-meeting|2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

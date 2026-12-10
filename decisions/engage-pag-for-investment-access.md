@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr01
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-05-stanley]
-related: [lead-with-financial-data-layer, adia-package-janus-summary-layer]
+related: [lead-with-financial-data-layer, adia-package-janus-summary-layer, adia]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,5 +38,5 @@ PAG is identified as the private equity GP with operational control. ADIA and Mu
 
 ## Sources
 
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[sources/meetings/2026-06-05-stanley|2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

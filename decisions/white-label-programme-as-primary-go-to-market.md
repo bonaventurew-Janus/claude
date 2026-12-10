@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: []
+related: [white-label-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Operators want to stay in control of their asset and their own 'secret sauce', a
 
 ## Sources
 
-- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+- [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`

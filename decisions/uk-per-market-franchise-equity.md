@@ -38,5 +38,5 @@ The structure lets Janus raise capital locally per market and keeps a fixed dilu
 
 ## Sources
 
-- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
+- [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

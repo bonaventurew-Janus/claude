@@ -9,7 +9,7 @@ status: resolved
 owner: matthew-lai
 decided_by: matthew-lai
 sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
-related: []
+related: [keppel, singapore-market]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Keppel has full autonomy in the Vietnamese market, which makes it the natural se
 
 ## Sources
 
-- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+- [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

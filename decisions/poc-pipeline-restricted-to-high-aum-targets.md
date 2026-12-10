@@ -38,4 +38,4 @@ Every first POC is funded from Janus resources and there is no headcount to spar
 
 ## Sources
 
-- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
+- [[sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral|2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`

@@ -30,7 +30,7 @@ Matthew asked for the wording to change across the company because prospects wer
 
 ## When
 
-2026-08-31 · meeting [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] · decided by [[matthew-lai]]
+2026-08-31 · meeting `2026-08-31-company-townhall-apac-uk-pipeline-hiring` · decided by [[matthew-lai]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Matthew asked for the wording to change across the company because prospects wer
 
 ## Sources
 
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- `2026-08-31-company-townhall-apac-uk-pipeline-hiring` — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`

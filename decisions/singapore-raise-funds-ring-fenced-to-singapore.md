@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-26-guan-ong-singapore-investment-catch-up]
-related: []
+related: [singapore-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Guan asked directly whether Singapore funds would leak into other markets. Bonav
 
 ## Sources
 
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-14-ceo-roundtable]
-related: []
+related: [meos]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ MEOS is a legacy name inherited from where the product started and from the sist
 
 ## Sources
 
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

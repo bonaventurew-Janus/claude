@@ -17,4 +17,4 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
+- [[sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair|2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`

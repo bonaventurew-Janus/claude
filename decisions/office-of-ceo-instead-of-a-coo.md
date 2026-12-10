@@ -38,4 +38,4 @@ Bonaventure has never found a single person who combines policy and compliance s
 
 ## Sources
 
-- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-17-janus-digital-group-meeting|2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`

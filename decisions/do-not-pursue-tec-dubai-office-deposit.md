@@ -39,4 +39,4 @@ Ann proposed chasing the deposit given the size of the amount already paid. Bona
 
 ## Sources
 
-- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`

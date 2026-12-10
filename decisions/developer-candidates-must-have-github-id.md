@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-02-18-hiring-for-ai-native-office]
-related: []
+related: [github]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Michael framed the GitHub ID as a dead giveaway: a real developer inevitably has
 
 ## Sources
 
-- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[sources/meetings/2026-02-18-hiring-for-ai-native-office|2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

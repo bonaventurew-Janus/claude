@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
-stub_fill_body_sha: c1cf603aad9e6abc
+stub_fill_body_sha: 3f329c29a0cc927d
 ---
 
 # Sue Lynn
@@ -36,7 +36,7 @@ How Janus interacts with her: she is a recurring participant in Janus Digital's 
 - [[rosa-wu]]
 - [[euclid-wong]]
 - [[joyce-woo]]
-- [[singapore-office-lease-16-desks-upgrading-to-18]]
+- singapore-office-lease-16-desks-upgrading-to-18
 
 ## Sources
 

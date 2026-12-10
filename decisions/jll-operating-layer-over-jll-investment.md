@@ -38,4 +38,4 @@ Bonaventure argues AI cannot be sold as an on/off subscription because the value
 
 ## Sources
 
-- [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
+- [[sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro|2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`

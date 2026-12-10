@@ -39,4 +39,4 @@ Rosa flagged that the PPRE role may end up reporting under the CTO rather than i
 
 ## Sources
 
-- [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`
+- [[sources/meetings/2026-07-22-delivery-team-ecosystem-role-map|2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`

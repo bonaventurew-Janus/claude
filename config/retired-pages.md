@@ -738,3 +738,103 @@ Answer is required:
 - sources/meetings/2026-11-23-ceo-roundtable-kfxq.md -> 2026-11-23-ceo-roundtable
 - sources/meetings/2026-11-20-town-hall-uk-singapore-poc-pipeline.md
 - sources/meetings/2026-11-20-town-hall-uk-singapore-poc-pipeline.md -> 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline
+- review/orphans/briefs-janus-architect-subscription-structure.md -> review/orphans-index.md
+- review/orphans/claude-outputs-keppel-dashboard-design-brief.md -> review/orphans-index.md
+- review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit-2.md -> review/orphans-index.md
+- review/orphans/clippings-home.md -> review/orphans-index.md
+- review/orphans/concepts-engineer-light.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-calculating-combined-electricity-usage.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-it-support-specialist-problem-solving-test-md.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-ai-native-video-script.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-ai-software-engineer.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-associate-investment-banker-reib.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-bim-modeler-digital-twin-specialist-jd.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-chief-technology-officer-jd.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-infrastructure-jd.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-it-administration-jd.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-human-resource-manager-jd.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-privacy-policy-combo.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-devops-engineer-jd.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-project-manager-global-delivery-sg.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-slack-community-manager-jd-1.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-solutions-architect-global-markets-sg.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-value-realization-business-consultant-vrm-sg-1.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-reply-for-motcomb-estates.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-research-reit-energy-spend.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-singapore-reit-margin-factors-research.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-starhill-global-reit-research.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-world-privacy-policy.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-html-janus-clo-job-description-2.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-html-janus-digital-solution-offline.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-html-noi-transparency-dashboard-standalone.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-406-9770771-5881123-1.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-7-seas-lh-260305-145637.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-7-seas-license-l-3718.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-adia-call-briefing-for-persagy.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-agentic-ai-drives-real-asset-growth.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-agentic-ai-valuation-multiples-research.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-asset-value-creation-through-compliance.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-autonomous-intelligence-for-real-assets-1.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-autonomous-intelligence-for-real-assets-2.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-basic-tax-information-bulletin-free-zone-person-english.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-bim-modeler-jd-docx.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-brainbox-ai-research-and-analysis.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-building-intelligence-evolved.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-capital-recycling-for-exponential-ai.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-compliance-capital-advantage.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-cto-jd-janus-digital-docx.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-janus-marketing-strategy-2026.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-global-digitalization-delivery-engineer-1.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-senior-manager-cloud-operations-devops-technology-transfer-1.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-solution-architect.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-pdfs-malaysia-vs-thailand-quick-comparison.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-sheets-quotation-topersagy-2servers-202601222324.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md -> review/orphans-index.md
+- review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md -> review/orphans-index.md
+- review/orphans/presentations-how-janus-build-digital-twin.md -> review/orphans-index.md
+- review/orphans/presentations-janus-singapore-investor-one-pager.md -> review/orphans-index.md
+- review/orphans/projects-company-budget-forecast.md -> review/orphans-index.md
+- review/orphans/projects-janus-ai-global-expansion.md -> review/orphans-index.md
+- review/orphans/projects-vadec.md -> review/orphans-index.md
+- review/orphans/review-queue-people-graph-cleanup-2026-09-15.md -> review/orphans-index.md
+- review/orphans/vendors-big-deer.md -> review/orphans-index.md
+- review/orphans/vendors-blue-prism.md -> review/orphans-index.md
+- review/orphans/vendors-cordell.md -> review/orphans-index.md
+- review/orphans/vendors-crystal-lagoons.md -> review/orphans-index.md
+- review/orphans/vendors-dic-2-0.md -> review/orphans-index.md
+- review/orphans/vendors-dubai-innovation-city.md -> review/orphans-index.md
+- review/orphans/vendors-eastgate-capital.md -> review/orphans-index.md
+- review/orphans/vendors-forester.md -> review/orphans-index.md
+- review/orphans/vendors-gartner.md -> review/orphans-index.md
+- review/orphans/vendors-global-switch.md -> review/orphans-index.md
+- review/orphans/vendors-google-analytics.md -> review/orphans-index.md
+- review/orphans/vendors-harney-company.md -> review/orphans-index.md
+- review/orphans/vendors-ignite-selection.md -> review/orphans-index.md
+- review/orphans/vendors-monetary-authority-of-singapore.md -> review/orphans-index.md
+- review/orphans/vendors-oue-properties.md -> review/orphans-index.md
+- review/orphans/vendors-red-sand.md -> review/orphans-index.md
+- review/orphans/vendors-sharepoint.md -> review/orphans-index.md
+- review/orphans/vendors-standard-chartered-bank.md -> review/orphans-index.md
+- review/orphans/vendors-star-hill.md -> review/orphans-index.md
+- review/orphans/vendors-tolaram-group.md -> review/orphans-index.md
+- review/orphans/vendors-trafalgar-corporate.md -> review/orphans-index.md
+- concepts/ai-for-the-physical-world.md
+- concepts/ai-monitoring-agents.md
+- concepts/ai-native-methodology.md
+- concepts/ai-native.md
+- concepts/ai-with-asset-managers.md
+- concepts/batch-to-streaming-economy.md
+- concepts/chiller-optimization-benchmark.md
+- concepts/company-set-up-in-a-box.md
+- concepts/consolidated-trial-balance.md
+- concepts/continual-learning-llm.md
+- concepts/cost-recovery-fee-model.md
+- sources/meetings/2026-08-05-peter-sawaqed-call-rescheduled.md -> 2026-08-05-peter-sawat-call-cut-short-rescheduled
+- entities/departments/2026-06-09-finance.md -> finance
+- concepts/brian-mort.md
+- concepts/brian-mort.md -> people/brian-mort.md

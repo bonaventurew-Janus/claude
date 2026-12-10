@@ -39,4 +39,4 @@ Agency engagement had been stopped in favour of working only with the retained r
 
 ## Sources
 
-- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[sources/meetings/2026-06-08-townhall|2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

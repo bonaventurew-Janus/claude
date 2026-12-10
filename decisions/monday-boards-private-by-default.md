@@ -38,4 +38,4 @@ Before the change all boards were mutually visible, which exposed each departmen
 
 ## Sources
 
-- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+- [[sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion|2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`

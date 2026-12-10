@@ -38,4 +38,4 @@ No single candidate covers day-to-day delivery, human capital compliance and ope
 
 ## Sources
 
-- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-10-finance-budget-entity-structure-review]
-related: [cayman-holding-company-setup, ann-greed]
+related: [cayman-holding-company-setup, ann-greed, dwtc]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Shareholders sitting on the operating board would force approval of day-to-day m
 
 ## Sources
 
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[sources/meetings/2026-07-10-finance-budget-entity-structure-review|2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

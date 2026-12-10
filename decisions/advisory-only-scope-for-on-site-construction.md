@@ -38,4 +38,4 @@ Janus installing hardware is more expensive than the client's own trained plumbe
 
 ## Sources
 
-- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
+- [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`

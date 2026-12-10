@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-05-singapore-market]
-related: [uk-market, roundhill-fairfax]
+related: [uk-market, roundhill-fairfax, round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Janus lacks an on-the-ground team and time-zone coverage to support UK clients (
 
 ## Sources
 
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[sources/meetings/2026-05-05-singapore-market|2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

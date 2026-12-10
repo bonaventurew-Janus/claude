@@ -38,4 +38,4 @@ Asian and Middle Eastern buyers ask how to use AI rather than whether it is safe
 
 ## Sources
 
-- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+- [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`

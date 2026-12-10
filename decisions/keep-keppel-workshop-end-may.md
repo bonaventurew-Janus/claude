@@ -38,4 +38,4 @@ The workshop is already ongoing so it is worth completing; Janus attends as engi
 
 ## Sources
 
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[sources/meetings/2026-05-12-singapore-ceo|2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`

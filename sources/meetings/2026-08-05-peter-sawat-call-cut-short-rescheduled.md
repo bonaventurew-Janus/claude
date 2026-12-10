@@ -34,7 +34,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_blocked_on: person_merge
 meeting_qa_score: 0.8
 meeting_qa_version: 1
-digest_body_sha: 0bd2bc6f9509cfb7
+digest_body_sha: 591aa47cb8194856
 ---
 
 # Peter Sawaqed Call Cut Short, Rescheduled — 5 Aug 2026
@@ -57,6 +57,11 @@ A short 1:1 between Bonaventure Wong and Peter Sawaqed, an external contact, tha
 - 1-1
 - rescheduled-call
 - transcript-gap
+- call-interrupted
+- phone-theft
+- connectivity-issues
+- rescheduling
+- london
 
 ## Transcript
 

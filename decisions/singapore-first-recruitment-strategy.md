@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
-related: [hold-global-recruitment-focus-singapore, hire-head-of-commercial-singapore]
+related: [hold-global-recruitment-focus-singapore, hire-head-of-commercial-singapore, singapore-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

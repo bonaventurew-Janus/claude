@@ -38,5 +38,5 @@ Janus is moving one market at a time to avoid being flooded; UK and Singapore ar
 
 ## Sources
 
-- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline|2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

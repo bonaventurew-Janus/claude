@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-27-marketing-ceo-go-to-market-sync]
-related: []
+related: [keppel, singapore-market, adia]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ The Keppel POC is finished, giving Janus a reference account and a sovereign-fun
 
 ## Sources
 
-- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
+- [[sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync|2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`

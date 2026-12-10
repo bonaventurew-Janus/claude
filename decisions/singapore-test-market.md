@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
 sources: [2026-06-03-emma-mccall, sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md]
-related: [focus-100pct-singapore, first-cohort-vms-engineers, certification-programme, singapore-expansion, 2026-06-29-client-certification-programme-design-kickoff]
+related: [focus-100pct-singapore, first-cohort-vms-engineers, certification-programme, singapore-expansion, 2026-06-29-client-certification-programme-design-kickoff, uk-expansion]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Singapore market showing strong early adoption and engineer learning velocity. T
 
 ## Sources
 
-- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
+- [[sources/meetings/2026-06-03-emma-mccall|2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

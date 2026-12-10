@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: joyce-woo
 sources: [2026-05-18-marketing-ceo]
-related: [2026-05-18-marketing-ceo]
+related: [2026-05-18-marketing-ceo, message-house]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Joyce wants the boardroom-level, real-time data intelligence narrative up front 
 
 ## Sources
 
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[sources/meetings/2026-05-18-marketing-ceo|2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: jehad-altoutou
 decided_by: michael-bruck
 sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-31-ai-native-ceo]
-related: []
+related: [linkedin]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,5 +38,5 @@ Side-by-side tests against the recruiter's own manual searches produced better-f
 
 ## Sources
 
-- [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities|2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
+- [[sources/meetings/2026-08-31-ai-native-ceo|2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
-related: []
+related: [fireflies]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Transcripts are the input to the agent pipeline that updates Monday.com and to t
 
 ## Sources
 
-- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

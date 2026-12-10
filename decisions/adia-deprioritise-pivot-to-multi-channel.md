@@ -10,7 +10,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
-related: [pag-primary-gp-focus, keppel-full-decoupling-frank-disclosure, singapore-team-relocation-august, reit-value-prop-margin-not-savings, uk-after-singapore-comfort]
+related: [pag-primary-gp-focus, keppel-full-decoupling-frank-disclosure, singapore-team-relocation-august, reit-value-prop-margin-not-savings, uk-after-singapore-comfort, adia]
 audience: department
 captured_by: bonaventure-wong
 confidence: 0.9
@@ -40,4 +40,4 @@ ADIA has not replied; concentrating on one channel creates dependency and delay 
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting|2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

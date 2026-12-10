@@ -9,7 +9,7 @@ status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-04-27-it-ops-status-review]
-related: []
+related: [signature-hound]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Signature images are hot-linked, not embedded, so every recipient opening a Janu
 
 ## Sources
 
-- [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
+- [[sources/meetings/2026-04-27-it-ops-status-review|2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`

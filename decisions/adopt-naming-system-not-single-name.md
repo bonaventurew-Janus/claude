@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-05-12-marketing-ceo]
-related: [andrew-soane, michael-bruck, 2026-05-12-marketing-ceo]
+related: [andrew-soane, michael-bruck, 2026-05-12-marketing-ceo, meos]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ A naming system scales across future market-specific MEOS variants and other off
 
 ## Sources
 
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[sources/meetings/2026-05-12-marketing-ceo|2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

@@ -38,4 +38,4 @@ Bonaventure framed profitability, not feature count, as the operating constraint
 
 ## Sources
 
-- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`

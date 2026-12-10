@@ -38,4 +38,4 @@ Geopolitical circumstances in the Middle East make it the wrong moment to push t
 
 ## Sources
 
-- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
+- [[sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch|2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`

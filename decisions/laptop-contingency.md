@@ -38,4 +38,4 @@ Laptop costs have risen 50% and vendor constraints are emerging. Having backup s
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[sources/meetings/2026-06-09-it-meeting|2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

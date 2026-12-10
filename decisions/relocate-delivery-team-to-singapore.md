@@ -38,4 +38,4 @@ The POCs cannot be delivered by fly-in-fly-out staffing - Bonaventure was explic
 
 ## Sources
 
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup|2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`

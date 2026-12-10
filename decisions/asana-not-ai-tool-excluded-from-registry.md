@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: [asana, michael-bruck, bonaventure-wong]
+related: [asana, michael-bruck, bonaventure-wong, ai-registry]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Asana surfaced organically among teams (Lysander, the sandbox project board), an
 
 ## Sources
 
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

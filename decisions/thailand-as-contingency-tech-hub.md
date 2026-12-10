@@ -39,4 +39,4 @@ Thailand offers a five-year visa issued within a week for roughly $200, a WeWork
 
 ## Sources
 
-- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty]
-related: []
+related: [github]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Jon proposed a global solution and Bonaventure closed the option: the Dubai deve
 
 ## Sources
 
-- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
+- [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`

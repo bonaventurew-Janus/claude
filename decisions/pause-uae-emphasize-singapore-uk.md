@@ -38,4 +38,4 @@ Following Middle East disruption, the market (not the company) is not committed,
 
 ## Sources
 
-- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

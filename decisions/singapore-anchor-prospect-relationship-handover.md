@@ -38,4 +38,4 @@ The introduction has already landed and the counterparty is engaging seriously, 
 
 ## Sources
 
-- [[2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`
+- [[sources/meetings/2026-08-10-singapore-investor-client-trip-planning|2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-01-persagy-partnership-janus-global-structure]
-related: []
+related: [persagy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Software sits inside a client IT budget worth only 1-2% of margin, while headcou
 
 ## Sources
 
-- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`

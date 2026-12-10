@@ -9,7 +9,7 @@ status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-08-24-ceo-knowledge-platform-commercialization]
-related: []
+related: [hostinger]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Hostinger is fast enough to get a cloud version in front of the Singapore and Ma
 
 ## Sources
 
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization|2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

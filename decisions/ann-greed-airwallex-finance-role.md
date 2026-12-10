@@ -38,4 +38,4 @@ Ann's default role returned 'You don't have permission to manage this connection
 
 ## Sources
 
-- [[2026-04-07-finance-airwallex-xero-bank-feed-setup]] — `sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md`
+- [[sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup|2026-04-07-finance-airwallex-xero-bank-feed-setup]] — `sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md`

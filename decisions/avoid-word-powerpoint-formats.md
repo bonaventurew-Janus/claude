@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-08-iso-implentation]
-related: [shared-drive-interim-storage]
+related: [shared-drive-interim-storage, mermaid]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Generating PowerPoint/Word with Claude is inefficient and expensive: it spins up
 
 ## Sources
 
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
+- [[sources/meetings/2026-05-08-iso-implentation|2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

@@ -38,4 +38,4 @@ The UAE situation is too uncertain to be the lead market right now, while Singap
 
 ## Sources
 
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[sources/meetings/2026-05-05-singapore-market|2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

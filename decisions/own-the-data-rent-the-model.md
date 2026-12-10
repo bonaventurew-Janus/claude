@@ -38,4 +38,4 @@ Models were argued to be commoditised — Claude, ChatGPT, Gemini, Kimi and othe
 
 ## Sources
 
-- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition|2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`

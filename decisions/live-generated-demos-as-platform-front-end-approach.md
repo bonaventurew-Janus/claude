@@ -30,7 +30,7 @@ Bonaventure built a live dashboard mock-up for the Wonder pitch and showed asset
 
 ## When
 
-2026-07-13 · meeting [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] · decided by [[bonaventure-wong]]
+2026-07-13 · meeting `2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry` · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Bonaventure built a live dashboard mock-up for the Wonder pitch and showed asset
 
 ## Sources
 
-- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
+- `2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry` — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`

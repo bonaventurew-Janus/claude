@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-14-adia]
-related: [adia, 2026-05-14-adia, adia-package-janus-summary-layer, summarize-persegi-and-layer-janus]
+related: [adia, 2026-05-14-adia, adia-package-janus-summary-layer, summarize-persegi-and-layer-janus, persegi]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Persegi is the sister company driving the execution/technical side and that was 
 
 ## Sources
 
-- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[sources/meetings/2026-05-14-adia|2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

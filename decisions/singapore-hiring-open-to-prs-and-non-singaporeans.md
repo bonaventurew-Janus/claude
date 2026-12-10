@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
-related: []
+related: [singapore-hiring]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Singapore simply does not have enough available candidates for the roles Janus n
 
 ## Sources
 
-- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`

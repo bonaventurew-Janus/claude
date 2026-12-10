@@ -30,7 +30,7 @@ Each departmental instance is an expert in that department's work, and a weekend
 
 ## When
 
-2026-08-31 · meeting [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] · decided by [[michael-bruck]]
+2026-08-31 · meeting `2026-08-31-company-townhall-apac-uk-pipeline-hiring` · decided by [[michael-bruck]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Each departmental instance is an expert in that department's work, and a weekend
 
 ## Sources
 
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- `2026-08-31-company-townhall-apac-uk-pipeline-hiring` — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: [institutional-memory-wiki]
+related: [institutional-memory-wiki, hermes, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Hermes abstracts away API and provider-specific integrations, providing guard ra
 
 ## Sources
 
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon|2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

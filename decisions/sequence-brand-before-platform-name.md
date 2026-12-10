@@ -38,4 +38,4 @@ The platform name should emerge from the overarching brand strategy. Bonaventure
 
 ## Sources
 
-- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- [[sources/meetings/2026-05-22-bonaventure-andrew|2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

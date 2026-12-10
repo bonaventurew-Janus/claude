@@ -38,4 +38,4 @@ All vendor charges currently lump onto one card relying only on merchant-name ma
 
 ## Sources
 
-- [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
+- [[sources/meetings/2026-04-27-it-ops-status-review|2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`

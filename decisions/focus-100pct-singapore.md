@@ -38,4 +38,4 @@ Singapore is seen as the regional lighthouse that will drive the rest of Asia-Pa
 
 ## Sources
 
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[sources/meetings/2026-05-22-stanley|2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

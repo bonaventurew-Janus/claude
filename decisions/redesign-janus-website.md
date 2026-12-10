@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-05-18-ai-native-ceo]
-related: [2026-05-18-ai-native-ceo]
+related: [2026-05-18-ai-native-ceo, janus-website, claude-code]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ While building the Singapore landing page in Claude Code, they discovered it cou
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[sources/meetings/2026-05-18-ai-native-ceo|2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

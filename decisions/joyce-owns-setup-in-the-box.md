@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-11-townhall]
-related: [joyce-woo, 2026-05-11-townhall, singapore-first-market]
+related: [joyce-woo, 2026-05-11-townhall, singapore-first-market, asana]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure wants a single receiving-end owner to tick the boxes and give the te
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[sources/meetings/2026-05-11-townhall|2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

@@ -38,4 +38,4 @@ Bonaventure framed cost and credibility as the binding constraints: the buyer ca
 
 ## Sources
 
-- [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+- [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`

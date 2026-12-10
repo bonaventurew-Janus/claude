@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: [jll, keppel]
+related: [jll, keppel, agentic-ai]
 confidence: high
 ---
 

@@ -25,6 +25,6 @@ _Extracted from `Downloads/Capital_Recycling_For_Exponential_AI.pdf` on 2026-06-
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-capital-recycling-for-exponential-ai.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

@@ -38,4 +38,4 @@ Bonaventure needed to leave for a Singapore meeting in minutes and Ann now had t
 
 ## Sources
 
-- [[2026-04-07-finance-airwallex-xero-bank-feed-setup]] — `sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md`
+- [[sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup|2026-04-07-finance-airwallex-xero-bank-feed-setup]] — `sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md`

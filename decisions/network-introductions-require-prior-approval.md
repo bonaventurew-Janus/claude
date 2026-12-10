@@ -39,4 +39,4 @@ Janus runs different decks for different audiences and sequences markets deliber
 
 ## Sources
 
-- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
+- [[sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions|2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`

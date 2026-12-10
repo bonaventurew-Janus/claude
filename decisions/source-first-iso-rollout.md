@@ -9,7 +9,7 @@ status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
 sources: [2026-05-19-iso-discussion]
-related: [2026-05-19-iso-discussion, simon-tarskih, pilot-source-approach-with-rosa, iso-start-with-one-sample-flow]
+related: [2026-05-19-iso-discussion, simon-tarskih, pilot-source-approach-with-rosa, iso-start-with-one-sample-flow, ai-management-system]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Departments and people are stuck at the first two gates (source and input). Goin
 
 ## Sources
 
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
+- [[sources/meetings/2026-05-19-iso-discussion|2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
+  - Evidence: # CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026 **Source:** Fireflies recording, 112 minutes, with bonaventure-wong|Bonav

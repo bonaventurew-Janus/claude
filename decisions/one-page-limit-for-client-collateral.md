@@ -38,5 +38,5 @@ The current document was judged too wordy, and the group's working assumption is
 
 ## Sources
 
-- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
-- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-next-steps|2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`

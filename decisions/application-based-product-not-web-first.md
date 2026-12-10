@@ -38,4 +38,4 @@ Bonaventure argued the web form factor exposes the product to hacking and securi
 
 ## Sources
 
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[sources/meetings/2026-08-31-ai-native-ceo|2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

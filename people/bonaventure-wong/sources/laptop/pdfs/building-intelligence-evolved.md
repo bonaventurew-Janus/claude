@@ -25,6 +25,6 @@ _Extracted from `Downloads/Building_Intelligence_Evolved.pdf` on 2026-06-04._
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-building-intelligence-evolved.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

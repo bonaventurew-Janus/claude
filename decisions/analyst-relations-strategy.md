@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: [marketing-roles-expansion, messaging-framework-delivery]
+related: [marketing-roles-expansion, messaging-framework-delivery, gartner]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Analyst credibility critical for operator confidence and market positioning; For
 
 ## Sources
 
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[sources/meetings/2026-06-10-strategic-planning-marketing-recruitment|2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: joyce-woo
 sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
-related: [singapore-entity-setup, janus-digital-singapore, citadel-corporate-services, singapore-as-entity-spin-up-template]
+related: [singapore-entity-setup, janus-digital-singapore, citadel-corporate-services, singapore-as-entity-spin-up-template, corppass]
 confidence: high
 ---
 

@@ -38,4 +38,4 @@ Joyce wants to follow up herself to establish that she is officially on board an
 
 ## Sources
 
-- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[sources/meetings/2026-04-29-joyce-call|2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

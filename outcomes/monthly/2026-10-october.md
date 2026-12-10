@@ -3,7 +3,7 @@ type: pulse
 title: "October 2026 — Office of CEO"
 slug: 2026-10-october
 created: 2026-11-10
-updated: 2026-11-18
+updated: 2026-12-10
 period: 2026-10
 period_start: 2026-10-01
 period_end: 2026-10-31
@@ -15,7 +15,7 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 37
-decisions_count: 71
+decisions_count: 81
 meetings_count: 40
 meeting_hours: 35.5
 outputs_count: 18
@@ -25,13 +25,13 @@ generated_by: janus-brain
 # October 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **40** meetings (35.5 h) · **71** decisions (33 with no recorded decider) · **18** outputs · **37** highlights across 5 weekly report(s)
+> **40** meetings (35.5 h) · **81** decisions (39 with no recorded decider) · **18** outputs · **37** highlights across 5 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 28 Sep – 4 Oct | 6 | 2 | 0 | [[2026-09-28 - Week 40\|Week 40]] |
+| 28 Sep – 4 Oct | 6 | 12 | 0 | [[2026-09-28 - Week 40\|Week 40]] |
 | 5 Oct – 11 Oct | 8 | 18 | 5 | [[2026-10-05 - Week 41\|Week 41]] |
 | 12 Oct – 18 Oct | 8 | 14 | 5 | [[2026-10-12 - Week 42\|Week 42]] |
 | 19 Oct – 25 Oct | 7 | 30 | 8 | [[2026-10-19 - Week 43\|Week 43]] |
@@ -41,7 +41,7 @@ generated_by: janus-brain
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 5 | 40 (35.5 h) | 33 | 18 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 5 | 40 (35.5 h) | 37 | 18 |
 | [[joyce-woo\|Joyce Woo]] | 5 | 20 (18.9 h) | 0 | 0 |
 
 ## Highlights

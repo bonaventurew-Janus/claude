@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-28-singapore-market-entry-capital-update, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-28-singapore-market-entry-capital-update, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
 - [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
+  - Evidence: vember and December ahead of their capital raise next year, and the main counterparts are Andrew Hockyard, Michael Yao and Michael Chong - with Michael Yao responsible for efficien

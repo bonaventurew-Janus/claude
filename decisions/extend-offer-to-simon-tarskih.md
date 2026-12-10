@@ -38,4 +38,4 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## Sources
 
-- [[2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`
+- [[sources/meetings/2026-03-27-iso-standards-role-candidate-assessment|2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-12-singapore-ceo]
-related: [keppel, capitaland, 2026-05-12-singapore-ceo, keep-keppel-workshop-end-may]
+related: [keppel, capitaland, 2026-05-12-singapore-ceo, keep-keppel-workshop-end-may, singapore-market, capital-land, centre-point]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Keppel is stalled by an internal ownership/people problem and the ongoing region
 
 ## Sources
 
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[sources/meetings/2026-05-12-singapore-ceo|2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`

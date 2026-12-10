@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-12-08
+updated: 2026-12-10
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -18,6 +18,7 @@ tags: [vault-maintenance, orphan-review, qa]
 This hub keeps unresolved real pages visible to the graph while autonomous maintenance searches for stronger evidence.
 
 ## Pages awaiting evidence
+- [[2026-06-04]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/calculating-combined-electricity-usage]] - `review/orphans-index.md`
@@ -27,8 +28,16 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/docs/starhill-global-reit-research]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/html/janus-clo-job-description-2]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/html/janus-digital-solution-offline]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/406-9770771-5881123-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/7-seas-lh-260305-145637]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/7-seas-license-l-3718]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/agentic-ai-drives-real-asset-growth]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/asset-value-creation-through-compliance]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/autonomous-intelligence-for-real-assets-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/autonomous-intelligence-for-real-assets-2]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/brainbox-ai-research-and-analysis]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/building-intelligence-evolved]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/capital-recycling-for-exponential-ai]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/compliance-capital-advantage]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/jd-global-digitalization-delivery-engineer-1]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/jd-senior-manager-cloud-operations-devops-technology-transfer-1]] - `review/orphans-index.md`

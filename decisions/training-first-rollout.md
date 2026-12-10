@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-05-12-ai-native-ceo]
-related: [michael-bruck, emma-mccall, 2026-05-12-ai-native-ceo, crm-off-critical-path]
+related: [michael-bruck, emma-mccall, 2026-05-12-ai-native-ceo, crm-off-critical-path, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Training has much fuller existing documentation and an incoming head of training
 
 ## Sources
 
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[sources/meetings/2026-05-12-ai-native-ceo|2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

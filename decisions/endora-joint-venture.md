@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-27-certification-programme-ceo-sync]
-related: []
+related: [endora, morgan-stanley]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Endora is being asked about AI strategy by its own stakeholders and the pre-exis
 
 ## Sources
 
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`

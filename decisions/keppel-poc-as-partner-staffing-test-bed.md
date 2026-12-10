@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: []
+related: [keppel-poc, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Janus cannot deliver inside the client legally and the client's staff are legall
 
 ## Sources
 
-- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+- [[sources/meetings/2026-07-30-platform-delivery-team-role-definitions|2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`

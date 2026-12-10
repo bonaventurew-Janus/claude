@@ -38,4 +38,4 @@ Capacity is roughly 12 guest seats plus four Janus attendees, demand already exc
 
 ## Sources
 
-- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+- [[sources/meetings/2026-08-27-singapore-ai-roundtable-planning|2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

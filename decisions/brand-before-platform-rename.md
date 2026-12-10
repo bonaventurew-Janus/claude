@@ -38,4 +38,4 @@ The platform name should come out of the overarching brand strategy rather than 
 
 ## Sources
 
-- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
+- [[sources/meetings/2026-05-22-jng-yeau-gid|2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

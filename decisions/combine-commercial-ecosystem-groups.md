@@ -38,4 +38,4 @@ Three groups under one leader was deemed unnecessary; combining business develop
 
 ## Sources
 
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[sources/meetings/2026-05-04-townhall|2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
 sources: [2026-04-27-it-ops-status-review]
-related: []
+related: [microsoft, microsoft-store]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Licences are currently bought card-on-file from the Microsoft Store, which put a
 
 ## Sources
 
-- [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
+- [[sources/meetings/2026-04-27-it-ops-status-review|2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`

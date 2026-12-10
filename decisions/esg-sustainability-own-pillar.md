@@ -38,4 +38,4 @@ ESG is a core requirement of the institutional investors and fund managers Janus
 
 ## Sources
 
-- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- [[sources/meetings/2026-05-22-bonaventure-andrew|2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

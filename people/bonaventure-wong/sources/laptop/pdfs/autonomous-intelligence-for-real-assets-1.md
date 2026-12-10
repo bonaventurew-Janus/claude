@@ -25,6 +25,6 @@ _Extracted from `Downloads/Autonomous_Intelligence_for_Real_Assets (1).pdf` on 2
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-autonomous-intelligence-for-real-assets-1.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

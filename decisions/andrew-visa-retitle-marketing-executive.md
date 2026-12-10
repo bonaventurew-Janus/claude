@@ -10,7 +10,7 @@ status: resolved
 owner: theresa-wong
 decided_by: andrew-soane
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: [build-marketing-on-company-claude-account, focus-markets-uk-singapore]
+related: [build-marketing-on-company-claude-account, focus-markets-uk-singapore, dwtc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

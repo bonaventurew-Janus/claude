@@ -38,4 +38,4 @@ Rosa is fresh, has no bad habits or competing templates, and understood the conc
 
 ## Sources
 
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
+- [[sources/meetings/2026-05-19-iso-discussion|2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

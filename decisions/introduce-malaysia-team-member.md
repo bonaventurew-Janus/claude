@@ -9,7 +9,7 @@ status: resolved
 owner: bitdeer-rep
 decided_by: bitdeer-rep
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
-related: [dubai-innovation-city-exploration, lead-with-financial-data-layer]
+related: [dubai-innovation-city-exploration, lead-with-financial-data-layer, bitdeer]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Both Speaker 3 and Speaker 1 expressed interest in the Malaysia market (Kuala Lu
 
 ## Sources
 
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

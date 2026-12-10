@@ -38,4 +38,4 @@ The role-based modules involve substantial product-development effort - Emma str
 
 ## Sources
 
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
