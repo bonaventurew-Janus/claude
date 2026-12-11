@@ -21,7 +21,7 @@ stub_fill_body_sha: 8da586f0bdf1731e
 
 ## Role
 
-No formal Janus title. Helen Lamb is an external contact — a Singapore-based asset manager introduced to Janus by CTO [[jon-austin]] for operator-side commercial perspective, as recorded in the 2026-09-01 CTO update.
+No formal Janus title. Helen Lamb is an external contact — a Singapore-based asset manager introduced to Janus by CTO [[jono-austin|Jon Austin]] for operator-side commercial perspective, as recorded in the 2026-09-01 CTO update.
 
 ## Org / affiliation
 
@@ -33,14 +33,14 @@ As of 2026-09-01, her role in Janus's work is to bring an asset-manager's view o
 
 ## Janus context
 
-External contact, introduced by [[jon-austin]] rather than a Janus employee or a vendor/client counterparty in her own right. She sits adjacent to [[singapore-poc-programme]] as a source of landlord/operator-side commercial insight during the run-up to the October roundtable.
+External contact, introduced by [[jono-austin|Jon Austin]] rather than a Janus employee or a vendor/client counterparty in her own right. She sits adjacent to [[singapore-poc-programme]] as a source of landlord/operator-side commercial insight during the run-up to the October roundtable.
 
 A note of caution on identity: the 2026-09-29 CTO update ([[2026-09-29-cto-update-remote-policy-pe-partnership]]) also records a "Helen" referring a Dubai-based commercial-lead candidate to Bonaventure Wong. That meeting's own QA review flagged this identity binding as unconfirmed — the transcript never gives a surname, and the vault holds a second, separate Helen stub (`people/helen.md`, herself a candidate being scoped into a Singapore commercial role) who could equally be the referrer. That referral is not treated here as confirmed activity for this profile, pending curator review.
 
 ## Related
 
 - [[lend-lease]]
-- [[jon-austin]]
+- [[jono-austin|Jon Austin]]
 - [[singapore-poc-programme]]
 
 ## Sources

@@ -26,7 +26,7 @@ profile_inputs_sha: def6178ed3b62aba
 Henry is on the Persagy/China side of the Persagy-to-Janus (P to J) transition and, as of 20 Jul 2026, holds operational ownership of the AWS-hosted Gen 6 production environment that Janus is taking over. He is named as a dependency for the AWS remediation work, not as a Janus team member.
 
 - **Role:** Outgoing owner of the Gen 6 digital production environment (Persagy/China side); formal title not stated in the sources · Persagy / China side of the P to J transition (employer not confirmed in the sources)
-- **Relationship to Janus Digital:** External contact — Persagy-side counterpart during the infrastructure handover; Janus-side counterparts are [[rosa-wu]] and [[jon-austin]]; surname and direct employer not stated
+- **Relationship to Janus Digital:** External contact — Persagy-side counterpart during the infrastructure handover; Janus-side counterparts are [[rosa-wu]] and [[jono-austin|Jon Austin]]; surname and direct employer not stated
 - **Relevance:** Medium — Holds knowledge of the Gen 6 AWS production environment that Janus's takeover and AWS remediation work depend on during the handover.
 - **Works on:** [[p-to-j-transition]] (Persagy-to-Janus transition); janus-takes-over-gen6-production-environment (handover of Gen 6 production); remediate-aws-security-gaps-before-client-audit (AWS remediation dependency); [[aws-migration]] (AWS infrastructure workstream)
 - **Latest interactions:**

@@ -25,7 +25,7 @@ profile_inputs_sha: 52545461a0d86c8e
 Chief Platform Officer at Janus Digital, joined 1 September 2026 after about ten years running Tencent's gaming division and ten years at Electronic Arts. He owns the customer-facing platform across desktop, tablet and mobile (persona-driven dashboards, client onboarding portal, certification and e-learning) and the in-house BIM model server and onboarding workstream. As of 15 Sep 2026 he is working out, with Bonaventure Wong, whether BIM data needs a relational layer inside Prime Radiant.
 
 - **Role:** Chief Platform Officer · Janus Digital — Platform (customer-facing platform and BIM)
-- **Relationship to Janus Digital:** Employee — Internal hire working with [[bonaventure-wong]], who is his main point of contact; platform and front-end mandate sits alongside [[john-austin]]'s infrastructure and security remit; accounts provisioned from 17 Aug 2026, contractual start 1 Sep 2026
+- **Relationship to Janus Digital:** Employee — Internal hire working with [[bonaventure-wong]], who is his main point of contact; platform and front-end mandate sits alongside [[jono-austin|John Austin]]'s infrastructure and security remit; accounts provisioned from 17 Aug 2026, contractual start 1 Sep 2026
 - **Relevance:** High — Owns the customer-facing platform and the BIM productisation workstream, both central to the Keppel reference client and Janus's BIM offer.
 - **Works on:** [[bim-productisation]] (BIM model server and onboarding portal); [[prime-radiant]] (BIM data layer as accelerator); [[keppel]] (reference client and test lab)
 - **Latest interactions:**
@@ -35,7 +35,7 @@ Chief Platform Officer at Janus Digital, joined 1 September 2026 after about ten
   - 2026-06-25 · [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy|Steve Gray CPO Role and Data Platform Strategy]] — call on the Chief Platform Officer role and data platform strategy
   - 2026-06-15 · [[2026-06-15-catchup-grey-b|Steve Gray Catch-up: Platform and Data Strategy]] — catch-up on Janus's commercial direction and where he could contribute on data and platform
 - **Open threads:**
-  - Take the BIM data scale question to [[michael-bruck]] and [[john-austin]] before any database is designed; Steve committed to this on 15 Sep 2026 (action item owner recorded as not confirmed). ([[2026-09-15-bim-data-architecture-database-vs-prime-radiant]])
+  - Take the BIM data scale question to [[michael-bruck]] and [[jono-austin|John Austin]] before any database is designed; Steve committed to this on 15 Sep 2026 (action item owner recorded as not confirmed). ([[2026-09-15-bim-data-architecture-database-vs-prime-radiant]])
 
 _As of 2026-11-27, from 21 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 

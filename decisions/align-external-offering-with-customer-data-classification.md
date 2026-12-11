@@ -6,8 +6,8 @@ created: 2026-11-10
 updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
-decided_by: jon-austin
+owner: jono-austin
+decided_by: jono-austin
 sources: [2026-11-10-cto-update-funding-and-platform-moves]
 related: [prime-radiant]
 audience: department
@@ -31,7 +31,7 @@ Enterprise buyers already run their own frameworks down to field level, covering
 
 ## When
 
-2026-11-10 · meeting [[2026-11-10-cto-update-funding-and-platform-moves]] · decided by [[jon-austin]]
+2026-11-10 · meeting [[2026-11-10-cto-update-funding-and-platform-moves]] · decided by [[jono-austin|Jon Austin]]
 
 ## Implications
 

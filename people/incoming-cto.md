@@ -21,7 +21,7 @@ profile_inputs_sha: 3447133590906fbf
 
 ## Profile (kept current by janus-brain)
 
-Role reference for the incoming Chief Technology Officer of Janus Digital, who appears under the transcript spellings John, Jono and Jon Austin (see [[john-austin]], [[jono-austin]], [[jon-austin]]). As of Aug 2026 the IT/Operations team was expected to report to him from September, and he was set to work on hardening the Prime Radiant platform for production and GovCloud deployment.
+Role reference for the incoming Chief Technology Officer of Janus Digital, who appears under the transcript spellings John, Jono and Jon Austin (see [[jono-austin|John Austin]], [[jono-austin]], [[jono-austin|Jon Austin]]). As of Aug 2026 the IT/Operations team was expected to report to him from September, and he was set to work on hardening the Prime Radiant platform for production and GovCloud deployment.
 
 - **Role:** Chief Technology Officer (incoming) · Janus Digital — Technology
 - **Relationship to Janus Digital:** Employee — CTO, moving from a remote/part-time arrangement to full-time; IT/Operations expected to report to him from September 2026, pending confirmation after the Singapore meeting (as of 10 Aug 2026)

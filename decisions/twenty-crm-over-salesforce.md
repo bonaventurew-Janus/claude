@@ -3,12 +3,12 @@ type: decision
 title: Select Twenty (open-source CRM) over Salesforce/HubSpot
 slug: twenty-crm-over-salesforce
 created: 2026-06-11
-updated: 2026-06-14
+updated: 2026-12-11
 departments: [office-of-ceo]
 status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-08-24-crm-rollout-marketing-priority-reset]
 related: [crm, twenty, salesforce, hubspot, twenty-crm]
 audience: department
 captured_by: bonaventure-wong
@@ -34,8 +34,11 @@ Twenty is flexible, headless-capable, fully open-source with good code quality, 
 
 ## Implications
 
-- (to be populated by the owner)
+- Confirmed by the curator on 2026-12-11: Twenty is the CRM in production and Attio was dropped. The Attio demo outcome is not recorded in any source.
+- By 2026-08-24 the CRM held about 121 accounts and nine opportunities. New licences were frozen until automatic capture works ([[no-new-crm-licences-until-capture-proves-value]]), and the group expects eventual replacement by a bespoke Janus platform.
+- The `decided_by` label comes from a shared Dubai-office Fireflies account, so treat the selection as the group's conclusion of the 2026-06-11 meeting.
 
 ## Sources
 
+- [[sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset|2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon|2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

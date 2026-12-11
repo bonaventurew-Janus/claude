@@ -6,8 +6,8 @@ created: 2026-07-28
 updated: 2026-07-28
 departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
-owner: jon-austin
-decided_by: jon-austin
+owner: jono-austin
+decided_by: jono-austin
 sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
 related: []
 audience: department
@@ -30,7 +30,7 @@ Jon judged the plan correct in substance and logical in order, but too linear to
 
 ## When
 
-2026-07-28 · meeting [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] · decided by [[jon-austin]]
+2026-07-28 · meeting [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] · decided by [[jono-austin|Jon Austin]]
 
 ## Implications
 

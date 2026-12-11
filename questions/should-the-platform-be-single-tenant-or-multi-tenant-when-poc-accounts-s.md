@@ -7,7 +7,7 @@ status: open
 audience: department
 captured_at: "2026-09-08T13:19:50.572666+00:00"
 captured_by: bonaventure-wong
-raised_by: jon-austin
+raised_by: jono-austin
 sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 ---

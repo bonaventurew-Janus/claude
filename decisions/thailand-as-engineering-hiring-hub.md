@@ -6,10 +6,10 @@ created: 2026-10-20
 updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
+owner: jono-austin
 decided_by: bonaventure-wong
 sources: [2026-10-20-cto-update]
-related: [bonaventure-wong, jon-austin]
+related: [bonaventure-wong, jono-austin]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -30,7 +30,7 @@ The cost argument is that a Thailand hub hires on local rates, backed by Jon's r
 
 ## When
 
-2026-10-20 · meeting [[2026-10-20-cto-update]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-10-20 · meeting [[2026-10-20-cto-update]] · decided by [[bonaventure-wong]] · owned by [[jono-austin|Jon Austin]]
 
 ## Implications
 

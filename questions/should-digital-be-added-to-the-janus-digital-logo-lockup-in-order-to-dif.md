@@ -3,13 +3,18 @@ type: question
 title: "Should 'Digital' be added to the Janus Digital logo lockup in order to different"
 slug: should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif
 created: 2026-06-12
-status: open
+status: resolved
+answered_at: 2026-12-11
+resolved_at: 2026-12-11
+resolved_by: evolution-pass
+answer_confidence: medium
+updated: 2026-12-11
 audience: department
 captured_at: "2026-09-27T08:17:53.584164+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
-sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: [druul, singapore-market]
+sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-17-druul-creative-work]
+related: [druul, singapore-market, janus-digital-logo-lockup]
 ---
 
 # Should 'Digital' be added to the Janus Digital logo lockup in order to differentiate from the many companies trading under the Janus name?
@@ -32,8 +37,14 @@ A written recommendation from Druul's brand specialists, Simon Phillips and Stua
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+**Yes. Resolved 2026-06-17 per [[janus-digital-logo-lockup]].** The lockup reads "Janus Digital", not the short "Janus" that Druul first proposed. At the 2026-06-17 review of Druul's package, the redrawn "Janus Digital" lockup was signed off together with the gold "Making Real Asset Intelligence" strapline and the trademark mark. The only condition was a check on the exact yellow, which Druul was to confirm. The decision page records Bonaventure Wong as decider and Andrew Soane as owner.
+
+Open items that this answer does not close:
+- The yellow shade check is not recorded as completed in any source.
+- No source records the written recommendation from Druul's brand specialists that the question expected, so the sign-off rests on the internal review alone.
+- The trademark application Andrew planned to file after the lockup decision has no recorded outcome.
 
 ## Sources
 
+- [[2026-06-17-druul-creative-work]] (2026-06-17): lockup signed off, subject to the yellow check
 - [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]]

@@ -6,7 +6,7 @@ created: 2026-10-20
 updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
+owner: jono-austin
 decided_by: bonaventure-wong
 sources: [2026-10-20-cto-update]
 related: [bim-productisation, redirect-bim-hire-away-from-development-background-candidate, bim-build-end-of-november-gate]
@@ -30,7 +30,7 @@ Someone who has done the modelling manually can judge what AI can take over and 
 
 ## When
 
-2026-10-20 · meeting [[2026-10-20-cto-update]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-10-20 · meeting [[2026-10-20-cto-update]] · decided by [[bonaventure-wong]] · owned by [[jono-austin|Jon Austin]]
 
 ## Implications
 

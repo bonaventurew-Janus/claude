@@ -6,8 +6,8 @@ created: 2026-10-20
 updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
-decided_by: jon-austin
+owner: jono-austin
+decided_by: jono-austin
 sources: [2026-10-20-cto-update]
 related: [keppel-poc, persagy-janus-transition]
 audience: department
@@ -30,7 +30,7 @@ Infrastructure security is considered largely cleaned up, but the application la
 
 ## When
 
-2026-10-20 · meeting [[2026-10-20-cto-update]] · decided by [[jon-austin]]
+2026-10-20 · meeting [[2026-10-20-cto-update]] · decided by [[jono-austin|Jon Austin]]
 
 ## Implications
 

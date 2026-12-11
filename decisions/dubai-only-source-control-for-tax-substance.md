@@ -6,7 +6,7 @@ created: 2026-07-10
 updated: 2026-07-10
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
+owner: jono-austin
 decided_by: bonaventure-wong
 sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty]
 related: [github]
@@ -30,7 +30,7 @@ Jon proposed a global solution and Bonaventure closed the option: the Dubai deve
 
 ## When
 
-2026-07-10 · meeting [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-07-10 · meeting [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] · decided by [[bonaventure-wong]] · owned by [[jono-austin|Jon Austin]]
 
 ## Implications
 
