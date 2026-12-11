@@ -3,9 +3,11 @@ type: question
 title: Should Janus standardise on Twenty or Attio for the CRM?
 slug: should-janus-standardise-on-twenty-or-attio-for-the-crm
 created: 2026-06-11
-status: answered
+status: resolved
 answered_at: 2026-12-11
-answer_confidence: medium
+resolved_at: 2026-12-11
+resolved_by: bonaventure-wong
+answer_confidence: high
 audience: department
 captured_at: "2026-09-27T13:17:29.216282+00:00"
 captured_by: bonaventure-wong
@@ -35,13 +37,12 @@ A written vendor comparison and selection decision covering headless/agent inter
 
 ## Answer
 
-**As of 2026-12-11: provisionally Twenty, but no source records the close-out, so confidence is medium.**
+**Resolved 2026-12-11: Twenty. The curator confirmed that the CRM in production is Twenty and that Attio was dropped.** No meeting source records the close-out itself, so the confirmation is the provenance. The supporting evidence below was gathered before that confirmation.
 
 - **What the vault shows.** On 2026-06-11 the choice was Twenty vs Attio, with Salesforce already rejected and the Attio demo still to run. Attio does not appear in any later meeting source (last mention 2026-06-11), and no source records its demo or a written comparison. The decision page [[twenty-crm-over-salesforce]] records Twenty as selected from that same single meeting.
-- **A CRM is live by August.** In `2026-08-24-crm-rollout-marketing-priority-reset` the CRM holds about 121 accounts and nine opportunities, and has per-seat licences. The transcript calls it only "the CRM". The vault links it to [[twenty]] by inference, and the mention of open-source platform development on some seats is consistent with that but does not prove it.
+- **A CRM is live by August (confirmed as Twenty).** In `2026-08-24-crm-rollout-marketing-priority-reset` the CRM holds about 121 accounts and nine opportunities, and has per-seat licences. The transcript calls it only "the CRM". The vault links it to [[twenty]] by inference, and the mention of open-source platform development on some seats is consistent with that but does not prove it.
 - **The question has moved on.** The group froze new licences until automatic capture works ([[no-new-crm-licences-until-capture-proves-value]]) and expects the CRM to be replaced eventually by a bespoke Janus platform. So "standardise" is no longer the live issue. The live issue is whether the current CRM earns its seats.
 - **Attribution caveat.** [[twenty-crm-over-salesforce]] names `michael-dxb-office` as decider. That label comes from a shared Dubai office Fireflies account, so it is not a reliable who-said-what under the vault's attribution rule. Treat the selection as a group conclusion of the 2026-06-11 meeting.
-- **Curator check.** Please confirm that the CRM in production is Twenty and that Attio was dropped. If confirmed, set this page to `resolved` and raise [[twenty-crm-over-salesforce]] to cite the August source. If not, reopen it.
 
 ## Sources
 
