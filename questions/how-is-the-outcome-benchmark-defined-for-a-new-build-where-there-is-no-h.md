@@ -3,6 +3,7 @@ type: question
 title: "How is the outcome benchmark defined for a new build, where there is no historic"
 slug: how-is-the-outcome-benchmark-defined-for-a-new-build-where-there-is-no-h
 created: 2026-09-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:39.038001+00:00"
@@ -33,7 +34,9 @@ A written benchmark methodology for new builds - reference source, agreement pro
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): For a new build the retrofit benefit was dropped and value reframed around continuous regulatory compliance (2026-04-20), and year-one predictive-maintenance savings were removed at Fairfax because the building is inside its defects period (2026-06-10). A lesson flags new builds without a historical baseline as an open risk for outcome pricing. Still missing: a written new-build benchmark methodology usable as a contract schedule.
+
+Evidence: [[remove-retrofit-cost-claim]], [[drop-year-one-maintenance-savings-from-fairfax-case]], [[outcome-based-pricing-removes-capex-objection]]
 
 ## Sources
 

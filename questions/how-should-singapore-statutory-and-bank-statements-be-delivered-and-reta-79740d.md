@@ -3,6 +3,7 @@ type: question
 title: How should Singapore statutory and bank statements be delivered and retained - v
 slug: how-should-singapore-statutory-and-bank-statements-be-delivered-and-reta-79740d
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:20.651010+00:00"
@@ -32,7 +33,9 @@ An agreed handling route - named recipient, forwarding arrangement and access ri
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No bank-feed connection will be built for the Singapore bank and CPF accounts. Finance reconciles them from periodic statements, because the need is audit evidence, not real-time cash visibility. The decision itself leaves open how statements physically reach finance, given Singapore's corporate-secretary requirements.
+
+Evidence: [[statement-only-reconciliation-for-low-volume-accounts]]
 
 ## Sources
 

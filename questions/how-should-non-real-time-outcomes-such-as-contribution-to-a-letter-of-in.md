@@ -3,6 +3,7 @@ type: question
 title: How should non-real-time outcomes such as contribution to a letter of intent or
 slug: how-should-non-real-time-outcomes-such-as-contribution-to-a-letter-of-in
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:41.230091+00:00"
@@ -33,6 +34,8 @@ An agreed benchmark structure that defines how non-real-time, value-chain outcom
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision defining how deferred outcomes (LOI contribution, scale-up) are scored in the POC benchmark, alongside the Green Mark scorecard used for Keppel.
 
 ## Sources
 

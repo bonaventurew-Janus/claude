@@ -3,6 +3,7 @@ type: question
 title: Who inside Keppel holds the authority to approve a multi-building POC and a fina
 slug: who-inside-keppel-holds-the-authority-to-approve-a-multi-building-poc-an
 created: 2026-06-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:04.908756+00:00"
@@ -32,7 +33,9 @@ A named decision-maker with confirmed authority over platform selection and POC 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records that the POC extension must be formally re-issued by Keppel Singapore with Brian as the countersigning party (2026-07-31), and that the contract transfer is handled commercially between Joyce Woo and Brian. Who holds authority over platform selection and multi-building POC scope, and the ownership structure of Keppel South Central, are not confirmed.
+
+Evidence: [[keppel-poc-extension-must-originate-from-keppel-singapore]], [[route-keppel-contract-transfer-through-joyce-and-brian]]
 
 ## Sources
 

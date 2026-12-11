@@ -3,6 +3,7 @@ type: question
 title: "How would Airwallex's move into AI work with Janus's own stack, particularly for"
 slug: how-would-airwallex-s-move-into-ai-work-with-janus-s-own-stack-particula
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:01.291157+00:00"
@@ -33,6 +34,8 @@ A vendor assessment of Airwallex's AI capability against the internal-platform a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an evaluation of Airwallex AI features against the Xero and Accessify accounting stack.
 
 ## Sources
 

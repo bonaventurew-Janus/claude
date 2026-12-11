@@ -3,6 +3,7 @@ type: question
 title: "How should 'physics-based, not statistics alone' be defined and measured so that"
 slug: how-should-physics-based-not-statistics-alone-be-defined-and-measured-so
 created: 2026-09-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T13:37:06.773131+00:00"
@@ -32,7 +33,9 @@ A short written definition with a measurable test, ideally anchored to the hallu
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Concept pages now define the term: a model that learns physical mechanisms (thermodynamics, fluid flow, energy balance) rather than pattern-matching a building's historical data, which is what allows cold-start deployment. Accuracy claims of 93-94% are quoted. No agreed measurement method or translator-safe wording has been set.
+
+Evidence: [[physics-based-ai]], [[physics-first-model]], [[hgtft]]
 
 ## Sources
 

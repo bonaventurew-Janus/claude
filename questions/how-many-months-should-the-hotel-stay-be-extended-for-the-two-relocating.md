@@ -3,6 +3,7 @@ type: question
 title: How many months should the hotel stay be extended for the two relocating staff?
 slug: how-many-months-should-the-hotel-stay-be-extended-for-the-two-relocating
 created: 2026-03-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:21.809696+00:00"
@@ -32,7 +33,9 @@ An explicit decision from the Office of the CEO naming the number of months and,
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The policy default exists: relocating hires get one month of company-provided accommodation plus shipping, managed by HR (2025-11-17). Still missing: the Office of the CEO decision on the extension for these two staff.
+
+Evidence: [[one-month-relocation-accommodation-standard]]
 
 ## Sources
 

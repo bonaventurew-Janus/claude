@@ -4,6 +4,7 @@ title: "Is the Dubai office currently sitting empty or being re-let, and would a
 slug: is-the-dubai-office-currently-sitting-empty-or-being-re-let-and-would-a
 created: 2026-08-12
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T08:27:53.090044+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ Confirmation from the landlord of the unit's occupancy status and marketing acti
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault confirms Janus never occupied the unit; it offered the landlord the option to relet or sell to offset loss (2026-08-11) and later chose to contest the disputed 12-month term in court with local counsel (2026-09-22). The unit's current occupancy and whether mitigation is credited are not confirmed.
+
+Evidence: [[dubai-office-lease-exit-posture]], [[contest-disputed-office-lease-term]]
 
 ## Sources
 

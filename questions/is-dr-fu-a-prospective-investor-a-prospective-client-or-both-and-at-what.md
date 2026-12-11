@@ -4,6 +4,7 @@ title: "Is Dr. Fu a prospective investor, a prospective client, or both - and at
 slug: is-dr-fu-a-prospective-investor-a-prospective-client-or-both-and-at-what
 created: 2026-08-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T08:27:52.922879+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A readout from Joyce's meeting with Dr. Fu stating her interest as investor and/
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Both tracks appear: Dr. Fu was named alongside Guan as a term-sheet investor for the Singapore SAFE, and Joyce Woo holds commercial ownership of the Fu family account, whose POC was scoped to Singapore properties only on 2026-09-28. The SAFE-raise project still lists whether Dr. Fu remains a live investor as open, and no committed level is confirmed.
+
+Evidence: [[keep-term-sheet-simple]], [[joyce-woo-commercial-ownership-singapore-accounts]], [[fu-family-poc-scope-singapore-only]], [[three-million-safe-raise]]
 
 ## Sources
 

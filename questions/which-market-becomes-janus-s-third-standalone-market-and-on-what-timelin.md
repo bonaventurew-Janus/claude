@@ -3,6 +3,7 @@ type: question
 title: "Which market becomes Janus's third standalone market, and on what timeline, give"
 slug: which-market-becomes-janus-s-third-standalone-market-and-on-what-timelin
 created: 2026-04-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:32.034287+00:00"
@@ -32,7 +33,9 @@ A market-selection decision recording the continuity rationale, time-zone fit, l
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-31 the market entry order was set as Singapore, London, Malaysia, then Spain, with Thailand, Taiwan and Korea behind, so Malaysia is the third market because investment-side traction exists there. The Malaysia incorporation was put on hold on 2026-09-01 pending incoming investors, and no target spin-up date is recorded.
+
+Evidence: [[market-entry-sequence-singapore-london-malaysia-spain]], [[cayman-holding-structure-malaysia-thailand-on-hold]], [[uk-second-standalone-market]]
 
 ## Sources
 

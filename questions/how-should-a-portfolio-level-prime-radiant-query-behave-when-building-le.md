@@ -3,6 +3,7 @@ type: question
 title: How should a portfolio-level Prime Radiant query behave when building-level instances in different countries do not return within the same window?
 slug: how-should-a-portfolio-level-prime-radiant-query-behave-when-building-le
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T13:22:48.194046+00:00"
@@ -33,6 +34,8 @@ A tested policy - wait-for-all, quorum, or a progressive answer with a completen
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a tested wait-for-all / quorum / progressive-answer policy with latency measurements across regions.
 
 ## Sources
 

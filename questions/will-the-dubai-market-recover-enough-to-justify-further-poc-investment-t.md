@@ -3,6 +3,7 @@ type: question
 title: Will the Dubai market recover enough to justify further POC investment there?
 slug: will-the-dubai-market-recover-enough-to-justify-further-poc-investment-t
 created: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:36.461675+00:00"
@@ -32,7 +33,9 @@ A quarter-end market reassessment with observable indicators - transaction volum
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No recovery is recorded: as of the 2026-10-19 pipeline review the Middle East was described as dead for now, and hiring moved away from Dubai to remote-first and Thailand. Still missing: any later signal that Dubai demand has returned.
+
+Evidence: [[2026-10-19-singapore-pipeline-country-role-review]], [[remote-first-hiring-pivot]], [[thailand-as-engineering-hiring-hub]]
 
 ## Sources
 

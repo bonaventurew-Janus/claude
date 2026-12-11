@@ -3,7 +3,8 @@ type: question
 title: "Should the in-house engineering team be based in the UAE, in Thailand, or be dis"
 slug: should-the-in-house-engineering-team-be-based-in-the-uae-in-thailand-or
 created: 2026-07-28
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-14T13:45:44.513145+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A team topology recommendation with location options, cost bands and the ISO 270
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Thailand. In October Thailand became the tech team's office, and new engineering hires are batched there at local rates. Outsourcing remains acceptable, with strict legal and financial separation from the sister company.
+
+Evidence: [[thailand-as-engineering-hiring-hub]], [[thailand-office-for-the-tech-team-only]]
 
 ## Sources
 

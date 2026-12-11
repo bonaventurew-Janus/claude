@@ -3,6 +3,7 @@ type: question
 title: How should Janus staff and structure a consultancy business line alongside the S
 slug: how-should-janus-staff-and-structure-a-consultancy-business-line-alongsi
 created: 2025-12-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:13.736941+00:00"
@@ -32,7 +33,9 @@ A decision or brief defining the consultancy operating model: whether delivery i
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): In June 2026 the team decided to set up a formal fee-based consultancy entity for investor and partner introductions. In August Janus said it would present itself as a data company and refuse a consulting or delivery role. In September Singapore began selling paid NDA-to-proposal discovery engagements instead of free POCs, and in October a consultancy agreement was put ahead of discovery. Who staffs this work and how it reports alongside the SaaS product is not recorded.
+
+Evidence: [[internal-consultancy-arm]], [[consultancy-entity-structure]], [[janus-positions-as-data-company-not-consultancy]], [[sell-paid-discovery-consultancy-instead-of-free-pocs]], [[consultancy-agreement-before-discovery-contract-after-poc]]
 
 ## Sources
 

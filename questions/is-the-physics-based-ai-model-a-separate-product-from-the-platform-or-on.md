@@ -3,7 +3,8 @@ type: question
 title: "Is the physics-based AI model a separate product from the platform, or one combi"
 slug: is-the-physics-based-ai-model-a-separate-product-from-the-platform-or-on
 created: 2026-09-01
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-16T10:03:42.076186+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A product and positioning decision from Bonaventure with Michael Bruck, defining
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Model and platform form one priced layer within an unbundled offering: the 2026-09-28 decision split Janus Digital into knowledge/IP custody, a combined model-and-platform layer, and separately priced applications, and the November decouple decisions keep applications as standalone parts on the shared platform.
+
+Evidence: [[unbundle-janus-digital-into-three-priced-layers]], [[decouple-janus-digital-stack-into-standalone-products]]
 
 ## Sources
 

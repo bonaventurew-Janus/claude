@@ -3,7 +3,8 @@ type: question
 title: "How much of Prime Radiant's internal structure should clients see: an open wiki"
 slug: how-much-of-prime-radiant-s-internal-structure-should-clients-see-an-ope
 created: 2026-10-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T09:01:49.623845+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A product and IP decision on client-facing transparency, consistent with the IP 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Clients see outputs, not mechanics: the Janus ontology is a trade secret never shown to clients, with only a macro-level account of what comes out of the model shared (2026-10-07), and Prime Radiant stays internal (Endura the only exception) until commercialised (2026-10-16). Client-facing material is layered by NDA/contract status with legal vetting.
+
+Evidence: [[ontology-stays-out-of-client-material]], [[keep-prime-radiant-internal-until-commercialised]], [[layered-disclosure-rules-for-client-facing-material]]
 
 ## Sources
 

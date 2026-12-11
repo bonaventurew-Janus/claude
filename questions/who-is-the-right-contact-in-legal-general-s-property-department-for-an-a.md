@@ -3,6 +3,7 @@ type: question
 title: "Who is the right contact in Legal & General's property department for an asset-m"
 slug: who-is-the-right-contact-in-legal-general-s-property-department-for-an-a
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.967691+00:00"
@@ -33,6 +34,8 @@ A named person and function inside L&G's property arm, confirmed by the internal
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a named L&G property contact confirmed by the internal referrer.
 
 ## Sources
 

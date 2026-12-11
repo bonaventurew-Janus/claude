@@ -4,6 +4,7 @@ title: "Once the Keppel POC goes commercial, who owns the deployed infrastructur
 slug: once-the-keppel-poc-goes-commercial-who-owns-the-deployed-infrastructure
 created: 2026-07-14
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-22T08:15:48.081731+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision confirmed with Keppel and written into the MSA, defining infrastructu
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): From production onward the in-building edge server is deployed, paid for and operated by the client, itemised in the contract (2026-07-21), while the platform stays multi-tenant with the model held centrally by Janus. No MSA language confirmed with Keppel or a boundary with the asset owner/operator is recorded.
+
+Evidence: [[customer-owns-production-edge-cost-and-responsibility]], [[no-on-prem-or-single-tenant-offering]], [[keppel-master-agreement-plus-per-building-sow]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How far should the platform go towards client self-service before it erodes the
 slug: how-far-should-the-platform-go-towards-client-self-service-before-it-ero
 created: 2026-07-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:24.165142+00:00"
@@ -33,6 +34,8 @@ A product and commercial policy stating which journeys stay human-led and which 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a product and commercial policy naming which client journeys stay human-led versus self-service and the trigger for moving between them.
 
 ## Sources
 

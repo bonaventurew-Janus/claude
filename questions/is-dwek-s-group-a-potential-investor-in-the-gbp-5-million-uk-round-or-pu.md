@@ -4,6 +4,7 @@ title: "Is Dwek's group a potential investor in the GBP 5 million UK round, or p
 slug: is-dwek-s-group-a-potential-investor-in-the-gbp-5-million-uk-round-or-pu
 created: 2026-09-25
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-25T13:22:39.037622+00:00"
 captured_by: bonaventure-wong
@@ -34,6 +35,8 @@ An explicit statement of intent from Dwek, or a decision by Bonaventure on which
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a statement of intent from Dwek or evidence of an investor pack or partnership draft.
 
 ## Sources
 

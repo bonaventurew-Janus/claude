@@ -3,6 +3,7 @@ type: question
 title: "How should Andrew Soane be involved in recruiting, interviewing and onboarding a"
 slug: how-should-andrew-soane-be-involved-in-recruiting-interviewing-and-onboa
 created: 2026-09-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:49.420163+00:00"
@@ -32,7 +33,9 @@ A process ruling from Bonaventure with Theresa Wong specifying who screens, who 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The CEO stays out of panels except for direct reports (2026-08-14) but takes the final stage for the marketing number-two candidate after the recruiter/hiring-manager stage and assessment panel (2026-09-02), and all marketing applicants go through one unified screening process (2026-08-03). Still missing: an explicit ruling on Andrew's role per stage and remit delineation.
+
+Evidence: [[ceo-out-of-interview-loops-except-direct-reports]], [[ceo-final-interview-for-marketing-number-two]], [[single-unified-candidate-screening-process]]
 
 ## Sources
 

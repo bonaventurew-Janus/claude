@@ -3,6 +3,7 @@ type: question
 title: What coverage and scope will Janus actually provide during the extended Keppel P
 slug: what-coverage-and-scope-will-janus-actually-provide-during-the-extended
 created: 2026-07-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:36.319285+00:00"
@@ -33,7 +34,9 @@ A working session with Keppel producing a written scope for the extended POC, wi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus replied it would extend but waive service costs only after a working session defines and itemises the extended scope; the POC is being documented against ten completion benchmarks. The agreed extension scope is not recorded.
+
+Evidence: [[keppel-fee-waiver-only-after-poc-scope-defined]], [[keppel-poc-documented-against-benchmarks]]
 
 ## Sources
 

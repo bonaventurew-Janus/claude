@@ -3,6 +3,7 @@ type: question
 title: "How should Lucena's large file directory be ingested selectively so the knowledg"
 slug: how-should-lucena-s-large-file-directory-be-ingested-selectively-so-the
 created: 2026-06-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:27.009324+00:00"
@@ -33,6 +34,8 @@ A documented ingest pattern for large client file stores, with the selection rul
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the selective-ingest rule for Lucena's file directory, assigned in the Lucena onboarding, recorded as a decision or a process page.
 
 ## Sources
 

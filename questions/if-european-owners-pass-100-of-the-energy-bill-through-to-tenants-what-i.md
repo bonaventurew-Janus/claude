@@ -4,6 +4,7 @@ title: "If European owners pass 100% of the energy bill through to tenants, what
 slug: if-european-owners-pass-100-of-the-energy-bill-through-to-tenants-what-i
 created: 2026-08-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-08T08:24:48.340785+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision on European pricing and positioning: either a restructured commercial
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault has learned that energy savings are only claimable on the landlord-metered boundary (Fairfax lesson), and the pitch has shifted toward income and margin levers rather than energy savings. No European pricing decision or European-account evidence that owners pay for non-utility levers exists yet.
+
+Evidence: [[scope-energy-savings-to-the-landlord-metered-boundary]], [[reit-value-prop-margin-not-savings]], [[starhill-pitch-income-levers-not-energy-savings]]
 
 ## Sources
 

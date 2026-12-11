@@ -3,6 +3,7 @@ type: question
 title: "What is JLL's and CBRE's actual scope on PAG's properties - full facility manage"
 slug: what-is-jll-s-and-cbre-s-actual-scope-on-pag-s-properties-full-facility
 created: 2026-09-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-09T08:13:54.259233+00:00"
@@ -32,7 +33,9 @@ Confirmation from PAG of the scope of their JLL and CBRE mandates, ideally captu
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-09-09 the vault records only that JLL manages the building at 60 Anson Road, now the agreed single-asset POC scope with PAG. Whether JLL or CBRE hold full facility management or selected services is not confirmed.
+
+Evidence: [[cross-street-exchange]], [[prove-one-building-before-any-pag-portfolio-rollout]]
 
 ## Sources
 

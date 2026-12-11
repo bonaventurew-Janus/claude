@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-08-ai-native-ceo]
 related: []
+updated: 2026-11-26
 ---
 
 # Do low-end ARM microcontrollers include a secure enclave, and is that IP licensed to the vendors who actually make IoT chips such as Broadcom or MediaTek?
@@ -33,6 +34,8 @@ A technical answer from ARM (Alexander) on part families and licensing, enough t
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a technical answer from ARM or its public MCU documentation on secure-enclave availability in low-end part families.
 
 ## Sources
 

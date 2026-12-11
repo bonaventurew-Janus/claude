@@ -3,6 +3,7 @@ type: question
 title: "What is JLL's and CBRE's actual scope across PAG's estate, and does PAG's stated"
 slug: what-is-jll-s-and-cbre-s-actual-scope-across-pag-s-estate-and-does-pag-s
 created: 2026-09-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:46.191863+00:00"
@@ -32,7 +33,9 @@ Confirmation from PAG of the incumbent service scope per asset, plus the in-hous
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-09-09 the vault records only that JLL manages 60 Anson Road, one of PAG's two largest Singapore assets alongside Cross Street Exchange. CBRE's scope on PAG assets and the in-house versus outsourced split of the facility-management headcount are not documented.
+
+Evidence: [[cross-street-exchange]], [[prove-one-building-before-any-pag-portfolio-rollout]]
 
 ## Sources
 

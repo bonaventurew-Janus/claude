@@ -4,6 +4,7 @@ title: Is there a revenue stream in running the Prime Radiant setup and configur
 slug: is-there-a-revenue-stream-in-running-the-prime-radiant-setup-and-configu
 created: 2026-10-27
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-06T13:22:40.223244+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A commercial decision with a rough margin case, taken once the product team exis
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Prime Radiant stays internal (Endura the only external exception) until commercialised, goes to the cloud for the internal team before any productising, and any external offering must map to the customer's own data classification. No margin case or commercial decision on a setup service exists.
+
+Evidence: [[keep-prime-radiant-internal-until-commercialised]], [[internal-prime-radiant-cloud-before-product]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

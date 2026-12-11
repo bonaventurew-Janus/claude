@@ -3,7 +3,8 @@ type: question
 title: "How will the partner actually deploy the edge servers, given that Janus currentl"
 slug: how-will-the-partner-actually-deploy-the-edge-servers-given-that-janus-c
 created: 2026-07-20
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T08:11:50.866620+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A defined deployment responsibility split plus the certification module that pro
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: From production onwards, the in-building edge server is deployed, paid for and operated by the client, with that responsibility itemised in the commercial contract. Janus may still cycle its own edge units during POCs. Janus must ship a low-friction recommended configuration and deployment method so that client ownership is workable.
+
+Evidence: [[customer-owns-production-edge-cost-and-responsibility]], [[sell-through-operators-behind-the-facility-management-contract]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How long does it take to produce a certification module, how much of the work is"
 slug: how-long-does-it-take-to-produce-a-certification-module-how-much-of-the
 created: 2026-08-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.842764+00:00"
@@ -32,7 +33,9 @@ An effort estimate per module from Michael and Jehad with the manual/automated s
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The method is agreed: one clean module for a new task is built with the production tools and used as the baseline, scaled by task complexity, before any programme timeline is committed (2026-10-28). Still missing: the measured per-module effort, the manual/automated split and the resulting delivery plan.
+
+Evidence: [[baseline-module-production-time-before-committing-certification-timeline]]
 
 ## Sources
 

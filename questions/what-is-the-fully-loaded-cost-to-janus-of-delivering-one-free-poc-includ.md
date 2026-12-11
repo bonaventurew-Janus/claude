@@ -3,6 +3,7 @@ type: question
 title: "What is the fully loaded cost to Janus of delivering one free POC, including int"
 slug: what-is-the-fully-loaded-cost-to-janus-of-delivering-one-free-poc-includ
 created: 2026-09-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:26.026540+00:00"
@@ -32,7 +33,9 @@ A completed costing spreadsheet with salary rates applied to PM and SDC labour d
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The POC journey one-pager (September 2026) states Janus's cost at US$290,000-350,000 for a three-month POC, about 350,000 in Singapore, with retrofit funded by Janus where agreed. The completed costing spreadsheet with PM and SDC labour days at salary rates is not in the vault.
+
+Evidence: [[poc-journey]]
 
 ## Sources
 

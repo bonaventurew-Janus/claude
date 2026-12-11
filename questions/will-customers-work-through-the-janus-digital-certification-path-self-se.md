@@ -3,6 +3,7 @@ type: question
 title: "Will customers work through the Janus Digital certification path self-serve, or will delivery be assisted?"
 slug: will-customers-work-through-the-janus-digital-certification-path-self-se
 created: 2026-10-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T08:18:59.435636+00:00"
@@ -32,7 +33,9 @@ A decision on the certification delivery model, with the assisted and self-serve
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): For the first client the answer is assisted: for the Keppel POC the Janus delivery team sets everything up and no Keppel staff are trained in this phase, with Keppel's own trainers targeted for the beginning of next year's second quarter (2026-09-28). The programme itself runs trial, then pilot, then production (2026-10-19). Still missing: the general self-serve versus assisted split for later customers.
+
+Evidence: [[keppel-poc-delivered-by-janus-team-not-client-trainers]], [[certification-rollout-trial-pilot-production]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What data do Round Hill's Yardi and Utopia deployments actually hold at field le"
 slug: what-data-do-round-hill-s-yardi-and-utopia-deployments-actually-hold-at
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:04.529360+00:00"
@@ -33,6 +34,8 @@ System data sheets or schema documentation for Yardi, Utopia and any BMS or mete
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Round Hill's response to the data-requirements list or the systems-owner session (the Fairfax engagement was slowed in June 2026).
 
 ## Sources
 

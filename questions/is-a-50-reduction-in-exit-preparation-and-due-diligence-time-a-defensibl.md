@@ -4,6 +4,7 @@ title: Is a 50% reduction in exit preparation and due diligence time a defensibl
 slug: is-a-50-reduction-in-exit-preparation-and-due-diligence-time-a-defensibl
 created: 2026-08-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-14T13:45:47.166134+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A defensible baseline derived from one or more real portfolio-company cases, or 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Policy is to soften unverified percentage claims into directional third-party industry benchmarks, and the investor white paper was framed around AI value not yet being quantifiable rather than claimed uplift. No portfolio-company case establishing a 50% baseline exists.
+
+Evidence: [[frame-unverified-claims-as-industry-benchmarks]], [[white-paper-ai-production-value-framing]]
 
 ## Sources
 

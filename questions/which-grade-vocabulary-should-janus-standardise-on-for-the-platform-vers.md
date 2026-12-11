@@ -3,6 +3,7 @@ type: question
 title: Which grade vocabulary should Janus standardise on for the platform versus the d
 slug: which-grade-vocabulary-should-janus-standardise-on-for-the-platform-vers
 created: 2026-08-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.276735+00:00"
@@ -32,7 +33,9 @@ A short positioning decision naming the term per audience and jurisdiction, supp
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-15 Janus adopted a bank-grade vault standard for handling client context and IP, used as a differentiator. No decision sets the term per audience or jurisdiction for the platform versus the data layer, and no jurisdiction research or cloud-architecture input on government, banking and edge deployment is recorded.
+
+Evidence: [[bank-grade-vault-standard-for-client-context]]
 
 ## Sources
 

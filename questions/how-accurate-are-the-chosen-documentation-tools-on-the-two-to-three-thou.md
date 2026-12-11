@@ -3,6 +3,7 @@ type: question
 title: "How accurate are the chosen documentation tools on the two to three thousand legacy Persagy documents, and what check would prove it before the team relies on them?"
 slug: how-accurate-are-the-chosen-documentation-tools-on-the-two-to-three-thou
 created: 2026-02-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T05:32:41.840384+00:00"
@@ -33,6 +34,8 @@ A sampled accuracy assessment of the chosen tool against human review, with a pa
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs an accuracy check (sample-based review) of the documentation tooling against the legacy Persagy documents.
 
 ## Sources
 

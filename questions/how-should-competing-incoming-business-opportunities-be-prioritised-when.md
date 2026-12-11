@@ -3,6 +3,7 @@ type: question
 title: How should competing incoming business opportunities be prioritised when several
 slug: how-should-competing-incoming-business-opportunities-be-prioritised-when
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:10.102066+00:00"
@@ -32,7 +33,9 @@ A written prioritisation policy with weighted criteria (revenue, relationship ho
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Screening rules exist: POCs are screened on strategic value (2026-06-24), and prospects must have roughly $5bn in assets or 50+ buildings and come through commercial/CEO relationships (2026-08-24). Still missing: weighted criteria and a named decision owner ratified at group level.
+
+Evidence: [[apply-strategic-selectivity-to-pocs]], [[prospect-qualification-threshold-and-relationship-sourcing]], [[one-client-at-a-time]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Who is responsible for business development in the Keppel partnership, and will"
 slug: who-is-responsible-for-business-development-in-the-keppel-partnership-an
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:14.285221+00:00"
@@ -32,7 +33,9 @@ A written partnership term covering BD ownership, exclusivity and referral or re
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Joyce Woo and the Singapore office were made lead for Keppel across all markets (2026-06-25) and named counterpart under a single Singapore-owned master contract (2026-08-17), within a target 70/30 white-label structure; on 2026-10-26 Bonaventure took ownership of Singapore. A written term on BD ownership, exclusivity and referral or revenue treatment agreed with Brian is not recorded.
+
+Evidence: [[singapore-office-owns-keppel-global-account]], [[keppel-single-master-contract-owned-by-singapore]], [[keppel-white-label-partnership-70-30]], [[bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev]]
 
 ## Sources
 

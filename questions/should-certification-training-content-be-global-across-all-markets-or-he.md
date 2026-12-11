@@ -4,6 +4,7 @@ title: "Should certification training content be global across all markets, or h
 slug: should-certification-training-content-be-global-across-all-markets-or-he
 created: 2026-10-27
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-06T13:22:40.209518+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A decision on certification content scope, taken alongside the residency classif
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a scope decision on certification content alongside the residency classification (only a separate training Prime Radiant instance has been decided).
 
 ## Sources
 

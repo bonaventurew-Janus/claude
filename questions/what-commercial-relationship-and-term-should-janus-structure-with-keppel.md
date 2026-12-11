@@ -3,6 +3,7 @@ type: question
 title: What commercial relationship and term should Janus structure with Keppel once th
 slug: what-commercial-relationship-and-term-should-janus-structure-with-keppel
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:13.263940+00:00"
@@ -32,7 +33,9 @@ A commercial model decision or term sheet naming pricing basis, contract term an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The shape is set: a master agreement with per-building or per-market SOWs and a white-label partnership with about 70/30 net profit in Keppel's favour, outcome component still to be defined. The term (for example three years) and client-upside participation are not recorded.
+
+Evidence: [[keppel-master-agreement-plus-per-building-sow]], [[keppel-white-label-partnership-70-30]], [[keppel-master-contract-per-market-sows]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which function owns the company's office and facilities contracts globally - facilities, HR, admin or ops?"
 slug: which-function-owns-the-company-s-office-and-facilities-contracts-global
 created: 2026-10-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T08:19:07.374021+00:00"
@@ -32,7 +33,9 @@ An ownership decision naming the function and a person, recorded against the off
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-10-22 Euclid Wong was put in charge of the WeWork relationship as one overall account across countries, and a central register of country office and facilities contracts was set up, also owned by Euclid Wong, with local signing authority unchanged. Hardware inventory sits with Facilities/office administration under HR (2026-06-17). Still missing: a decision naming the function that owns all office and facilities contracts globally.
+
+Evidence: [[wework-account-ownership]], [[central-facilities-contract-register]], [[hardware-inventory-owned-by-facilities]]
 
 ## Sources
 

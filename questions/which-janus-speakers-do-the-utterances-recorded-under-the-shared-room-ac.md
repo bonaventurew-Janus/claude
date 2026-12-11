@@ -3,6 +3,7 @@ type: question
 title: Which Janus speakers do the utterances recorded under the shared room account be
 slug: which-janus-speakers-do-the-utterances-recorded-under-the-shared-room-ac
 created: 2026-04-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:12.182513+00:00"
@@ -32,7 +33,9 @@ An owner confirmation on Fireflies room-account configuration, plus a decision o
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The identity behind the shared room-account label is not confirmed anywhere in the vault, so who spoke (and who owns the resulting commitments) remains unattributed. On the process side, the 2026-10-19 townhall concluded that meetings should be recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards, because a room recording cannot be split back into individuals; room accounts are also now excluded from person-page stub-fill. Still missing: owner confirmation of the speakers for this meeting.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[vault-maintenance-review]]
 
 ## Sources
 

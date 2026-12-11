@@ -3,6 +3,7 @@ type: question
 title: How should Prime Radiant interlink with the brand and deck-building skills so ho
 slug: how-should-prime-radiant-interlink-with-the-brand-and-deck-building-skil
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:56.197795+00:00"
@@ -33,6 +34,8 @@ A design decision on where brand and house-style knowledge lives and how skills 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision linking Prime Radiant to the brand and deck skills (decks currently run through one Claude HTML deck skill, with no stated link to the vault).
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which legal entity engages Keppel in each market, and how can that be structured"
 slug: which-legal-entity-engages-keppel-in-each-market-and-how-can-that-be-str
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:14.285221+00:00"
@@ -32,7 +33,9 @@ Legal advice from Peter plus confirmation from Keppel on their internal contract
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus engages Keppel through a single master agreement owned by the Singapore team with per-market SOWs (2026-08-17), governed by Singapore law via Janus Digital Singapore (2026-06-25), with NDA disclosure scoped to the Singapore entity; on 2026-11-16 the route became a service agreement (MSA plus SOW). Still missing: written legal advice from counsel and Keppel's confirmation of its own internal contracting entity per market.
+
+Evidence: [[keppel-single-master-contract-owned-by-singapore]], [[keppel-master-contract-per-market-sows]], [[singapore-law-governs-keppel-engagements]], [[keppel-nda-scope-singapore-entity-only]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

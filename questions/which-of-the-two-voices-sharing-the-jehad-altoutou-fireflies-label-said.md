@@ -3,6 +3,7 @@ type: question
 title: "Which of the two voices sharing the 'Jehad Altoutou' Fireflies label said what -"
 slug: which-of-the-two-voices-sharing-the-jehad-altoutou-fireflies-label-said
 created: 2026-06-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T13:20:43.919822+00:00"
@@ -32,7 +33,9 @@ Owner confirmation from Jehad or Michael, plus a Fireflies speaker-label cleanup
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No vault page separates the two voices recorded under the Jehad Altoutou label. On the convention side, the 2026-10-19 townhall guidance is to record from personal devices and tag every speaker in Fireflies afterwards. Still missing: owner confirmation from the participants of who said what.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]]
 
 ## Sources
 

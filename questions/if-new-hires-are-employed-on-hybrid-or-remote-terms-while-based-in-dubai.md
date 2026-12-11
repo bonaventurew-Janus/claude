@@ -4,6 +4,7 @@ title: "If new hires are employed on hybrid or remote terms while based in Dubai
 slug: if-new-hires-are-employed-on-hybrid-or-remote-terms-while-based-in-dubai
 created: 2026-09-15
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-16T10:03:49.420163+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An HR policy position from Theresa Wong, approved by Bonaventure, defining when 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Hiring was opened to remote candidates (2026-09-14) and the marketing search re-cast as fully remote first, with hybrid held in reserve explicitly because it raises unresolved parity questions for Dubai-based staff. The standing rule is that direct reports sit in the Dubai office while those below may work flexibly with differently structured contracts. No HR policy on retrofitting terms to existing staff is recorded.
+
+Evidence: [[open-hiring-to-remote-candidates]], [[marketing-search-remote-first-hybrid-reserve]], [[direct-reports-colocated-in-dubai-office]]
 
 ## Sources
 

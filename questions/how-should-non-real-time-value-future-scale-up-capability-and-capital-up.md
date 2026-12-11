@@ -3,6 +3,7 @@ type: question
 title: How should non-real-time value - future scale-up capability and capital upside -
 slug: how-should-non-real-time-value-future-scale-up-capability-and-capital-up
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:56.192757+00:00"
@@ -33,6 +34,8 @@ An agreed benchmark structure separating measured real-time outcomes from modell
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision defining how scale-up capability and capital upside are represented in the POC outcome benchmark.
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: "Is Indonesia a market Janus Digital should enter, and does it have the talent pool to support one?"
 slug: is-indonesia-a-market-janus-digital-should-enter-and-does-it-have-the-ta
 created: 2026-01-05
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-06T08:25:43.522441+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A market readiness assessment covering regulatory drivers, the engineering talen
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: Not for now. On 2026-08-04 Malaysia was set as the next market after Singapore and the UK and Indonesia was explicitly kept off the roadmap for the next 12 months; any Lippo partnership for Indonesia waits until delivery is proven with OUE in Singapore. The talent-pool question was not assessed.
+
+Evidence: [[malaysia-next-market-from-september]], [[prove-with-oue-before-indonesia-partnership]], [[drop-riady-lippo-as-indonesia-partner]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which external certifications, such as Green Mark, should be mandatory prerequis"
 slug: which-external-certifications-such-as-green-mark-should-be-mandatory-pre
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.744266+00:00"
@@ -33,6 +34,7 @@ A per-role list separating mandatory prerequisites from preferred specialisation
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a per-role list separating mandatory certifications such as Green Mark from preferred specialisations, checked against target-market regulation.
 
 ## Sources
 

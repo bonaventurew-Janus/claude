@@ -3,7 +3,8 @@ type: question
 title: "What data-sovereignty requirements must a Janus deployment meet for Keppel, give"
 slug: what-data-sovereignty-requirements-must-a-janus-deployment-meet-for-kepp
 created: 2026-06-25
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T08:15:18.052168+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A technical and contractual data-residency position agreed between Bryan Ong's t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Keppel's earlier on-premise ask was confirmed with Keppel Urban Solutions to be a data-sovereignty concern, satisfied by contracting through a Singapore entity and keeping data in country. Each market runs its own fork with no operating data crossing borders.
+
+Evidence: [[no-on-prem-or-single-tenant-offering]], [[per-market-forked-deployment-no-cross-border-operating-data]], [[in-country-data-and-model-localisation-posture]]
 
 ## Sources
 

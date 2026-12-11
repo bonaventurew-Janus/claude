@@ -3,6 +3,7 @@ type: question
 title: How long would the nine-step Long Harbour POC take across three buildings?
 slug: how-long-would-the-nine-step-long-harbour-poc-take-across-three-building
 created: 2026-11-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-19T07:24:02.510154+00:00"
@@ -32,7 +33,9 @@ A POC timeline per step from Janus, confirmed in the proposal.
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Long Harbour accepted a three-building POC (newest, older, no BMS) but the POC is not yet approved (2026-11-18); the general rule caps POCs at three to six months fixed in the proposal (2026-09-02), and indicative deployment is 14 days to a month per modern building. Still missing: a per-step timeline in the Long Harbour proposal.
+
+Evidence: [[long-harbour-poc-three-varied-buildings]], [[poc-duration-capped-three-to-six-months]], [[poc-deployment-timeline-language]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How will Janus and its clients jointly set the performance benchmark that the ou
 slug: how-will-janus-and-its-clients-jointly-set-the-performance-benchmark-tha
 created: 2026-09-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:30:13.961260+00:00"
@@ -32,7 +33,9 @@ A documented benchmarking methodology, agreed with the client and referenced in 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The practice so far is to benchmark the incumbent's current performance and take a share only of incremental value above that baseline, to use an external scorecard (BCA Green Mark at Keppel), and to document a POC benchmark by benchmark. Outcome-share discussions are deferred until the POC proves value. A joint benchmark-setting protocol with clients is not defined.
+
+Evidence: [[value-share-above-incumbent-savings-baseline]], [[keppel-poc-closure-via-green-mark-scorecard]], [[keppel-poc-documented-against-benchmarks]], [[defer-outcome-based-commercial-model]]
 
 ## Sources
 

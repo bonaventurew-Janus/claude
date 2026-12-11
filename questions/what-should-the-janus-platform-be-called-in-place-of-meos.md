@@ -3,6 +3,7 @@ type: question
 title: "What should the Janus platform be called in place of 'MEOS'?"
 slug: what-should-the-janus-platform-be-called-in-place-of-meos
 created: 2026-04-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:20:20.654461+00:00"
@@ -32,7 +33,9 @@ A named platform brand with rationale, cross-market domain availability check an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-14 MEOS was retired for new clients and the offering is presented as the 'Janus Digital Platform' pending a final category noun (OS, platform, system or a coined term), which was handed to marketing to research. The company name Janus Digital was kept, provisionally (2026-10-15). A final platform brand with domain checks and sign-off is not recorded.
+
+Evidence: [[retire-meos-name-for-janus-digital-platform]], [[adopt-naming-system-not-single-name]], [[keep-the-janus-digital-name]]
 
 ## Sources
 

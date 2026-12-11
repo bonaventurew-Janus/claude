@@ -4,6 +4,7 @@ title: Is the roughly 10-to-1 value uplift observed on the Rixos asset replicabl
 slug: is-the-roughly-10-to-1-value-uplift-observed-on-the-rixos-asset-replicab
 created: 2026-02-19
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-25T08:20:32.916222+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A comparative analysis across at least two more completed deployments in differe
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs comparative uplift analysis across at least two further completed deployments.
 
 ## Sources
 

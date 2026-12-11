@@ -3,6 +3,7 @@ type: question
 title: "How accurate is the new AI documentation and flow tooling when applied to the two to three thousand transition documents, and which tool is the right one?"
 slug: how-accurate-is-the-new-ai-documentation-and-flow-tooling-when-applied-t
 created: 2026-02-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-11T08:15:28.785578+00:00"
@@ -33,6 +34,8 @@ A measured accuracy assessment on a sample of the transition documents, with a t
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a recorded tool choice and an accuracy test on the transition documents.
 
 ## Sources
 

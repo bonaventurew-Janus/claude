@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-14-singapore-investor-round-platform-roadmap]
 related: []
+updated: 2026-11-26
 ---
 
 # Can the productised delivery pipeline scale to the one to two million properties a year that the strategy assumes?
@@ -33,6 +34,8 @@ A throughput assessment of the current build pipeline with a stated ceiling and 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a throughput assessment of the build pipeline with a stated ceiling and the investment needed to reach target volume.
 
 ## Sources
 

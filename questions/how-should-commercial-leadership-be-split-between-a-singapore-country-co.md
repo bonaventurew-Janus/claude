@@ -3,6 +3,7 @@ type: question
 title: How should commercial leadership be split between a Singapore country commercial
 slug: how-should-commercial-leadership-be-split-between-a-singapore-country-co
 created: 2026-09-23
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:17:34.456753+00:00"
@@ -32,7 +33,9 @@ A role-definition decision naming the Singapore country commercial remit, the re
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Commercial directors are to be organised by sector rather than as market generalists (2026-06-10), and a later candidate was scoped to start in the Singapore commercial role, landing clients before any regional move (2026-09-08). Still missing: a role-definition decision separating Singapore and regional remits.
+
+Evidence: [[sector-driven-commercial-directors]], [[helen-scoped-to-singapore-commercial-role]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What commission or fee-share model applies when the commercial team draws on the
 slug: what-commission-or-fee-share-model-applies-when-the-commercial-team-draw
 created: 2026-08-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:31:34.197297+00:00"
@@ -33,6 +34,8 @@ An internal fee-share and commission policy agreed between the commercial side a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on internal fee or commission sharing between the commercial and certification sides.
 
 ## Sources
 

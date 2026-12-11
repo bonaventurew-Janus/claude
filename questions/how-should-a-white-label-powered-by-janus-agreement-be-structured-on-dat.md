@@ -3,6 +3,7 @@ type: question
 title: How should a white-label powered-by-Janus agreement be structured on data owners
 slug: how-should-a-white-label-powered-by-janus-agreement-be-structured-on-dat
 created: 2025-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:11.839298+00:00"
@@ -32,7 +33,9 @@ A term sheet or partnership framework covering data ownership, customisation fee
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Key terms are set: engagements are sold as the client's own platform powered by Janus (2026-07-13), the Keppel model takes roughly 30% of efficiency gains (2026-07-28), clients keep full data ownership with stickiness from tooling (2026-08-24), and platform IP stays Janus's in bespoke contract terms (2026-09-08). Still missing: customisation fees, compliance terms and a legally reviewed term sheet.
+
+Evidence: [[client-owned-platform-powered-by-janus]], [[keppel-powered-by-janus-engine-model]], [[lock-in-through-tools-not-data-ownership]], [[keppel-ip-boundary-documented-in-contract]]
 
 ## Sources
 

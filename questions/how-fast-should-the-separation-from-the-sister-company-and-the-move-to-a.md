@@ -3,6 +3,7 @@ type: question
 title: How fast should the separation from the sister company and the move to an in-hou
 slug: how-fast-should-the-separation-from-the-sister-company-and-the-move-to-a
 created: 2026-07-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:51.343751+00:00"
@@ -32,7 +33,9 @@ A dated transition plan with headcount and budget, agreed against commercial mil
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The pace is set: full technology decoupling from the sister company within 12 months (2026-07-10, 2026-07-21), with platform ownership moving to Janus immediately while development temporarily stays with the offshore partner and PJ Group acts as the clean-room/audit layer (2026-07-28). Still missing: a dated transition plan with headcount and budget tied to commercial milestones.
+
+Evidence: [[separate-from-sister-company-and-fork-the-stack]], [[persagy-technology-decoupling-within-12-months]], [[phased-separation-from-offshore-dev-partner]]
 
 ## Sources
 

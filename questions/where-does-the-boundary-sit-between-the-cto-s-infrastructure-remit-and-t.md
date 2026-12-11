@@ -3,7 +3,8 @@ type: question
 title: "Where does the boundary sit between the CTO's infrastructure remit and the platf"
 slug: where-does-the-boundary-sit-between-the-cto-s-infrastructure-remit-and-t
 created: 2026-07-21
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T08:11:24.166141+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written split of responsibilities between the CTO and the platform lead, agree
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: On 2026-07-28 the technology organisation was set in three layers. Infrastructure (stability, governance, security, data provenance) sits under the CTO. Platform (UI/UX, data presentation, revenue mechanics) sits under Steve Gray, appointed Chief Platform Officer from 1 September. Model and apps form the third layer. The aim is that no customer can question connectivity or infrastructure integrity, while the commercial and presentation layer has its own owner. An explicit overlap tolerance is not recorded.
+
+Evidence: [[tech-org-layering-infrastructure-platform-model]], [[steve-gray-chief-platform-officer]], [[steve-owns-customer-facing-platform-and-bim-funnel]]
 
 ## Sources
 

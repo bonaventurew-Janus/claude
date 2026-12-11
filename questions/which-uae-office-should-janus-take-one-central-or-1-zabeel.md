@@ -3,6 +3,7 @@ type: question
 title: "Which UAE office should Janus take: One Central or 1 Zabeel?"
 slug: which-uae-office-should-janus-take-one-central-or-1-zabeel
 created: 2025-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:11.838280+00:00"
@@ -33,6 +34,8 @@ A site decision with a lease commitment, desk count and monthly cost compared ag
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a recorded site decision with lease, desk count and cost (Fireflies room labels such as 'One Central - 8G' hint at One Central but are not a decision).
 
 ## Sources
 

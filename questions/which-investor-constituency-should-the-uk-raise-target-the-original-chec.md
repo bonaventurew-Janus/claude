@@ -3,6 +3,7 @@ type: question
 title: "Which investor constituency should the UK raise target: the original checklist o"
 slug: which-investor-constituency-should-the-uk-raise-target-the-original-chec
 created: 2026-09-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:18.876176+00:00"
@@ -33,6 +34,7 @@ A decision plus a rebuilt target investor list segmented by constituency, with a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a decision on the UK raise's target constituency plus a rebuilt investor list segmented by constituency with owners and pitch framing.
 
 ## Sources
 

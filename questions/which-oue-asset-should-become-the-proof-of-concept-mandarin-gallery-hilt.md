@@ -3,7 +3,8 @@ type: question
 title: "Which OUE asset should become the proof of concept - Mandarin Gallery, Hilton Or"
 slug: which-oue-asset-should-become-the-proof-of-concept-mandarin-gallery-hilt
 created: 2026-09-07
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-08T08:24:55.615847+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A named asset selection with rationale on baseline data availability, operator c
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Crowne Plaza Changi Airport. On 2026-11-12 the parties agreed to start there through a data-list exchange (Janus sends its data requirements and samples, OUE replies with what its BMS can provide) before OUE decides on a POC, and Janus's route in is the hotel operator's ecosystem rather than the asset owner. As of 2026-11-19 the asset is at the data-exchange stage.
+
+Evidence: [[oue-crowne-plaza-changi-data-list-exchange-before-poc]], [[target-hotel-operator-ecosystem-for-oue]], [[singapore-poc-assets]]
 
 ## Sources
 

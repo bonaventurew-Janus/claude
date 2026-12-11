@@ -4,6 +4,7 @@ title: Is Janus being used as a free benchmark or a teaching input for a system 
 slug: is-janus-being-used-as-a-free-benchmark-or-a-teaching-input-for-a-system
 created: 2026-06-09
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-28T08:19:32.577588+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ Evidence of Keppel's internal engagement and intent, plus an agreed disclosure l
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Keppel made an approach to acquire the company (declined 2026-06-26), agreed to evaluate the POC against a Green Mark scorecard, and later pushed an NDA carving generalised ideas and residuals out of confidentiality; Janus refused to sign that NDA and paused weekly sessions and extension talks on 2026-10-08. Keppel's internal intent is still not directly evidenced.
+
+Evidence: [[decline-keppel-acquisition-approach]], [[keppel-poc-closure-via-green-mark-scorecard]], [[janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]], [[pause-keppel-weekly-calls-until-nda-resolved]]
 
 ## Sources
 

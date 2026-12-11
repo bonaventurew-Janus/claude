@@ -3,6 +3,7 @@ type: question
 title: "How much ongoing management would a phantom-share scheme cost Janus, and would i"
 slug: how-much-ongoing-management-would-a-phantom-share-scheme-cost-janus-and
 created: 2026-08-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:32:19.125218+00:00"
@@ -33,6 +34,8 @@ A legal proposal from Peter plus the pros-and-cons comparison of equity, options
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a legal proposal and equity/options/phantom-share comparison including management overhead per market.
 
 ## Sources
 

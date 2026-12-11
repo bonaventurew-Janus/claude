@@ -3,6 +3,7 @@ type: question
 title: How many months should the hotel stay be extended for the staff currently housed
 slug: how-many-months-should-the-hotel-stay-be-extended-for-the-staff-currentl
 created: 2026-03-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:37.459430+00:00"
@@ -32,7 +33,9 @@ An explicit decision on extension length in months per named person, with the re
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing policy is one month of company-provided accommodation for relocating hires, administered by HR (2025-11-17). Still missing: an explicit extension decision per named person, its cost and a move-out date.
+
+Evidence: [[one-month-relocation-accommodation-standard]]
 
 ## Sources
 

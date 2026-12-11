@@ -3,6 +3,7 @@ type: question
 title: Who actually delivered the recruitment update and the AI Office update in this t
 slug: who-actually-delivered-the-recruitment-update-and-the-ai-office-update-i
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:31.441566+00:00"
@@ -32,7 +33,9 @@ Confirmation from an attendee of who gave each update, plus a Fireflies speaker-
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault establishes that a shared room-account recording binds everyone present to one identity that cannot be split back into individuals afterwards, and on 2026-10-19 the team decided to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after each meeting. Who actually spoke the recruitment and AI Office updates in this recording is still unconfirmed; that needs an attendee's written confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

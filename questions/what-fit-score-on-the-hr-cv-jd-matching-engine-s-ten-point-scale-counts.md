@@ -3,6 +3,7 @@ type: question
 title: "What fit score on the HR CV/JD matching engine's ten-point scale counts as accep"
 slug: what-fit-score-on-the-hr-cv-jd-matching-engine-s-ten-point-scale-counts
 created: 2026-08-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:51.412027+00:00"
@@ -33,6 +34,8 @@ A calibrated threshold or banding validated against known good and bad hires, ag
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a calibrated fit-score threshold for the CV/JD matching engine validated against known hires and agreed with HR.
 
 ## Sources
 

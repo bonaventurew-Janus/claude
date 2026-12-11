@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
 related: [singapore-business-federation, asme, imda]
+updated: 2026-11-26
 ---
 
 # Do all Singapore universities require Janus to be a local entity to partner with it, or does that requirement apply only to the government-linked associations?
@@ -33,6 +34,8 @@ A direct answer from Winston or an equivalent university insider on partnership 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a direct answer from Winston or another university insider on partnership eligibility for foreign-owned companies.
 
 ## Sources
 

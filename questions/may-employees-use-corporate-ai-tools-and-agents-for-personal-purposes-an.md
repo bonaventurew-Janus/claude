@@ -4,6 +4,7 @@ title: "May employees use corporate AI tools and agents for personal purposes, a
 slug: may-employees-use-corporate-ai-tools-and-agents-for-personal-purposes-an
 created: 2025-12-11
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T13:35:15.991201+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A written clause in the AI framework defining permitted personal use, the tools 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a written personal-use clause in the AI framework.
 
 ## Sources
 

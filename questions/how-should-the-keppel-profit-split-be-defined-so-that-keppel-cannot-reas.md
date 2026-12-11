@@ -3,6 +3,7 @@ type: question
 title: How should the Keppel profit split be defined so that Keppel cannot reasonably c
 slug: how-should-the-keppel-profit-split-be-defined-so-that-keppel-cannot-reas
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
@@ -32,7 +33,9 @@ A defined commercial framework naming target client categories, the attribution 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The agreed structure is a roughly 70/30 split of net profit in Keppel's favour. The platform is presented as 'Keppel powered by Janus', while Janus keeps the AI, the audits and the data. Later the rollout was routed through one Keppel Urban Solutions contract at a 30/70 revenue split. A definition that stops Keppel claiming the platform value is not papered.
+
+Evidence: [[keppel-commercial-joint-venture-70-30]], [[keppel-powered-by-janus-engine-model]], [[keppel-urban-solutions-single-contract-rollout]]
 
 ## Sources
 

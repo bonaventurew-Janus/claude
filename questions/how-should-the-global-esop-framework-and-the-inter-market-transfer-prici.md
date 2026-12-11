@@ -3,6 +3,7 @@ type: question
 title: How should the global ESOP framework and the inter-market transfer-pricing arran
 slug: how-should-the-global-esop-framework-and-the-inter-market-transfer-prici
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:18.769201+00:00"
@@ -32,7 +33,9 @@ An approved ESOP policy document and a written transfer-pricing/expense-allocati
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): ESOP: each country entity carries about 5% local ESOP. Country-CEO options are funded from Janus's retained share. Holding-company options will come from a separate vehicle with a pre-allocated pool, with the jurisdiction (UAE or BVI) still open. Transfer pricing: Janus Global funds everything and settles each entity by monthly intercompany invoice on actuals, with a cost-plus margin to be added later. The margin and the ESOP vehicle jurisdiction are not settled.
+
+Evidence: [[country-entity-cap-table-allocation]], [[esop-held-in-separate-pre-allocated-vehicle]], [[global-pays-all-with-monthly-intercompany-invoicing]], [[transfer-pricing]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "For PoC deployments, should Janus engineers connect to the client's own network"
 slug: for-poc-deployments-should-janus-engineers-connect-to-the-client-s-own-n
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:13:08.995037+00:00"
@@ -33,6 +34,8 @@ A decision with the CTO on the PoC connectivity and device model, expressed as a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an IT-Ops/security decision on PoC network access (client network vs. dedicated PoC laptops on mobile data).
 
 ## Sources
 

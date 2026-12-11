@@ -3,6 +3,7 @@ type: question
 title: How will capital invested into the Singapore entity be valued and rolled up into
 slug: how-will-capital-invested-into-the-singapore-entity-be-valued-and-rolled
 created: 2026-09-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:01.978767+00:00"
@@ -32,7 +33,9 @@ A written conversion mechanism or formula in the term sheet - either a fixed exc
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Capital is raised per market into local entities (about USD 5m for about 10%), with valuation rising with each raise and the exit rolled up pro rata by market. Family money goes into the UK and Singapore entities as an 18-month bridge with a call at 20% above entry. No premium or roll-up formula for Singapore's early risk is defined.
+
+Evidence: [[per-market-local-entity-fundraising]], [[per-market-capital-raising]], [[family-bridge-into-uk-and-singapore-entities]], [[family-office-franchise-market-entry-model]]
 
 ## Sources
 

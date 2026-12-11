@@ -3,6 +3,7 @@ type: question
 title: "Which system is the system of record for building job descriptions, Prime Radiant or the recruitment engine's JD builder?"
 slug: which-system-is-the-system-of-record-for-building-job-descriptions-prime
 created: 2026-10-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T08:19:04.837611+00:00"
@@ -33,6 +34,8 @@ A decision naming one system as the place descriptions are drafted and the other
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a decision naming where job descriptions are drafted versus consumed, with the handoff written down.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How is the accuracy of agent-generated output verified against the governance, p"
 slug: how-is-the-accuracy-of-agent-generated-output-verified-against-the-gover
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:09.208302+00:00"
@@ -32,7 +33,9 @@ A defined accuracy or assurance method: sampling, human review gates, provenance
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Pieces of an assurance method exist: Prime Radiant reasoning/knowledge changes are treated as evals, back-tested and scored before launch (2026-11-09); task confidence comes from multi-source corroboration, with Fireflies-only claims ranked lowest (2026-07-20); and the PM workflow agent was gated on AI Office and ISO conformance review (2026-04-27). Still missing: an auditable mapping from ISO and policy parameters to checks on agent output.
+
+Evidence: [[prime-radiant-upgrades-validated-as-evals]], [[multi-source-corroboration-sets-task-confidence]], [[gate-pm-workflow-agent-on-ai-office-and-iso-review]]
 
 ## Sources
 

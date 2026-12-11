@@ -3,6 +3,7 @@ type: question
 title: Who will rename the shared conference-room speaker labels in Fireflies so that t
 slug: who-will-rename-the-shared-conference-room-speaker-labels-in-fireflies-s
 created: 2026-06-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:08.668211+00:00"
@@ -32,7 +33,9 @@ Owner confirmation that speaker labels for the Dubai room accounts have been cor
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The forward fix is decided: from 2026-10-19 meetings are recorded on personal devices instead of the Dubai room account and every speaker is tagged in Fireflies afterwards. Still missing: who is responsible for retro-tagging historical room-account recordings such as this townhall.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-corrupt-people-identity]]
 
 ## Sources
 

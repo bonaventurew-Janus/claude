@@ -3,6 +3,7 @@ type: question
 title: "How does Janus decouple the knowledge layer from China contractually, legally an"
 slug: how-does-janus-decouple-the-knowledge-layer-from-china-contractually-leg
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:28:00.840344+00:00"
@@ -32,7 +33,9 @@ A legal and commercial structure decision covering entity, contract and equity, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Steps recorded: technology decoupling from Persagy within 12 months (2026-07-10), Janus taking over the production environment with Persagy engineers barred (2026-07-20), and independently audited market entities (2026-08-13). The China source-code handover is held until the restructuring and new entity are complete (2026-10-19). The contractual and equity side of the restructuring is not yet documented as done.
+
+Evidence: [[persagy-technology-decoupling-within-12-months]], [[janus-takes-over-gen-production-environment-from-persagy]], [[market-facing-entity-separation-with-independent-audit]], [[hold-china-source-code-connection-until-restructuring]]
 
 ## Sources
 

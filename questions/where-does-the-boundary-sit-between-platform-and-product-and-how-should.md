@@ -3,6 +3,7 @@ type: question
 title: "Where does the boundary sit between platform and product, and how should the CTO"
 slug: where-does-the-boundary-sit-between-platform-and-product-and-how-should
 created: 2026-05-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:44:55.415271+00:00"
@@ -32,7 +33,9 @@ A written scope split between platform and product with the CTO remit defined ag
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-07-28 the technology organisation was split into three layers: infrastructure (stability, governance, security, data provenance) under the CTO; platform (UI/UX, data presentation, revenue mechanics) under Steve Gray; then model and apps. The CTO hire had earlier been put on hold until two to five markets are live (2026-05-19), and the CTO remit was focused on Singapore only (2026-09-01). A separate definition of 'product' against 'platform' is not recorded.
+
+Evidence: [[tech-org-layering-infrastructure-platform-model]], [[cto-hiring-on-hold]], [[focus-cto-remit-on-singapore-only]], [[steve-gray-owns-ui-ux-and-data-presentation-layer]]
 
 ## Sources
 

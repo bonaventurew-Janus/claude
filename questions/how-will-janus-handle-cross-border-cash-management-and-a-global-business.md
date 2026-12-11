@@ -3,7 +3,8 @@ type: question
 title: How will Janus handle cross-border cash management and a global business account
 slug: how-will-janus-handle-cross-border-cash-management-and-a-global-business
 created: 2025-11-28
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:12.878227+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A banking and treasury structure proposal for the Singapore entity confirming ac
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus holds funds in one central Janus Global Airwallex account and allocates to entities by accounting entry, rather than seeding per-country floats. Each local entity is settled by monthly intercompany invoice. Singapore is trialling its own Airwallex organisation mapped to its own Xero organisation, and the UAE stays inside Global because Airwallex does not serve it.
+
+Evidence: [[single-funding-account-not-per-country-floats]], [[global-pays-all-with-monthly-intercompany-invoicing]], [[trial-separate-airwallex-organisation-for-singapore]]
 
 ## Sources
 

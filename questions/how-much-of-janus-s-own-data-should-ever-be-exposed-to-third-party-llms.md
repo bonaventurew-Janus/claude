@@ -3,6 +3,7 @@ type: question
 title: "How much of Janus's own data should ever be exposed to third-party LLMs, and wha"
 slug: how-much-of-janus-s-own-data-should-ever-be-exposed-to-third-party-llms
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:23.682598+00:00"
@@ -32,7 +33,9 @@ A written data-classification and model-routing policy stating which classes of 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Principles exist: models are treated as interchangeable and defensibility sits in Janus's own data turned into knowledge (2026-07-20), and customer data and serving models stay in-market, with sensitive data not leaving the country (2026-07-21). Still missing: a written data-classification and model-routing policy with an owner.
+
+Evidence: [[own-the-data-rent-the-model]], [[in-country-data-and-model-localisation-posture]], [[model-agnostic-ai-stack]]
 
 ## Sources
 

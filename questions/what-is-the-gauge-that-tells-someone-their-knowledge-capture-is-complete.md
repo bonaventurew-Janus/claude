@@ -3,6 +3,7 @@ type: question
 title: What is the gauge that tells someone their knowledge capture is complete enough
 slug: what-is-the-gauge-that-tells-someone-their-knowledge-capture-is-complete
 created: 2026-08-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:48.642132+00:00"
@@ -33,6 +34,8 @@ A documented per-artifact completeness standard: what must be captured, what can
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a documented per-artifact completeness standard for knowledge capture.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What exactly is the technology and IP relationship between Janus and the Chinese
 slug: what-exactly-is-the-technology-and-ip-relationship-between-janus-and-the
 created: 2026-09-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:01.978767+00:00"
@@ -32,7 +33,9 @@ A documented IP position - ownership, licensing, and any exclusivity or territor
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus has been a distributor of sister company Persagy's stack, with financial and legal decoupling done and technology decoupling planned within 12 months; the acquired technology is being re-platformed onto AWS, Persagy is positioned as the operating layer and Janus as the financial layer, and the source-code handover was paused on 2026-10-19 pending restructuring and the new entity. No documented ownership, licensing or territorial position suitable for a data room exists in the vault.
+
+Evidence: [[persagy-technology-decoupling-within-12-months]], [[aws-replatform-of-acquired-technology]], [[persagy-operating-layer-janus-financial-layer]], [[hold-china-source-code-connection-until-restructuring]], [[keppel-full-decoupling-frank-disclosure]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How will data be extracted from the Wonder project's market given its strong dat"
 slug: how-will-data-be-extracted-from-the-wonder-project-s-market-given-its-st
 created: 2026-07-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:11.372543+00:00"
@@ -33,6 +34,8 @@ A data-residency architecture brief naming the landing region, the transfer mech
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on the Wonder data-extraction route and landing location (only revenue booking in the UAE entity is recorded).
 
 ## Sources
 

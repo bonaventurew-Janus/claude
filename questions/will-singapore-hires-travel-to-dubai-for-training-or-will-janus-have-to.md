@@ -3,6 +3,7 @@ type: question
 title: "Will Singapore hires travel to Dubai for training, or will Janus have to send tr"
 slug: will-singapore-hires-travel-to-dubai-for-training-or-will-janus-have-to
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:43.805780+00:00"
@@ -32,7 +33,9 @@ A comparison of the two training models with costs, plus evidence from the first
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Training capacity is moving to Singapore rather than hires flying to Dubai: the Singapore office must include in-house training rooms (2026-03-05), Dubai staff arrive in Singapore in phases (2026-07-10), and the whole PJ delivery team moves to Singapore from October (2026-09-01). Still missing: an explicit decision on where Singapore hires are trained.
+
+Evidence: [[singapore-office-must-include-training-facilities]], [[phase-dubai-team-into-singapore-hot-desks]], [[relocate-delivery-team-to-singapore]]
 
 ## Sources
 

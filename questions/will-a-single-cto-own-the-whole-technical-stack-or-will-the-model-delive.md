@@ -3,6 +3,7 @@ type: question
 title: "Will a single CTO own the whole technical stack, or will the model, delivery and"
 slug: will-a-single-cto-own-the-whole-technical-stack-or-will-the-model-delive
 created: 2026-01-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:20.070516+00:00"
@@ -32,7 +33,9 @@ An organisational decision naming either a single CTO remit or the split technic
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The direction is a split: on 2026-07-28 the technology organisation was layered as infrastructure under the CTO, platform under an incoming hire, then model and apps, and the BIM product is to be led by a separate senior BIM modeller (2026-10-20). John Austin holds the CTO role. Still missing: who owns the model and platform layers now that a platform product officer hire has been deferred (2026-11-19).
+
+Evidence: [[tech-org-layering-infrastructure-platform-model]], [[bim-product-led-by-domain-expert-with-project-engineer]], [[bim-modeler-before-platform-product-officer]], [[john-austin]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: "Will the platform run on a single central cloud for all global operations, or be"
 slug: will-the-platform-run-on-a-single-central-cloud-for-all-global-operation
 created: 2026-01-01
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:17.441687+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An architecture decision record covering central brain versus edge components, p
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Per jurisdiction. Every market runs its own independent model instance (2026-06-26), customer data and the serving model stay inside their market (2026-07-21), and the Equitix work contracts through the UK entity on a UK-hosted model with a separate firewalled model for each European market (2026-11-10).
+
+Evidence: [[independent-per-market-model-deployment]], [[in-country-data-and-model-localisation-posture]], [[contract-the-equitix-engagement-through-the-uk-entity]]
 
 ## Sources
 

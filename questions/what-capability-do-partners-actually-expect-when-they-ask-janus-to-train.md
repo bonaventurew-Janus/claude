@@ -3,6 +3,7 @@ type: question
 title: What capability do partners actually expect when they ask Janus to train their p
 slug: what-capability-do-partners-actually-expect-when-they-ask-janus-to-train
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.742268+00:00"
@@ -33,6 +34,8 @@ An explicit scope statement from the partner naming the roles, capability level 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the partner stating its training scope (the Solution Architect hold in solution-architect-stays-in-house is pending this).
 
 ## Sources
 

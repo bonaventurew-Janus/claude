@@ -3,6 +3,7 @@ type: question
 title: "What is the minimum technical baseline - coding, AI literacy, or demonstrated ho"
 slug: what-is-the-minimum-technical-baseline-coding-ai-literacy-or-demonstrate
 created: 2026-08-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:48.642132+00:00"
@@ -32,7 +33,9 @@ A written screening rubric inside the HR internship proposal: the specific techn
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Domain knowledge stays the first hiring filter with AI proficiency assessed second (2026-09-02), and interns are sourced by university degree background and technical strength rather than department demand. No written screening rubric or test for interns is recorded.
+
+Evidence: [[domain-knowledge-over-ai-literacy-for-now]], [[interns-sourced-by-university-not-department]]
 
 ## Sources
 

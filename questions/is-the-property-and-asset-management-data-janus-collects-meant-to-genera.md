@@ -4,6 +4,7 @@ title: Is the property and asset-management data Janus collects meant to generat
 slug: is-the-property-and-asset-management-data-janus-collects-meant-to-genera
 created: 2026-04-27
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-28T08:19:26.944286+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A commercial model decision or brief setting out who bills whom, the pricing str
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Commercial structure moved toward separately priced layers (knowledge/IP custody, model and platform, applications) and an outcome-based fee of cost recovery plus a 20-30% share of the measured delta, though outcome-based pricing was parked on 2026-11-03 until value is proven. Who bills whom and a target SaaS margin are not set.
+
+Evidence: [[unbundle-janus-digital-into-three-priced-layers]], [[outcome-based-delta-pricing]], [[defer-outcome-based-commercial-model]]
 
 ## Sources
 

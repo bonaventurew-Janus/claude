@@ -3,6 +3,7 @@ type: question
 title: "What is the correct cap rate for a Manchester city-centre build-to-rent asset, a"
 slug: what-is-the-correct-cap-rate-for-a-manchester-city-centre-build-to-rent
 created: 2026-04-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:12.166625+00:00"
@@ -33,6 +34,8 @@ A cited Manchester city-centre build-to-rent cap rate range from JLL, CBRE or an
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a cited JLL/CBRE Manchester BTR cap-rate range; the round-hill-capital-pitch project records the 4.5% as still unresolved as of 2026-06-05.
 
 ## Sources
 

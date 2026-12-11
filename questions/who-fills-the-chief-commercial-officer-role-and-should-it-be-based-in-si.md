@@ -3,6 +3,7 @@ type: question
 title: "Who fills the chief commercial officer role, and should it be based in Singapore"
 slug: who-fills-the-chief-commercial-officer-role-and-should-it-be-based-in-si
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:15.327062+00:00"
@@ -32,7 +33,9 @@ An owner confirmation from the CEO and HR on whether the CCO role is global or S
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus chose to hire a head of commercial for Singapore rather than a CCO for now (2026-05-18), and on 2026-11-09 defined that Singapore/Southeast Asia commercial hire as an experienced asset manager with existing relationships. The global CCO role remains unfilled and its base is not decided.
+
+Evidence: [[hire-head-of-commercial-singapore]], [[hire-local-commercial-lead-singapore]], [[head-of-commercial-profile-is-an-asset-manager]], [[global-key-account-ownership-model]]
 
 ## Sources
 

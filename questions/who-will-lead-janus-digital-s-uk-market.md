@@ -3,6 +3,7 @@ type: question
 title: "Who will lead Janus Digital's UK market?"
 slug: who-will-lead-janus-digital-s-uk-market
 created: 2026-10-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:34.193982+00:00"
@@ -32,7 +33,9 @@ A named UK market lead with agreed terms, or a decision to run the UK entry thro
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): For now the CEO covers it: on 2026-09-21 the CEO limited his personal market coverage to Singapore and the UK, and on 2026-11-19 no new commercial or country-head role was to be hired, with the CEO covering market leadership personally. Still missing: whether William Hulls or another candidate is appointed as UK lead.
+
+Evidence: [[ceo-market-coverage-limited-to-singapore-and-uk]], [[hold-commercial-and-country-head-hire]], [[william-hulls]]
 
 ## Sources
 

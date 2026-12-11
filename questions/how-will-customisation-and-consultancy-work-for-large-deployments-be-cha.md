@@ -3,6 +3,7 @@ type: question
 title: "How will customisation and consultancy work for large deployments be charged, fo"
 slug: how-will-customisation-and-consultancy-work-for-large-deployments-be-cha
 created: 2025-11-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:46.005861+00:00"
@@ -32,7 +33,9 @@ A commercial model for customisation and consultancy: fee basis versus profit sh
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Discovery is now sold as paid consultancy (about USD 25,000 per property plus travel and expenses), with retrofitting and platform work quoted separately. A consultancy agreement sits in front of discovery and converts to a contract after the POC. No rate card for customisation at the scale of a 5,000-property rollout exists.
+
+Evidence: [[sell-paid-discovery-consultancy-instead-of-free-pocs]], [[consultancy-agreement-before-discovery-contract-after-poc]], [[retrofit-delivery-outside-poc-scope]]
 
 ## Sources
 

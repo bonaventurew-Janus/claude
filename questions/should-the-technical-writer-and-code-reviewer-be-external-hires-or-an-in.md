@@ -3,7 +3,8 @@ type: question
 title: "Should the technical writer and code reviewer be external hires, or an internal"
 slug: should-the-technical-writer-and-code-reviewer-be-external-hires-or-an-in
 created: 2026-02-17
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-24T13:19:34.083253+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A staffing decision naming the source, internal versus external, and the intende
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: A bilingual technical writer is the first transition hire, sourced from Persagy if a suitable person exists there, with the objection that the code reviewer should come from inside the team recorded but not adopted as the primary approach.
+
+Evidence: [[technical-writer-as-next-transition-hire]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How does the conversion valuation shown on the investment one-pager reconcile with the price being quoted for the first tranche?
 slug: how-does-the-conversion-valuation-shown-on-the-investment-one-pager-reco
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:35.563473+00:00"
@@ -32,7 +33,9 @@ A reconciled terms line in the investment one-pager, backed by the DCF model, sh
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The 2026-11-10 structure has a USD 1M SAFE bridge converting into the first priced tranche at a 20% discount. That tranche is USD 10M, expected Q1 2027, under a regional round, and later tranches were earlier framed at roughly double the opening price. No reconciliation between the one-pager's conversion valuation and the quoted first-tranche price is recorded.
+
+Evidence: [[bridge-the-regional-round-with-a-discounted-safe]], [[restructure-the-raise-as-a-regional-asia-round]], [[raise-price-ladder-uk-first-then-double]]
 
 ## Sources
 

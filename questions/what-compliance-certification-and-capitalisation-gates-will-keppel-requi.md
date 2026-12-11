@@ -3,6 +3,7 @@ type: question
 title: "What compliance, certification and capitalisation gates will Keppel require befo"
 slug: what-compliance-certification-and-capitalisation-gates-will-keppel-requi
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:41.230091+00:00"
@@ -32,7 +33,9 @@ A written list of Keppel's vendor-qualification requirements, obtained from Kepp
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus disclosed full decoupling and chose to position the first contract in the non-material outsourcer classification to limit third-party risk assessment. Keppel's actual list of compliance, certification and capitalisation requirements is not recorded.
+
+Evidence: [[keppel-full-decoupling-frank-disclosure]], [[enter-keppel-as-non-material-outsourcer]], [[keppel-entity-structure-full-transparency]]
 
 ## Sources
 

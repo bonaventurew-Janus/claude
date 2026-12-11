@@ -4,6 +4,7 @@ title: "Should Janus build a data rating and weighting matrix as a product, and 
 slug: should-janus-build-a-data-rating-and-weighting-matrix-as-a-product-and-p
 created: 2026-05-25
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-10-02T03:07:11.183166+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A short strategy brief with a recommendation, a view on the sponsorship route an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-05 a proprietary AAA-style data rating system was adopted as a key differentiator alongside the models. No decision on productising it or pursuing the Singapore government as sponsor is recorded.
+
+Evidence: [[adopt-data-rating-as-competitive-moat]]
 
 ## Sources
 

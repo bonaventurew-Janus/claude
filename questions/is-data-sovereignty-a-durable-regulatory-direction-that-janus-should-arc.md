@@ -3,7 +3,8 @@ type: question
 title: Is data sovereignty a durable regulatory direction that Janus should architect a
 slug: is-data-sovereignty-a-durable-regulatory-direction-that-janus-should-arc
 created: 2025-11-25
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T13:35:46.005861+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A researched brief on how BMS and building data is classified across target juri
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus has committed to architect and market around it: customer data is kept local and sold as a differentiator (2025-12-02), the data sovereignty and residency posture is designed to a regulated-financial-institution standard (2026-08-04), and per-market local model instances and entities are run. Keppel's on-prem request was itself resolved as a data-sovereignty requirement met by in-country hosting.
+
+Evidence: [[keep-customer-data-local-as-differentiator]], [[design-platform-to-regulated-financial-institution-bar]], [[per-market-local-model-and-entity]], [[no-on-prem-or-single-tenant-offering]]
 
 ## Sources
 

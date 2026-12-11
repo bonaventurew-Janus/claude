@@ -3,6 +3,7 @@ type: question
 title: How should the Head of Commercial (Singapore) role be scoped relative to the exi
 slug: how-should-the-head-of-commercial-singapore-role-be-scoped-relative-to-t
 created: 2026-05-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:44:51.139829+00:00"
@@ -32,7 +33,9 @@ Bonaventure's written confirmation of the required skills and remit, converted i
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus will hire a Singapore head of commercial rather than a chief commercial officer for now. By 2026-11-09 the profile was set as an experienced, well-connected asset manager rather than a salesperson. No page reconciles the role's scope with the CCO or Head of Infrastructure job descriptions.
+
+Evidence: [[hire-head-of-commercial-singapore]], [[head-of-commercial-profile-is-an-asset-manager]], [[head-of-commercial-sourced-from-transformation-consultancies]]
 
 ## Sources
 

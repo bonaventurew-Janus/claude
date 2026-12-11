@@ -3,6 +3,7 @@ type: question
 title: "Has the board granted Joyce Woo signing authority for the Singapore entity, and"
 slug: has-the-board-granted-joyce-woo-signing-authority-for-the-singapore-enti
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:12.008992+00:00"
@@ -32,7 +33,9 @@ A board resolution or an explicit CEO confirmation of who holds signing authorit
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The June 2026 outcomes record the board resolution delegating signing authority to Joyce Woo as still outstanding. No source confirms it was granted or gives a date. Joyce has since moved towards investor relations (2026-09-01), and on 2026-10-26 Bonaventure took ownership of Singapore, so whether the delegation is still needed is unclear.
+
+Evidence: [[joyce-woo-moves-to-investor-relations]], [[bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev]]
 
 ## Sources
 

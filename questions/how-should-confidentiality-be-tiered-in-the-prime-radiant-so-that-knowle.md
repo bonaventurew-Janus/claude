@@ -3,6 +3,7 @@ type: question
 title: How should confidentiality be tiered in the Prime Radiant so that knowledge reac
 slug: how-should-confidentiality-be-tiered-in-the-prime-radiant-so-that-knowle
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
@@ -33,7 +34,9 @@ A written sensitivity policy defining tiers, what each tier permits downstream, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The failure mode is documented: a worst-case confidentiality default classified every meeting confidential, starving Monday and blocking operator debugging (2026-07-27). Still missing: a signed-off tier policy with downstream permissions and an operator debugging exemption.
+
+Evidence: [[over-restrictive-confidentiality-breaks-knowledge-pipelines]]
 
 ## Sources
 

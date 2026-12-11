@@ -3,6 +3,7 @@ type: question
 title: "What consistent term should Janus use in place of 'data point' so that features,"
 slug: what-consistent-term-should-janus-use-in-place-of-data-point-so-that-fea
 created: 2026-05-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:47.434697+00:00"
@@ -33,6 +34,8 @@ A terminology standard in the Janus messaging guide defining the house terms for
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a messaging decision fixing the replacement term.
 
 ## Sources
 

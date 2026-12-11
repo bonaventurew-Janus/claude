@@ -3,6 +3,7 @@ type: question
 title: "How much technical support will Janus Digital commit to giving Keppel as it asks for coverage in Vietnam, India, Thailand, Malaysia and Indonesia?"
 slug: how-much-technical-support-will-janus-digital-commit-to-giving-keppel-as
 created: 2026-01-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:43.514399+00:00"
@@ -32,7 +33,9 @@ A defined support scope and service model per market, agreed at the Keppel partn
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Janus Singapore leads the Keppel partnership across all markets (2026-06-25); for the POC the Janus team does the setup with Keppel trainer identification targeted for Q2 next year (2026-09-28); and Keppel engineers are contracted through the Singapore entity. Still missing: a defined, costed support scope for Vietnam, India, Thailand, Malaysia and Indonesia.
+
+Evidence: [[singapore-office-owns-keppel-global-account]], [[keppel-poc-delivered-by-janus-team-not-client-trainers]], [[singapore-entity-is-contracting-vehicle-for-seconded-engineers]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What exactly happens on site, step by step, to take an existing building from no"
 slug: what-exactly-happens-on-site-step-by-step-to-take-an-existing-building-f
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:57.823932+00:00"
@@ -32,7 +33,9 @@ A written deployment runbook with phases, on-site activities, required inputs, r
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault now has the nine-step POC journey: deployment runs in four phases with client-signed gates (initiation, planning, execution with static and dynamic twin, trial run and acceptance), deployment itself takes 14 to 30 days, and collateral says 'as little as 14 days, typically a month for a modern building', longer for legacy buildings without BIM. Janus agreed to send PAG this process. Worked asset-level examples and per-phase on-site activity detail are still missing.
+
+Evidence: [[poc-journey]], [[send-pag-the-nine-step-poc-process]], [[poc-deployment-timeline-language]], [[pag-declines-single-building-poc-pending-deployment-walkthrough]]
 
 ## Sources
 

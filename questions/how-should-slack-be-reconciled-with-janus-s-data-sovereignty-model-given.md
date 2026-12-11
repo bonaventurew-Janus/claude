@@ -3,6 +3,7 @@ type: question
 title: "How should Slack be reconciled with Janus's data-sovereignty model, given that e"
 slug: how-should-slack-be-reconciled-with-janus-s-data-sovereignty-model-given
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:33.698870+00:00"
@@ -33,6 +34,8 @@ A documented decision on Slack workspace topology and data residency, checked ag
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on Slack data residency or per-market workspaces; Slack has since become the inter-department agent bus without the sovereignty question being addressed.
 
 ## Sources
 

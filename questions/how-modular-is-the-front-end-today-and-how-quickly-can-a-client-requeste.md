@@ -3,6 +3,7 @@ type: question
 title: "How modular is the front end today, and how quickly can a client-requested featu"
 slug: how-modular-is-the-front-end-today-and-how-quickly-can-a-client-requeste
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:18.768160+00:00"
@@ -32,7 +33,9 @@ A technical assessment of front-end modularity with a measured turnaround time f
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Direction is set: the live-generated demo approach becomes how Janus builds its front end, treated as interchangeable per client and sector, explicitly to remove the two-to-three-week developer cycle (2026-07-13). Still missing: a technical assessment of current modularity and a measured feature turnaround.
+
+Evidence: [[live-generated-demos-as-platform-front-end-approach]]
 
 ## Sources
 

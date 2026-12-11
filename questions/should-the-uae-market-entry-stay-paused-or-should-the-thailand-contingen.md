@@ -3,7 +3,8 @@ type: question
 title: "Should the UAE market entry stay paused, or should the Thailand contingency be e"
 slug: should-the-uae-market-entry-stay-paused-or-should-the-thailand-contingen
 created: 2026-06-04
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-30T04:15:37.218152+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision at the August-September review, grounded in named evidence: engineer 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: UAE stays paused as a hold, not an exit, with the UAE entity retained and revisited in a year. Thailand was activated not as a relocation but as the tech-team office and hiring hub for new engineers, with no existing staff moving.
+
+Evidence: [[pause-uae-launch-focus-singapore]], [[retain-uae-entity-and-revisit-in-a-year]], [[thailand-office-for-the-tech-team-only]]
 
 ## Sources
 

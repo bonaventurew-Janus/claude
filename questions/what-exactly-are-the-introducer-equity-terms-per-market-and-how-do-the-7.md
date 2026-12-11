@@ -3,6 +3,7 @@ type: question
 title: "What exactly are the introducer equity terms per market, and how do the 7% and 1"
 slug: what-exactly-are-the-introducer-equity-terms-per-market-and-how-do-the-7
 created: 2026-04-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:10.628602+00:00"
@@ -32,7 +33,9 @@ A written introducer term sheet with explicit percentages, showing how the intro
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Known: Janus pays introducer fees directly rather than the investor; Christos's role is introductions with an introduction fee plus carry into the IPO; local investors get no more than 10% of each market entity; country CEO options come from Janus Global's share. No written introducer term sheet reconciling the 7% and 1% figures against the 10% cap exists in the vault.
+
+Evidence: [[janus-pays-introducer-fee-not-the-investor]], [[christos-vlachos-introducer-not-country-ceo]], [[cap-local-market-equity-dilution-at-ten-percent]], [[country-ceo-options-funded-from-janus-equity-not-local-ten-percent]]
 
 ## Sources
 

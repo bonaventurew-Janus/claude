@@ -3,6 +3,7 @@ type: question
 title: How should janusd structure and monetize the bespoke client knowledge it accumul
 slug: how-should-janusd-structure-and-monetize-the-bespoke-client-knowledge-it
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:31.440138+00:00"
@@ -32,7 +33,9 @@ A written commercial model or brief from Michael Bruck covering how client knowl
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-15 Janus decided to hold client context to a bank-grade vault standard, with audited access in and out and provable non-training on client data. This posture is described as the precondition for treating owned context as an asset class. Prime Radiant was later positioned as a governed 'knowledge bank' add-on with bank-like access controls. No decision yet covers how that knowledge is capitalised or monetised as an asset.
+
+Evidence: [[bank-grade-vault-standard-for-client-context]], [[prime-radiant-as-add-on-to-ai-platforms]], [[context-over-model-as-core-investment]]
 
 ## Sources
 

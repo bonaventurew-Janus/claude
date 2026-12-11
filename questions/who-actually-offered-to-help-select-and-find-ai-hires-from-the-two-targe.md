@@ -3,6 +3,7 @@ type: question
 title: Who actually offered to help select and find AI hires from the two target Chines
 slug: who-actually-offered-to-help-select-and-find-ai-hires-from-the-two-targe
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:05.592906+00:00"
@@ -33,6 +34,8 @@ Owner confirmation from Bonaventure, or a corrected speaker label on the recordi
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Bonaventure's confirmation or a corrected speaker label for 41:18-41:25.
 
 ## Sources
 

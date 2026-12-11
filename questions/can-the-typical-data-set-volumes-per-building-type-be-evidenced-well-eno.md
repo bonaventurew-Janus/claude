@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-04-21-marketing-brand-positioning-messaging]
 related: []
+updated: 2026-11-26
 ---
 
 # Can the typical data-set volumes per building type be evidenced well enough to publish them as claims?
@@ -33,6 +34,8 @@ A sourced benchmark table from Rosa or the delivery team giving data-set counts 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a sourced benchmark table of data-set counts by building type traced to real deployments, or a decision not to publish the figures.
 
 ## Sources
 

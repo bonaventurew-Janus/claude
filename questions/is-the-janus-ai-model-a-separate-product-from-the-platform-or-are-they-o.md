@@ -3,7 +3,8 @@ type: question
 title: "Is the Janus AI model a separate product from the platform, or are they one offe"
 slug: is-the-janus-ai-model-a-separate-product-from-the-platform-or-are-they-o
 created: 2026-09-01
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-08T13:19:53.735334+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A product-packaging decision from Bonaventure with Michael Bruck stating whether
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: They are sold together as one layer but separately from the rest: on 2026-09-28 Janus Digital was unbundled into three separately priced layers (client knowledge/IP custody, the model and platform layer, and applications such as BIM, building manager and certification), and in November the stack was further decoupled into standalone priced parts on a shared platform with Prime Radiant underneath.
+
+Evidence: [[unbundle-janus-digital-into-three-priced-layers]], [[decouple-janus-digital-stack-into-standalone-products]], [[decouple-the-tech-stack-into-independent-revenue-lines]]
 
 ## Sources
 

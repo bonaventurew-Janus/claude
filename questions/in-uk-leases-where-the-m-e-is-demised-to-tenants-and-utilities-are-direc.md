@@ -4,6 +4,7 @@ title: In UK leases where the M&E is demised to tenants and utilities are direct
 slug: in-uk-leases-where-the-m-e-is-demised-to-tenants-and-utilities-are-direc
 created: 2026-09-14
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T08:27:53.400127+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A legal and commercial note on UK lease structures setting out what the landlord
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records that savings claims must be scoped to the landlord-metered boundary (tenants paying their own energy cap what the owner captures), and the Praxis engagement was started as a single-building HVAC audit rather than a portfolio rollout. No legal note on UK lease structures, tenant-consent mechanism or addressable-load checklist exists.
+
+Evidence: [[scope-energy-savings-to-the-landlord-metered-boundary]], [[praxis-first-step-single-building-hvac-audit]]
 
 ## Sources
 

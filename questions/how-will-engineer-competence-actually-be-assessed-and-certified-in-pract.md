@@ -3,6 +3,7 @@ type: question
 title: How will engineer competence actually be assessed and certified in practice?
 slug: how-will-engineer-competence-actually-be-assessed-and-certified-in-pract
 created: 2026-06-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:00.376881+00:00"
@@ -32,7 +33,9 @@ An assessment design covering intake questionnaire, written and practical compon
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Certification is role-based, with set levels per path: three for Solution Delivery Consultant and two for Digitalization Engineer. It is framed as getting people through rather than catching them out. The target end-state is continuous, telemetry-driven learning from on-site task completion. The concrete assessment method is not recorded.
+
+Evidence: [[role-based-certification-over-generic-training]], [[certification-depth-per-delivery-role]], [[engineer-certification-programme]]
 
 ## Sources
 

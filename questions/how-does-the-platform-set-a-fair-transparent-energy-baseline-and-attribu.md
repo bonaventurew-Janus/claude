@@ -3,6 +3,7 @@ type: question
 title: "How does the platform set a fair, transparent energy baseline and attribute savi"
 slug: how-does-the-platform-set-a-fair-transparent-energy-baseline-and-attribu
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:27:53.400127+00:00"
@@ -32,7 +33,9 @@ A written baselining and measurement-and-verification methodology, ideally mappe
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records the intent but not the method: the outcome model benchmarks the building at the start via the digital-twin audit so the delta is measurable (2026-04-08), incumbent savings contracts are handled by pricing only the increment above the incumbent's current performance (2026-06-17), and IPMVP-certified, independently verifiable outcome dashboards were recommended as the differentiator. Still missing: a written baselining and M&V methodology showing how capex works, occupancy and weather are normalised out.
+
+Evidence: [[outcome-based-thirty-percent-delta-pricing]], [[value-share-above-incumbent-savings-baseline]], [[ipmvp]]
 
 ## Sources
 

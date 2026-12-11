@@ -3,6 +3,7 @@ type: question
 title: How should Prime Radiant federate across jurisdictions so that knowledge compounds globally without creating silos or breaching data-sovereignty rules?
 slug: how-should-prime-radiant-federate-across-jurisdictions-so-that-knowledge
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T05:33:37.318470+00:00"
@@ -32,7 +33,9 @@ An architecture brief covering per-jurisdiction instances, sync, role-based acce
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Prime Radiant keeps separate departmental instances that share information across each other, with Slack as the bus between them, and it is moving to AWS. The federation-of-models architecture keeps raw data and models per market and aggregates only the financial layer. Any external offering will map to the customer's own data classification. How knowledge compounds across jurisdictions without breaching sovereignty has not been designed.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[slack-as-inter-department-agent-bus]], [[federation-of-models]], [[move-prime-radiant-off-laptops-to-aws]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

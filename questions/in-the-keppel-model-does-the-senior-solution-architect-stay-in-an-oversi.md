@@ -4,6 +4,7 @@ title: "In the Keppel model, does the senior solution architect stay in an overs
 slug: in-the-keppel-model-does-the-senior-solution-architect-stay-in-an-oversi
 created: 2026-06-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-10-05T01:46:09.079875+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An explicit operating-model decision for the Keppel deployment naming the human 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The Solution Architect role stays in-house at Janus and sits with technical sales, designing the first solution during the POC, while Solution Delivery Consultants are the role partners take over. No decision states whether AI performs assessments directly with the expert in oversight, who signs off recommendations, or the senior time per assessment.
+
+Evidence: [[solution-architect-stays-in-house]], [[solution-architect-sits-with-technical-sales]]
 
 ## Sources
 

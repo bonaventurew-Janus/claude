@@ -3,7 +3,8 @@ type: question
 title: "Should the group's holding company sit in Cayman or BVI?"
 slug: should-the-group-s-holding-company-sit-in-cayman-or-bvi
 created: 2026-06-26
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:07.956921+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A structuring recommendation from counsel or tax advisers comparing Cayman and B
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Cayman. The Cayman holding company was set up as the IPO-preparation and consolidation vehicle. By 2026-09-01 it was in place, with DWTC linked across and everything else sitting underneath.
+
+Evidence: [[set-up-cayman-holdco-now]], [[cayman-island-holding-company-setup]], [[cayman-holding-structure-malaysia-thailand-on-hold]]
 
 ## Sources
 

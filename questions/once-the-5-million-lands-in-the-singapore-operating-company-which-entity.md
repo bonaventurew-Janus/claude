@@ -4,6 +4,7 @@ title: "Once the 5 million lands in the Singapore operating company, which entit
 slug: once-the-5-million-lands-in-the-singapore-operating-company-which-entity
 created: 2026-07-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-14T13:45:43.408748+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A legal opinion or structuring memo confirming the ownership chain and the contr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Funding policy is that Janus Global funds everything and settles local entities by monthly intercompany invoice (2026-07-28), and the Cayman holdco board is kept separate from the operating company board, with holdco setup to finish before subsidiaries migrate. No legal opinion on the ownership chain or instrument giving the holdco rights over opco cash exists.
+
+Evidence: [[global-pays-all-with-monthly-intercompany-invoicing]], [[cayman-holdco-board-separate-from-opco-board]], [[complete-cayman-holdco-before-subsidiary-migration]]
 
 ## Sources
 

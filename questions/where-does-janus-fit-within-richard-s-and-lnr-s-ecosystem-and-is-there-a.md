@@ -3,6 +3,7 @@ type: question
 title: "Where does Janus fit within Richard's and LNR's ecosystem, and is there an appli"
 slug: where-does-janus-fit-within-richard-s-and-lnr-s-ecosystem-and-is-there-a
 created: 2026-03-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:21:45.657388+00:00"
@@ -32,7 +33,9 @@ A readout from Tim naming specific assets, operating businesses or portfolio com
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Later records cover the Richard relationship but not the LNR fit. After the 2026-03-20 pitch, the request for exclusivity was refused (2026-04-01), and the related Reuben Brothers conversation was scoped to the UK only, declining an offer of 50 million for the whole of Europe (2026-04-13). The vault infers that the Richard in these records is the same person, but the transcripts do not confirm it. No readout from Tim naming specific LNR assets, and no decision on a formal presentation to Richard, is recorded.
+
+Evidence: [[no-uk-exclusivity]], [[reuben-brothers-uk-only-scope]], [[2026-04-01-uk-second-market-plan-singapore-funding-close]]
 
 ## Sources
 

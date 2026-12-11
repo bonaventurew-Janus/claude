@@ -3,6 +3,7 @@ type: question
 title: How should profit be defined and split with Keppel when Keppel can argue the pla
 slug: how-should-profit-be-defined-and-split-with-keppel-when-keppel-can-argue
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:33.737417+00:00"
@@ -32,7 +33,9 @@ A written commercial definition in the partnership proposal: what counts as net 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The target is a commercial partnership (not a legal JV) at roughly 70/30 of net profit in Keppel's favour. The platform is presented as Keppel's own, powered by Janus, and Janus keeps the AI, the audits and the data. A later decision records the Urban Solutions contract as a 30/70 revenue split. How 'profit' is defined is not settled (the pages say net in one place and revenue in another), and the outcome component is not papered.
+
+Evidence: [[keppel-commercial-joint-venture-70-30]], [[keppel-white-label-partnership-70-30]], [[keppel-urban-solutions-single-contract-rollout]]
 
 ## Sources
 

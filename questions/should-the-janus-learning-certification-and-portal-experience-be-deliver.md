@@ -3,7 +3,8 @@ type: question
 title: "Should the Janus learning, certification and portal experience be delivered as a"
 slug: should-the-janus-learning-certification-and-portal-experience-be-deliver
 created: 2026-08-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:22.842764+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An architecture decision agreed with Steve and the AI Office, naming target devi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Application-based. On 2026-08-31 Janus decided the platform is delivered as an application (desktop and mobile, still cloud-served), with web as one optional channel rather than the primary form factor.
+
+Evidence: [[application-based-product-not-web-first]]
 
 ## Sources
 

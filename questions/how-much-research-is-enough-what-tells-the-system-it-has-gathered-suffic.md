@@ -3,6 +3,7 @@ type: question
 title: How much research is enough - what tells the system it has gathered sufficient c
 slug: how-much-research-is-enough-what-tells-the-system-it-has-gathered-suffic
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:09.069940+00:00"
@@ -32,7 +33,9 @@ A per-artifact-type sufficiency gauge or stopping rule - a documented policy sta
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): A lesson identifies the need for an explicit stopping threshold in knowledge preparation, since the model can infer the rest once enough is present (2026-08-11). Still missing: a per-artifact-type sufficiency rule and its interaction with recency weighting.
+
+Evidence: [[stop-knowledge-capture-at-good-enough]]
 
 ## Sources
 

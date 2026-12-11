@@ -3,6 +3,7 @@ type: question
 title: "How should M Meyer's network and capabilities be connected into Janus - as infor"
 slug: how-should-m-meyer-s-network-and-capabilities-be-connected-into-janus-as
 created: 2026-04-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:33.795790+00:00"
@@ -32,7 +33,9 @@ An explicit decision on relationship type with scope, disclosure level and any c
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): So far the channel is deliberately informal with an approval gate: Meyer sends the names she proposes and makes no introduction until each one is approved. No later page records a formal advisory role or a capital-raising mandate.
+
+Evidence: [[network-introductions-require-prior-approval]]
 
 ## Sources
 

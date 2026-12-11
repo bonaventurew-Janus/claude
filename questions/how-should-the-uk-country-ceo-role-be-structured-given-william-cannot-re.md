@@ -3,6 +3,7 @@ type: question
 title: How should the UK country CEO role be structured given William cannot remain in
 slug: how-should-the-uk-country-ceo-role-be-structured-given-william-cannot-re
 created: 2026-02-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:32.916222+00:00"
@@ -32,7 +33,9 @@ A defined rotation or residency structure for the UK CEO role, confirmed with ta
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): William Aitken was moved onto a formal paid engagement on 2026-07-22, with payroll, retainer or success fee left open. In August the Managing Director title was replaced with Head / Co-Head, giving him and Joyce Woo parallel ownership, and the country-CEO search started in the UK. No page addresses the six-month residency limit directly.
+
+Evidence: [[formalise-william-aitken-engagement]], [[drop-managing-director-title-for-head-co-head]], [[country-ceo-search-starts-in-the-uk]]
 
 ## Sources
 

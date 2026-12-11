@@ -3,6 +3,7 @@ type: question
 title: "What inputs will the in-house BIM modelling engine require, and how will that ch"
 slug: what-inputs-will-the-in-house-bim-modelling-engine-require-and-how-will
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.743264+00:00"
@@ -33,7 +34,9 @@ A specification from Steve Grey of the minimum input set the BIM engine needs pe
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Phase one is a static BIM: a 3D itemised inventory of hardware, wiring, labelling, provenance and data flows, with time-varying state and operations deferred to phase two; the engine targets about USD 3,000 per building model. No engine-derived minimum input specification per building is recorded.
+
+Evidence: [[build-static-bim-before-modelling-time-and-operations]], [[bim-engine-in-house-to-disrupt-bim-modelling]], [[bim-build-end-of-november-gate]]
 
 ## Sources
 

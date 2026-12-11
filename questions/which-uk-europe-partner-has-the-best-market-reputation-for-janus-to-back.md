@@ -3,6 +3,7 @@ type: question
 title: Which UK/Europe partner has the best market reputation for Janus to back - Reube
 slug: which-uk-europe-partner-has-the-best-market-reputation-for-janus-to-back
 created: 2026-04-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:20:20.653458+00:00"
@@ -32,7 +33,9 @@ A partner selection decision with reputational and territorial diligence on both
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-04-13 the Reuben Brothers conversation was scoped to the UK only, declining their offer of 50 million for the whole of Europe. Reputational and territorial diligence on both houses, and a position on co-investing across separate territories, are not recorded.
+
+Evidence: [[reuben-brothers-uk-only-scope]]
 
 ## Sources
 

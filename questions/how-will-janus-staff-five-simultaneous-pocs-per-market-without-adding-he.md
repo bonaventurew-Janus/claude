@@ -3,6 +3,7 @@ type: question
 title: How will Janus staff five simultaneous POCs per market without adding headcount
 slug: how-will-janus-staff-five-simultaneous-pocs-per-market-without-adding-he
 created: 2026-09-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:55.617830+00:00"
@@ -33,7 +34,9 @@ A resourcing plan mapping named people and rotations to each committed POC, with
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The answer so far is to shift staffing to the client and partners. The Keppel POC tests client-staffed delivery roles trained by Janus, and Janus certifies client and integrator engineers instead of deploying its own labour. In practice the number of simultaneous POCs was also cut: four in Singapore, at most one new, and POCs run only in Singapore and London.
+
+Evidence: [[keppel-poc-as-partner-staffing-test-bed]], [[certify-client-engineers-instead-of-deploying-labour]], [[cap-singapore-poc-portfolio-at-four]], [[singapore-and-london-as-regional-poc-hubs]]
 
 ## Sources
 

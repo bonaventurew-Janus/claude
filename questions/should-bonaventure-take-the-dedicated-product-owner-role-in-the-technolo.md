@@ -4,6 +4,7 @@ title: Should Bonaventure take the dedicated product-owner role in the technolog
 slug: should-bonaventure-take-the-dedicated-product-owner-role-in-the-technolo
 created: 2026-04-07
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-26T13:21:02.591178+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An org decision naming the product owner, or a role specification if the role is
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Platform ownership went to a hire: Steve Gray joined as Chief Platform Officer from 1 September owning the customer-facing platform, UI/UX and data presentation, within an infrastructure / platform / model-and-apps layering. No decision explicitly names a product owner or splits that role from the platform lead.
+
+Evidence: [[steve-gray-chief-platform-officer]], [[steve-owns-customer-facing-platform-and-bim-funnel]], [[tech-org-layering-infrastructure-platform-model]]
 
 ## Sources
 

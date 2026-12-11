@@ -3,6 +3,7 @@ type: question
 title: "How does the Janus platform identify specific, quantifiable cost savings at Fair"
 slug: how-does-the-janus-platform-identify-specific-quantifiable-cost-savings
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:04.529360+00:00"
@@ -32,7 +33,9 @@ A worked Fairfax-specific OPEX and energy savings model built from Yardi, Utopia
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Near-term Fairfax modelling was scoped to opex and energy, and year-one maintenance savings were dropped. The next step was a systems data-discovery session with Round Hill's systems owners (2026-06-10). The 2026-06-11 lesson concluded that at 11-15% occupancy any OPEX-savings case is unprovable, and the engagement was slowed. No pre-deployment savings figure or system-access list is recorded.
+
+Evidence: [[fairfax-near-term-modelling-scoped-to-opex-and-energy]], [[drop-year-one-maintenance-savings-from-fairfax-case]], [[fairfax-next-step-is-systems-data-discovery-not-workshops]], [[occupancy-gates-efficiency-poc-value]]
 
 ## Sources
 

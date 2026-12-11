@@ -3,6 +3,7 @@ type: question
 title: "Should the UK entity take all three courting property families (Reuben brothers,"
 slug: should-the-uk-entity-take-all-three-courting-property-families-reuben-br
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:40.401786+00:00"
@@ -32,7 +33,9 @@ A decision on UK entity cap-table structure with the exclusivity terms written i
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus declined to grant any single UK owner exclusivity, choosing to create competitive demand across owners, and limited the Reuben Brothers conversation to the UK. The 2026-11-20 town hall reported three families will invest if pilots deliver. The cap-table shape for the UK entity is not settled.
+
+Evidence: [[no-uk-exclusivity]], [[reuben-brothers-uk-only-scope]], [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]]
 
 ## Sources
 

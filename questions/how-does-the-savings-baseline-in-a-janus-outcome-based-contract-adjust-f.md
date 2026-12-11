@@ -3,6 +3,7 @@ type: question
 title: How does the savings baseline in a Janus outcome-based contract adjust for energy-price and inflation movements?
 slug: how-does-the-savings-baseline-in-a-janus-outcome-based-contract-adjust-f
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-17T08:19:49.960284+00:00"
@@ -32,7 +33,9 @@ A written baseline and adjustment methodology in the standard UK POC and value-s
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): General principles exist: the baseline is set by the start-of-engagement digital-twin audit (2026-04-08), value share is priced on savings above any incumbent's performance (2026-06-17), and IPMVP-style independent verification has been recommended. Still missing: an adjustment schedule for the UK POC and value-share agreement (kWh vs cost, weather/occupancy normalisation, price movements, client verification).
+
+Evidence: [[outcome-based-thirty-percent-delta-pricing]], [[value-share-above-incumbent-savings-baseline]], [[ipmvp]], [[enter-equitix-assets-through-the-fm-contractor]]
 
 ## Sources
 

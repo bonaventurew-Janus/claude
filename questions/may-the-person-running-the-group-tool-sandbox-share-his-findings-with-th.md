@@ -4,6 +4,7 @@ title: "May the person running the group tool sandbox share his findings with th
 slug: may-the-person-running-the-group-tool-sandbox-share-his-findings-with-th
 created: 2026-01-05
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-10T05:42:49.106201+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A clause in the published tooling policy stating whether, in what form, and thro
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The 2026-01-05 tooling decision publishes approved tools in the handbook and has Michael Bruck's office sandbox and evaluate everything else on the company's behalf rather than distributing findings tool by tool, with new proposals routed through the AI Office. No clause on whether or how sandbox findings may reach the offices is recorded.
+
+Evidence: [[ai-tool-selection-centralised-in-ai-office]], [[ai-tool-proposals-through-ai-office-evaluation]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Where and when should the listing happen - Hong Kong or another venue?
 slug: where-and-when-should-the-listing-happen-hong-kong-or-another-venue
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:18.769201+00:00"
@@ -32,7 +33,9 @@ A board-level decision on listing venue and timing, supported by comparable-mult
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The preferred exit is a consolidated global listing, with per-market or regional listings kept open as an option (2026-06-10). The OpCos stay in the UAE with revenue rolling up to the Cayman holdco, framed as the last structural step before IPO (2026-06-03). No venue, timing decision or comparable-multiple analysis is recorded.
+
+Evidence: [[multi-listing-option-kept-open]], [[opco-revenue-rolls-up-to-cayman]]
 
 ## Sources
 

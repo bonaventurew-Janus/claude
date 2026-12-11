@@ -3,7 +3,8 @@ type: question
 title: "If clients mandate their own LLM provider and bring their own API keys, what mak"
 slug: if-clients-mandate-their-own-llm-provider-and-bring-their-own-api-keys-w
 created: 2026-10-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T09:01:49.609985+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A positioning decision or commercial brief defining the Janus value layer above 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus does not compete as a model reseller. Prime Radiant is an add-on to Claude and Gemini that acts as a governed knowledge bank. Its differentiation is the client's context held to a bank-grade vault standard, with audited access and provable non-training. Context is prioritised over model work, and Janus stays model-agnostic.
+
+Evidence: [[prime-radiant-as-add-on-to-ai-platforms]], [[context-over-model-as-core-investment]], [[bank-grade-vault-standard-for-client-context]], [[stay-model-agnostic-and-benchmark-continuously]]
 
 ## Sources
 

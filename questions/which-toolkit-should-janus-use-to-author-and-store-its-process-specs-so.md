@@ -3,6 +3,7 @@ type: question
 title: Which toolkit should Janus use to author and store its process specs so that tok
 slug: which-toolkit-should-janus-use-to-author-and-store-its-process-specs-so
 created: 2026-04-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:26.944286+00:00"
@@ -32,7 +33,9 @@ A tooling decision naming the authoring format and the repository (and any rende
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-04-27 the team decided processes are captured as text/markdown specs that AI can read and write, rendered to a flowchart or PDF only when a human or audit needs it, and Notion was later deprecated in favour of Prime Radiant. The repository, renderer and a validation on a real process before rollout are not recorded.
+
+Evidence: [[processes-as-text-specs]], [[deprecate-notion]], [[iso-process-documentation-pilot]]
 
 ## Sources
 

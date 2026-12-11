@@ -3,7 +3,8 @@ type: question
 title: Who exactly is speaking when the shared Dubai room account is the labelled speak
 slug: who-exactly-is-speaking-when-the-shared-dubai-room-account-is-the-labell
 created: 2026-07-13
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T13:17:01.292157+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A confirmed voice-to-name mapping for the jdg-cr03 account, or a Fireflies confi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26 (configuration): On 2026-10-19 the team decided to stop recording on the JDG-CR03 room account, record from personal devices and tag every speaker in Fireflies afterwards, because a room account stamps all participants with one identity that cannot be separated later. The individual voices in this 2026-07-13 recording cannot be recovered and stay group-attributed.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

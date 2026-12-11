@@ -3,6 +3,7 @@ type: question
 title: "How should Prime Radiant capture and represent priority, so that it ranks inform"
 slug: how-should-prime-radiant-capture-and-represent-priority-so-that-it-ranks
 created: 2026-05-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:00:10.718372+00:00"
@@ -33,6 +34,8 @@ A design decision or short brief specifying the priority mechanism (field, weigh
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a schema or design decision on how priority is captured and weighted in Prime Radiant pages.
 
 ## Sources
 

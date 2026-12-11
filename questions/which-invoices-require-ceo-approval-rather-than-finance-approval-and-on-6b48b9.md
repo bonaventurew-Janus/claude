@@ -3,6 +3,7 @@ type: question
 title: "Which invoices require CEO approval rather than finance approval, and on what ca"
 slug: which-invoices-require-ceo-approval-rather-than-finance-approval-and-on-6b48b9
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.041633+00:00"
@@ -32,7 +33,9 @@ A written approval policy naming the approval threshold or category split betwee
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-09 budget checking was attached to each invoice approval, with Michael supporting finance and departments flagged above 50% variance, and M365 licence approval was delegated to Finance (Ann Greed) rather than the CEO. Still missing: a written threshold or category split between finance and CEO approval, the weekly processing day and submission cut-off.
+
+Evidence: [[budget-review-process]], [[m365-approval-to-ann]]
 
 ## Sources
 

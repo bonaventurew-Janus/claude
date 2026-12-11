@@ -3,6 +3,7 @@ type: question
 title: How should revenue be booked between the ADGM holding company and the DWTC opera
 slug: how-should-revenue-be-booked-between-the-adgm-holding-company-and-the-dw
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:30.431237+00:00"
@@ -32,7 +33,9 @@ An EY recommendation on entity roles and intercompany flows tested against the q
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The agreed order with EY is IFRS revenue recognition first, then the tax and transfer-pricing position, starting with a qualifying free zone person health check. Market OpCos stay in the UAE with revenue rolling up to the Cayman HoldCo, and the FY2025 entity qualified as a QFZP. No booking rule between the ADGM holding company and the DWTC operating entity is recorded.
+
+Evidence: [[ifrs-revenue-recognition-before-tax-position]], [[start-uae-tax-work-with-free-zone-health-check]], [[opco-revenue-rolls-up-to-cayman]], [[qualifying-free-zone-person]]
 
 ## Sources
 

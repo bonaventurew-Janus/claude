@@ -4,6 +4,7 @@ title: "Should certification precede POC as the default market-entry sequence, a
 slug: should-certification-precede-poc-as-the-default-market-entry-sequence-an
 created: 2026-06-16
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-27T08:17:56.192757+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A documented market-entry playbook stating the default sequence, with measured P
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The decisions conflict: on 2026-09-22 the delivery team was sent to run POCs first with certification starting after a POC is won, but on 2026-09-28 certification was pulled forward to run inside the POC as the client-engagement mechanism. No market-entry playbook settles the default sequence.
+
+Evidence: [[poc-before-training-sequencing]], [[certification-as-poc-engagement-mechanism]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What is the fully loaded IT cost per employee across hardware, licences and acce"
 slug: what-is-the-fully-loaded-it-cost-per-employee-across-hardware-licences-a
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:13:08.995037+00:00"
@@ -33,6 +34,8 @@ A costed per-person model covering laptop, licences, accessories and per-seat Sa
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a costed per-person IT model (laptop, licences, accessories, SaaS) with a scaling curve to 100 headcount.
 
 ## Sources
 

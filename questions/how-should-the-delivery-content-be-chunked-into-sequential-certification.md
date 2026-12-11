@@ -3,7 +3,8 @@ type: question
 title: "How should the delivery content be chunked into sequential certifications, and h"
 slug: how-should-the-delivery-content-be-chunked-into-sequential-certification
 created: 2026-06-29
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T13:17:00.373988+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A certification architecture document mapping the seven delivery phases and five
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Certifications are distinct types aligned to the sequential delivery stages, which a person accumulates, not graded levels of one qualification. The build starts with the pre-sales and data-handover stage. Depth is set per role: the Solution Delivery Consultant path has three levels and the Digitalization Engineer path has two.
+
+Evidence: [[sequential-certification-types-by-delivery-stage]], [[start-certification-build-with-pre-sales-stage]], [[certification-depth-per-delivery-role]], [[role-based-certification-over-generic-training]]
 
 ## Sources
 

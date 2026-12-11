@@ -3,7 +3,8 @@ type: question
 title: "What should Janus ask Keppel for in return for extending the POC: a fee, a commi"
 slug: what-should-janus-ask-keppel-for-in-return-for-extending-the-poc-a-fee-a
 created: 2026-06-09
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-27T13:17:28.165048+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An agreed internal negotiating position listing the acceptable forms of consider
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: A combination, not a free extension. Janus chose not to commit to the extension and to counter with KPIs and a fee (2026-06-09). It asked Keppel to state the extension scope first, so Janus's own asks could be attached: a reciprocal financial-data POC aimed at the CFO or portfolio owner, a second building, and a formal extension letter (2026-06-11). When Keppel asked for roughly ten months with fees waived, Janus agreed to extend in principle but would consider a waiver only after a working session defined the scope and the waived value was itemised line by line (2026-07-31). No explicit walk-away threshold is recorded.
+
+Evidence: [[keppel-poc-extension-counter-not-commit]], [[keppel-extension-client-states-scope-first]], [[ask-keppel-for-parallel-financial-data-poc]], [[keppel-fee-waiver-only-after-poc-scope-defined]]
 
 ## Sources
 

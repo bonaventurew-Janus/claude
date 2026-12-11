@@ -3,6 +3,7 @@ type: question
 title: Where does the line sit between a general idea and substantive work product in the Keppel confidentiality and IP terms?
 slug: where-does-the-line-sit-between-a-general-idea-and-substantive-work-prod
 created: 2026-10-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-09T08:20:57.605745+00:00"
@@ -32,7 +33,9 @@ Drafted definitions from Legal distinguishing idea from work product, tested aga
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-10-08 Janus's counsel refused the mutual NDA while Keppel carved generalised ideas, residuals and unaided-memory use out of confidential information, and weekly Keppel calls were paused. On 2026-11-16 Keppel chose to skip the NDA and define roles and IP in the service agreement instead, with Janus documenting its contributions so their origin is recorded. Drafted definitions separating an idea from work product are not yet recorded.
+
+Evidence: [[janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]], [[ideas-from-discussions-stay-confidential-in-keppel-nda]], [[pause-keppel-weekly-calls-until-nda-resolved]], [[accept-keppel-three-asks-for-persegi-handover]], [[residuals-carve-outs-gut-a-concepts-led-ai-business]]
 
 ## Sources
 

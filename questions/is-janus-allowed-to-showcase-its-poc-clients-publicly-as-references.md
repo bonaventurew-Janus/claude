@@ -4,6 +4,7 @@ title: Is Janus allowed to showcase its POC clients publicly as references?
 slug: is-janus-allowed-to-showcase-its-poc-clients-publicly-as-references
 created: 2026-09-28
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-28T08:19:34.829478+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A legal review of the current and template NDAs producing a standard reference a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Client logo-usage rights are to be negotiated into commercial terms at signing (2026-06-24), and on 2026-10-07 outbound material was layered by agreement stage (nothing, NDA, consultancy agreement, contract) with legal vetting deciding each layer. No standard reference/publicity clause or per-client confirmation is recorded.
+
+Evidence: [[embed-client-logo-rights-in-contract-terms]], [[layered-disclosure-rules-for-client-facing-material]]
 
 ## Sources
 

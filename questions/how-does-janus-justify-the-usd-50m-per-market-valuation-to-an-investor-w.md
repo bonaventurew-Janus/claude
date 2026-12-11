@@ -3,7 +3,8 @@ type: question
 title: How does Janus justify the ~USD 50M per-market valuation to an investor whose ex
 slug: how-does-janus-justify-the-usd-50m-per-market-valuation-to-an-investor-w
 created: 2026-03-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:20:40.401786+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written per-market valuation model showing the local entity's revenue path fro
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The objection was answered by changing the structure rather than defending a per-market valuation. On 2026-11-10 the Singapore-only offer was withdrawn and replaced by a regional Asia round, in which every investor, including the bridge, buys into the regional business. This was in part because investors refused to fund a single market. The 2026-11-13 decision confirms the raise is pitched as a regional Asia story.
+
+Evidence: [[restructure-the-raise-as-a-regional-asia-round]], [[reposition-the-raise-as-a-regional-proposition]], [[fundraise-on-regional-asia-story]]
 
 ## Sources
 

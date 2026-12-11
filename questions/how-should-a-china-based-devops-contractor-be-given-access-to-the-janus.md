@@ -3,6 +3,7 @@ type: question
 title: How should a China-based devops contractor be given access to the Janus AWS esta
 slug: how-should-a-china-based-devops-contractor-be-given-access-to-the-janus
 created: 2026-02-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:19:34.083253+00:00"
@@ -32,7 +33,9 @@ An IT-owned access policy or architecture decision naming the sanctioned route a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): China-side source-code connection and developer-team questions were put on hold until the restructuring and new entity complete (2026-10-19), and a Janus-employed manager plus Dubai liaison oversee the China R&D team. Still missing: an IT-owned access route (e.g. preloaded laptop vs VPN) and its controls.
+
+Evidence: [[hold-china-source-code-connection-until-restructuring]], [[janus-employed-manager-for-china-rd-team]]
 
 ## Sources
 

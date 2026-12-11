@@ -3,6 +3,7 @@ type: question
 title: What commercial angle actually persuades a multi-generation family office that o
 slug: what-commercial-angle-actually-persuades-a-multi-generation-family-offic
 created: 2026-09-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:33.699924+00:00"
@@ -32,7 +33,9 @@ A tested family-office value proposition — ideally validated on one named fami
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No persuasive angle was found; after a family office refused a free POC, Janus deprioritised family offices that own buildings outright in favour of PE firms, funds, REITs and asset managers. Whether a different angle could work for this segment remains open.
+
+Evidence: [[target-institutional-asset-owners-over-family-offices]]
 
 ## Sources
 

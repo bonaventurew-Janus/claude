@@ -3,7 +3,8 @@ type: question
 title: Should infrastructure and operations sit under Operations rather than Technology
 slug: should-infrastructure-and-operations-sit-under-operations-rather-than-te
 created: 2025-11-17
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T13:35:11.838280+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An org design decision fixing where infrastructure and operations report, reflec
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No; infrastructure stays in Technology. A dedicated senior head of infrastructure was created in the technology C-suite (2026-04-07), and the 2026-07-28 layering puts infrastructure (stability, governance, security, data provenance) under the CTO, with platform and then model/apps above it.
+
+Evidence: [[dedicated-senior-head-of-infrastructure]], [[tech-org-layering-infrastructure-platform-model]]
 
 ## Sources
 

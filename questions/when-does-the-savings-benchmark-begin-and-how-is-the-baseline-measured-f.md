@@ -3,6 +3,7 @@ type: question
 title: "When does the savings benchmark begin, and how is the baseline measured, for a c"
 slug: when-does-the-savings-benchmark-begin-and-how-is-the-baseline-measured-f
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:14.281517+00:00"
@@ -32,7 +33,9 @@ An agreed measurement methodology and baseline start date written into the maste
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Partly defined. The benchmark is set once the Keppel POC building reaches the Green Mark occupancy threshold (65%; about 50% as of August-September 2026), and savings above it are shared 70/30. The 2026-09-30 OUE meeting described the benchmark as worked out per floor plate and per head at current occupancy. For assets with an incumbent shared-savings chiller contract, as at Starhill, Janus benchmarks the incumbent's current performance and takes 30% of the incremental savings (2026-06-17). No written methodology, baseline start date or worked example in the master agreement is recorded.
+
+Evidence: [[2026-08-27-singapore-investor-pitch-referral-intro]], [[2026-09-30-oue-property-group-ai-platform-pitch]], [[value-share-above-incumbent-savings-baseline]], [[keppel-master-agreement-plus-per-building-sow]]
 
 ## Sources
 

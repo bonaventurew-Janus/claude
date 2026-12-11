@@ -3,6 +3,7 @@ type: question
 title: Should the task-extraction pipeline build two independent sets of derived tasks
 slug: should-the-task-extraction-pipeline-build-two-independent-sets-of-derive
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:50.867621+00:00"
@@ -32,7 +33,9 @@ An architecture decision on the confidence model, specifying which sources are m
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Task confidence is derived from corroboration across multiple independent sources, with Fireflies ranked lowest because it has no voice print. Whether the pipeline builds two independent derived sets, and the cost and latency trade-off, is not recorded.
+
+Evidence: [[multi-source-corroboration-sets-task-confidence]]
 
 ## Sources
 

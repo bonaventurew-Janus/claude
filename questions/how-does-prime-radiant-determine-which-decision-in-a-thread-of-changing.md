@@ -3,6 +3,7 @@ type: question
 title: How does Prime Radiant determine which decision in a thread of changing decisions is the authoritative one?
 slug: how-does-prime-radiant-determine-which-decision-in-a-thread-of-changing
 created: 2026-10-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-09T08:21:14.995673+00:00"
@@ -32,7 +33,9 @@ A described mechanism for decision supersession and outcome tracking in Prime Ra
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The 2026-07-27 decision keeps all reasoning in Prime Radiant, not in the CRM or Monday. Duplicating it would break the confidence-weighted conflict resolution that settles which fact or decision stands. How that resolution picks the authoritative decision in a changing thread is not documented.
+
+Evidence: [[prime-radiant-canonical-store-of-reasoning]]
 
 ## Sources
 

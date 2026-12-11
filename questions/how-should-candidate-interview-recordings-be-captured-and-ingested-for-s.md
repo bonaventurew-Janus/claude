@@ -3,6 +3,7 @@ type: question
 title: How should candidate interview recordings be captured and ingested for scoring w
 slug: how-should-candidate-interview-recordings-be-captured-and-ingested-for-s
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:36.897371+00:00"
@@ -33,6 +34,8 @@ A decision on interview capture policy: which tool records interviews, under who
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an interview-capture policy naming the recording tool, account and route into the candidate record.
 
 ## Sources
 

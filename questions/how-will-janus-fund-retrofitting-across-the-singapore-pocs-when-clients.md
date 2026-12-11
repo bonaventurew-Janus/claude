@@ -3,6 +3,7 @@ type: question
 title: How will Janus fund retrofitting across the Singapore POCs when clients refuse t
 slug: how-will-janus-fund-retrofitting-across-the-singapore-pocs-when-clients
 created: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:36.461675+00:00"
@@ -32,7 +33,9 @@ A funding model per POC - self-funded, client-funded, or KPI-linked rollout comm
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Retrofit work sits outside the POC. Janus recommends it in the proposal but outsources it or quotes it separately at cost. Tokenised retrofit financing was set aside in favour of looking for fixed-income or credit funders who would lend against measured data. The POC pipeline itself is funded by a family-investor bridge. No funder or retrofit financing arrangement is confirmed.
+
+Evidence: [[retrofit-delivery-outside-poc-scope]], [[defer-tokenisation-of-retrofit-financing]], [[fund-poc-pipeline-via-existing-investor-bridge]]
 
 ## Sources
 

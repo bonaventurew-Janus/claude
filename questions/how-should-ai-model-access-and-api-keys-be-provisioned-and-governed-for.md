@@ -3,6 +3,7 @@ type: question
 title: How should AI model access and API keys be provisioned and governed for staff ou
 slug: how-should-ai-model-access-and-api-keys-be-provisioned-and-governed-for
 created: 2026-04-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:00.920083+00:00"
@@ -32,7 +33,9 @@ A written provisioning and governance policy naming approved models, a self-serv
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Ownership is clear: the AI Office owns tool selection, evaluation and budget, and new tools go through its evaluation process (2025-11-17, 2026-06-17); AI vendors are budgeted as separate subscription and token lines; a lesson calls for per-key spend attribution. Still missing: a written key-provisioning route, approver and self-adopted-tool detection.
+
+Evidence: [[michael-bruck-owns-company-ai-tooling]], [[ai-tool-proposals-through-ai-office-evaluation]], [[ai-vendor-budget-split-subscription-and-tokens]], [[ai-api-spend-needs-per-key-attribution]]
 
 ## Sources
 

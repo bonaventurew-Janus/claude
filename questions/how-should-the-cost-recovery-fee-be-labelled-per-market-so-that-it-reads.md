@@ -3,6 +3,7 @@ type: question
 title: How should the cost-recovery fee be labelled per market so that it reads as paid
 slug: how-should-the-cost-recovery-fee-be-labelled-per-market-so-that-it-reads
 created: 2026-04-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:20:20.656464+00:00"
@@ -32,7 +33,9 @@ A pricing and naming framework for the access/recovery fee with per-market adjus
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The recovery fee is described as buying access to the model. It is segmented by asset type (higher for commercial and industrial, lower for residential) and set at roughly USD 500 per floor or about USD 10,000 per month for a ~40-floor building. No per-market label has been decided.
+
+Evidence: [[electricity-first-outcome-sleeve-then-labour]], [[outcome-based-revenue-split-with-asset-owners]]
 
 ## Sources
 

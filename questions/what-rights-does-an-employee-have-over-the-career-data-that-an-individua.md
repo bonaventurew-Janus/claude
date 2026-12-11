@@ -3,6 +3,7 @@ type: question
 title: What rights does an employee have over the career data that an individual Prime Radiant would hold about them?
 slug: what-rights-does-an-employee-have-over-the-career-data-that-an-individua
 created: 2026-10-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T13:25:50.531890+00:00"
@@ -33,6 +34,8 @@ A data-rights and consent position for person-level records, written as policy, 
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a written data-rights and consent policy for person-level Prime Radiant records (ownership, portability, agent query scope).
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which of Rosa Wu and Euclid Wong owns the product, platform and code track, and"
 slug: which-of-rosa-wu-and-euclid-wong-owns-the-product-platform-and-code-trac
 created: 2026-02-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:19:34.082354+00:00"
@@ -32,7 +33,9 @@ A named-owner confirmation per track, recorded in the definitive responsibility 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-02-17 the transition was split into a product/platform/code track and a training/documentation/delivery track, with Rosa Wu and Euclid Wong each owning one, but who takes which was deliberately left to the in-person session; the same day Rosa was set to monitor the transition rather than run day-to-day work. No page records the final per-track assignment.
+
+Evidence: [[two-track-split-of-china-transition-ownership]], [[rosa-wu-oversees-transition-not-day-to-day]]
 
 ## Sources
 

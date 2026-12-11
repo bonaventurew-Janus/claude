@@ -3,7 +3,8 @@ type: question
 title: "Which PAG property will be released as the first pocket POC, and does success th"
 slug: which-pag-property-will-be-released-as-the-first-pocket-poc-and-does-suc
 created: 2026-08-31
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:23.510116+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ Confirmation from the 8 September PAG call naming the asset and the rollout cond
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: 60 Anson Road in Singapore. On 2026-11-06 Janus and PAG agreed to scope the engagement to that single asset and keep portfolio rollout out of the conversation until it is proven; the PAG side said a result in one country guarantees nothing in another, so success does not automatically trigger a rollout. As of 2026-11-19 it is at RFP stage, and the expanded scope is on hold until PAG returns its BMS data.
+
+Evidence: [[prove-one-building-before-any-pag-portfolio-rollout]], [[pag-hold-expanded-scope-until-data-returns]], [[singapore-poc-assets]]
 
 ## Sources
 

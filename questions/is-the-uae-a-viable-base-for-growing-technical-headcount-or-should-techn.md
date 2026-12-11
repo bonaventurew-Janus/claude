@@ -3,7 +3,8 @@ type: question
 title: "Is the UAE a viable base for growing technical headcount, or should technical hi"
 slug: is-the-uae-a-viable-base-for-growing-technical-headcount-or-should-techn
 created: 2026-07-13
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-17T10:44:15.327062+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A hiring-location policy per role type, backed by the actual constraint — visa
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not for new technical roles. On 2026-09-01 new technical and engineering hires were moved outside Dubai because UAE candidate quality was poor and regional incidents kept resetting the pipeline; Thailand was then named as the tech team's base with hiring at local rates and no relocation of existing UAE staff, while hiring was also opened to remote candidates.
+
+Evidence: [[new-technical-headcount-outside-dubai]], [[thailand-office-for-the-tech-team-only]], [[thailand-as-engineering-hiring-hub]], [[open-hiring-to-remote-candidates]]
 
 ## Sources
 

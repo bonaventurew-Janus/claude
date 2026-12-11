@@ -3,6 +3,7 @@ type: question
 title: How much on-the-ground technical and domain support will Janus put behind the Si
 slug: how-much-on-the-ground-technical-and-domain-support-will-janus-put-behin
 created: 2026-07-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.215893+00:00"
@@ -32,7 +33,9 @@ A staffing commitment for Janus Singapore - named roles, technical and domain co
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On-the-ground capacity is growing: the whole PJ delivery team relocates to Singapore from October (2026-09-01), the Janus delivery team sets up the Keppel POC itself (2026-09-28), and Singapore onboarding starts in January. Still missing: a named-role staffing commitment for the Singapore commercial lead.
+
+Evidence: [[relocate-delivery-team-to-singapore]], [[keppel-poc-delivered-by-janus-team-not-client-trainers]], [[singapore-hiring-onboards-from-january]]
 
 ## Sources
 

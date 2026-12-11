@@ -3,6 +3,7 @@ type: question
 title: "Where does the AI model layer sit in the three-way platform handover split between the digital twin platform, the traditional software and the AI-native products?"
 slug: where-does-the-ai-model-layer-sit-in-the-three-way-platform-handover-spl
 created: 2026-01-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:51.630130+00:00"
@@ -33,6 +34,8 @@ An architecture decision agreed between the incoming Janus CTO and Dr. Jiang, ma
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs an architecture decision between the Janus CTO and Dr. Jiang mapping each component, including the AI model layer, to a handover phase and freeze date.
 
 ## Sources
 

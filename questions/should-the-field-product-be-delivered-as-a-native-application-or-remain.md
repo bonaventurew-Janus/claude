@@ -3,6 +3,7 @@ type: question
 title: Should the field product be delivered as a native application or remain web base
 slug: should-the-field-product-be-delivered-as-a-native-application-or-remain
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:50.583673+00:00"
@@ -32,7 +33,9 @@ A technical recommendation from Jon and Michael covering latency, offline and fi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-31 Janus decided the platform is delivered as an application (desktop and mobile, still cloud-served), with web as one optional channel. No record confirms the outcome of the follow-up call on the field product specifically.
+
+Evidence: [[application-based-product-not-web-first]]
 
 ## Sources
 

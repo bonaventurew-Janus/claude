@@ -3,6 +3,7 @@ type: question
 title: What is the defensible price for the NDA-to-proposal discovery engagement given
 slug: what-is-the-defensible-price-for-the-nda-to-proposal-discovery-engagemen
 created: 2026-09-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:52.217747+00:00"
@@ -32,7 +33,9 @@ A pricing decision supported by a competitor benchmark range and a Singapore cos
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-18 Singapore set paid discovery at about USD 25,000 per property plus travel and expenses, but on 2026-09-21 Janus reverted to a free, time-only discovery on about three buildings with KPI-gated, Janus-funded POCs. No competitor benchmark range or Singapore cost-of-goods calculation is recorded.
+
+Evidence: [[sell-paid-discovery-consultancy-instead-of-free-pocs]], [[no-cost-discovery-with-kpi-gated-pocs]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How will Janus capture the knowledge held by the Mandarin-only R&D team at the C
 slug: how-will-janus-capture-the-knowledge-held-by-the-mandarin-only-r-d-team
 created: 2025-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:11.837520+00:00"
@@ -32,7 +33,9 @@ A tested capture method for live Mandarin technical sessions, or a decision to a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus will hire its own manager with strong technical English, seconded to the R&D team's city on Janus payroll, plus a Dubai liaison. The first transfer cohort exists to capture know-how, with AI assistance, into a training programme for a mirror team, and the P-to-J team prioritises translation. No page confirms the knowledge has actually been captured.
+
+Evidence: [[janus-employed-manager-for-china-rd-team]], [[first-transfer-cohort-for-knowledge-capture]], [[prioritise-translation-over-iso]]
 
 ## Sources
 

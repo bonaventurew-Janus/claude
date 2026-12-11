@@ -3,6 +3,7 @@ type: question
 title: "How much of the Janus technology, feature set and internal capability can be sha"
 slug: how-much-of-the-janus-technology-feature-set-and-internal-capability-can
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:53.241987+00:00"
@@ -32,7 +33,9 @@ A disclosure boundary confirmed with Ryan and Peter on the legal side and agreed
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): A framework exists: outbound material is layered by what is in place (nothing, NDA, consultancy agreement, contract) with legal vetting deciding each layer (2026-10-07); the ontology is never shown; and the Keppel IP boundary is to be documented bespoke in contract (2026-09-08). Still missing: the shareable-versus-withheld list confirmed by legal and signatories.
+
+Evidence: [[layered-disclosure-rules-for-client-facing-material]], [[ontology-stays-out-of-client-material]], [[keppel-ip-boundary-documented-in-contract]]
 
 ## Sources
 

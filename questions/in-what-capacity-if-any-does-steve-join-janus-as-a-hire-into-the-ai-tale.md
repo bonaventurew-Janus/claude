@@ -4,6 +4,7 @@ title: "In what capacity, if any, does Steve join Janus - as a hire into the AI 
 slug: in-what-capacity-if-any-does-steve-join-janus-as-a-hire-into-the-ai-tale
 created: 2026-06-04
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-30T04:15:37.218152+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A defined role or partnership scope with a commercial form and a start date, or 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a follow-up with the external game-industry Steve (not Steve Gray) defining a role, partnership or decline.
 
 ## Sources
 

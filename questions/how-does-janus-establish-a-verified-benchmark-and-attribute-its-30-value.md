@@ -3,6 +3,7 @@ type: question
 title: How does Janus establish a verified benchmark and attribute its 30% value share
 slug: how-does-janus-establish-a-verified-benchmark-and-attribute-its-30-value
 created: 2026-08-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:52.766636+00:00"
@@ -32,7 +33,9 @@ A decision plus a reusable contract template: a defined benchmark-setting and at
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The method so far is to benchmark current performance and price the 30% share only on incremental savings above that baseline (2026-06-17). Verification rests on mass-and-energy balance audits reconciled to utility bills and on third-party auditors. How attribution works contractually when the operator is a third party and not the contracting owner is not settled.
+
+Evidence: [[value-share-above-incumbent-savings-baseline]], [[janus-south-korea-client-one-pager-oct-2026-v1]], [[sell-through-operators-behind-the-facility-management-contract]]
 
 ## Sources
 

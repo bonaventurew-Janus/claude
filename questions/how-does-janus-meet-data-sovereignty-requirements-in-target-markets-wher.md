@@ -3,6 +3,7 @@ type: question
 title: How does Janus meet data-sovereignty requirements in target markets where AWS ha
 slug: how-does-janus-meet-data-sovereignty-requirements-in-target-markets-wher
 created: 2026-06-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T13:23:36.757010+00:00"
@@ -32,7 +33,9 @@ A platform architecture decision naming the cloud-agnostic deployment approach a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The posture keeps data and the model in-country with per-market forks (2026-07-10, 2026-07-21). Azure is an alternative cloud for some markets. Where onshore infrastructure is required or AWS/Azure could be excluded, the per-market raise is sized up (2026-08-04) so local capital funds the build. A concrete hosting answer for a specific no-AWS market is not recorded.
+
+Evidence: [[in-country-data-and-model-localisation-posture]], [[per-market-forked-deployment-no-cross-border-operating-data]], [[raise-per-market-capital-target-above-uk-baseline]], [[azure]]
 
 ## Sources
 

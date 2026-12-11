@@ -3,6 +3,7 @@ type: question
 title: "Which named IT-Ops person requested and owns this license purchase, given Firefl"
 slug: which-named-it-ops-person-requested-and-owns-this-license-purchase-given
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:38.073800+00:00"
@@ -32,7 +33,9 @@ Owner confirmation from IT-Ops, plus a Fireflies speaker-label fix so the Dubai 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The identity behind the shared room-account label is not confirmed anywhere in the vault, so who spoke (and who owns the resulting commitments) remains unattributed. On the process side, the 2026-10-19 townhall concluded that meetings should be recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards, because a room recording cannot be split back into individuals; room accounts are also now excluded from person-page stub-fill. Still missing: owner confirmation of the speakers for this meeting.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[vault-maintenance-review]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How does Janus Digital's model layer onto JLL's existing digitalised asset data and the incumbent fault-detection suppliers already deployed at P&G's major sites?"
 slug: how-does-janus-digital-s-model-layer-onto-jll-s-existing-digitalised-ass
 created: 2026-11-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T01:23:04.376581+00:00"
@@ -32,7 +33,9 @@ A one-page architecture comparison showing where Janus Digital sits relative to 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The positioning is to act as the layer that writes back and acts, above incumbents' advisory or simulation AI, rather than as a rival model. The decisive gate at P&G is whether its infosec 'iRisk' function permits cloud-originated write-back. On 2026-11-16 the JLL London (P&G) office was set up as a normal POC under a first JLL NDA. How the model integrates with the specific incumbent fault-detection suppliers is not yet documented.
+
+Evidence: [[incumbent-fm-ai-advises-but-does-not-act]], [[procter-and-gamble]], [[jll-london-office-as-normal-poc]]
 
 ## Sources
 

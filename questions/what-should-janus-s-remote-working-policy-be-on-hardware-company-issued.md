@@ -3,6 +3,7 @@ type: question
 title: "What should Janus's remote-working policy be on hardware: company-issued devices"
 slug: what-should-janus-s-remote-working-policy-be-on-hardware-company-issued
 created: 2026-09-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.989428+00:00"
@@ -33,6 +34,8 @@ A written device and stipend policy approved by the CEO, with HR contract wordin
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a written device and stipend policy approved by the CEO, with HR contract wording and a per-head cost.
 
 ## Sources
 

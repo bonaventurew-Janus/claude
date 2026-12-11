@@ -3,6 +3,7 @@ type: question
 title: What commercial model can Wanda actually afford for the roughly 500 existing pla
 slug: what-commercial-model-can-wanda-actually-afford-for-the-roughly-500-exis
 created: 2026-02-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:19:33.019280+00:00"
@@ -32,7 +33,9 @@ A costed commercial model proposal (recurring SaaS, revenue share, or investor-f
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus's preferred shape is a white-label Wanda platform powered by Janus with recurring revenue rather than a one-off technology sale, and the next step was a single-mall pilot. No affordable model for the existing estate has been agreed.
+
+Evidence: [[wanda-white-label-arr-over-technology-sale]], [[wanda-single-mall-poc-before-portfolio-rollout]]
 
 ## Sources
 

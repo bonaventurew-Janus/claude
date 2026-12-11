@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: [capital-raising, hold-the-asia-regional-valuation-and-discount-instead]
-updated: 2026-11-06
+updated: 2026-11-26
 ---
 # How should a pre-revenue Janus be valued, and what ARR milestones and IPO roadmap should sit behind the per-market raises and the planned dual listing?
 
@@ -32,7 +32,9 @@ A Morgan Stanley or comparable banker view on valuation methodology and comparab
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Exit and bridge mechanics moved on: a consolidated global listing is preferred with per-market listings kept open (2026-06-10), and a 1 million SAFE bridge converts into the first priced regional tranche at a 20% discount (2026-11-10). Still missing: a banker view on valuation methodology/comparables and an ARR milestone ladder.
+
+Evidence: [[multi-listing-option-kept-open]], [[bridge-the-regional-round-with-a-discounted-safe]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Should the tech hub move to Thailand, and what are the tax and operational conse"
 slug: should-the-tech-hub-move-to-thailand-and-what-are-the-tax-and-operationa
 created: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:36.461675+00:00"
@@ -32,7 +33,9 @@ A tax and structuring comparison of Thailand versus the current footprint, with 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Thailand was confirmed as the tech-team office and engineering hiring hub at local rates, with no relocation of existing staff, and the UAE entity retained (near-zero tax if substance is built) for review in a year. The tax implications of the Thailand hub for the group footprint are not documented.
+
+Evidence: [[thailand-office-for-the-tech-team-only]], [[thailand-as-engineering-hiring-hub]], [[retain-uae-entity-and-revisit-in-a-year]]
 
 ## Sources
 

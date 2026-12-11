@@ -3,6 +3,7 @@ type: question
 title: "Given only one to two POCs per month of delivery capacity, how should PAG, Keppe"
 slug: given-only-one-to-two-pocs-per-month-of-delivery-capacity-how-should-pag
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:49.149893+00:00"
@@ -32,7 +33,9 @@ A ranked POC schedule with the selection criteria stated (Singapore-resident ass
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-01 the Singapore slate was capped at four accounts (Keppel, OUE, the Foo family, PAG). On 2026-09-22 Keppel was deprioritised, with OUE leading. PAG declined a POC until deployment was explained (2026-09-08), then agreed one building, 60 Anson, on 2026-11-06, gated on PAG returning BMS data (2026-11-19). No explicit month-by-month sequence across the three is recorded.
+
+Evidence: [[cap-singapore-pocs-at-four]], [[deprioritise-keppel-focus-oue-phe-cook]], [[prove-one-building-before-any-pag-portfolio-rollout]], [[pag-hold-expanded-scope-until-data-returns]]
 
 ## Sources
 

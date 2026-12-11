@@ -4,6 +4,7 @@ title: "Is CBRE the actual operating party for the FU-family building, or only p
 slug: is-cbre-the-actual-operating-party-for-the-fu-family-building-or-only-pr
 created: 2026-09-01
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-08T08:24:53.060942+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ Confirmation of the operating and management contract structure for the building
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs owner or operator confirmation of who holds the O&M mandate for the Fu-family building (the Fu POC was only scoped to Singapore properties).
 
 ## Sources
 

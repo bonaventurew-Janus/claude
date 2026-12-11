@@ -4,6 +4,7 @@ title: Is 1Password justified across the company given single sign-on already co
 slug: is-1password-justified-across-the-company-given-single-sign-on-already-c
 created: 2026-06-09
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-10-02T03:07:12.436201+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A subscription decision stating which seats keep a managed password vault, which
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the outcome of the IT review (1password-review) stating which seats keep 1Password and which alternative was priced.
 
 ## Sources
 

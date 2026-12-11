@@ -3,7 +3,8 @@ type: question
 title: "How should the roadmap sequence the existing MEOS and certification POCs, the ag"
 slug: how-should-the-roadmap-sequence-the-existing-meos-and-certification-pocs
 created: 2026-10-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T09:01:49.609985+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written platform roadmap with the sequence and dependencies between MEOS, the 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Prime Radiant will not go commercial until it has delivered the certification work, the BIM work and the current POCs internally. It will be built as an add-on to Claude and Gemini rather than as a standalone front-end app. As of 2026-11-10 it goes onto the cloud for the internal team first, with productising after that. The client-facing interface will be chosen from CX analysis.
+
+Evidence: [[prime-radiant-commercial-only-after-internal-delivery]], [[prime-radiant-as-add-on-to-ai-platforms]], [[internal-prime-radiant-cloud-before-product]], [[prime-radiant-interface-decided-by-cx-analysis]]
 
 ## Sources
 

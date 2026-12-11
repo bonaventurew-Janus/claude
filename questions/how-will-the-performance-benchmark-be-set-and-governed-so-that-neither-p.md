@@ -3,6 +3,7 @@ type: question
 title: How will the performance benchmark be set and governed so that neither party can
 slug: how-will-the-performance-benchmark-be-set-and-governed-so-that-neither-p
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:57.828937+00:00"
@@ -32,7 +33,9 @@ A documented benchmarking methodology covering data sources, measurement period,
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The practice so far is to benchmark the incumbent's current performance as the baseline, use an externally defined scorecard (Green Mark at Keppel) so acceptance is a score rather than an opinion, and document POCs benchmark by benchmark. Outcome-share terms are deferred until value is proven. No baseline governance or anti-manipulation mechanism is defined.
+
+Evidence: [[value-share-above-incumbent-savings-baseline]], [[keppel-poc-closure-via-green-mark-scorecard]], [[keppel-poc-documented-against-benchmarks]], [[defer-outcome-based-commercial-model]]
 
 ## Sources
 

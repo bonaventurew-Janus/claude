@@ -3,6 +3,7 @@ type: question
 title: Will Airwallex allow Janus Digital to onboard a second organisation for the same
 slug: will-airwallex-allow-janus-digital-to-onboard-a-second-organisation-for
 created: 2026-07-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:13.106158+00:00"
@@ -32,7 +33,9 @@ A written confirmation from the Airwallex account manager covering both multi-or
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): A separate Singapore organisation was being created (2026-07-28), and by 2026-10-19 the Singapore entity had been approved without problems while the UK and Hong Kong applications were auto-declined in seconds. The UAE entity remains unsupported because Airwallex does not serve that market. Still missing: written confirmation from Airwallex on further organisations and any route for the UAE.
+
+Evidence: [[airwallex-xero-multi-entity-accounting]], [[automated-onboarding-rejection-needs-a-named-human]], [[2026-10-19-singapore-pipeline-country-role-review]]
 
 ## Sources
 

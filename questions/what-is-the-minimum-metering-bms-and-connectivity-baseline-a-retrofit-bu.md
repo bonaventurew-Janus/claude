@@ -3,6 +3,7 @@ type: question
 title: "What is the minimum metering, BMS and connectivity baseline a retrofit building"
 slug: what-is-the-minimum-metering-bms-and-connectivity-baseline-a-retrofit-bu
 created: 2026-04-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:33.794691+00:00"
@@ -32,7 +33,9 @@ A documented deployment prerequisite checklist covering metering, BMS points and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Partial pieces: POC onboarding now starts with a yes/no checklist of the documents and systems a prospect has; write-back to controls is positioned as a sub-US$100 per point install that third parties can do; from production the client owns and pays for the in-building edge server; legacy buildings without BIM take longer to deploy. A documented metering/BMS/connectivity prerequisite list with remediation cost and payer is not recorded.
+
+Evidence: [[lead-poc-onboarding-with-a-yes-no-checklist]], [[poc-journey]], [[customer-owns-production-edge-cost-and-responsibility]], [[poc-deployment-timeline-language]]
 
 ## Sources
 

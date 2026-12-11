@@ -3,6 +3,7 @@ type: question
 title: How should the weightings in the candidate scorecard be set so the ranking relia
 slug: how-should-the-weightings-in-the-candidate-scorecard-be-set-so-the-ranki
 created: 2026-02-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:16:41.338234+00:00"
@@ -32,7 +33,9 @@ A documented weighting scheme per role family, ideally back-tested against candi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): In August 2026 marketing candidates were screened in Workable against a rubric with must-have, nice-to-have and disqualifier tiers. The top five were also scored by the in-house engine to compare weightings before choosing the canonical system. No final weighting has been recorded.
+
+Evidence: [[workable-rubric-as-interim-candidate-screening]], [[benchmark-in-house-rubric-engine-against-workable-top-five]], [[volume-hiring-needs-one-benchmarked-screen]]
 
 ## Sources
 

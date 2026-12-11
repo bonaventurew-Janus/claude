@@ -3,6 +3,7 @@ type: question
 title: Should the verified data provenance and MAS carbon-credit capability be introduc
 slug: should-the-verified-data-provenance-and-mas-carbon-credit-capability-be
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:28.165048+00:00"
@@ -32,7 +33,9 @@ An explicit disclosure decision tied to the Keppel extension terms, defining wha
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The same meeting chose to propose several discrete Keppel POCs to surface capabilities Johnson Controls lacks, explicitly including verified data provenance for carbon credit with MAS. Whether that POC was actually shown to Keppel, and what protection applies, is not recorded.
+
+Evidence: [[multiple-discrete-pocs-over-single-open-poc]], [[ontology-stays-out-of-client-material]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How should outcome values that are not measurable in real time, such as future s"
 slug: how-should-outcome-values-that-are-not-measurable-in-real-time-such-as-f
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:41.748104+00:00"
@@ -33,6 +34,8 @@ An agreed benchmark design showing which outcome categories are evidenced live, 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on how capital growth and future scale-up capacity enter the POC benchmark.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What form of engagement actually restarts a stalled Singapore prospect conversation?
 slug: what-form-of-engagement-actually-restarts-a-stalled-singapore-prospect-c
 created: 2026-10-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:37.278653+00:00"
@@ -32,7 +33,9 @@ Evidence of which re-engagement format produced replies — update pack, video, 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): One recorded case: PAG went quiet on the China project and was recovered through a more senior office in Singapore that offered a local POC, which became the pattern of re-entering via a senior office in another geography and leading with a concrete pilot. The team also concluded outreach must never pause while the pipeline looks full. No comparison of re-engagement formats or reply rates across stalled Singapore accounts exists.
+
+Evidence: [[reopen-stalled-accounts-via-senior-geography]], [[never-pause-outreach-while-the-pipeline-looks-full]]
 
 ## Sources
 

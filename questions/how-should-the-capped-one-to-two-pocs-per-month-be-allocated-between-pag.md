@@ -3,6 +3,7 @@ type: question
 title: "How should the capped one-to-two POCs per month be allocated between PAG, Keppel"
 slug: how-should-the-capped-one-to-two-pocs-per-month-be-allocated-between-pag
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:36.902073+00:00"
@@ -32,7 +33,9 @@ An explicit prioritisation of the Singapore POC slots with the time-to-revenue r
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-01 the Singapore POC portfolio was capped at the four existing POCs (South Point, OUE, PHE, Keppel) plus at most one more. On 2026-09-18 new self-funded Singapore POCs were limited to one, two at a stretch, ranked through a funnel on strategic fit and timing. How PAG fits into that allocation is not recorded.
+
+Evidence: [[cap-singapore-poc-portfolio-at-four]], [[limit-new-singapore-pocs-to-one]], [[apply-strategic-selectivity-to-pocs]]
 
 ## Sources
 

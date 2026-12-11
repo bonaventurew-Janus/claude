@@ -3,6 +3,7 @@ type: question
 title: "Why does Claude not support team or department project sharing, when will it cha"
 slug: why-does-claude-not-support-team-or-department-project-sharing-when-will
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:35.934071+00:00"
@@ -33,6 +34,8 @@ A written answer from Anthropic support on team project sharing and on the licen
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Anthropic's terms or product roadmap on team/department project sharing, and a licensing review of the shared marketing account.
 
 ## Sources
 

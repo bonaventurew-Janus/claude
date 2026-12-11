@@ -3,6 +3,7 @@ type: question
 title: How should the UK pipeline proposals be rewritten to match the new positioning?
 slug: how-should-the-uk-pipeline-proposals-be-rewritten-to-match-the-new-posit
 created: 2026-08-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:31:03.235492+00:00"
@@ -33,6 +34,8 @@ An agreed proposal template or one-pager structure for UK prospects with a named
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a record of the rewritten UK proposals or a decision on their new framing.
 
 ## Sources
 

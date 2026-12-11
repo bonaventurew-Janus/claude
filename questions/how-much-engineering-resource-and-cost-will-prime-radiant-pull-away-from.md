@@ -3,6 +3,7 @@ type: question
 title: How much engineering resource and cost will Prime Radiant pull away from client
 slug: how-much-engineering-resource-and-cost-will-prime-radiant-pull-away-from
 created: 2026-10-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:01:49.626540+00:00"
@@ -32,7 +33,9 @@ A resourcing and cost estimate for Prime Radiant separated from client delivery,
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Prime Radiant was held internal and non-commercial until it delivers certification, BIM and current POC work, with the AI Office told to focus on its mandate rather than new applications (2026-10-07). Still missing: a resourcing and cost estimate separated from client delivery.
+
+Evidence: [[prime-radiant-commercial-only-after-internal-delivery]], [[prime-radiant-not-commercial-until-internal-delivery]]
 
 ## Sources
 

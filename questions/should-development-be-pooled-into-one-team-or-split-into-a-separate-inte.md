@@ -4,6 +4,7 @@ title: "Should development be pooled into one team, or split into a separate int
 slug: should-development-be-pooled-into-one-team-or-split-into-a-separate-inte
 created: 2026-07-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-17T10:44:13.032593+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An org decision from Bonaventure naming the development structure and who each t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The technology org was layered into infrastructure under the CTO, platform under the Chief Platform Officer, then model and apps (2026-07-28), and the stack is being decoupled into independently revenue-generating parts. No decision on a separate internal-usage team versus product team is recorded.
+
+Evidence: [[tech-org-layering-infrastructure-platform-model]], [[decouple-the-tech-stack-into-independent-revenue-lines]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Where is the boundary between Keppel's knowledge and Janus's Prime Radiant IP in"
 slug: where-is-the-boundary-between-keppel-s-knowledge-and-janus-s-prime-radia
 created: 2026-10-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:01:49.626540+00:00"
@@ -32,7 +33,9 @@ An agreed contractual definition of client knowledge versus Janus platform IP, r
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus's position is that platform IP remains Janus's and client material remains the client's, drafted bespoke (2026-09-08), and it refused an NDA that excluded ideas from general discussions (2026-10-08). On 2026-11-16 the NDA route was dropped: roles and IP will be defined in the Keppel service agreement, which Prime Radiant is being used to document. An agreed contractual definition, reusable as standard POC terms, is not yet recorded.
+
+Evidence: [[keppel-ip-boundary-documented-in-contract]], [[janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

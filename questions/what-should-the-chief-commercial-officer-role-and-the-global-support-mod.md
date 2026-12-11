@@ -3,6 +3,7 @@ type: question
 title: What should the Chief Commercial Officer role and the global support model for t
 slug: what-should-the-chief-commercial-officer-role-and-the-global-support-mod
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:26.293735+00:00"
@@ -32,7 +33,9 @@ A written CCO role definition covering scope, the dotted-line relationship with 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Some elements are set. The CCO has two groups, business development and commercial, after the ecosystem-partner group was merged in (2026-05-04). Cross-border key accounts belong to the group and are run by the CCO with the market CEOs, while each market keeps a delivery team (2026-06-16). On 2026-05-18 Janus chose to hire a head of commercial for Singapore rather than a CCO for now. From 2026-08-11 Bonaventure Wong takes the executive chairman role in each market, with a local CEO owning the P&L. Still missing: a written CCO role definition and the list of global support services each market receives.
+
+Evidence: [[combine-commercial-ecosystem-groups]], [[global-key-account-ownership-model]], [[hire-head-of-commercial-singapore]], [[executive-chairman-per-market-operating-model]]
 
 ## Sources
 

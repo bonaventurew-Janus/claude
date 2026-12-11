@@ -3,6 +3,7 @@ type: question
 title: "Which first taxable period should Janus elect, and can it be moved so that incor"
 slug: which-first-taxable-period-should-janus-elect-and-can-it-be-moved-so-tha
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:30.435316+00:00"
@@ -33,6 +34,7 @@ A joint recommendation from EY's accounting advisory and tax teams naming the co
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs EY's joint accounting-advisory and tax recommendation on the commencement year, loss carry-forward treatment and incorporation-expense recharge.
 
 ## Sources
 

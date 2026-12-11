@@ -3,6 +3,7 @@ type: question
 title: "What financial year end should Janus Digital Singapore adopt, and should incorpo"
 slug: what-financial-year-end-should-janus-digital-singapore-adopt-and-should
 created: 2025-12-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:15.991201+00:00"
@@ -33,6 +34,8 @@ A confirmation of the group financial year end and a decision on whether to inco
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs confirmation of the group financial year end and an incorporation-timing decision for Janus Digital Singapore.
 
 ## Sources
 

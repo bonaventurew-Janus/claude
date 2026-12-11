@@ -3,6 +3,7 @@ type: question
 title: Which HRIS and payroll platform should Janus standardise on now that Deel and Pa
 slug: which-hris-and-payroll-platform-should-janus-standardise-on-now-that-dee
 created: 2026-05-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:44:51.134698+00:00"
@@ -33,6 +34,7 @@ A three-way like-for-like RFQ comparison scored on Singapore CPF and tax calcula
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs the three-way like-for-like RFQ comparison and a documented vendor selection decision.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "When does the savings benchmark begin, and how is the baseline measured, for an"
 slug: when-does-the-savings-benchmark-begin-and-how-is-the-baseline-measured-f-2a0a8c
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:56.280165+00:00"
@@ -32,7 +33,9 @@ An agreed benchmarking formula and measurement start point, documented in the ma
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Partly defined. The benchmark is set once the Keppel POC building reaches the Green Mark occupancy threshold (65%; about 50% as of August-September 2026), and savings above it are shared 70/30. The 2026-09-30 OUE meeting described the benchmark as worked out per floor plate and per head at current occupancy. Where an incumbent savings contract exists, the baseline is the incumbent's current performance (2026-06-17), and the share covers operating savings only. The master MSA with per-building SOWs is the agreed vehicle, but no formula or start date has been written into it yet.
+
+Evidence: [[2026-08-27-singapore-investor-pitch-referral-intro]], [[2026-09-30-oue-property-group-ai-platform-pitch]], [[value-share-above-incumbent-savings-baseline]], [[savings-share-applies-to-operating-savings-not-exit-uplift]], [[keppel-master-agreement-plus-per-building-sow]]
 
 ## Sources
 

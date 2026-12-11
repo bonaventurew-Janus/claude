@@ -3,7 +3,7 @@ type: question
 title: "Which garbled person pages are the same person?"
 slug: which-garbled-person-pages-are-the-same-person
 created: 2026-09-23
-updated: 2026-09-23
+updated: 2026-11-26
 status: open
 audience: department
 departments: [office-of-ceo]
@@ -116,3 +116,6 @@ stub-fill, but the existing pages still need de-linking before archiving
   117 fillable stubs after gating
   (was 205 before duplicate gating), 38 ambiguous, 10 generic/room.
 
+## Answer
+
+Triage 2026-11-26: no vault evidence found; needs human confirmation of each probable same-person pair before the merge script is run.

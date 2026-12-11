@@ -3,6 +3,7 @@ type: question
 title: How much should Janus educate clients and investors about its approach before the education itself gives away protectable IP?
 slug: how-much-should-janus-educate-clients-and-investors-about-its-approach-b
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T05:28:38.204451+00:00"
@@ -32,7 +33,9 @@ A disclosure policy agreed with legal: what can be shown at pre-engagement, what
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The structure is set: outbound material is layered by nothing / NDA / consultancy agreement / contract, with legal vetting deciding content per layer (2026-10-07); the ontology is never shown, and Prime Radiant stays internal until commercialised. Still missing: the agreed content of each layer, especially what is shown pre-engagement.
+
+Evidence: [[layered-disclosure-rules-for-client-facing-material]], [[ontology-stays-out-of-client-material]], [[keep-prime-radiant-internal-until-commercialised]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How should the certification cover troubleshooting when the range of ways a step
 slug: how-should-the-certification-cover-troubleshooting-when-the-range-of-way
 created: 2026-06-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:42.604419+00:00"
@@ -32,7 +33,9 @@ A design decision on the troubleshooting layer: retrieval agent over product and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The CTO update reframed the end-state as continuous, telemetry-driven learning: watching how engineers complete tasks on site and feeding top-up learning back, rather than a one-off qualification. Modules are generated from guidelines, so a failed build can simply be restarted. No method for certifying troubleshooting competence has been defined.
+
+Evidence: [[engineer-certification-programme]], [[certification-modules-built-without-storyboards]]
 
 ## Sources
 

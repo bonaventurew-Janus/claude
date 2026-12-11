@@ -3,6 +3,7 @@ type: question
 title: "For non-technical users, should the AI Office hand-hold people through GitHub an"
 slug: for-non-technical-users-should-the-ai-office-hand-hold-people-through-gi
 created: 2026-04-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:00.922086+00:00"
@@ -32,7 +33,9 @@ An explicit operating-model decision plus an access and permission design for th
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The 2026-06-11 decision hides the complexity. Non-technical staff reach the memory system through a sandboxed, containerized agent surfaced in Slack, not Claude Cowork or GitHub directly. Earlier, training beyond basic tool usage was placed outside the AI Office (2026-01-05), which points towards a platform/policy role rather than a consultancy, but that framing is not explicitly settled.
+
+Evidence: [[guard-non-technical-access-behind-containerized-agent]], [[tool-training-sits-outside-the-ai-office]]
 
 ## Sources
 

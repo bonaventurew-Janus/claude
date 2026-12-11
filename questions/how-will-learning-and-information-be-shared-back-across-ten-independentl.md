@@ -3,6 +3,7 @@ type: question
 title: How will learning and information be shared back across ten independently runnin
 slug: how-will-learning-and-information-be-shared-back-across-ten-independentl
 created: 2026-06-04
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:15:36.889119+00:00"
@@ -32,7 +33,9 @@ An architecture decision on cross-jurisdiction federation - what can lawfully mo
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Under the federation-of-models architecture, each market runs its own model with no cross-market raw-data training, while a shared financial and reporting layer aggregates outputs. Internally, departmental Prime Radiant instances share information across each other. How model learning flows back across markets is not specified.
+
+Evidence: [[federation-of-models]], [[federated-departmental-prime-radiant-instances]]
 
 ## Sources
 

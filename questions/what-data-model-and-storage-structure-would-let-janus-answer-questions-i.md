@@ -3,6 +3,7 @@ type: question
 title: What data model and storage structure would let Janus answer questions it has no
 slug: what-data-model-and-storage-structure-would-let-janus-answer-questions-i
 created: 2026-06-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:11.074070+00:00"
@@ -33,6 +34,8 @@ A data architecture brief comparing storage and aggregation options against both
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an architecture decision on the data model and storage structure.
 
 ## Sources
 

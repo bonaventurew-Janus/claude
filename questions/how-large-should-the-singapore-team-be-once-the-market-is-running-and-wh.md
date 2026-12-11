@@ -3,6 +3,7 @@ type: question
 title: "How large should the Singapore team be once the market is running, and what is t"
 slug: how-large-should-the-singapore-team-be-once-the-market-is-running-and-wh
 created: 2025-12-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:15.991201+00:00"
@@ -32,7 +33,9 @@ A staffing plan for the Singapore entity with roles, sequence and cost, framed a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The office was sized for roughly 10-15 people with hot desks (2026-03-05), client-facing roles are hired locally, the PJ delivery team relocates to Singapore from October (2026-09-01), and the Singapore team onboards from January (2026-09-18). Still missing: a role-by-role staffing plan with sequence and cost.
+
+Evidence: [[singapore-office-sized-for-ten-to-fifteen-with-hot-desks]], [[relocate-delivery-team-to-singapore]], [[singapore-hiring-onboards-from-january]]
 
 ## Sources
 

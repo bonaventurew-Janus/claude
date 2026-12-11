@@ -3,6 +3,7 @@ type: question
 title: How is the cost of the Janus install and the associated cabling split between th
 slug: how-is-the-cost-of-the-janus-install-and-the-associated-cabling-split-be
 created: 2026-08-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:29:00.195009+00:00"
@@ -32,7 +33,9 @@ A commercial structure decision - ideally a written owner-operator cost-split po
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): General rules exist: outside POCs the client sources third-party construction, hardware and accessories while Janus publishes compatibility requirements (2026-07-27), and production edge servers are paid for and operated by the client per contract (2026-07-21). For Park Tower, Janus pitches jointly to owner and operator only after the operator is selected. Still missing: the owner-operator cost split and a Janus incremental hardware/cabling spec.
+
+Evidence: [[third-party-construction-and-hardware-out-of-janus-scope]], [[customer-owns-production-edge-cost-and-responsibility]], [[park-tower-engagement-gated-on-operator-selection]]
 
 ## Sources
 

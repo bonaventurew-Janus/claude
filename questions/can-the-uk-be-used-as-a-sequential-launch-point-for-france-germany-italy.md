@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: [reuben-brothers]
+updated: 2026-11-26
 ---
 
 # Can the UK be used as a sequential launch point for France, Germany, Italy and Spain, or does 'Europe' require launching in many countries at once?
@@ -32,7 +33,9 @@ A European rollout plan with sequencing, per-country entity and partner requirem
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Europe is being approached from London but not yet planned country by country. The Reuben Brothers offer was scoped to the UK only (2026-04-13), the market sequence after Singapore runs London, Malaysia, then Spain (2026-08-31), and London is treated as the lighthouse for Europe, with European capital raised and allocated from the UK and a separate firewalled model per European market. No European rollout plan with sequencing, entity requirements or a velocity target is recorded.
+
+Evidence: [[reuben-brothers-uk-only-scope]], [[market-entry-sequence-singapore-london-malaysia-spain]], [[contract-the-equitix-engagement-through-the-uk-entity]], [[uk-lighthouse-poc-at-janus-expense]]
 
 ## Sources
 

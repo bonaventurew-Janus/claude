@@ -3,6 +3,7 @@ type: question
 title: How should certification be structured when the requirements of a single deliver
 slug: how-should-certification-be-structured-when-the-requirements-of-a-single
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.741262+00:00"
@@ -32,7 +33,9 @@ A certification design decision specifying the unit of certification (individual
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Certification is role-based with tiered depth per delivery role: three levels for Solution Delivery Consultant, two for Digitalization Engineer (2026-07-30), with domain knowledge assumed rather than taught. Still missing: individual vs role-team unit, depth tested for supporting disciplines and pass criteria for managing roles.
+
+Evidence: [[certification-depth-per-delivery-role]], [[role-based-certification-over-generic-training]], [[no-domain-training-curated-references-instead]]
 
 ## Sources
 

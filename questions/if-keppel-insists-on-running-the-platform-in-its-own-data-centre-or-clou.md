@@ -3,7 +3,8 @@ type: question
 title: "If Keppel insists on running the platform in its own data centre or cloud, how d"
 slug: if-keppel-insists-on-running-the-platform-in-its-own-data-centre-or-clou
 created: 2026-07-21
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-20T08:11:51.342748+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision on tenancy and hosting models, backed by Jon's note comparing SaaS, s
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus will not offer on-premise or single-tenant deployment; the platform stays multi-tenant with the model held centrally (2026-07-28), and on-prem was made a hard red line in every market on 2026-09-01. Keppel's earlier on-prem ask was established to be a data-sovereignty concern, satisfied by contracting through a Singapore entity and keeping data in country.
+
+Evidence: [[no-on-prem-or-single-tenant-offering]], [[no-on-premise-deployment-red-line]]
 
 ## Sources
 

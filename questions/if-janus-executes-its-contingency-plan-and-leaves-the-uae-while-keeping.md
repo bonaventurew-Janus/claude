@@ -4,6 +4,7 @@ title: If Janus executes its contingency plan and leaves the UAE while keeping t
 slug: if-janus-executes-its-contingency-plan-and-leaves-the-uae-while-keeping
 created: 2026-03-27
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-26T08:27:30.431237+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An EY note on substance loss, exit taxation, and whether a retained but inactive
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The contingency was not executed: on 2026-09-01 the UAE entity was retained and revisited in a year, because the UAE gives a near-zero effective tax rate provided substance is built and OECD substance rules are still unsettled; the company also chose to stay based in Dubai this year. No EY note on exit taxation or whether an inactive free-zone entity keeps qualifying status is in the vault.
+
+Evidence: [[retain-uae-entity-and-revisit-in-a-year]], [[stay-in-dubai-pursue-tech-hub-compromise]], [[start-uae-tax-work-with-free-zone-health-check]]
 
 ## Sources
 

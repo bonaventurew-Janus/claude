@@ -4,6 +4,7 @@ title: Is the human-in-the-loop step between AI advisory and execution at CBRE a
 slug: is-the-human-in-the-loop-step-between-ai-advisory-and-execution-at-cbre
 created: 2026-10-07
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-16T10:18:04.683396+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A direct answer from CBRE's facilities-management side on the autonomy level of 
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a direct answer from CBRE's FM side (and JLL) on platform autonomy and any UK regulatory restriction.
 
 ## Sources
 

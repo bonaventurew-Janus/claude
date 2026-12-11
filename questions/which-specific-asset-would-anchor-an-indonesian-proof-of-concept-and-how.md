@@ -3,6 +3,7 @@ type: question
 title: "Which specific asset would anchor an Indonesian proof of concept, and how would"
 slug: which-specific-asset-would-anchor-an-indonesian-proof-of-concept-and-how
 created: 2026-08-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:17:21.174450+00:00"
@@ -32,7 +33,9 @@ A named candidate asset with its operator and owner, plus the intended participa
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-12 Janus decided to prove delivery with OUE in Singapore before entering any partnership with Lippo for Indonesia, and Lippo had already been ruled out as a partner (client only). No Indonesian anchor asset, operator or local-investor participation structure is named.
+
+Evidence: [[prove-with-oue-before-indonesia-partnership]], [[lippo-group-client-not-partner]], [[drop-riady-lippo-as-indonesia-partner]]
 
 ## Sources
 

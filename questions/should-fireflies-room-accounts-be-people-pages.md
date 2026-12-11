@@ -3,7 +3,7 @@ type: question
 title: Should Fireflies room accounts be people pages?
 slug: should-fireflies-room-accounts-be-people-pages
 created: 2026-09-16
-updated: 2026-09-16
+updated: 2026-11-26
 audience: department
 captured_by: bonaventure-wong
 status: open
@@ -57,3 +57,10 @@ meeting is unreliable, and every meeting parser flags it as an open question.
 Excluded from the 2026-09-16 stub-fill slice pending this ruling. No pages were
 retyped, merged or deleted. Local operational detail in
 `review/identity-room-accounts-2026-09-16.md`.
+
+## Answer
+
+Partial (2026-11-26): Room accounts currently exist as low-confidence type: person stubs (e.g. jdg-cr02, aliased to the Dubai room), and the 2026-10-19 decision stops recording on room accounts so they stop being attributed as speakers. No curator decision on whether they should remain people pages or move to another type is recorded.
+
+Evidence: [[jdg-cr02]], [[stop-recording-meetings-on-the-room-account]]
+

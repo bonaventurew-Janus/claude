@@ -3,6 +3,7 @@ type: question
 title: How should responsibility be divided between the Janus global office and the Sin
 slug: how-should-responsibility-be-divided-between-the-janus-global-office-and
 created: 2026-05-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:00:11.544179+00:00"
@@ -32,7 +33,9 @@ A written operating-model split per function (owner, global vs market) feeding i
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-05-18 the team decided to model the Singapore office as a department-level function. It draws on centralised global knowledge and builds local knowledge that connects back. Admin stays centralised globally. No page sets out the split of responsibilities between the global office and the Singapore CBO.
+
+Evidence: [[singapore-as-department-function]], [[centralised-global-admin-no-local-back-office]], [[hire-head-of-commercial-singapore]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-10-it-ops-onboarding-payments-device-security]
 related: []
+updated: 2026-11-26
 ---
 
 # Can the fixed monthly M365 licence charge be set up as a standing recurring bank payment instead of a manual approval every month?
@@ -33,6 +34,8 @@ A finance decision from Ann on whether the bank supports a standing instruction 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a finance decision on a standing bank instruction or annual commitment for the M365 vendor, with the payment path documented.
 
 ## Sources
 

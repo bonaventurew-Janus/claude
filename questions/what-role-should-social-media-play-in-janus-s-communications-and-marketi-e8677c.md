@@ -3,6 +3,7 @@ type: question
 title: "What role should social media play in Janus's communications and marketing mix,"
 slug: what-role-should-social-media-play-in-janus-s-communications-and-marketi-e8677c
 created: 2026-03-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:24:11.247206+00:00"
@@ -32,7 +33,9 @@ A channel strategy in the CMO strategic brief naming which platforms carry which
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No channel strategy has been written, but pieces exist. Marketing runs centrally, with the CMO deciding on in-market presence (2026-03-12). A founder-led video series was started for the website and social media (2026-06-10), along with an anonymised first-deployment case study for LinkedIn and the website. A 2026-09-01 lesson records that enterprise leads come from the founders' networks, not LinkedIn outbound, so marketing supplies collateral rather than leads. Still missing: a platform-by-message plan with owners and measurement.
+
+Evidence: [[keep-marketing-central-with-pr-on-the-ground-cmo-to-settle]], [[video-content-series-start-with-bonaventure]], [[anonymous-case-study-wonder]], [[marketing-supplies-ammunition-not-leads]]
 
 ## Sources
 

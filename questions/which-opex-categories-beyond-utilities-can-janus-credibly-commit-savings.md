@@ -3,6 +3,7 @@ type: question
 title: Which OpEx categories beyond utilities can Janus credibly commit savings against
 slug: which-opex-categories-beyond-utilities-can-janus-credibly-commit-savings
 created: 2026-04-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:12.182513+00:00"
@@ -32,7 +33,9 @@ A line-by-line decomposition of the OpEx baseline into addressable and non-addre
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): For Round Hill's Fairfax asset, near-term modelling was scoped on 2026-06-10 to OPEX reduction and energy savings, because the rent and renewal levers have no headroom. Still missing: a line-by-line OPEX decomposition into addressable and non-addressable categories with a defensible reduction rate per category beyond utilities.
+
+Evidence: [[fairfax-near-term-modelling-scoped-to-opex-and-energy]]
 
 ## Sources
 

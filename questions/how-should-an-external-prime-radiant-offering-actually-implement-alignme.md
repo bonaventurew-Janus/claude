@@ -3,6 +3,7 @@ type: question
 title: "How should an external Prime Radiant offering actually implement alignment with each enterprise customer's data classification framework?"
 slug: how-should-an-external-prime-radiant-offering-actually-implement-alignme
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T08:21:14.257963+00:00"
@@ -32,7 +33,9 @@ A written design covering ingestion-time labelling, field-level classification m
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The principle is decided: an external offering maps to each customer's existing classification framework and leaves classification responsibility with the customer (2026-11-10). The decision itself records that the implementation design does not yet exist.
+
+Evidence: [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

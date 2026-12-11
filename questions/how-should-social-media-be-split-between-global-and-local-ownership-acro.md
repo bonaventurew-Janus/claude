@@ -3,6 +3,7 @@ type: question
 title: How should social media be split between global and local ownership across the 1
 slug: how-should-social-media-be-split-between-global-and-local-ownership-acro
 created: 2026-04-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:20:20.654461+00:00"
@@ -33,6 +34,8 @@ A social operating model defining global versus local channels, ownership per ma
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a marketing decision naming global versus local owners for each social channel per market.
 
 ## Sources
 

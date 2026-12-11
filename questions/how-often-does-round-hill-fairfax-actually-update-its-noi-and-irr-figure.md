@@ -3,6 +3,7 @@ type: question
 title: How often does Round Hill / Fairfax actually update its NOI and IRR figures?
 slug: how-often-does-round-hill-fairfax-actually-update-its-noi-and-irr-figure
 created: 2026-06-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:04.168844+00:00"
@@ -33,6 +34,8 @@ A stated reporting cadence from the client's portfolio manager, ideally with the
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a stated NOI/IRR reporting cadence from Round Hill's portfolio manager.
 
 ## Sources
 

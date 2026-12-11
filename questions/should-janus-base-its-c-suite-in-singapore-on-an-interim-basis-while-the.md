@@ -3,7 +3,8 @@ type: question
 title: Should Janus base its C-suite in Singapore on an interim basis while the regiona
 slug: should-janus-base-its-c-suite-in-singapore-on-an-interim-basis-while-the
 created: 2026-03-12
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-26T13:24:11.248019+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A leadership location decision with a trigger and review date, confirmed by the 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No for now. Singapore was set as the continuity base if the UAE worsened (2026-03-01), but on 2026-09-15 the company chose to stay based in Dubai this year and pursue a tech hub as the fallback; instead the PJ delivery team moves to Singapore from October to run POCs.
+
+Evidence: [[stay-in-dubai-pursue-tech-hub-compromise]], [[relocate-delivery-team-to-singapore]], [[singapore-as-crisis-continuity-base]]
 
 ## Sources
 

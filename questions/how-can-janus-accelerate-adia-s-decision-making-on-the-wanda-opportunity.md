@@ -3,6 +3,7 @@ type: question
 title: "How can Janus accelerate ADIA's decision-making on the Wanda opportunity when th"
 slug: how-can-janus-accelerate-adia-s-decision-making-on-the-wanda-opportunity
 created: 2026-06-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:53.723709+00:00"
@@ -32,7 +33,9 @@ An agreed ADIA engagement strategy with a named route and owner, following the o
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): After this question, the Wanda engagement moved to running through PAG and Wanda Commercial management. On 2026-07-07 a management-led discovery plus a single-mall pilot was agreed, timed to PAG's own AI strategy window, so that one demonstrable asset result builds conviction. Nothing records ADIA's decision process being accelerated directly.
+
+Evidence: [[wanda-single-mall-poc-before-portfolio-rollout]]
 
 ## Sources
 

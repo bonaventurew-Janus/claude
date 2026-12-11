@@ -3,6 +3,7 @@ type: question
 title: Should the small deterministic traditional software team be built in lower-tier
 slug: should-the-small-deterministic-traditional-software-team-be-built-in-low
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:17.446931+00:00"
@@ -32,7 +33,9 @@ A decision weighing talent supply against customer and data-security sensitivity
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): R&D was centralised in Dubai rather than China, with the maintenance team's location left open at the time. Later, new engineering hires were directed to a Thailand hub at local rates. No record settles where the deterministic maintenance team specifically sits.
+
+Evidence: [[centralise-rnd-in-dubai-not-abu-dhabi-or-china]], [[thailand-as-engineering-hiring-hub]], [[new-technical-headcount-outside-dubai]]
 
 ## Sources
 

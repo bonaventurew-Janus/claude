@@ -3,6 +3,7 @@ type: question
 title: How long does a full installation and connection rollout take for a property at
 slug: how-long-does-a-full-installation-and-connection-rollout-take-for-a-prop-bf1b7d
 created: 2026-02-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:21.042930+00:00"
@@ -32,7 +33,9 @@ An installation timeline benchmark per property from the Rixos deployment, expre
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Collateral now says deployment takes as little as 14 days, typically a month for a modern building, longer for a legacy building without BIM; internally the roadmap is 30-32 working days and realistic delivery two to three months (2026-09-02). Still missing: a Rixos-sourced per-property benchmark in weeks per N connections and a train-the-trainer ramp estimate.
+
+Evidence: [[poc-deployment-timeline-language]]
 
 ## Sources
 

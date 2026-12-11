@@ -3,6 +3,7 @@ type: question
 title: What is Johnson Controls offering Keppel that caused the POC to be extended inst
 slug: what-is-johnson-controls-offering-keppel-that-caused-the-poc-to-be-exten
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:28.163038+00:00"
@@ -32,7 +33,9 @@ A competitive comparison of Johnson Controls' offer and feature set against the 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The extension request was tied to Keppel's Green Mark application needing occupancy it had not reached (about 80 percent), plus a planned benchmark in which Janus and Johnson Controls would alternate device control; Janus countered rather than agreed. Johnson Controls' actual offer and feature set on this account are not documented, and the POC lapsed on 31 July 2026.
+
+Evidence: [[keppel-poc-extension-counter-not-commit]], [[johnson-controls]], [[2026-07-27 - Week 31]]
 
 ## Sources
 

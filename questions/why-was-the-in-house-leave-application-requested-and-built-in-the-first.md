@@ -3,6 +3,7 @@ type: question
 title: "Why was the in-house leave application requested and built in the first place, a"
 slug: why-was-the-in-house-leave-application-requested-and-built-in-the-first
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:58.316188+00:00"
@@ -32,7 +33,9 @@ A traced origin of the request from HR and the AI office, plus a statement of th
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The outcome is recorded but not the origin: the app was built by the AI office without IT ever being consulted, HR had been blocked on leave tracking for a long time, and on 2026-06-17 it was dropped for a Slack marketplace tracker, with a new rule that software requests route through IT-Ops before any build. Still missing: who requested the app and what business requirement they stated.
+
+Evidence: [[retire-inhouse-leave-app-for-slack-marketplace]], [[it-signoff-gate-for-internal-software-builds]], [[it-signoff-before-internal-software-builds]]
 
 ## Sources
 

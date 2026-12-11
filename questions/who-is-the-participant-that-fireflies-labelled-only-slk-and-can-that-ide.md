@@ -3,6 +3,7 @@ type: question
 title: "Who is the participant that Fireflies labelled only 'SLK', and can that identity"
 slug: who-is-the-participant-that-fireflies-labelled-only-slk-and-can-that-ide
 created: 2025-12-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:14.609788+00:00"
@@ -33,6 +34,8 @@ Owner confirmation of the person behind 'SLK' plus a corrected speaker label in 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs owner confirmation of the person behind 'SLK' plus a corrected Fireflies label.
 
 ## Sources
 

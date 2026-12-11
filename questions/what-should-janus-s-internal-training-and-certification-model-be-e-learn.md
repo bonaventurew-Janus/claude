@@ -3,6 +3,7 @@ type: question
 title: "What should Janus's internal training and certification model be — e-learning or"
 slug: what-should-janus-s-internal-training-and-certification-model-be-e-learn
 created: 2026-02-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:21.042930+00:00"
@@ -32,7 +33,9 @@ A decision on training format and a certification design brief covering per-mark
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Most of the design is now set. Dubai builds one global programme, with a head of training per market and train-the-trainer into client teams; e-learning is offered where markets want it, plus virtual machines for hands-on work (2026-04-01). Branding is 'certification', not training. Content is persona-led (PM, IT, Digitalization Engineer, Solution Delivery Consultant) with sequential certification types per delivery stage, three levels for SDC and two for DE. Delivery runs through the single Janus portal. Singapore is the mandatory pilot, and rollout goes trial, then pilot, then production. Not yet recorded: a certificate definition and any gamification design.
+
+Evidence: [[per-market-head-of-training-global-programme]], [[persona-led-certification-not-generic-modules]], [[sequential-certification-types-by-delivery-stage]], [[certification-depth-per-delivery-role]], [[learning-delivered-through-single-janus-portal]], [[certification-mandatory-singapore-pilot]], [[certification-rollout-trial-pilot-production]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How far below the C-suite should the company-wide equity allocation trickle down
 slug: how-far-below-the-c-suite-should-the-company-wide-equity-allocation-tric
 created: 2026-08-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:32:19.125218+00:00"
@@ -32,7 +33,9 @@ A policy decision naming the eligibility boundary (seniority and tenure), the si
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The equity mechanics are partly set: options will be issued from a separate pre-allocated ESOP vehicle (2026-07-10), country cap tables reserve roughly 5% for a local ESOP, and local options carry a one-year cliff. Still missing: the eligibility boundary (seniority and tenure), the overall pool size and the trigger milestone.
+
+Evidence: [[esop-held-in-separate-pre-allocated-vehicle]], [[country-entity-cap-table-allocation]], [[one-year-cliff-on-local-stock-options]]
 
 ## Sources
 

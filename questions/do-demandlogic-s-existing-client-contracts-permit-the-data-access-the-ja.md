@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-22-meet-great-janus-digital-uk]
 related: [demandlogic]
+updated: 2026-11-26
 ---
 
 # Do DemandLogic's existing client contracts permit the data access the Janus model needs?
@@ -33,6 +34,8 @@ A contract review of DemandLogic's standard client terms covering data ownership
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a contract review of DemandLogic's standard client terms on data ownership, change-of-control assignment and secondary use.
 
 ## Sources
 

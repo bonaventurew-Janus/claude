@@ -3,6 +3,7 @@ type: question
 title: "What should Janus call its data-integrity guarantee — is 'audit grade' the right"
 slug: what-should-janus-call-its-data-integrity-guarantee-is-audit-grade-the-r
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:13.032593+00:00"
@@ -32,7 +33,9 @@ An agreed positioning term with a written definition of what is and is not being
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): 'Audit-grade' is already used in Janus positioning, for example 'operating data turned into audit-grade NOI' on the Singapore entity page, and a lesson treats audit-grade, verifiable data as the core value proposition. No decision ratifies the term, and no written definition of what is guaranteed or legal and compliance sign-off is recorded.
+
+Evidence: [[janus-digital-singapore]], [[reconcile-proof-points-against-live-asset-data]]
 
 ## Sources
 

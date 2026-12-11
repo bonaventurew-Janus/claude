@@ -3,6 +3,7 @@ type: question
 title: "Which strategic partners should the company select in each market, given that th"
 slug: which-strategic-partners-should-the-company-select-in-each-market-given
 created: 2026-02-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:16:40.740147+00:00"
@@ -32,7 +33,9 @@ A documented partner-selection standard applied per market, naming the target pr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records individual partner calls rather than a standard: Lippo is a client not a partner, Riady/Lippo was dropped for Indonesia, each country entity was planned around a single family office taking about 10%, and Endura is to source family investors from target markets. A documented partner-selection standard with diligence and an approved counterparty per market entity is still missing.
+
+Evidence: [[lippo-group-client-not-partner]], [[drop-riady-lippo-as-indonesia-partner]], [[family-office-franchise-market-entry-model]], [[endura-family-pool-over-large-raise]]
 
 ## Sources
 

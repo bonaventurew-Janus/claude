@@ -4,6 +4,7 @@ title: "Is Janus allowed to host UAE-based employees' Prime Radiant data on an A
 slug: is-janus-allowed-to-host-uae-based-employees-prime-radiant-data-on-an-aw
 created: 2026-10-27
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-06T05:33:32.985791+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A written legal opinion on UAE data residency and employee data, covering cross-
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a written legal opinion on UAE employee-data residency and cross-border hosting in an AWS Singapore region.
 
 ## Sources
 

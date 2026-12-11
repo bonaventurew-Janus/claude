@@ -3,6 +3,7 @@ type: question
 title: Will the incumbent build-own-operate chiller contractor permit a third-party pla
 slug: will-the-incumbent-build-own-operate-chiller-contractor-permit-a-third-p
 created: 2026-06-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:23.348389+00:00"
@@ -33,6 +34,8 @@ A position from the contractor after Jonathan's approach, ideally confirmed in a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the contractor's response to the joint Janus and Starhill approach, and its data-access terms.
 
 ## Sources
 

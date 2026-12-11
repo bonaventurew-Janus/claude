@@ -3,6 +3,7 @@ type: question
 title: What evaluation and sandbox process should IT run before onboarding a new produc
 slug: what-evaluation-and-sandbox-process-should-it-run-before-onboarding-a-ne
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:58.314423+00:00"
@@ -32,7 +33,9 @@ A written evaluation checklist and sandbox setup inside the new software adoptio
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The AI Office sandboxes and evaluates tools on behalf of the company, new AI tool proposals go through the internal AI hub and the AI Office evaluation, and software requests route through IT-Ops sign-off before the AI Office builds anything. No written evaluation checklist or sandbox setup inside the software adoption process is recorded.
+
+Evidence: [[ai-tool-selection-centralised-in-ai-office]], [[ai-tool-proposals-through-ai-office-evaluation]], [[it-signoff-gate-for-internal-software-builds]]
 
 ## Sources
 

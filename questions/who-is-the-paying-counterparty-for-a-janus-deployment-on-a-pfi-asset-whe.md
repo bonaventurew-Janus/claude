@@ -3,6 +3,7 @@ type: question
 title: Who is the paying counterparty for a Janus deployment on a PFI asset where the public-sector client holds the utility risk?
 slug: who-is-the-paying-counterparty-for-a-janus-deployment-on-a-pfi-asset-whe
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-17T08:19:49.973368+00:00"
@@ -32,7 +33,9 @@ A go-to-market decision for UK PPP and PFI assets naming the contracting counter
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The vault records that on most Equitix PPP/PFI assets the public-sector counterparty carries utility risk, so the savings buyer is whoever holds that risk, and the first POC is Janus-funded and entered through the facilities-management contractor, contracted via the UK entity. The paying counterparty per structure is still listed as open on the project page.
+
+Evidence: [[ppp-utility-risk-determines-the-savings-buyer]], [[equitix-uk-social-infrastructure-poc]]
 
 ## Sources
 

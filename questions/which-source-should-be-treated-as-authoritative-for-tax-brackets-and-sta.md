@@ -3,6 +3,7 @@ type: question
 title: Which source should be treated as authoritative for tax brackets and statutory d
 slug: which-source-should-be-treated-as-authoritative-for-tax-brackets-and-sta
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:49.146797+00:00"
@@ -32,7 +33,9 @@ A written source policy per country plus a named HR/finance owner who blesses ea
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-31 the team decided that dynamically fetched country tax brackets will not be trusted on source-reliability scoring alone; a local accounting firm reviews and blesses the version payroll runs against. A written per-country source policy and a named HR/finance owner are still missing.
+
+Evidence: [[multi-source-tax-data-with-third-party-validation]]
 
 ## Sources
 

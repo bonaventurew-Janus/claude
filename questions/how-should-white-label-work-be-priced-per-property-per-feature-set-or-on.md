@@ -3,6 +3,7 @@ type: question
 title: "How should white-label work be priced - per property, per feature set, or on the"
 slug: how-should-white-label-work-be-priced-per-property-per-feature-set-or-on
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:18.768160+00:00"
@@ -32,7 +33,9 @@ A pricing model document per buyer archetype and market, backed by the CFO's fin
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Later decisions price white-label and platform work on value rather than features. The asset owner or partner keeps 70% and Janus takes 30% of the value created, plus a cost-recovery fee of about USD 10,000 per month per ~40-floor building. Keppel's white-label deal is a 70/30 net split. Per-market calibration is not set.
+
+Evidence: [[outcome-based-revenue-split-with-asset-owners]], [[keppel-white-label-partnership-70-30]], [[white-label-programme-as-primary-go-to-market]]
 
 ## Sources
 

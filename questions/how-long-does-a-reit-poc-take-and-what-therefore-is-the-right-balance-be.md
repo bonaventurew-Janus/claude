@@ -3,6 +3,7 @@ type: question
 title: "How long does a REIT POC take, and what therefore is the right balance between c"
 slug: how-long-does-a-reit-poc-take-and-what-therefore-is-the-right-balance-be
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:41.746485+00:00"
@@ -32,7 +33,9 @@ Measured POC cycle time from the Star Hill and Bitdeer engagements, converted in
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): POC length is now fixed at three to six months, set in the proposal (2026-09-02), and certification is sequenced after the POC. Still missing: measured cycle times from Starhill/Bitdeer converted into a staffing and certification model per market.
+
+Evidence: [[poc-duration-capped-three-to-six-months]], [[poc-then-certification-sequence]]
 
 ## Sources
 

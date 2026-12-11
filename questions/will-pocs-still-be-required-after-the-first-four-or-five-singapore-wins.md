@@ -3,6 +3,7 @@ type: question
 title: "Will POCs still be required after the first four or five Singapore wins, once Ja"
 slug: will-pocs-still-be-required-after-the-first-four-or-five-singapore-wins
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:53.737843+00:00"
@@ -32,7 +33,9 @@ Evidence from the first four or five Singapore POCs on whether prospects accepte
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The regional rule is set: Singapore is the POC market for Asia and London for its region, and group customers headquartered elsewhere do a POC on a Singapore or London asset and then roll out without a local POC (2026-10-20). New prospects are waitlisted unless they fund their own POC (2026-11-16). Still missing: whether Singapore clients themselves can skip a POC once enough local wins exist.
+
+Evidence: [[singapore-and-london-as-regional-poc-hubs]], [[waitlist-new-poc-prospects-unless-paid]]
 
 ## Sources
 

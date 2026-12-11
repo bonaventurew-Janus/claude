@@ -3,6 +3,7 @@ type: question
 title: "What commercial model should the knowledge platform take - SaaS, outcome-based,"
 slug: what-commercial-model-should-the-knowledge-platform-take-saas-outcome-ba
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:47.082867+00:00"
@@ -32,7 +33,9 @@ A pricing and packaging decision naming the model, supported by a commercial bri
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Prime Radiant will be an add-on knowledge bank connecting to existing AI platforms rather than a standalone app, and will not go commercial until it has delivered internally. The pricing model is not decided.
+
+Evidence: [[prime-radiant-as-add-on-to-ai-platforms]], [[prime-radiant-commercial-only-after-internal-delivery]]
 
 ## Sources
 

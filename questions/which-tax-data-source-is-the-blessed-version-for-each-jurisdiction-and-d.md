@@ -3,6 +3,7 @@ type: question
 title: "Which tax data source is the blessed version for each jurisdiction, and does HR"
 slug: which-tax-data-source-is-the-blessed-version-for-each-jurisdiction-and-d
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:36.897371+00:00"
@@ -32,7 +33,9 @@ A named authoritative source per jurisdiction, a named owner between HR and Fina
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-31 the team decided a local accounting firm will review and bless the tax-bracket version payroll runs against, rather than trusting source-reliability scoring alone. The named source per jurisdiction, the HR-versus-Finance owner and the engaged firm are not recorded.
+
+Evidence: [[multi-source-tax-data-with-third-party-validation]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Where does the Chinese wall for financial data sit when UK and portfolio-scale w
 slug: where-does-the-chinese-wall-for-financial-data-sit-when-uk-and-portfolio
 created: 2026-07-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-22T08:15:48.081731+00:00"
@@ -32,7 +33,9 @@ An architecture and compliance position naming which data crosses to the sister 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The principle that Janus keeps the financial layer is set. Persagy is fixed as the operating data layer and Janus as the financial layer above it (2026-05-20). In China portfolio work Janus holds the prime contract and owns the financial data flowing up, while the sister company subcontracts operations (2026-07-10). All Persagy questions route through a PJ clean room. Still missing: for UK and portfolio-scale work, which data crosses to the sister company, which licence or certification covers it, and who enforces the separation.
+
+Evidence: [[persagy-operating-layer-janus-financial-layer]], [[china-portfolio-prime-contract-and-financial-data-ownership]], [[persagy-clean-room-question-routing]], [[phased-separation-from-offshore-dev-partner]]
 
 ## Sources
 

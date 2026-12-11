@@ -3,6 +3,7 @@ type: question
 title: "How will HR onboarding and employment contracts work for the Singapore office, g"
 slug: how-will-hr-onboarding-and-employment-contracts-work-for-the-singapore-o
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:11.187087+00:00"
@@ -32,7 +33,9 @@ A documented Singapore HR and facilities onboarding process naming the signing e
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): From 2026-07-28, payroll stays in the single Janus Global account and every employee worldwide is treated as a Global employee. Each local entity is settled by monthly intercompany invoice. CPF contributions in Singapore are handled through the CPF portal. How local Singapore employment contracts replace the UAE arrangement is not recorded.
+
+Evidence: [[global-pays-all-with-monthly-intercompany-invoicing]], [[cpf]]
 
 ## Sources
 

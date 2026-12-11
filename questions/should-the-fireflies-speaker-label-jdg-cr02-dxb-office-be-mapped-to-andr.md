@@ -3,6 +3,7 @@ type: question
 title: "Should the Fireflies speaker label 'jdg-cr02 DXB Office' be mapped to Andrew Soa"
 slug: should-the-fireflies-speaker-label-jdg-cr02-dxb-office-be-mapped-to-andr
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:42.082465+00:00"
@@ -32,7 +33,9 @@ Owner confirmation that jdg-cr02@janusd.com is a room account used by Andrew Soa
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No blanket mapping of 'jdg-cr02 DXB Office' to Andrew Soane was adopted. The vault lesson is that room-account recordings collapse speaker identity, so attribution must be corroborated per meeting. On 2026-10-19 Janus decided to stop recording on the room account and to tag speakers. This meeting's attribution still rests on the sign-off and attendee email.
+
+Evidence: [[room-account-recordings-collapse-speaker-identity]], [[stop-recording-meetings-on-the-room-account]]
 
 ## Sources
 

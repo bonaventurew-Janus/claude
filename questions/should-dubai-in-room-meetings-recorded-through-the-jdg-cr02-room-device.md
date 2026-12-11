@@ -3,7 +3,8 @@ type: question
 title: Should Dubai in-room meetings recorded through the jdg-cr02 room device be recon
 slug: should-dubai-in-room-meetings-recorded-through-the-jdg-cr02-room-device
 created: 2026-04-08
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-26T08:27:36.846121+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An IT-Ops decision with a named owner on room-device capture: either per-partici
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. On 2026-10-19 the rule became that meetings are recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards, because a room account stamps all participants with one identity that cannot be separated later.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[multi-source-corroboration-sets-task-confidence]]
 
 ## Sources
 

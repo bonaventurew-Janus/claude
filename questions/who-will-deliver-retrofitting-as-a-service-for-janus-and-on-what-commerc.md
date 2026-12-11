@@ -3,6 +3,7 @@ type: question
 title: "Who will deliver retrofitting as a service for Janus, and on what commercial ter"
 slug: who-will-deliver-retrofitting-as-a-service-for-janus-and-on-what-commerc
 created: 2026-08-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:28.565620+00:00"
@@ -32,7 +33,9 @@ A vendor comparison and a partnership decision naming the retrofit partner, the 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-09-02, POC proposals include retrofit recommendations where needed, but Janus does not perform retrofit work itself; delivery is outsourced to third parties or quoted separately at cost. Still missing: a named retrofit-as-a-service partner and its commercial terms.
+
+Evidence: [[retrofit-delivery-outside-poc-scope]]
 
 ## Sources
 

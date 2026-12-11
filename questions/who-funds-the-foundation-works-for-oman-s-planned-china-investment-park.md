@@ -3,6 +3,7 @@ type: question
 title: "Who funds the foundation works for Oman's planned China investment park?"
 slug: who-funds-the-foundation-works-for-oman-s-planned-china-investment-park
 created: 2026-11-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-05T08:20:59.059129+00:00"
@@ -33,6 +34,8 @@ Confirmation of a named funding source or structure for the park, whether sovere
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a named funding source or structure for the park.
 
 ## Sources
 

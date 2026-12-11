@@ -3,6 +3,7 @@ type: question
 title: "How should the Janus brand be built for AI agents, which consume information rat"
 slug: how-should-the-janus-brand-be-built-for-ai-agents-which-consume-informat
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:08.649422+00:00"
@@ -33,6 +34,8 @@ A brief or position on agent-readable brand and content architecture, ideally sc
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a brand or marketing decision on agent-readable brand assets.
 
 ## Sources
 

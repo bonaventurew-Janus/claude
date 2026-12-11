@@ -3,6 +3,7 @@ type: question
 title: How repeatable versus bespoke is the Janus proposition across different site typ
 slug: how-repeatable-versus-bespoke-is-the-janus-proposition-across-different
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:26.277726+00:00"
@@ -33,6 +34,8 @@ A per-vertical assessment of what proportion of a deployment is standard platfor
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a per-vertical comparison of standard platform versus bespoke engineering across existing deployments.
 
 ## Sources
 

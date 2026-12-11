@@ -3,6 +3,7 @@ type: question
 title: "Will CBRE engage with an outcome-based platform deal that carries no upfront cost and splits the upside 70/30 in CBRE's favour?"
 slug: will-cbre-engage-with-an-outcome-based-platform-deal-that-carries-no-upf
 created: 2026-10-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T13:19:37.490484+00:00"
@@ -32,7 +33,9 @@ A commercial response from Sarah Shaw's team, or a pilot scope or term sheet nam
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-10-16 the two sides settled that the platform will be assessed by Sarah Shaw's ESG and smart-buildings function rather than the Building Operations division that took the meeting. Still missing: that function's response to the 70/30, no-upfront-cost structure.
+
+Evidence: [[cbre-opportunity-sits-with-the-smart-buildings-function]], [[2026-10-16-cbre-building-operations-platform-pitch]]
 
 ## Sources
 

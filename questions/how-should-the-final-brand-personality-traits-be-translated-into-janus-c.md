@@ -3,6 +3,7 @@ type: question
 title: "How should the final brand personality traits be translated into Janus culture,"
 slug: how-should-the-final-brand-personality-traits-be-translated-into-janus-c
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:08.651420+00:00"
@@ -33,6 +34,8 @@ An HR-owned mapping from the final personality traits to behaviours and performa
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a follow-up decision or process page translating the brand personality words into culture, behaviours and performance frameworks (currently only an open action).
 
 ## Sources
 

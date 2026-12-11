@@ -3,6 +3,7 @@ type: question
 title: "Which exportable whiteboard or capture device should Janus standardise on, and i"
 slug: which-exportable-whiteboard-or-capture-device-should-janus-standardise-o
 created: 2026-06-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:06.883529+00:00"
@@ -32,7 +33,9 @@ A short device comparison covering capture and export capability, price and per-
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-24 conference-room video hardware was standardised on Logitech (about 13,000 against 30,000 to 35,000 for Microsoft units, with international availability a factor). No exportable whiteboard or capture device has been chosen.
+
+Evidence: [[standardise-conference-room-av-on-logitech]], [[two-permanent-singapore-offices-over-coworking-credits]]
 
 ## Sources
 

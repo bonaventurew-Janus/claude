@@ -3,7 +3,8 @@ type: question
 title: "What should the Keppel pricing model become after the POC: a monthly feature subscription or a share of Keppel's performance fees?"
 slug: what-should-the-keppel-pricing-model-become-after-the-poc-a-monthly-feat
 created: 2026-01-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-11-06T08:25:43.506608+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A pricing decision backed by an analysis of Keppel's management-fee economics an
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: A share of performance, not a monthly feature subscription. Keppel is engaged as a commercial partnership on roughly a 70/30 net-profit split in Keppel's favour, with the platform fronted as Keppel's and powered by Janus (2026-07-27). It is structured as one master MSA plus a SOW per building, entity, fund or REIT (2026-07-13), and savings are shared once the Green Mark benchmark is set. In November the service agreement (MSA plus SOW) became the vehicle, with Keppel taking 70% of the commercial upside.
+
+Evidence: [[keppel-commercial-joint-venture-70-30]], [[keppel-white-label-partnership-70-30]], [[keppel-master-agreement-plus-per-building-sow]], [[accept-keppel-three-asks-for-persegi-handover]]
 
 ## Sources
 

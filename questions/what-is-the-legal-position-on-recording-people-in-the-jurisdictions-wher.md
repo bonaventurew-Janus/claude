@@ -3,6 +3,7 @@ type: question
 title: What is the legal position on recording people in the jurisdictions where Janus
 slug: what-is-the-legal-position-on-recording-people-in-the-jurisdictions-wher
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:09.206553+00:00"
@@ -33,6 +34,8 @@ A legal opinion or recording policy per operating jurisdiction, with a standard 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a legal opinion or recording policy per operating jurisdiction with a consent procedure; the vault only records data-residency requirements for recorders.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What exit figure and payment terms will The Executive Centre accept for the unoc
 slug: what-exit-figure-and-payment-terms-will-the-executive-centre-accept-for
 created: 2026-08-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:27:53.090044+00:00"
@@ -32,7 +33,9 @@ A written settlement proposal from the landlord naming a total figure, an instal
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): At the 2026-08-12 meeting the landlord's counsel said the landlord could not accept a reduced payment and proposed setting the USD 122,000 deposit question aside to start with monthly rent instalments; the recording broke off before commercial terms. No written settlement figure, schedule or deposit treatment is recorded.
+
+Evidence: [[dubai-office-lease-exit]], [[dubai-office-lease-exit-posture]], [[terminate-executive-centre-contract]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Which market and which seat does Jake Wimbush fit — a client-facing investor-rel
 slug: which-market-and-which-seat-does-jake-wimbush-fit-a-client-facing-invest
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:16:59.711780+00:00"
@@ -32,7 +33,9 @@ A confirmation from the Singapore CEO on whether an IR/commercial seat exists an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No outcome for Jake Wimbush is recorded after the 2026-06-25 call. On 2026-09-01 Joyce Woo was moved to investor relations (holding the Singapore role until a separate Singapore CEO starts), which bears on whether a separate Singapore IR seat exists. Still missing: confirmation of a seat for Jake or a decision to hold him for the UK desk.
+
+Evidence: [[joyce-woo-moves-to-investor-relations]], [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]]
 
 ## Sources
 

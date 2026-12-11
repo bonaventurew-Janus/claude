@@ -3,6 +3,7 @@ type: question
 title: How should an outcome-based savings benchmark be defined for hotel guest rooms w
 slug: how-should-an-outcome-based-savings-benchmark-be-defined-for-hotel-guest
 created: 2026-09-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:15.491074+00:00"
@@ -32,7 +33,9 @@ A written benchmark definition for hotel assets, agreed with the operator, namin
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): For OUE the pitch runs on Green Mark Platinum and catching building issues before guests notice (2026-11-09), and a data-requirements/BMS capability exchange precedes any Crowne Plaza Changi POC (2026-11-12). Still missing: a written hotel benchmark naming in-scope systems and the KPIs for the 70/30 share.
+
+Evidence: [[pitch-oue-on-green-mark-platinum-and-guest-experience]], [[oue-crowne-plaza-changi-data-list-exchange-before-poc]]
 
 ## Sources
 

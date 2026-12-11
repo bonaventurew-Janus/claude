@@ -3,7 +3,8 @@ type: question
 title: "Should the go-to-market sequence be certification first and then POC, or POC fir"
 slug: should-the-go-to-market-sequence-be-certification-first-and-then-poc-or
 created: 2026-06-16
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T08:59:41.230091+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A documented go-to-market sequencing decision with the conditions under which ea
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Neither strictly. On 2026-09-28 Janus decided to pull certification forward and run it inside the POC rather than after it, so clients are trained and certified to train their own people. Certification is delivered through certified external integrators.
+
+Evidence: [[certification-as-poc-engagement-mechanism]], [[certification-delivered-through-external-integrators]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which individual voices sit behind the shared jdg-cr03 DXB Office room account,"
 slug: which-individual-voices-sit-behind-the-shared-jdg-cr03-dxb-office-room-a
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:11.183166+00:00"
@@ -32,7 +33,9 @@ Curator confirmation of the voices present in the Dubai room on 25 May 2026, plu
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The identity behind the shared room-account label is not confirmed anywhere in the vault, so who spoke (and who owns the resulting commitments) remains unattributed. On the process side, the 2026-10-19 townhall concluded that meetings should be recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards, because a room recording cannot be split back into individuals; room accounts are also now excluded from person-page stub-fill. Still missing: owner confirmation of the speakers for this meeting.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[vault-maintenance-review]]
 
 ## Sources
 

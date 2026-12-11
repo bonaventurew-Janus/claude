@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-21-singapore-market-entry-readiness-review]
 related: []
+updated: 2026-11-26
 ---
 
 # Can the first Singapore hire be deployed to the Malaysian market without forfeiting his permanent residency, and if not, what placement resolves it?
@@ -33,6 +34,8 @@ A confirmed placement decision with the immigration consequence checked against 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a confirmed placement decision for this hire with the residency consequence checked.
 
 ## Sources
 

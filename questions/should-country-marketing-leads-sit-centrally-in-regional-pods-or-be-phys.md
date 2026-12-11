@@ -3,7 +3,8 @@ type: question
 title: "Should country marketing leads sit centrally in regional pods, or be physically"
 slug: should-country-marketing-leads-sit-centrally-in-regional-pods-or-be-phys
 created: 2026-03-12
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-25T13:21:43.593282+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A staffing and governance decision in the CMO's signed-off strategic brief, nami
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Centrally. Marketing is a centralised function with PR presence on the ground and the CMO holding the call on in-market structure (2026-03-12); marketing direction is owned centrally with country CEOs acting as ambassadors rather than marketing owners (2026-04-09), and the two-pillar local org keeps marketing global.
+
+Evidence: [[keep-marketing-central-with-pr-on-the-ground-cmo-to-settle]], [[marketing-runs-centrally-country-ceos-are-ambassadors]], [[two-pillar-org-structure]]
 
 ## Sources
 

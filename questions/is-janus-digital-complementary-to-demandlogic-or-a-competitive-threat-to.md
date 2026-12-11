@@ -4,6 +4,7 @@ title: "Is Janus Digital complementary to DemandLogic, or a competitive threat t
 slug: is-janus-digital-complementary-to-demandlogic-or-a-competitive-threat-to
 created: 2026-10-22
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-06T13:22:34.187965+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A side-by-side capability and client-overlap assessment, confirmed by both sides
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a side-by-side capability and client-overlap assessment confirmed by both sides (DemandLogic only appears later as a commercial-hire profile reference).
 
 ## Sources
 

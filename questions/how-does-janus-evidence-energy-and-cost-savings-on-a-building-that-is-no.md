@@ -3,6 +3,7 @@ type: question
 title: How does Janus evidence energy and cost savings on a building that is not fully
 slug: how-does-janus-evidence-energy-and-cost-savings-on-a-building-that-is-no
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:19.680665+00:00"
@@ -32,7 +33,9 @@ A documented occupancy-normalised baselining method from the engineering team, v
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The Fairfax lesson holds that below roughly half occupancy the savings case cannot be demonstrated. The recommended move is to qualify on occupancy, reframe the offer as protecting OPEX as occupancy scales, and engage the owner. The Keppel pages refer to an occupancy-corrected energy-saving benchmark for the next phase. No worked method for a part-occupied building is recorded.
+
+Evidence: [[occupancy-gates-efficiency-poc-value]], [[slow-down-round-hill-fairfax-until-occupancy-recovers]], [[keppel-poc]]
 
 ## Sources
 

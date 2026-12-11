@@ -3,6 +3,7 @@ type: question
 title: Which parts of the BIM tooling and library are proprietary to Janus and which are not?
 slug: which-parts-of-the-bim-tooling-and-library-are-proprietary-to-janus-and
 created: 2026-10-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T08:19:02.554351+00:00"
@@ -32,7 +33,9 @@ An IP inventory separating Janus-owned tooling and library content from third-pa
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-09-08 Janus defined its sellable asset as ownership of the component library and data dictionary inside Prime Radiant (the parametric and behavioural layer and naming conventions), not 3D geometry, where Revit and AutoCAD dominate. Still missing: an IP inventory separating Janus-owned tooling and library content from third-party components, with a view on defensibility.
+
+Evidence: [[own-component-library-not-3d-modelling]]
 
 ## Sources
 

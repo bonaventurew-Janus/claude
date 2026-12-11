@@ -3,6 +3,7 @@ type: question
 title: "Who actually said what in this meeting, and can the Fireflies speaker vocabulary"
 slug: who-actually-said-what-in-this-meeting-and-can-the-fireflies-speaker-voc
 created: 2025-11-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:46.009154+00:00"
@@ -32,7 +33,9 @@ Owner confirmation of who made the key commitments, plus a Fireflies configurati
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault establishes that a shared room-account recording binds everyone present to one identity that cannot be split back into individuals afterwards, and on 2026-10-19 the team decided to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after each meeting. Who actually spoke which commitments in this recording is still unconfirmed; that needs an attendee's written confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

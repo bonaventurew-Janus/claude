@@ -3,6 +3,7 @@ type: question
 title: What headcount and budget are required to build the certification programme and
 slug: what-headcount-and-budget-are-required-to-build-the-certification-progra
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:19.680665+00:00"
@@ -33,6 +34,8 @@ A staged build plan with headcount and cost per stage, owned by the product and 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a staged build plan with headcount and cost per stage for certification and BIM; the vault only records gates (BIM end-November gate, baseline module production time) and a USD 3,000 per-model BIM target, not budget.
 
 ## Sources
 

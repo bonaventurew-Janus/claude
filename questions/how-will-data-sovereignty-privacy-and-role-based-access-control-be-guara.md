@@ -3,6 +3,7 @@ type: question
 title: "How will data sovereignty, privacy and role-based access control be guaranteed o"
 slug: how-will-data-sovereignty-privacy-and-role-based-access-control-be-guara
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:40.462407+00:00"
@@ -32,7 +33,9 @@ A documented security and data-residency design covering hosting jurisdiction, t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Prime Radiant is moving to AWS as an always-on cloud agent with a persona-scoped interface, so different roles see different surfaces. The data-sovereignty posture is designed to a regulated-financial-institution standard, and any external offering maps to the customer's own data classification. The implementation design for RBAC and residency does not exist yet.
+
+Evidence: [[move-prime-radiant-off-laptops-to-aws]], [[prime-radiant-always-on-cloud-agent]], [[design-platform-to-regulated-financial-institution-bar]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

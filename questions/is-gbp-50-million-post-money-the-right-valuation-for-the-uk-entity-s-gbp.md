@@ -4,6 +4,7 @@ title: "Is GBP 50 million post-money the right valuation for the UK entity's GBP
 slug: is-gbp-50-million-post-money-the-right-valuation-for-the-uk-entity-s-gbp
 created: 2026-09-16
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-21T08:20:18.876176+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision from the owner on the UK entity's pre-money and post-money, supported
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The question has been overtaken: Richard Livingston's proposed GBP 50 million for the whole of Europe moved the London raise into a staged regional round (2026-11-02 to 2026-11-04), with the numbers still to be checked. No UK pre/post-money decision or comparables view is recorded.
+
+Evidence: [[2026-11-04-cto-update-persagy-source-handover-engineering-budget]], [[2026-11-02-ceo-roundtable]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Who is Kirk at Round Hill and what is his seniority and remit relative to the Ro
 slug: who-is-kirk-at-round-hill-and-what-is-his-seniority-and-remit-relative-t
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.968688+00:00"
@@ -33,6 +34,8 @@ Confirmation of Kirk's title and remit at Round Hill, from Michael's email threa
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Kirk's title and remit from Michael's email thread or a public source.
 
 ## Sources
 

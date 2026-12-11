@@ -3,7 +3,8 @@ type: question
 title: "Should each market be run by a dedicated operating CEO, or should banker-profile"
 slug: should-each-market-be-run-by-a-dedicated-operating-ceo-or-should-banker
 created: 2026-04-08
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-26T13:21:07.339289+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An agreed market leadership model, with role definitions for market CEO versus i
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Operating leadership is separated from banker-profile roles: Bonaventure takes the executive-chairman role in each market with a local CEO owning the P&L (2026-08-11); the regional lead role was defined as investor relations first (2026-10-20); and on 2026-10-26 Joyce Woo moved to investor relations and corporate development while Bonaventure took ownership of Singapore.
+
+Evidence: [[executive-chairman-per-market-operating-model]], [[ir-role-mandate-is-investor-relations-first]], [[bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How should the outcome and the value split with Keppel actually be defined?
 slug: how-should-the-outcome-and-the-value-split-with-keppel-actually-be-defin
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:50.867621+00:00"
@@ -32,7 +33,9 @@ An agreed commercial term sheet defining the outcome metric, the split, and how 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): From 2026-07-27, the value split is roughly 70/30 of net profit in Keppel's favour under a white-label commercial partnership. The outcome-based component is explicitly 'still to be defined'. The Keppel POC itself closes against a BCA Green Mark scorecard.
+
+Evidence: [[keppel-white-label-partnership-70-30]], [[keppel-commercial-joint-venture-70-30]], [[keppel-poc-closure-via-green-mark-scorecard]]
 
 ## Sources
 

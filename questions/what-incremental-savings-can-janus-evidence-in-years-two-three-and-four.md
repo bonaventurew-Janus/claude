@@ -3,6 +3,7 @@ type: question
 title: "What incremental savings can Janus evidence in years two, three and four on an a"
 slug: what-incremental-savings-can-janus-evidence-in-years-two-three-and-four
 created: 2026-04-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:33.791392+00:00"
@@ -32,7 +33,9 @@ Measured year-two realised savings from Rixos Saadiyat or the Keppel deployment 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault holds only the narrative answer: the value is a continuously adapting pre-trained model rather than a one-off optimisation, and the pitch has shifted to asset value and margin rather than savings; post-roll-out there is a fixed recovery fee plus 30% of value proven against a benchmark that resets if the client invests its own capex. No measured year-two savings from Rixos or Keppel and no written post-year-one pricing policy exist.
+
+Evidence: [[sell-the-pre-trained-model-not-the-optimisation-event]], [[asset-value-narrative-over-savings-optimisation]], [[poc-journey]]
 
 ## Sources
 

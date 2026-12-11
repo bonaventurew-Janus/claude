@@ -3,7 +3,8 @@ type: question
 title: "How will Janus hold quality and compliance constant across many countries, each"
 slug: how-will-janus-hold-quality-and-compliance-constant-across-many-countrie
 created: 2026-07-15
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:27:59.114770+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written multi-market conformance model: which controls are global and immutabl
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Through one group management system owned by headquarters, with each market implementing only local-requirement deltas, so one certificate and one process set scale across entities. The ISO mandate embeds that compliance into AI agents, so conformance is continuous rather than a periodic audit snapshot.
+
+Evidence: [[one-management-system-for-group-iso-certification]], [[iso-programme-is-agent-embedded-not-certification-driven]], [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]]
 
 ## Sources
 

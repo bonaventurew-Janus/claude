@@ -3,7 +3,8 @@ type: question
 title: "How should Janus reconcile the CEO's public 14-day POC deployment claim with a d"
 slug: how-should-janus-reconcile-the-ceo-s-public-14-day-poc-deployment-claim
 created: 2026-09-02
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:26.026540+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A CEO ruling on the approved external timeline language, ideally with a delivery
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The 2026-09-02 POC journey review settled on hedged wording: client collateral says deployment takes 'as little as 14 days, but typically a month for a modern building', and buildings with no BIM model take longer. The lesson from the same review adds that the delivery owner should sign off any external timeline figure. It also flags a risk that the unhedged 14-day figure may still be used in live conversations.
+
+Evidence: [[poc-deployment-timeline-language]], [[gate-timeline-claims-against-delivery-reality]]
 
 ## Sources
 

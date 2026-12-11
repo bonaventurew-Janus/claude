@@ -4,6 +4,7 @@ title: Is direct REIT-modelling experience a genuine requirement for the Associa
 slug: is-direct-reit-modelling-experience-a-genuine-requirement-for-the-associ
 created: 2026-04-21
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-27T13:17:13.692944+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A stated hiring-criteria decision from the CEO and HR - either REIT modelling is
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The candidate was advanced to a second call plus a written technical assignment before any offer (2026-04-21), and the associate hire was then deferred until July after the first two raises close. No stated criterion on whether REIT modelling is a hard requirement exists.
+
+Evidence: [[wayne-advance-to-next-interview]], [[defer-investment-banking-associate]]
 
 ## Sources
 

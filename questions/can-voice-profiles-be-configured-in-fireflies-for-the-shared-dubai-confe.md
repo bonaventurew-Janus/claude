@@ -3,13 +3,14 @@ type: question
 title: Can voice profiles be configured in Fireflies for the shared Dubai conference-ro
 slug: can-voice-profiles-be-configured-in-fireflies-for-the-shared-dubai-confe
 created: 2026-06-24
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:06.884693+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
 related: [fireflies]
+updated: 2026-11-26
 ---
 
 # Can voice profiles be configured in Fireflies for the shared Dubai conference-room accounts so that speakers in room-based meetings are individually attributed?
@@ -32,7 +33,9 @@ Owner confirmation that voice profiles have been added in Fireflies for jdg-cr01
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Voice profiles were not adopted; the alternative attribution procedure was. Fireflies identifies speakers by account and cannot fall back on voice prints, so room recordings cannot be split. From 2026-10-19 meetings are recorded from personal devices rather than the Dubai room accounts, and every speaker is tagged in Fireflies afterwards.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

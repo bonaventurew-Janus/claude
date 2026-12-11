@@ -3,6 +3,7 @@ type: question
 title: "Which tools, models and licences is Dr. Jiang's team actually using to build the"
 slug: which-tools-models-and-licences-is-dr-jiang-s-team-actually-using-to-bui
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:51.735823+00:00"
@@ -33,6 +34,8 @@ A tool-by-tool comparison with licence status and a match-or-better verdict per 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a tool-by-tool disclosure from Dr Jiang's team with licence status.
 
 ## Sources
 

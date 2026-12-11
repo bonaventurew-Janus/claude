@@ -4,6 +4,7 @@ title: In which jurisdiction should the company holding the employee share optio
 slug: in-which-jurisdiction-should-the-company-holding-the-employee-share-opti
 created: 2026-07-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-14T13:45:43.410244+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A comparison of UAE versus BVI on employee tax treatment, setup time, cost and I
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The ESOP is to sit in a separate pre-allocated vehicle, with the UAE-versus-BVI choice left open (2026-07-10). On 2026-08-06 equity for global roles was placed on the Cayman holdco, with local employees holding only in their local entity. No jurisdiction decision for the ESOP vehicle itself is recorded.
+
+Evidence: [[esop-held-in-separate-pre-allocated-vehicle]], [[global-equity-on-cayman-local-equity-on-local-entity]]
 
 ## Sources
 

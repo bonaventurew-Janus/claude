@@ -3,6 +3,7 @@ type: question
 title: "What is Janus Digital's country, regional and global growth strategy for this phase, and how does the Singapore Country Head of Commercial role fit into it?"
 slug: what-is-janus-digital-s-country-regional-and-global-growth-strategy-for
 created: 2026-10-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T13:18:35.226019+00:00"
@@ -32,7 +33,9 @@ A written expansion brief: market sequencing for the ten-country rollout, the co
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Market sequencing is recorded: after Singapore, London, then Malaysia, then Spain, with Thailand, Taiwan and Korea behind via the Endura relationship; each market is a local entity raising about USD 5M with no more than 10% local dilution. A written mandate for the Singapore Country Head of Commercial within that strategy is not recorded.
+
+Evidence: [[market-entry-sequence-singapore-london-malaysia-spain]], [[cap-local-market-equity-dilution-at-ten-percent]], [[janus-global-expansion]], [[hire-head-of-commercial-singapore]]
 
 ## Sources
 

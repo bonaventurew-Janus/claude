@@ -3,6 +3,7 @@ type: question
 title: How should platform pricing scale with dashboard complexity — should the number
 slug: how-should-platform-pricing-scale-with-dashboard-complexity-should-the-n
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:13.032593+00:00"
@@ -33,6 +34,8 @@ A pricing decision or rate card tying data-stream count and compute cost to a ch
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a pricing decision on whether data streams or compute cost are the billing basis; current pages only record a per-floor or per-building cost-recovery fee.
 
 ## Sources
 

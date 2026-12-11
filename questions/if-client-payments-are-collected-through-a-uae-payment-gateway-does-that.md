@@ -3,6 +3,7 @@ type: question
 title: "If client payments are collected through a UAE payment gateway, does that revenu"
 slug: if-client-payments-are-collected-through-a-uae-payment-gateway-does-that
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:30.430238+00:00"
@@ -33,6 +34,8 @@ An EY position on revenue attribution plus a recommended contracting structure (
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs tax advice on gateway-collected revenue attribution and a contract-structuring decision.
 
 ## Sources
 

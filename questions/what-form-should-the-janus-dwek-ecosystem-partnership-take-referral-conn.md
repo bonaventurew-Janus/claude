@@ -3,6 +3,7 @@ type: question
 title: "What form should the Janus-Dwek ecosystem partnership take: referral, connecting"
 slug: what-form-should-the-janus-dwek-ecosystem-partnership-take-referral-conn
 created: 2026-09-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:39.036162+00:00"
@@ -33,6 +34,8 @@ An agreed partnership structure or term sheet naming the model - referral, integ
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an agreed Janus-Dwek partnership structure or term sheet; nothing is recorded after the 2026-09-25 pitch.
 
 ## Sources
 

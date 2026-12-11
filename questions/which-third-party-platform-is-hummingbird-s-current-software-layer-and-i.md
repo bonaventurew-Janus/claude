@@ -3,6 +3,7 @@ type: question
 title: "Which third-party platform is Hummingbird's current software layer, and is it a"
 slug: which-third-party-platform-is-hummingbird-s-current-software-layer-and-i
 created: 2026-09-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:17.702673+00:00"
@@ -32,7 +33,9 @@ The vendor name from Hummingbird, plus a short capability comparison of that pla
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records that Hummingbird's current software layer was built by the technology company that supplies its equipment, that Hummingbird is not contractually bound to it, and that the collaboration starts by benchmarking Janus's optimisation layer against it on a completed site after an NDA. The vendor's name and the capability comparison are still missing.
+
+Evidence: [[channel-protection-opens-the-partner-software-layer]], [[benchmark-against-incumbent-energy-software-first]], [[nda-before-partner-technical-disclosure]]
 
 ## Sources
 

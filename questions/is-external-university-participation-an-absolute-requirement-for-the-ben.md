@@ -4,6 +4,7 @@ title: Is external university participation an absolute requirement for the benc
 slug: is-external-university-participation-an-absolute-requirement-for-the-ben
 created: 2026-06-09
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-28T08:19:32.578587+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A confirmed launch-gate decision from the benchmark owner stating whether extern
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a launch-gate decision from the benchmark owner on academic joiners for version one.
 
 ## Sources
 

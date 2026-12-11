@@ -3,6 +3,7 @@ type: question
 title: "Who in the Dubai room actually said what, given that every in-room participant i"
 slug: who-in-the-dubai-room-actually-said-what-given-that-every-in-room-partic
 created: 2026-09-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:46.191863+00:00"
@@ -32,7 +33,9 @@ Fireflies speaker-label cleanup, or owner confirmation of which Dubai attendee m
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault establishes that a shared room-account recording binds everyone present to one identity that cannot be split back into individuals afterwards, and on 2026-10-19 the team decided to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after each meeting. Who actually spoke the collateral, free-POC and one-page calls in this recording is still unconfirmed; that needs an attendee's written confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

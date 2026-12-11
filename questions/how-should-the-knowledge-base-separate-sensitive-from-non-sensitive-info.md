@@ -3,6 +3,7 @@ type: question
 title: "How should the knowledge base separate sensitive from non-sensitive information,"
 slug: how-should-the-knowledge-base-separate-sensitive-from-non-sensitive-info
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:34.715378+00:00"
@@ -32,7 +33,9 @@ A written sensitivity/visibility policy plus an architecture decision on vault s
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Departmental vaults stay isolated, with Slack as the communication layer between them. A lesson from the same day warns that overly restrictive default confidentiality silently breaks knowledge pipelines. The sensitive versus non-sensitive rule, and where satellite companies' knowledge sits, are not decided.
+
+Evidence: [[slack-as-inter-department-agent-bus]], [[over-restrictive-confidentiality-breaks-knowledge-pipelines]], [[federated-departmental-prime-radiant-instances]]
 
 ## Sources
 

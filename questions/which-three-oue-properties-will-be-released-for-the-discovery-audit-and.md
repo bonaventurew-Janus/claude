@@ -3,6 +3,7 @@ type: question
 title: "Which three OUE properties will be released for the discovery audit, and what BM"
 slug: which-three-oue-properties-will-be-released-for-the-discovery-audit-and
 created: 2026-09-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:15.495098+00:00"
@@ -32,7 +33,9 @@ A named property list with a data owner on the OUE side and confirmed BMS and co
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): At the 12 Nov 2026 discovery, Crowne Plaza Changi Airport (OUE / Tokyo Century JV) was agreed as the first asset to look at, with a data-list exchange and NDA as next step. The other two properties, a named OUE-side data owner and confirmed BMS/contract data access are not recorded.
+
+Evidence: [[oue-crowne-plaza-changi-airport-poc]], [[singapore-poc-assets]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 related: []
+updated: 2026-11-26
 ---
 
 # Can the platform's UI and UX be reconfigured dynamically to match each client's own KPIs and audience, and how hard is it for partner engineers to reach that level of configuration?
@@ -33,6 +34,8 @@ A technical assessment from the platform side of what UI/UX configuration is exp
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a platform-side assessment of what UI/UX configuration non-Janus users can access and a decision on making dynamic dashboard configuration a certified competency.
 
 ## Sources
 

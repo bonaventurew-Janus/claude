@@ -3,6 +3,7 @@ type: question
 title: Will Peter Sawat join as a full-time General Counsel or only part-time with equi
 slug: will-peter-sawat-join-as-a-full-time-general-counsel-or-only-part-time-w
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:43.411254+00:00"
@@ -32,7 +33,9 @@ An agreed engagement model with signed terms, or a decision to reopen the search
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-07-13 Janus was taking Peter Sawat on to provide legal support on institutional and private-equity engagements, with minor engagement details left to finalise. Still missing: whether the role is full-time General Counsel or part-time, and any equity terms.
+
+Evidence: [[engage-peter-sawat-as-legal-support]]
 
 ## Sources
 

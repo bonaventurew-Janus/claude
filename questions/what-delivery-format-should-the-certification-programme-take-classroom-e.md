@@ -3,6 +3,7 @@ type: question
 title: "What delivery format should the certification programme take - classroom, e-lear"
 slug: what-delivery-format-should-the-certification-programme-take-classroom-e
 created: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:36.461675+00:00"
@@ -32,7 +33,9 @@ A certification delivery design from Emma McCall covering format per market, tra
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Learning is delivered inside the single Janus portal, the rollout moves trial, pilot, then production, and the 2026-11-18 Reuben Brothers debrief mentioned e-learning as the main channel (unconfirmed speaker). No format decision is recorded.
+
+Evidence: [[learning-delivered-through-single-janus-portal]], [[certification-rollout-trial-pilot-production]], [[2026-11-18-reuben-brothers-building-ai-poc-pitch]]
 
 ## Sources
 

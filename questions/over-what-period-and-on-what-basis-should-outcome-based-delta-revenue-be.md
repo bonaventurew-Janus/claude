@@ -4,6 +4,7 @@ title: Over what period and on what basis should outcome-based Delta revenue be 
 slug: over-what-period-and-on-what-basis-should-outcome-based-delta-revenue-be
 created: 2026-04-08
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-27T08:17:26.278728+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A finance policy position, ideally reviewed externally, setting out the recognit
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): EY's FAS team is to settle IFRS revenue recognition before any tax position (2026-03-27), and on 2026-11-03 outcome-based or share-of-savings revenue was parked until the POC proves value. No recognition policy or evidence of signed client appetite exists.
+
+Evidence: [[ifrs-revenue-recognition-before-tax-position]], [[defer-outcome-based-commercial-model]], [[outcome-based-delta-pricing]]
 
 ## Sources
 

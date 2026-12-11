@@ -3,6 +3,7 @@ type: question
 title: "What device and endpoint security setup should the seconded Persagy team use in Dubai, given there is no permanent office?"
 slug: what-device-and-endpoint-security-setup-should-the-seconded-persagy-team
 created: 2026-01-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:51.639049+00:00"
@@ -32,7 +33,9 @@ An IT-Ops policy and device standard covering endpoint hardware, access controls
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The China team was framed as an arms-length outsourcing service with a seconded Janus manager, and Microsoft Defender for Endpoint was adopted company-wide. A specific device setup for seconded Persagy staff is not recorded.
+
+Evidence: [[persegi-outsourcing-plus-seconded-janus-manager]], [[microsoft-defender-for-endpoint-over-third-party-edr]]
 
 ## Sources
 

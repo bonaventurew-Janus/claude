@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: ollie-bowring
 sources: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
 related: [round-hill, fairfax]
+updated: 2026-11-26
 ---
 
 # Can the Janus value case work on Round Hill's small residential assets, or only on flagship buildings like Fairfax?
@@ -32,7 +33,9 @@ A worked minimum-viable-asset analysis: the data prerequisites for a small multi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Round Hill was reframed as an investor relationship, Fairfax modelling was slowed until occupancy recovers, and the Round Hill pilot was pushed toward a London asset. POCs are now restricted to high-AUM owners. A lesson confines residential energy NOI to landlord-metered common areas. No minimum-viable-asset analysis or cluster NOI case for small buildings is recorded.
+
+Evidence: [[slow-down-round-hill-fairfax-until-occupancy-recovers]], [[round-hill-pilot-on-london-asset-not-manchester]], [[poc-pipeline-restricted-to-high-aum-targets]], [[scope-energy-savings-to-the-landlord-metered-boundary]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What compensation or accommodation will WeWork provide for the diminished self-s
 slug: what-compensation-or-accommodation-will-wework-provide-for-the-diminishe
 created: 2026-04-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:08.666935+00:00"
@@ -33,6 +34,8 @@ An explicit response from Ganesh Rao confirming whether service levels have been
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs WeWork's answer on the pantry and self-service shortfall (only the meeting-room credit waiver for the door issue is recorded).
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: Is Janus shifting its primary commercial target from building operators to asset
 slug: is-janus-shifting-its-primary-commercial-target-from-building-operators
 created: 2026-06-08
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-28T13:20:44.601848+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A CEO-level positioning decision, supported by a pipeline comparison of asset-ma
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. Top-level conversations were focused on capital owners rather than operators (2026-05-12), accounts are entered through the asset manager rather than the facility manager, and on 2026-09-21 fund and asset managers were made the primary go-to-market because their AUM growth compounds Janus's own.
+
+Evidence: [[target-capital-owners-not-operators]], [[enter-accounts-through-the-asset-manager]], [[fund-and-asset-managers-as-primary-gtm]]
 
 ## Sources
 

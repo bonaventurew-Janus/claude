@@ -3,7 +3,8 @@ type: question
 title: "Which verticals should Janus attack first, and should the market-by-market struc"
 slug: which-verticals-should-janus-attack-first-and-should-the-market-by-marke
 created: 2026-04-03
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:27:33.795790+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A go-to-market plan naming priority verticals and any regional or ESG-network ov
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus leads with REITs and other financially sophisticated asset owners pitched on margin and value creation (2026-06-17), with fund and asset managers as the primary commercial motion (2026-09-21) and institutional owners prioritised over family offices (2026-10-07). Opportunities outside building management are decided per country against the country P&L (2026-04-01). No separate budget line is recorded.
+
+Evidence: [[reit-and-financial-owner-go-to-market]], [[fund-and-asset-managers-as-primary-gtm]], [[target-institutional-asset-owners-over-family-offices]], [[new-vertical-opportunities-decided-at-country-level]]
 
 ## Sources
 

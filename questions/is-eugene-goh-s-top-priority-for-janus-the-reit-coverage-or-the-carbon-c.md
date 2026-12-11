@@ -4,6 +4,7 @@ title: "Is Eugene Goh's top priority for Janus the REIT coverage, or the carbon-
 slug: is-eugene-goh-s-top-priority-for-janus-the-reit-coverage-or-the-carbon-c
 created: 2026-06-03
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-10-01T01:13:56.702840+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A direct answer from Eugene Goh in Joyce's meeting, captured as a short readout 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a readout from Joyce's meeting with Eugene Goh naming the priority track.
 
 ## Sources
 

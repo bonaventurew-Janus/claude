@@ -3,7 +3,8 @@ type: question
 title: Should the technically literate hire sit inside the domain department as the con
 slug: should-the-technically-literate-hire-sit-inside-the-domain-department-as
 created: 2026-08-11
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-14T13:45:48.643137+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision on the departmental AI operating model, ideally tested first in one d
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Inside the department. Each function gets a dedicated junior AI-fluent builder who turns direction into finished output, piloted first in marketing before rolling out to other functions and markets.
+
+Evidence: [[embedded-ai-builder-role-per-function]], [[ai-native-support-role-marketing-pilot]], [[marketing-delivery-analyst-pilot]]
 
 ## Sources
 

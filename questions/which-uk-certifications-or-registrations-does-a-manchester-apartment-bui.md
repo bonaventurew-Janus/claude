@@ -3,6 +3,7 @@ type: question
 title: Which UK certifications or registrations does a Manchester apartment building ne
 slug: which-uk-certifications-or-registrations-does-a-manchester-apartment-bui
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:30.947409+00:00"
@@ -32,7 +33,9 @@ A short source comparison of the relevant UK residential certification schemes a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The Manchester apartment was handled as a pre-POC assessment (2026-04-08), and on 2026-09-21 Janus dropped it as the pilot site and asked Round Hill for an existing London asset instead, which reduces the urgency of this question. No comparison of UK residential certification schemes and their effect on rent exists in the vault.
+
+Evidence: [[round-hill-manchester-pre-poc-scope]], [[round-hill-pilot-on-london-asset-not-manchester]]
 
 ## Sources
 

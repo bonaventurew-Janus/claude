@@ -3,6 +3,7 @@ type: question
 title: "Who actually attended this meeting, and which statements belong to which person?"
 slug: who-actually-attended-this-meeting-and-which-statements-belong-to-which
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:27:53.400127+00:00"
@@ -33,6 +34,8 @@ Owner confirmation of the attendee list and which speaker is which, plus a Firef
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs owner confirmation of the attendee list plus corrected Fireflies speaker labels.
 
 ## Sources
 

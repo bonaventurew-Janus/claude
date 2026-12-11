@@ -3,6 +3,7 @@ type: question
 title: "Should the UK round close with a single large investor, or with a syndicate of s"
 slug: should-the-uk-round-close-with-a-single-large-investor-or-with-a-syndica
 created: 2026-08-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:50.119735+00:00"
@@ -32,7 +33,9 @@ A funding-structure decision naming the chosen investor set and instrument, with
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The direction moved towards several smaller investors: a standard term for small tickets (minimum half a million, exit in eighteen months at a twenty percent premium), a pool of a handful of families via Endura instead of a large raise, and three families investing if UK pilots deliver. The raise was also restructured as a regional Asia round. No UK close is recorded.
+
+Evidence: [[small-investor-exit-terms-eighteen-months-twenty-percent]], [[endura-family-pool-over-large-raise]], [[restructure-the-raise-as-a-regional-asia-round]], [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]]
 
 ## Sources
 

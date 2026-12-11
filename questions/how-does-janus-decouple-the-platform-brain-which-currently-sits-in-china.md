@@ -3,6 +3,7 @@ type: question
 title: "How does Janus decouple the platform brain, which currently sits in China, from"
 slug: how-does-janus-decouple-the-platform-brain-which-currently-sits-in-china
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:50.866620+00:00"
@@ -32,7 +33,9 @@ A decision plus a legal and equity structure paper defining IP ownership, the pa
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Technical decoupling is under way: a 12-month cut-over from Persagy (2026-07-10) and Janus taking full control of the production environment with Persagy engineers barred from AWS (2026-07-20). Market entities present as standalone and independently audited (2026-08-13). The legal and equity separation depends on a restructuring and new entity still in progress as of 2026-10-19.
+
+Evidence: [[persagy-technology-decoupling-within-12-months]], [[janus-takes-over-gen-production-environment-from-persagy]], [[market-facing-entity-separation-with-independent-audit]], [[hold-china-source-code-connection-until-restructuring]]
 
 ## Sources
 

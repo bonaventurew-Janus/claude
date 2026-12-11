@@ -3,6 +3,7 @@ type: question
 title: How would a strategic partnership or investment between Janus and Round Hill Cap
 slug: how-would-a-strategic-partnership-or-investment-between-janus-and-round
 created: 2026-03-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:21:48.965869+00:00"
@@ -32,7 +33,9 @@ A term sheet or partnership structure document setting out the investment amount
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): In April 2026 Round Hill was framed as an investor, not a client, driven through its chairman. By September Round Hill had declined to invest, citing prior AI spend, and Janus pushed for a pilot on a London asset instead of Manchester. No partnership or investment structure has been agreed.
+
+Evidence: [[round-hill-targeted-as-investor-not-client]], [[round-hill-pilot-on-london-asset-not-manchester]], [[slow-down-round-hill-fairfax-until-occupancy-recovers]]
 
 ## Sources
 

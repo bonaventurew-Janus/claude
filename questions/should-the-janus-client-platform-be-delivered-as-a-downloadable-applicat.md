@@ -3,7 +3,8 @@ type: question
 title: Should the Janus client platform be delivered as a downloadable application rath
 slug: should-the-janus-client-platform-be-delivered-as-a-downloadable-applicat
 created: 2026-07-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A platform delivery decision from Steve and the engineering side covering client
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. On 2026-08-31 Janus decided the platform is delivered as an application (desktop and mobile, still cloud-served), with web as one optional channel rather than the primary form factor.
+
+Evidence: [[application-based-product-not-web-first]]
 
 ## Sources
 

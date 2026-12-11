@@ -3,6 +3,7 @@ type: question
 title: What capture mechanism and device platform will the streamlined BIM onboarding a
 slug: what-capture-mechanism-and-device-platform-will-the-streamlined-bim-onbo
 created: 2026-08-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:51.412027+00:00"
@@ -32,7 +33,9 @@ A platform and capture-method decision from the Chief Platform Officer, with a d
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The platform is to be delivered as an application on desktop and mobile, with web optional. The BIM capture flow and the iOS versus Android choice are not recorded.
+
+Evidence: [[application-based-product-not-web-first]]
 
 ## Sources
 

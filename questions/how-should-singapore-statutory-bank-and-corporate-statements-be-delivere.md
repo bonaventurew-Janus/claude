@@ -3,6 +3,7 @@ type: question
 title: How should Singapore statutory bank and corporate statements be delivered to fin
 slug: how-should-singapore-statutory-bank-and-corporate-statements-be-delivere
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.043639+00:00"
@@ -32,7 +33,9 @@ A documented statement-handling process naming the corporate secretary, the deli
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No bank-feed connection will be built for the Singapore bank and CPF accounts. Finance reconciles them from periodic statements, because the need is audit evidence, not real-time cash visibility. The delivery channel (corporate secretary, local office or portal access) is still open.
+
+Evidence: [[statement-only-reconciliation-for-low-volume-accounts]]
 
 ## Sources
 

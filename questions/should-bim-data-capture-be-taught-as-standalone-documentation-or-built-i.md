@@ -3,7 +3,8 @@ type: question
 title: Should BIM data capture be taught as standalone documentation or built into the
 slug: should-bim-data-capture-be-taught-as-standalone-documentation-or-built-i
 created: 2026-08-13
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-08T08:24:51.431058+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A curriculum decision from Emma on where BIM capture sits in the certification a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Built into certification: on 2026-08-31 the first certification module was set as the narrow process of creating a BIM from source material, piloting the certification programme on BIM creation rather than converting the full knowledge library.
+
+Evidence: [[pilot-certification-on-bim-creation-process]]
 
 ## Sources
 

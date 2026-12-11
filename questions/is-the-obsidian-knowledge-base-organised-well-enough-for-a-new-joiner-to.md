@@ -4,6 +4,7 @@ title: Is the Obsidian knowledge base organised well enough for a new joiner to 
 slug: is-the-obsidian-knowledge-base-organised-well-enough-for-a-new-joiner-to
 created: 2026-07-14
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-22T08:15:48.081731+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ An evidenced assessment from Jon's own attempt to answer his backlog questions f
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Jon's evidenced attempt to answer his onboarding backlog from the vault.
 
 ## Sources
 

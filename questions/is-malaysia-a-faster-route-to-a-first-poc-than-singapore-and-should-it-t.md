@@ -4,6 +4,7 @@ title: "Is Malaysia a faster route to a first POC than Singapore, and should it 
 slug: is-malaysia-a-faster-route-to-a-first-poc-than-singapore-and-should-it-t
 created: 2026-10-19
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-11-07T13:19:41.943250+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A comparison of time-to-first-POC in each market based on the actual conversatio
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Malaysia is the next market from September, but the same-day decision pursues Resorts World for relationship and Malaysia access rather than as a POC target, and POC delivery is kept domestic to Singapore and the UK. No time-to-first-POC comparison exists yet.
+
+Evidence: [[malaysia-next-market-from-september]], [[pursue-resorts-world-for-relationship-not-poc]], [[keep-poc-delivery-domestic-per-market]]
 
 ## Sources
 

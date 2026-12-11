@@ -3,6 +3,7 @@ type: question
 title: How does Janus create revenue from becoming the maintenance and configuration la
 slug: how-does-janus-create-revenue-from-becoming-the-maintenance-and-configur
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:19:20.628108+00:00"
@@ -33,6 +34,8 @@ A commercial model decision - managed-service subscription, per-device fee, or i
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a pricing or commercial model for the maintenance/configuration-layer role over client IoT estates.
 
 ## Sources
 

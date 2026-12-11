@@ -3,6 +3,7 @@ type: question
 title: "How should the company measure the value Prime Radiant delivers, when the work it enables is new in kind rather than the same work done faster?"
 slug: how-should-the-company-measure-the-value-prime-radiant-delivers-when-the
 created: 2026-11-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:46:25.554026+00:00"
@@ -32,7 +33,9 @@ An agreed metric set, with a defined method for each measure, and a decision on 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): As of 2026-11-09, changes to Prime Radiant's reasoning and knowledge layer are treated as evals: back-tested and scored so the improvement is quantified before launch. That measures system improvement. It does not measure the business value of new kinds of work, which has no agreed metric yet.
+
+Evidence: [[prime-radiant-upgrades-validated-as-evals]], [[prime-radiant-commercial-only-after-internal-delivery]]
 
 ## Sources
 

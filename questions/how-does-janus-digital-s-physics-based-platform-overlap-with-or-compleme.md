@@ -3,6 +3,7 @@ type: question
 title: "How does Janus Digital's physics-based platform overlap with, or complement, the"
 slug: how-does-janus-digital-s-physics-based-platform-overlap-with-or-compleme
 created: 2026-08-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:21.887488+00:00"
@@ -32,7 +33,9 @@ A capability overlap map from the PAG real-estate team describing what their por
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of the 2026-11-19 project page, PAG wants a BMS efficiency layer rather than a platform, has no in-house engineers and leaves the BMS to a maintenance contractor. The engagement is scoped to one building (60 Anson) and gated on PAG returning data. How this sits against PAG's in-house portfolio-analytics capability is not addressed.
+
+Evidence: [[pag-60-anson-road-poc]], [[prove-one-building-before-any-pag-portfolio-rollout]], [[pag-hold-expanded-scope-until-data-returns]]
 
 ## Sources
 

@@ -4,6 +4,7 @@ title: "Is the current Singapore layoff wave driven by AI adoption, and what doe
 slug: is-the-current-singapore-layoff-wave-driven-by-ai-adoption-and-what-does
 created: 2026-04-07
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-26T13:21:02.593782+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A short market note on Singapore layoff drivers with a view on whether AI displa
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a market note on Singapore layoff drivers and AI displacement.
 
 ## Sources
 

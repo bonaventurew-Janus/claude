@@ -3,6 +3,7 @@ type: question
 title: "Will Singapore joiners be required to use a WeWork desk, or can they work from h"
 slug: will-singapore-joiners-be-required-to-use-a-wework-desk-or-can-they-work
 created: 2026-05-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:44:51.141371+00:00"
@@ -32,7 +33,9 @@ A stated Singapore working-location policy covering office attendance expectatio
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): WeWork is the default office for local markets (2026-06-10), and Dubai staff coming to Singapore hot-desk at WeWork with extra credits bought as needed (2026-07-10). Still missing: a stated work-from-home policy for Singapore joiners.
+
+Evidence: [[wework-default-office]], [[phase-dubai-team-into-singapore-hot-desks]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which parts of marketing can be covered by agents with a single owner, and what"
 slug: which-parts-of-marketing-can-be-covered-by-agents-with-a-single-owner-an
 created: 2026-05-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:47.438721+00:00"
@@ -32,7 +33,9 @@ An agent coverage map from Michael Bruck paired with a staged resourcing plan an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-17 Janus decided to pilot one junior AI-fluent delivery/support analyst in the marketing team, a function of one, before any company-wide rollout. Still missing: an agent coverage map of which marketing work agents can cover, a staged resourcing plan and a JD for the residual role.
+
+Evidence: [[marketing-delivery-analyst-pilot]], [[ai-native-support-role-marketing-pilot]]
 
 ## Sources
 

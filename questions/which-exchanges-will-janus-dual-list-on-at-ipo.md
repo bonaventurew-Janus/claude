@@ -3,6 +3,7 @@ type: question
 title: Which exchanges will Janus dual-list on at IPO?
 slug: which-exchanges-will-janus-dual-list-on-at-ipo
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:05.588875+00:00"
@@ -32,7 +33,9 @@ A board-level decision record naming primary and secondary exchanges with the st
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The preferred exit is a consolidated global listing with per-market or regional listings kept open as an option (2026-06-10), and the Cayman holdco was set up on advice that it gives flexibility to list on major exchanges (2026-06-03). No primary or secondary exchange has been named, and no comparison of listing requirements against the per-market entity model exists.
+
+Evidence: [[multi-listing-option-kept-open]], [[set-up-cayman-holdco-now]], [[cayman-island-holding-company-setup]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What control interface do the individual air source heat pumps at Fairfax expose
 slug: what-control-interface-do-the-individual-air-source-heat-pumps-at-fairfa
 created: 2026-06-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:55.723206+00:00"
@@ -33,6 +34,8 @@ A technical answer from Round Hill's engineering or M and E documentation naming
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs manufacturer or site data on the ASHP control channel (the Fairfax engagement was slowed in June 2026).
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which individuals are behind the jdg-cr03 DXB Office room account in Fireflies,"
 slug: which-individuals-are-behind-the-jdg-cr03-dxb-office-room-account-in-fir
 created: 2026-05-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:00:11.544179+00:00"
@@ -32,7 +33,9 @@ Corrected Fireflies speaker labels for this transcript, or a curator confirmatio
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The identity behind the shared room-account label is not confirmed anywhere in the vault, so who spoke (and who owns the resulting commitments) remains unattributed. On the process side, the 2026-10-19 townhall concluded that meetings should be recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards, because a room recording cannot be split back into individuals; room accounts are also now excluded from person-page stub-fill. Still missing: owner confirmation of the speakers for this meeting.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[vault-maintenance-review]]
 
 ## Sources
 

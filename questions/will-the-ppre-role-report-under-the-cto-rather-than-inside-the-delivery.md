@@ -3,6 +3,7 @@ type: question
 title: Will the PPRE role report under the CTO rather than inside the delivery organisa
 slug: will-the-ppre-role-report-under-the-cto-rather-than-inside-the-delivery
 created: 2026-07-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:13.542531+00:00"
@@ -33,6 +34,8 @@ An org decision or confirmation from the CTO on the PPRE reporting line, plus a 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on PPRE's reporting line (the 2026-07-22 map only moved it onto its own row).
 
 ## Sources
 

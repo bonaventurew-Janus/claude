@@ -3,7 +3,8 @@ type: question
 title: What criteria and competitor set is Keppel actually measuring Janus against in t
 slug: what-criteria-and-competitor-set-is-keppel-actually-measuring-janus-agai
 created: 2026-06-11
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:04.905756+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ Explicit success criteria and a named comparison set obtained from Keppel, or an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Keppel agreed to evaluate the POC against a BCA Green Mark scorecard, and the POC is documented against ten completion benchmarks. Keppel is running an internal tender against roughly ten vendors; the individual competitors are not named in the vault.
+
+Evidence: [[keppel-poc-closure-via-green-mark-scorecard]], [[keppel-poc-documented-against-benchmarks]]
 
 ## Sources
 

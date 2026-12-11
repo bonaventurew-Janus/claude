@@ -3,6 +3,7 @@ type: question
 title: "How will the incoming project be billed and its data segregated, given Janus hol"
 slug: how-will-the-incoming-project-be-billed-and-its-data-segregated-given-ja
 created: 2026-07-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:11.372543+00:00"
@@ -32,7 +33,9 @@ A commercial structure decision naming the invoicing entity and the data-segrega
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Billing: the Wonder project is booked in the UAE entity, and costs already allocated there stay there. Data segregation between Janus's financial layer and the sister company's operational layer is not recorded.
+
+Evidence: [[book-wonder-project-revenue-in-uae-entity]]
 
 ## Sources
 

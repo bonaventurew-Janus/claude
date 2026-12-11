@@ -3,6 +3,7 @@ type: question
 title: "Which Keppel entity - or which alternative REIT manager - will become Janus's fi"
 slug: which-keppel-entity-or-which-alternative-reit-manager-will-become-janus
 created: 2026-06-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:56.706329+00:00"
@@ -32,7 +33,9 @@ A named first client with a signature timeline, emerging from the Keppel entity 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Keppel is the de facto first client: Keppel South Central is the live Singapore POC, and on 2026-11-16 Janus accepted Keppel's three asks (formal sign-off of the last POC, a direct service agreement of MSA plus SOW without an NDA, and a minuted Persegi handover), with Keppel taking 70% of the commercial upside. The service agreement is the go/no-go item and is not yet signed, and no signature timeline is recorded.
+
+Evidence: [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]], [[singapore-poc-assets]]
 
 ## Sources
 

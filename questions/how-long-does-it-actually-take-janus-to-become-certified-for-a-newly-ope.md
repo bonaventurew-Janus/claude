@@ -3,6 +3,7 @@ type: question
 title: How long does it actually take Janus to become certified for a newly opened mark
 slug: how-long-does-it-actually-take-janus-to-become-certified-for-a-newly-ope
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:28.465738+00:00"
@@ -32,7 +33,9 @@ A certification plan agreed with a named certification body giving target dates 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The premise shifted: the ISO programme is not run as a certification exercise; ISO 9001 is the foundation for mapping internal processes and embedding the standard into agents, with certification only a later by-product (2026-07-15). Still missing: target certification dates per standard and entity with a named certification body, if certification is pursued.
+
+Evidence: [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]], [[iso-programme-is-agent-embedded-not-certification-driven]]
 
 ## Sources
 

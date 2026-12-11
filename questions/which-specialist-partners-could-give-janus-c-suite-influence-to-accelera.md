@@ -3,6 +3,7 @@ type: question
 title: Which specialist partners could give Janus C-suite influence to accelerate go-to
 slug: which-specialist-partners-could-give-janus-c-suite-influence-to-accelera
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:26.280727+00:00"
@@ -32,7 +33,9 @@ A partner strategy decision naming the target partner tier and the non-revenue-s
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-04-08 Janus decided to let large technology and building-systems vendors such as Siemens and Honeywell introduce it to their clients, without revenue-share or white-label partnerships. The specific specialist partner tier, the non-revenue commercial mechanism (referral, certification, co-marketing) and named test candidates are not recorded.
+
+Evidence: [[no-revenue-share-with-large-technology-partners]], [[siemens]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: Will the Middle East disruption persist long enough to force Janus to activate t
 slug: will-the-middle-east-disruption-persist-long-enough-to-force-janus-to-ac
 created: 2026-04-08
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T13:21:05.590907+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A go/no-go decision at a named review point, with the observable trigger conditi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes, though later than July or August. The disruption persisted, and in October 2026 Thailand became the tech team's office (2026-10-19), with new engineering hires batched there at local rates (2026-10-20); recruiting also went remote-first after the Dubai relocation requirement was found to throttle hiring quality (2026-09-22).
+
+Evidence: [[thailand-office-for-the-tech-team-only]], [[thailand-as-engineering-hiring-hub]], [[remote-first-hiring-pivot]]
 
 ## Sources
 

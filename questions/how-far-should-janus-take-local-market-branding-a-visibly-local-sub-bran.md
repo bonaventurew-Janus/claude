@@ -3,7 +3,8 @@ type: question
 title: How far should Janus take local-market branding - a visibly local sub-brand in e
 slug: how-far-should-janus-take-local-market-branding-a-visibly-local-sub-bran
 created: 2026-08-10
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T08:31:33.037359+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A brand-architecture decision on local sub-brands versus one global brand with l
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus goes to market as local national entities rather than a single global brand (2026-08-11), and the later marketing-head interview settled the form: each market carries a country-level Janus Digital brand (e.g. Janus Digital Singapore, Janus Digital United Kingdom) under one identity, not a separate sub-brand. Dubai is positioned only as the tech hub and back office.
+
+Evidence: [[local-national-brands-not-global-brand]], [[country-level-janus-digital-brands]], [[platform-branded-locally-per-market]]
 
 ## Sources
 

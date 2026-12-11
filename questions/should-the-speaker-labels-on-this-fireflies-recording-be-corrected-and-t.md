@@ -3,6 +3,7 @@ type: question
 title: Should the speaker labels on this Fireflies recording be corrected and the meeti
 slug: should-the-speaker-labels-on-this-fireflies-recording-be-corrected-and-t
 created: 2026-09-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:18.877188+00:00"
@@ -33,6 +34,8 @@ The employee renames the speakers in Fireflies and the meeting is reingested, or
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the curator confirming the identities of Speaker 2 and Speaker 3 and whether the 04:07 line is mislabelled.
 
 ## Sources
 

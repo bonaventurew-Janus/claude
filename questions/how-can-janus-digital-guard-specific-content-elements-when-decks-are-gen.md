@@ -3,6 +3,7 @@ type: question
 title: How can Janus Digital guard specific content elements when decks are generated f
 slug: how-can-janus-digital-guard-specific-content-elements-when-decks-are-gen
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:42.570364+00:00"
@@ -33,6 +34,8 @@ A design from the AI office for the skill, specifying which content blocks are f
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a skill-level rule or locked-component mechanism in the branded HTML deck skill for protected content.
 
 ## Sources
 

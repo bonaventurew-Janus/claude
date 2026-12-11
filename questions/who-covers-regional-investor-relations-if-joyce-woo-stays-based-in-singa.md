@@ -3,7 +3,8 @@ type: question
 title: Who covers regional investor relations if Joyce Woo stays based in Singapore?
 slug: who-covers-regional-investor-relations-if-joyce-woo-stays-based-in-singa
 created: 2026-04-01
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:27:32.035288+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An owner confirmation - either Joyce's remit is redefined or a regional IR hire 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Joyce Woo does not stay in a Singapore operating role; she moves to investor relations (2026-09-01), and on 2026-10-26 Bonaventure took personal ownership of Singapore while Joyce shifted to investor relations and corporate development covering more markets, with no added headcount. The regional IR role's primary mandate is investor relations and capital raising.
+
+Evidence: [[joyce-woo-moves-to-investor-relations]], [[bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev]], [[ir-role-mandate-is-investor-relations-first]]
 
 ## Sources
 

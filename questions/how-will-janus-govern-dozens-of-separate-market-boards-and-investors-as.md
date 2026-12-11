@@ -3,6 +3,7 @@ type: question
 title: How will Janus govern dozens of separate market boards and investors as it scale
 slug: how-will-janus-govern-dozens-of-separate-market-boards-and-investors-as
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:26.294735+00:00"
@@ -32,7 +33,9 @@ A confirmed market-entry plan with numbers by year, plus a named owner and opera
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The franchise model accepts 60 companies, boards and investor groups by year three, and governance relies on centralised, AI-run admin and a consolidated trial balance. The growth figure is still inconsistent across pages: the franchise model cites 60 by year three, and federation-of-models cites roughly 30 countries within a year.
+
+Evidence: [[family-office-franchise-market-entry-model]], [[federation-of-models]], [[centralised-global-admin-no-local-back-office]], [[separate-entities-consolidated-tb]]
 
 ## Sources
 

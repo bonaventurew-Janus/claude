@@ -3,6 +3,7 @@ type: question
 title: What fee structure should Janus apply to the executive financial-intelligence la
 slug: what-fee-structure-should-janus-apply-to-the-executive-financial-intelli
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:14.014283+00:00"
@@ -32,7 +33,9 @@ A pricing decision with a named model (value-add period, tier definitions, per-b
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing position (2026-04-27) is a usage matrix charging by number of data points, data volume and real-time delivery latency at the portfolio layer, explicitly rejecting subscription and optimisation-share pricing there; finance was to model it. No approved tier definitions, per-building fee or contract template is recorded.
+
+Evidence: [[usage-matrix-pricing-not-subscription]]
 
 ## Sources
 

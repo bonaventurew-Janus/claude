@@ -3,6 +3,7 @@ type: question
 title: Should the financial data layer run on separate infrastructure from the building
 slug: should-the-financial-data-layer-run-on-separate-infrastructure-from-the
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:12.580462+00:00"
@@ -33,6 +34,8 @@ An architecture decision in the future-state paper, with the compliance and cost
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an architecture decision from the CTO on separating financial-data infrastructure from the building-data layer.
 
 ## Sources
 

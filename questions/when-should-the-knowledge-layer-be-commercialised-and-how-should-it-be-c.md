@@ -3,6 +3,7 @@ type: question
 title: "When should the knowledge layer be commercialised, and how should it be carved o"
 slug: when-should-the-knowledge-layer-be-commercialised-and-how-should-it-be-c
 created: 2026-09-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.993027+00:00"
@@ -32,7 +33,9 @@ A commercialisation decision or brief covering timing, packaging, IP protection 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Sequencing is set but not the commercial model. R&D capital goes to the proprietary knowledge layer rather than models (2026-09-14). Prime Radiant stays internal until commercialised, with Endura as the only external exception via an early POC (2026-09-26, 2026-10-16). It is positioned as a governed add-on to Claude and Gemini rather than a standalone app (2026-10-07). It goes to the cloud internally first, and productising starts only after that (2026-11-10). No dated launch, packaging, IP-protection terms or revenue model is recorded.
+
+Evidence: [[rnd-capital-to-knowledge-layer]], [[keep-prime-radiant-internal-until-commercialised]], [[endura-family-pool-over-large-raise]], [[prime-radiant-as-add-on-not-standalone-app]], [[internal-prime-radiant-cloud-before-product]]
 
 ## Sources
 

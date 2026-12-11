@@ -3,6 +3,7 @@ type: question
 title: What connectivity do the existing in-unit thermostats at the Fairfax asset alrea
 slug: what-connectivity-do-the-existing-in-unit-thermostats-at-the-fairfax-ass
 created: 2026-06-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:04.167844+00:00"
@@ -33,6 +34,8 @@ A hardware specification or model number from the client's facilities team, conf
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a site survey or Round Hill confirmation of the thermostats' radio or network interface (the Fairfax engagement was slowed in June 2026).
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Will the Green Mark regulator accept continuous monthly verification in place of
 slug: will-the-green-mark-regulator-accept-continuous-monthly-verification-in
 created: 2026-07-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-22T08:15:48.617118+00:00"
@@ -33,6 +34,8 @@ A position from the Green Mark regulator or BCA on continuous monitoring, and a 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a response from Singapore's Green Mark regulator on continuous verification.
 
 ## Sources
 

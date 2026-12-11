@@ -3,6 +3,7 @@ type: question
 title: "What exactly is being closed in the current Keppel POC, and what is deliberately"
 slug: what-exactly-is-being-closed-in-the-current-keppel-poc-and-what-is-delib
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:12.786488+00:00"
@@ -32,7 +33,9 @@ An agreed closure scope statement listing what the current POC delivers and what
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The current POC is to be closed as a self-contained engagement with its own document set and a Green Mark scorecard limited to the five operating dimensions, with Keppel's closure email recording agreement to extend to the next building and the next proposal opening only after the NDA. The POC then lapsed on 31 July and was passed to Joyce Woo to re-route via Janus Digital Singapore. No reconciled closure scope statement is recorded.
+
+Evidence: [[close-keppel-poc-separately-before-next-proposal]], [[keppel-poc-closure-via-green-mark-scorecard]], [[2026-07-27 - Week 31]]
 
 ## Sources
 

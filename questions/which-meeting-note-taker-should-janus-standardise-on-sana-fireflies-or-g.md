@@ -3,7 +3,8 @@ type: question
 title: "Which meeting note-taker should Janus standardise on: Sana, Fireflies or Google'"
 slug: which-meeting-note-taker-should-janus-standardise-on-sana-fireflies-or-g
 created: 2025-11-17
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:11.836511+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A documented vendor comparison and a decision naming the standard, its budget pe
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Fireflies. It was set as the group standard for recording and capture across every office until a central decision replaces it (2026-01-05), and on 2026-06-24 Fireflies recording was mandated on all meetings, Singapore included, with usage audits; transcripts feed the agent pipeline and Prime Radiant. A per-seat budget is not recorded.
+
+Evidence: [[fireflies-is-the-group-standard-recording-tool]], [[mandate-fireflies-recording-on-all-meetings]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How will Janus govern 60 separate local entities with 60 boards and 60 different
 slug: how-will-janus-govern-60-separate-local-entities-with-60-boards-and-60-d
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:40.403791+00:00"
@@ -32,7 +33,9 @@ A defined market-entity governance and roll-up framework — standard constituti
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The franchise model accepts the cost of 60 companies, boards and investor groups by year three. Mitigations recorded so far: centralised, AI-run admin with no local back office; separate entities with a consolidated trial balance; and a lesson that board oversight is not operating authority. No group governance framework has been set.
+
+Evidence: [[family-office-franchise-market-entry-model]], [[centralised-global-admin-no-local-back-office]], [[separate-entities-consolidated-tb]], [[board-oversight-is-not-operating-authority]]
 
 ## Sources
 

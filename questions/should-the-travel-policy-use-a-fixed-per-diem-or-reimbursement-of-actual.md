@@ -3,6 +3,7 @@ type: question
 title: "Should the travel policy use a fixed per diem or reimbursement of actual costs,"
 slug: should-the-travel-policy-use-a-fixed-per-diem-or-reimbursement-of-actual
 created: 2025-11-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:46.005861+00:00"
@@ -32,7 +33,9 @@ A written travel and expense policy with per-country per diem rates, hotel caps,
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Later finance work set up a per-diem expense policy in Airwallex and requested per diem be derived from the uploaded ticket, and the November 2025 outcomes list a global travel policy covering per diem and hotel caps. No decision record or published policy confirms the final approach or the per-country rates.
+
+Evidence: [[2026-07-14-finance]], [[2026-07-20-townhall-data-as-capital-ai-native-definition]], [[2025-11-november]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "When Janus engages a client such as Keppel through a local market entity, should"
 slug: when-janus-engages-a-client-such-as-keppel-through-a-local-market-entity
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:28.464737+00:00"
@@ -32,7 +33,9 @@ Written confirmation from the chosen certification body on certificate scope and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): A single group certificate is possible only if every entity runs the same management system, so the lesson recorded is to build one group system with a Dubai headquarters master and thin local deltas (2026-03-27). On 2026-07-15 the ISO mandate was scoped to internal process mapping and agent embedding, not investor-driven certification, with certification as a later by-product. Still missing: confirmation from a certification body on certificate holder and scope, and a decision record on the group structure.
+
+Evidence: [[one-management-system-for-group-iso-certification]], [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]]
 
 ## Sources
 

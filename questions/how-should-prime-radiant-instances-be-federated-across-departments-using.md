@@ -3,6 +3,7 @@ type: question
 title: "How should Prime Radiant instances be federated across departments: using Monday"
 slug: how-should-prime-radiant-instances-be-federated-across-departments-using
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:40.462407+00:00"
@@ -32,7 +33,9 @@ An architecture decision comparing a Monday-backed shared substrate against meta
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Monday.com was made the task system of record, connected to Prime Radiant, which holds the knowledge and reasoning. That rules out Monday as the knowledge store. On 2026-08-31 the team kept separate departmental instances that share information across each other rather than merging them, and Slack is the communication layer between vaults. Whether entries are linked by meeting participation is not settled.
+
+Evidence: [[prime-radiant-and-monday-system-of-record-split]], [[prime-radiant-canonical-store-of-reasoning]], [[federated-departmental-prime-radiant-instances]], [[slack-as-inter-department-agent-bus]]
 
 ## Sources
 

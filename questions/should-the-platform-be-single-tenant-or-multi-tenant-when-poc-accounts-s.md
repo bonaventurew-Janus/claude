@@ -3,6 +3,7 @@ type: question
 title: Should the platform be single-tenant or multi-tenant when POC accounts scale fro
 slug: should-the-platform-be-single-tenant-or-multi-tenant-when-poc-accounts-s
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:50.572666+00:00"
@@ -32,7 +33,9 @@ An architecture decision naming the tenancy model and which degrees of isolation
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On-premise deployment is a red line, and the platform default is multi-tenant with a central model. Single versus multi tenancy remains negotiable commercially (a client can pay or move up a tier), so the portfolio-scale tenancy design is still open.
+
+Evidence: [[no-on-premise-deployment-red-line]], [[no-on-prem-or-single-tenant-offering]]
 
 ## Sources
 

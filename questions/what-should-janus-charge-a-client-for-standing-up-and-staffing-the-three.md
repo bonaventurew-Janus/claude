@@ -3,6 +3,7 @@ type: question
 title: What should Janus charge a client for standing up and staffing the three certifi
 slug: what-should-janus-charge-a-client-for-standing-up-and-staffing-the-three
 created: 2026-09-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:33.699924+00:00"
@@ -32,7 +33,9 @@ A pricing decision for POC persona enablement, stated per role and per delivery 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No per-role price is set. Certification is free for client and partner engineers in year one (2026-04-01), and on 2026-09-28 certification was pulled into the POC itself. For the Keppel POC, however, the Janus team does the set-up and Keppel trainer enablement is deferred to the start of Q2 next year. Still missing: a price per role and per delivery mode.
+
+Evidence: [[free-certification-in-year-one]], [[certification-as-poc-engagement-mechanism]], [[keppel-poc-delivered-by-janus-team-not-client-trainers]]
 
 ## Sources
 

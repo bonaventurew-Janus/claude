@@ -4,6 +4,7 @@ title: "Should clients pay Janus Digital by card on account, as a vendor would d
 slug: should-clients-pay-janus-digital-by-card-on-account-as-a-vendor-would-de
 created: 2026-07-28
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-25T08:21:13.111220+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A payment-terms policy per client type, stating which relationships take card or
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a payment-terms policy per client type (only the early card-on-file SaaS pricing exists).
 
 ## Sources
 

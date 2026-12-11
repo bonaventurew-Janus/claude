@@ -3,6 +3,7 @@ type: question
 title: How much of the mechanics of the Janus AI model should the public website explai
 slug: how-much-of-the-mechanics-of-the-janus-ai-model-should-the-public-websit
 created: 2026-08-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:22.812283+00:00"
@@ -32,7 +33,9 @@ An agreed disclosure line for public collateral - what level of model detail is 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Model mechanics are treated as a trade secret, with only a macro-level account of outputs shared (2026-10-07), and client-facing material is layered by engagement stage with legal vetting. Still missing: an explicit public-website/white-paper content line and sign-off owner.
+
+Evidence: [[ontology-stays-out-of-client-material]], [[layered-disclosure-rules-for-client-facing-material]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: "How long will the global hiring freeze run, and what event ends it?"
 slug: how-long-will-the-global-hiring-freeze-run-and-what-event-ends-it
 created: 2026-05-19
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T08:59:49.748127+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An owner confirmation from Bonaventure naming the trigger - most likely budget s
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The freeze was tied to the new internal recruiter coming on board, with Singapore and local hiring continuing meanwhile (2026-05-18). By 2026-08-24 recruitment was declared the top priority across seven open roles, so the freeze had ended; Singapore offers were later timed to the funding approach with onboarding from January.
+
+Evidence: [[global-recruitment-on-hold]], [[hold-global-recruitment-focus-singapore]], [[recruitment-is-priority-one-across-open-roles]], [[singapore-hiring-onboards-from-january]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Where does IP ownership sit between Janus Digital and a POC client such as Keppel for optimisations and opportunities that Janus's own model generates on the client's building?"
 slug: where-does-ip-ownership-sit-between-janus-digital-and-a-poc-client-such
 created: 2026-11-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T01:23:03.289164+00:00"
@@ -32,7 +33,9 @@ A legal position from the JANUS Legal Team plus an agreed IP and upside-share cl
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The position so far: Janus platform IP stays Janus's and what belongs to the client stays the client's, drafted bespoke because Janus operates inside the client's environment (2026-09-08). Janus refused NDA terms that would let ideas from joint discussions fall outside confidentiality (2026-10-08). On 2026-11-16 Keppel dropped the NDA in favour of setting roles and IP in the service agreement, with Keppel taking 70% of the commercial upside and Janus documenting its contributions to record their origin. The IP clause for model-generated optimisations has not yet been agreed.
+
+Evidence: [[keppel-ip-boundary-documented-in-contract]], [[ideas-from-discussions-stay-confidential-in-keppel-nda]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

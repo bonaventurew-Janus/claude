@@ -3,6 +3,7 @@ type: question
 title: What is the measurable before-and-after efficiency and operating-cost difference
 slug: what-is-the-measurable-before-and-after-efficiency-and-operating-cost-di
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:57.824949+00:00"
@@ -32,7 +33,9 @@ A metric-based case study on a fully occupied existing office asset showing ener
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No comparable fully occupied office case exists: the PAG RFP will cite sister-company China cases (via Wanda and Capital) because the Singapore entity cannot supply verified office savings, and PAG and Janus agreed to prove a single asset, 60 Anson Road, before any rollout. The before-and-after case study itself is still missing.
+
+Evidence: [[pag-rfp-track-record-sister-company-cases]], [[prove-one-building-before-any-pag-portfolio-rollout]], [[pag-hold-expanded-scope-until-data-returns]]
 
 ## Sources
 

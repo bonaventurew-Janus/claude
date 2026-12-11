@@ -3,6 +3,7 @@ type: question
 title: Will Chinese engineers be willing to relocate to or remain in Dubai given family
 slug: will-chinese-engineers-be-willing-to-relocate-to-or-remain-in-dubai-give
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:07.338263+00:00"
@@ -32,7 +33,9 @@ An observed recruiting outcome over the next two quarters, supported by the rate
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus has moved away from depending on Dubai relocation: the relocation requirement was found to throttle hiring quality and recruiting went remote-first (2026-09-22), Thailand became the tech team's office (2026-10-19), and new engineering hires are batched into Thailand at local rates (2026-10-20). Still missing: direct evidence on Chinese engineers' willingness to stay in Dubai and how long the pressure lasts.
+
+Evidence: [[remote-first-hiring-pivot]], [[relocation-requirement-throttles-hiring-quality]], [[thailand-office-for-the-tech-team-only]], [[thailand-as-engineering-hiring-hub]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which UK partner should Janus take on out of Round Hill Capital's Michael Bickfo"
 slug: which-uk-partner-should-janus-take-on-out-of-round-hill-capital-s-michae
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:35.936072+00:00"
@@ -32,7 +33,9 @@ A decision naming the UK partner or partners with the rationale on market access
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-04-27 the Round Hill engagement was reframed as a capital raise driven through chairman Michael Bidford rather than a customer sale, and the team decided not to move on Roundhill UK until Michael personally confirms. No decision naming a UK partner alongside the term sheet is recorded.
+
+Evidence: [[round-hill-targeted-as-investor-not-client]], [[defer-roundhill-until-michael-confirms]]
 
 ## Sources
 

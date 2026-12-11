@@ -3,6 +3,7 @@ type: question
 title: "How should Janus's perpetual 30% gain-share fee be handled when a client sells an optimised building?"
 slug: how-should-janus-s-perpetual-30-gain-share-fee-be-handled-when-a-client
 created: 2026-11-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-19T07:24:01.856522+00:00"
@@ -33,6 +34,8 @@ A pricing and contract policy for gain-share deals covering asset disposal: assi
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a decision or contract term on how the gain-share fee transfers, terminates or is bought out when an optimised asset is sold.
 
 ## Sources
 

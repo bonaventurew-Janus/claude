@@ -3,6 +3,7 @@ type: question
 title: How will the payroll-deduction recovery of CEO-funded salary advances be evidenc
 slug: how-will-the-payroll-deduction-recovery-of-ceo-funded-salary-advances-be
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T13:44:28.793910+00:00"
@@ -33,6 +34,8 @@ An agreed documentation standard - signed authorisation plus matched payslip and
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a finance decision or reconciliation record evidencing the advance recoveries.
 
 ## Sources
 

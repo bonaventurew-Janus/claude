@@ -3,6 +3,7 @@ type: question
 title: "Who is Bonaventure Wong's counterpart on the Keppel side, given he will not pair"
 slug: who-is-bonaventure-wong-s-counterpart-on-the-keppel-side-given-he-will-n
 created: 2026-06-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:06.372509+00:00"
@@ -32,7 +33,9 @@ Confirmation from Joyce Woo or Keppel of the executive sponsor on the Keppel sid
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-22 Bonaventure decided to limit his role to introducing Janus and then hand the engagement to Joyce Woo, not positioning himself as Wong Liang Kit's counterpart, and the deck names only Joyce as point of contact. On the Keppel side Brian appears as countersigning party, but no executive sponsor or scope for Bonaventure beyond the introduction is confirmed.
+
+Evidence: [[bonaventure-opens-keppel-meeting-then-hands-to-joyce]], [[mirror-keppel-operating-structure-instead-of-preassigning-contacts]], [[keppel-poc-extension-must-originate-from-keppel-singapore]]
 
 ## Sources
 

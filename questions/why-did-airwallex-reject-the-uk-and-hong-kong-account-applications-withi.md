@@ -3,6 +3,7 @@ type: question
 title: Why did Airwallex reject the UK and Hong Kong account applications within seconds when the Singapore entity was approved without problems?
 slug: why-did-airwallex-reject-the-uk-and-hong-kong-account-applications-withi
 created: 2026-10-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T13:19:41.919462+00:00"
@@ -32,7 +33,9 @@ A reason given by a named Airwallex contact in Singapore, confirming whether the
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The vault treats the declines as an automated rule set firing rather than a KYC judgement, with possible triggers being group structure, sector classification, jurisdiction or the Dubai base. The agreed route is to stop resubmitting and open a face-to-face with a named Airwallex Singapore contact, with the vendor CTO relationship as a fallback. Still missing: Airwallex's actual stated reason.
+
+Evidence: [[automated-onboarding-rejection-needs-a-named-human]], [[2026-10-19-singapore-pipeline-country-role-review]]
 
 ## Sources
 

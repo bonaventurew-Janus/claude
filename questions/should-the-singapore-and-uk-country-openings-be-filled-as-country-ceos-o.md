@@ -3,6 +3,7 @@ type: question
 title: Should the Singapore and UK country openings be filled as country CEOs or as hea
 slug: should-the-singapore-and-uk-country-openings-be-filled-as-country-ceos-o
 created: 2026-09-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:54.404132+00:00"
@@ -32,7 +33,9 @@ A decision on title, mandate and P&L ownership for the Singapore and UK country 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The later searches split the profile: the CEO search targets strategy and transformation consultants who moved into traditional businesses, while the Singapore commercial hire is an experienced asset manager with existing relationships rather than a sales profile. Whether the relationship-led person carries the CEO title in Singapore and the UK is still not settled; Singapore was later taken over by the CEO personally.
+
+Evidence: [[ceo-search-runs-outside-real-estate-on-transformation-profiles]], [[head-of-commercial-profile-is-an-asset-manager]], [[bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev]]
 
 ## Sources
 

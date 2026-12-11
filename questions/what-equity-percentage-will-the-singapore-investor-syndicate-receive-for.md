@@ -3,6 +3,7 @@ type: question
 title: What equity percentage will the Singapore investor syndicate receive for the USD
 slug: what-equity-percentage-will-the-singapore-investor-syndicate-receive-for
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:17.446931+00:00"
@@ -32,7 +33,9 @@ A signed term sheet or an agreed valuation and percentage, with the rationale re
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus held the Singapore round near 10% and offered structural concessions (discounted convertible, holdco advisory shares, smaller initial ticket, first right of refusal) rather than conceding valuation. As of 2026-09-26 the named prospective investor had not committed a firm figure and equity had stalled, with bridge debt pursued in parallel. No signed term sheet is recorded in the vault.
+
+Evidence: [[singapore-round-held-at-ten-percent-with-structural-concessions]], [[cap-local-market-equity-dilution-at-ten-percent]], [[janus-fundraising]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How will Janus handle mandatory pension and social-contribution schemes such as
 slug: how-will-janus-handle-mandatory-pension-and-social-contribution-schemes
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:49.150873+00:00"
@@ -32,7 +33,9 @@ A per-country statutory-deduction process map covering account setup, calculatio
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The in-house Accessify payroll module pulls per-country tax data. Country tax tables need a blessed source plus validation by a local accounting firm before they drive payroll. Singapore CPF is handled through the CPF portal. No page covers MPF, UK pension or a general approach to social contributions.
+
+Evidence: [[accessify]], [[multi-source-tax-data-with-third-party-validation]], [[cpf]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What should Janus Digital certify university students on, given that its certification programme is role-based on the PM, the DE and the SDC for partners and customers?"
 slug: what-should-janus-digital-certify-university-students-on-given-that-its
 created: 2026-10-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T13:25:50.510841+00:00"
@@ -32,7 +33,9 @@ A certification scope decision taken once SIT's curriculum is in hand: named exi
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The commercial terms are set: SIT students are certified free, with a real campus building as a living lab, and Janus takes the value back in branding, talent and product feedback (2026-10-16). Certified students are also meant to form a pre-qualified talent pool for clients (2026-08-31). The scope, meaning which existing tracks, a new student track or SIT modules, has not been decided.
+
+Evidence: [[give-university-students-the-certification-free]], [[free-student-certification-as-talent-and-branding-engine]], [[lead-the-university-offer-with-a-living-lab]], [[role-based-certification-over-generic-training]]
 
 ## Sources
 

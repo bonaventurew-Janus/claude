@@ -3,6 +3,7 @@ type: question
 title: What is the actual commercial model and pricing structure for a UK engagement -
 slug: what-is-the-actual-commercial-model-and-pricing-structure-for-a-uk-engag
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:27:53.400127+00:00"
@@ -32,7 +33,9 @@ A standard UK commercial term sheet or rate card covering audit fee, digital-twi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standard model is a free (Janus-funded) POC, then a fixed cost-recovery fee per building per month after roll-out plus 30% of value proven against a jointly agreed benchmark, with the benchmark resetting if the client spends its own capex. For the UK, the 70/30 share was confirmed on 2026-10-07 to apply to measured operating savings, not exit uplift. A UK-specific rate card with audit fee, twin-build fee and term is not recorded.
+
+Evidence: [[poc-journey]], [[savings-share-covers-operating-savings-not-exit-uplift]], [[outcome-based-thirty-percent-delta-pricing]]
 
 ## Sources
 

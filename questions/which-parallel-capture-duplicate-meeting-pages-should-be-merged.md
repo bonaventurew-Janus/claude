@@ -3,7 +3,7 @@ type: question
 title: "Which parallel-capture duplicate meeting pages should be merged?"
 slug: which-parallel-capture-duplicate-meeting-pages-should-be-merged
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 departments: [office-of-ceo]
@@ -84,3 +84,7 @@ cosine 0.931–0.959 — `2026-07-13` P-to-J weekly, `2026-07-27` Townhall,
 
 The 4–5 already-published duplicate **pairs** listed above are unaffected by
 the fix and still need the human merge described in this page.
+
+## Answer
+
+Triage 2026-11-26: no vault evidence found; needs a human review and merge decision on the already-published duplicate meeting pairs listed on this page.

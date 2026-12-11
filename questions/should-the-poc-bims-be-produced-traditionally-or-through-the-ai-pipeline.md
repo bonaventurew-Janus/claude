@@ -3,6 +3,7 @@ type: question
 title: "Should the POC BIMs be produced traditionally or through the AI pipeline, given"
 slug: should-the-poc-bims-be-produced-traditionally-or-through-the-ai-pipeline
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:50.570667+00:00"
@@ -32,7 +33,9 @@ A delivery-method decision per POC account, with the cost and time delta quantif
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): For the POCs, Janus decided to outsource BIM modelling directly to low-cost China modelling capacity rather than wait on in-house production. Whether that capacity uses the AI pipeline or traditional modelling, and whether clients are told, is not recorded.
+
+Evidence: [[outsource-bim-modelling-for-pocs]], [[no-outsourcing-of-modeling-work]]
 
 ## Sources
 

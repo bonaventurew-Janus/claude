@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: ann-greed
 sources: [2026-08-04-finance-entity-structure-funding-review]
 related: [separate-entity-for-ip-holding]
-updated: 2026-09-20
+updated: 2026-11-26
 ---
 # Can the group generate qualifying income in the free-zone entity before the end of the year to avoid being locked out of the 0% regime for five years?
 
@@ -33,6 +33,8 @@ A tax position paper identifying which revenue streams count as qualifying incom
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a tax position paper naming which revenue counts as qualifying income and which entity books it, confirmed by a UAE tax adviser.
 
 ## Sources
 

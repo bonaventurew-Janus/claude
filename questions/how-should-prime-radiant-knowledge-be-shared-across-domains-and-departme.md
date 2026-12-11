@@ -3,6 +3,7 @@ type: question
 title: How should Prime Radiant knowledge be shared across domains and departments whil
 slug: how-should-prime-radiant-knowledge-be-shared-across-domains-and-departme
 created: 2026-08-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.842764+00:00"
@@ -32,7 +33,9 @@ A documented sensitivity and filtering policy plus a technical partitioning desi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Departmental instances stay separate and share information across each other, with Slack as the bus between isolated vaults. Training files are shared directly rather than through the vault until a private channel exists. A lesson warns that overly restrictive default confidentiality silently breaks knowledge pipelines. The filtering mechanism for sensitive material is still undefined.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[slack-as-inter-department-agent-bus]], [[withhold-obsidian-vault-until-private-channel]], [[over-restrictive-confidentiality-breaks-knowledge-pipelines]]
 
 ## Sources
 

@@ -4,6 +4,7 @@ title: Is AI capable today of setting the right rental for a location and choosi
 slug: is-ai-capable-today-of-setting-the-right-rental-for-a-location-and-choos
 created: 2026-07-07
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-17T10:44:11.707151+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A backtest or shadow-pricing pilot on historical Wanda lease outcomes showing wh
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a backtest or shadow-pricing pilot on historical Wanda lease outcomes.
 
 ## Sources
 

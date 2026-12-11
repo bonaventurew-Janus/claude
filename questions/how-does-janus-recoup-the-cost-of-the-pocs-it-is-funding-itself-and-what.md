@@ -3,6 +3,7 @@ type: question
 title: "How does Janus recoup the cost of the POCs it is funding itself, and what is the"
 slug: how-does-janus-recoup-the-cost-of-the-pocs-it-is-funding-itself-and-what
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:19.677588+00:00"
@@ -32,7 +33,9 @@ A costed model per POC with a recovery mechanism (success fee, gainshare floor, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Exposure is limited by policy: at most one new self-funded Singapore POC (2026-09-18), POCs time-boxed to 3-6 months (2026-09-02), paid discovery at about USD 25,000 per property instead of free POCs, and new prospects waitlisted unless they pay (2026-11-16). Recovery after a POC rests on the 70/30 outcome share. No explicit dollar cap or recoupment schedule is recorded.
+
+Evidence: [[limit-new-singapore-pocs-to-one]], [[poc-duration-capped-three-to-six-months]], [[sell-paid-discovery-consultancy-instead-of-free-pocs]], [[waitlist-new-poc-prospects-unless-paid]], [[outcome-based-revenue-split-with-asset-owners]]
 
 ## Sources
 
