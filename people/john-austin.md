@@ -3,9 +3,10 @@ type: person
 title: John Austin
 slug: john-austin
 created: 2026-09-01
-updated: 2026-11-25
+updated: 2026-12-11
 departments: [office-of-ceo]
-status: active
+status: superseded
+superseded_by: jono-austin
 confidence: low
 identity_confidence: low
 aliases: [jona@janusd.com, jon a, jon-a]
@@ -21,6 +22,8 @@ profile_inputs_sha: 284f3be886f05387
 ---
 
 # John Austin
+
+> **Superseded 2026-12-11.** Same person as [[jono-austin]], the canonical page confirmed by the curator. Kept for history; do not add new content here.
 
 ## Profile (kept current by janus-brain)
 

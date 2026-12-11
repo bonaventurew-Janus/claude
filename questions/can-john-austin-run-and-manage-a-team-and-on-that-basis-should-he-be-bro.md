@@ -13,7 +13,7 @@ captured_at: "2026-09-15T08:31:03.233462+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-11-p-to-j-transition-ceo-weekly]
-related: [cto-hiring-on-hold, data-sovereignty, john-austin, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+related: [cto-hiring-on-hold, data-sovereignty, jono-austin, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
 updated: 2026-12-11
 ---
 # Can John Austin run and manage a team, and on that basis should he be brought on board permanently?
@@ -38,10 +38,10 @@ A hiring decision by Bonaventure after the Singapore meeting, supported by writt
 
 **Yes, he was brought on. Resolved 2026-12-11, medium confidence.**
 
-- **Engagement.** `2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline` records an action to onboard the company's first fully remote hire, "Jono", starting 2026-10-01 from Australia. The vault's [[john-austin]] page records him as moving from a part-time engagement to full time from 1 October as CTO. Linking the name "Jono" to this person is the vault's own inference.
+- **Engagement.** `2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline` records an action to onboard the company's first fully remote hire, "Jono", starting 2026-10-01 from Australia. The vault's [[jono-austin]] page records him as moving from a part-time engagement to full time from 1 October as CTO. Linking the name "Jono" to this person is the vault's own inference.
 - **Acting as CTO since.** Recurring CEO-CTO update meetings run from 2026-10-13 to at least 2026-11-24, for example `2026-11-04-cto-update-persagy-source-handover-engineering-budget` and `2026-11-24-cto-update`. The CEO's mailbox also holds messages from his company address with subjects "Investor update - Oct 2026", "Culture building note #1" and "Optimizing bandwidth: Dhyey to support Emma's certification trial". I read only the subjects and recipients, not the bodies. Together they suggest he directs others' work, but that is an inference.
 - **Not found.** No written assessment of his people-management ability from Rosa Wu or Euclid Wong, and no record of the Singapore meeting the question expected. The decision rests on how he has since operated, not on that assessment.
-- **Follow-ups for the curator.** The decision [[cto-hiring-on-hold]] (2026-05-19) is probably overtaken by this appointment and may need a superseding note. The vault also holds three person pages for what looks like the same person (`john-austin`, `jon-austin`, `jono-austin`), which needs a merge decision.
+- **Follow-ups for the curator.** The decision [[cto-hiring-on-hold]] (2026-05-19) is probably overtaken by this appointment and may need a superseding note. The three person pages for him were consolidated on 2026-12-11: [[jono-austin]] is canonical and `john-austin` and `jon-austin` are marked superseded.
 
 ## Sources
 
