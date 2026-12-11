@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo-m93gj0]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,5 +38,3 @@ Bonaventure closed a running dispute over what a proper handover is: the receivi
 - (to be populated by the owner)
 
 ## Sources
-
-- [[2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`
