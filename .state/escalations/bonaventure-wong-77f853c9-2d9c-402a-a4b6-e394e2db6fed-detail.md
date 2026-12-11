@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-11T08:22:57Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-11T13:15:55Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-513 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+513 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (163; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (163; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Claude is signed out on the laptop
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:04 to 2026-12-11T08:10 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:10 to 2026-12-11T13:04 UTC.
 
 What the machine logged:
 
@@ -94,7 +94,7 @@ What the machine logged:
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -103,7 +103,7 @@ Pages (2; the first 2 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-133 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+133 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (114; the first 60 shown):
 
@@ -170,7 +170,7 @@ Pages (114; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-45 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+45 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (36; the first 45 shown):
 
@@ -222,7 +222,7 @@ Pages (36; the first 45 shown):
 
 ### Pages cite a meeting that does not exist
 
-20 time(s), 0 fixed by the machine; 2026-12-10T13:15 to 2026-12-11T08:22 UTC.
+20 time(s), 0 fixed by the machine; 2026-12-11T08:22 to 2026-12-11T13:15 UTC.
 
 What the machine logged:
 
@@ -233,7 +233,7 @@ What the machine logged:
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-14 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
+14 time(s), 0 fixed by the machine; 2026-12-11T08:13 to 2026-12-11T13:07 UTC.
 
 What the machine logged:
 
@@ -245,7 +245,7 @@ What the machine logged:
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-13 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+13 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (13; the first 13 shown):
 
@@ -265,7 +265,7 @@ Pages (13; the first 13 shown):
 
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
+12 time(s), 0 fixed by the machine; 2026-12-11T08:13 to 2026-12-11T13:07 UTC.
 
 What the machine logged:
 
@@ -277,7 +277,7 @@ What the machine logged:
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-10 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+10 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (10; the first 10 shown):
 
@@ -294,19 +294,19 @@ Pages (10; the first 10 shown):
 
 ### A meeting was held for the next sync
 
-5 time(s), 0 fixed by the machine; 2026-12-10T13:04 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-11T13:04 to 2026-12-11T13:04 UTC.
 
 What the machine logged:
 
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9FT6D040QV3WWWTA5SCMSBB transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9F69GSWGEM1C0WFF547K7A5 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M91PB79JAC8SD0MJHERY9PN3 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M95KHK4K77XARBJ3GMPJDT20 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9A4MG2X5RA9N7Z0TJQ9X2GA transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M985V7VHSC90FHNRMX9YDFAD transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -316,7 +316,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:00 to 2026-12-11T08:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:00 to 2026-12-11T13:00 UTC.
 
 What the machine logged:
 
@@ -324,7 +324,7 @@ What the machine logged:
 
 ### A sync ran without Claude
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:13 to 2026-12-11T13:06 UTC.
 
 What the machine logged:
 
@@ -332,7 +332,7 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:13 to 2026-12-11T13:06 UTC.
 
 What the machine logged:
 
@@ -340,7 +340,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:07 to 2026-12-11T08:14 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:14 to 2026-12-11T13:07 UTC.
 
 What the machine logged:
 
@@ -348,7 +348,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:09 to 2026-12-11T08:15 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:15 to 2026-12-11T13:08 UTC.
 
 What the machine logged:
 
@@ -356,7 +356,7 @@ What the machine logged:
 
 ### Weekly report written without its AI part: Claude signed out
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:14 to 2026-12-11T08:20 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:20 to 2026-12-11T13:14 UTC.
 
 What the machine logged:
 
@@ -364,12 +364,12 @@ What the machine logged:
 
 ### Content was held back from publishing
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:15 to 2026-12-11T08:22 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:22 to 2026-12-11T13:15 UTC.
 
 What the machine logged:
 
-- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 3 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
 - 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 4 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
+- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 5 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
 
 Pages (2):
 
@@ -386,7 +386,7 @@ What the machine logged:
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -394,7 +394,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -406,7 +406,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -420,7 +420,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-10T13:00 to 2026-12-11T08:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-11T08:00 to 2026-12-11T13:00 UTC.
 
 What the machine logged:
 
