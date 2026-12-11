@@ -4,6 +4,7 @@ title: "Is Xero building a full accounting system under its 'T0' initiative, and
 slug: is-xero-building-a-full-accounting-system-under-its-t0-initiative-and-do
 created: 2026-07-06
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-17T10:44:11.372543+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A vendor-roadmap check on Xero's T0 initiative, compared against the Airwallex a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a vendor-roadmap check on Xero's T0 initiative.
 
 ## Sources
 

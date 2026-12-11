@@ -3,6 +3,7 @@ type: question
 title: "How much time and cost has Janus actually saved by running itself AI-natively, a"
 slug: how-much-time-and-cost-has-janus-actually-saved-by-running-itself-ai-nat
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:34.216999+00:00"
@@ -33,6 +34,8 @@ A short internal baseline comparing time and cost per function before and after 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a before/after internal baseline of time and cost per function under the AI operating model.
 
 ## Sources
 

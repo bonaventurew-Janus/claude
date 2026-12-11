@@ -3,6 +3,7 @@ type: question
 title: Will Dr Jiang sign the proxy agreement instruction and continue with Janus into 2027?
 slug: will-dr-jiang-sign-the-proxy-agreement-instruction-and-continue-with-jan
 created: 2026-11-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:36.710163+00:00"
@@ -33,6 +34,8 @@ Owner confirmation after the December meeting.
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a record of Dr Jiang's decision after the December hand-delivery of documents.
 
 ## Sources
 

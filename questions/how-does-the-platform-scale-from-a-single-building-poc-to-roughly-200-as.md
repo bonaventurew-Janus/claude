@@ -3,6 +3,7 @@ type: question
 title: How does the platform scale from a single-building POC to roughly 200 assets of
 slug: how-does-the-platform-scale-from-a-single-building-poc-to-roughly-200-as
 created: 2026-07-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:24.165142+00:00"
@@ -33,6 +34,8 @@ An architecture and rollout plan with per-asset-class onboarding effort estimate
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an architecture and rollout plan with per-asset-class onboarding effort for the roughly 200-asset scale-up (the Week 30 outcome note only records it as blocked on client-network access and edge deployment).
 
 ## Sources
 

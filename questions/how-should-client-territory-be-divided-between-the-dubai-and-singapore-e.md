@@ -3,6 +3,7 @@ type: question
 title: How should client territory be divided between the Dubai and Singapore entities
 slug: how-should-client-territory-be-divided-between-the-dubai-and-singapore-e
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:52.166978+00:00"
@@ -32,7 +33,9 @@ A written territory policy assigning markets or account types to each entity, ag
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Account-level placements exist: Singapore leads the Keppel account globally (2026-06-25), while Wonder project revenue and the 500-mall contract are booked in the UAE entity (2026-07-10, 2026-06-26). Still missing: a written territory policy agreed with finance.
+
+Evidence: [[singapore-office-owns-keppel-global-account]], [[book-wonder-project-revenue-in-uae-entity]], [[book-500-mall-contract-in-uae-entity]]
 
 ## Sources
 

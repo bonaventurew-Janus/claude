@@ -3,6 +3,7 @@ type: question
 title: How will Janus show insurers and equipment manufacturers that AI write-back to building systems is safe?
 slug: how-will-janus-show-insurers-and-equipment-manufacturers-that-ai-write-b
 created: 2026-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-17T15:08:14.290971+00:00"
@@ -33,6 +34,8 @@ Insurer and manufacturer positions, plus a documented audit-trail and multi-agen
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a safety-assurance approach for write-back (for example certification, a sandbox record or insurer engagement).
 
 ## Sources
 

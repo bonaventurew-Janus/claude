@@ -3,6 +3,7 @@ type: question
 title: "What compensation and equity package will be offered to the CFO candidate, and w"
 slug: what-compensation-and-equity-package-will-be-offered-to-the-cfo-candidat
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:17.449001+00:00"
@@ -32,7 +33,9 @@ An approved offer package with equity percentage, salary, vesting terms, and the
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The CFO hire was pushed to next year with the financial controller covering the role, so no package has been offered. The package itself remains undecided.
+
+Evidence: [[defer-cfo-and-hq-support-hires]], [[cfo-first-hire-cto-delayed]]
 
 ## Sources
 

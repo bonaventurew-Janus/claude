@@ -3,6 +3,7 @@ type: question
 title: Why is Janus seeing faster uptake in the UK than in Singapore?
 slug: why-is-janus-seeing-faster-uptake-in-the-uk-than-in-singapore
 created: 2026-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-17T15:08:14.285431+00:00"
@@ -33,6 +34,8 @@ Comparison of deal cycles and buyer motives across the UK and Singapore pipeline
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs buyer-side feedback or pipeline analysis comparing UK and Singapore decision drivers.
 
 ## Sources
 

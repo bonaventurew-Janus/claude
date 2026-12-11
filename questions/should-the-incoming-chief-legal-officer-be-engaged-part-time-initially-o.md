@@ -3,6 +3,7 @@ type: question
 title: Should the incoming chief legal officer be engaged part-time initially or hired
 slug: should-the-incoming-chief-legal-officer-be-engaged-part-time-initially-o
 created: 2026-06-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:08.668211+00:00"
@@ -33,6 +34,8 @@ An owner decision on engagement model and start date, with the compensation expe
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a record of the engagement terms (part-time versus full-time) agreed with the chief legal officer candidate.
 
 ## Sources
 

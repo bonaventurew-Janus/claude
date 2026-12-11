@@ -3,6 +3,7 @@ type: question
 title: Should the financial-institutions credentials deck become the basis for the PAG
 slug: should-the-financial-institutions-credentials-deck-become-the-basis-for
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:42.558644+00:00"
@@ -33,6 +34,8 @@ A yes/no call from Bonaventure after reviewing the deck, naming which sections c
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a record of which deck the PAG pitch was built from after the financial-institutions credentials deck was reviewed.
 
 ## Sources
 

@@ -4,6 +4,7 @@ title: Should Asia-hours technical support be centralised in one team covering t
 slug: should-asia-hours-technical-support-be-centralised-in-one-team-covering
 created: 2026-06-08
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-28T13:20:44.603848+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ A support operating model with named coverage windows and owners per region, agr
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a support operating model with coverage windows and owners agreed with IT/Operations and the CTO.
 
 ## Sources
 

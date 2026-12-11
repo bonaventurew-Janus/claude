@@ -4,6 +4,7 @@ title: "Should Bonaventure's 400,000 injection be repaid in cash or converted in
 slug: should-bonaventure-s-400-000-injection-be-repaid-in-cash-or-converted-in
 created: 2026-07-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-14T13:45:43.410244+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A documented instruction on treatment, followed by a signed loan agreement or sh
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The 2026-09-22 finance review records that the shareholder loan is intended to convert to an equity subscription once the holding company is reconnected to the operating business (targeted end of October). No signed share subscription or loan agreement, nor explicit confirmation that this covers the 400,000, is in the vault.
+
+Evidence: [[2026-09-22-ceo-finance-runway-poc-fundraising-review]], [[2026-07-10-finance-budget-entity-structure-review]]
 
 ## Sources
 

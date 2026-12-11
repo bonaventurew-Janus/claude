@@ -3,6 +3,7 @@ type: question
 title: How should outcome-based pricing be reconciled with a sister company that does n
 slug: how-should-outcome-based-pricing-be-reconciled-with-a-sister-company-tha
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:52.166978+00:00"
@@ -33,6 +34,8 @@ An agreed commercial framework or documented pricing exception for related-party
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on commercial terms between Janus's outcome-based model and the sister company's non-outcome contracts.
 
 ## Sources
 

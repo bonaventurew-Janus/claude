@@ -3,6 +3,7 @@ type: question
 title: "Will the Crowne Plaza Changi owner connect to district cooling or build its own plant, and where does the saving sit?"
 slug: will-the-crowne-plaza-changi-owner-connect-to-district-cooling-or-build
 created: 2026-11-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:44:15.789501+00:00"
@@ -33,6 +34,8 @@ Confirmation from OUE of the cooling decision status, plus the plant drawings ne
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs the owner's cooling-supply decision and the building drawings needed to compare the options.
 
 ## Sources
 

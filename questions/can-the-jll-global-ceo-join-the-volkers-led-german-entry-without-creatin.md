@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
 related: [does-taking-investment-from-the-german-private-equity-party-create-a-con]
-updated: 2026-09-20
+updated: 2026-11-26
 ---
 # Can the JLL Global CEO join the Volkers-led German entry without creating a conflict of interest with his JLL role?
 
@@ -33,6 +33,8 @@ Written confirmation of the individual's role and any conflict waiver, or a deci
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs written confirmation of the individual's role and any conflict waiver, or a decision to structure the German entry without him.
 
 ## Sources
 
