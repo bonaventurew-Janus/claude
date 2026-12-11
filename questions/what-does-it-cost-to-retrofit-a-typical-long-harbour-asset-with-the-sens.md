@@ -3,6 +3,7 @@ type: question
 title: "What does it cost to retrofit a typical Long Harbour asset with the sensors and metering Janus Digital's model needs?"
 slug: what-does-it-cost-to-retrofit-a-typical-long-harbour-asset-with-the-sens
 created: 2026-10-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:43:53.864340+00:00"
@@ -32,7 +33,9 @@ A cost range per asset class with worked examples from prior deployments, or a s
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Retrofit is outside POC scope (recommended, outsourced or quoted separately), and the 2026-11-18 pitch has a Janus-funded three-building POC whose discovery returns retrofit options. No retrofit cost figure for a Long Harbour asset is recorded.
+
+Evidence: [[retrofit-delivery-outside-poc-scope]], [[long-harbour-poc-three-varied-buildings]], [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]]
 
 ## Sources
 

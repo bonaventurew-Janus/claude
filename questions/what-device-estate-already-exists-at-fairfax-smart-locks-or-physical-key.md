@@ -3,6 +3,7 @@ type: question
 title: "What device estate already exists at Fairfax - smart locks or physical keys, cam"
 slug: what-device-estate-already-exists-at-fairfax-smart-locks-or-physical-key
 created: 2026-06-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:55.734965+00:00"
@@ -33,6 +34,8 @@ An asset systems inventory from Round Hill covering access control, cameras, met
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a Fairfax device inventory from Round Hill (the engagement was slowed in June 2026).
 
 ## Sources
 

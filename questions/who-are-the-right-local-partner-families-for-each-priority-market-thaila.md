@@ -3,6 +3,7 @@ type: question
 title: "Who are the right local partner families for each priority market - Thailand, Ma"
 slug: who-are-the-right-local-partner-families-for-each-priority-market-thaila
 created: 2026-08-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:50.118249+00:00"
@@ -32,7 +33,9 @@ A named per-market shortlist of candidate families with evidence of real-estate 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-26 Janus declined Endura's offer of a large round and instead asked Endura to source a pool of a handful of family investors from the markets Janus wants to enter; Lippo had earlier been ruled out as Indonesia partner. On 2026-10-07 institutional owners were prioritised over family offices as buyers. No named per-market shortlist of families exists.
+
+Evidence: [[endura-family-pool-over-large-raise]], [[drop-riady-lippo-as-indonesia-partner]], [[target-institutional-asset-owners-over-family-offices]]
 
 ## Sources
 

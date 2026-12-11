@@ -3,6 +3,7 @@ type: question
 title: "What is the right scope for a Westbridge-Janus partnership: which subset of West"
 slug: what-is-the-right-scope-for-a-westbridge-janus-partnership-which-subset
 created: 2026-08-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:48.340785+00:00"
@@ -33,6 +34,8 @@ An agreed pilot definition with a named Westbridge account and success criteria,
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an agreed Westbridge pilot with a named account and success criteria, or a channel-only decision.
 
 ## Sources
 

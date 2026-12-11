@@ -3,6 +3,7 @@ type: question
 title: "Who should own the platform product and its marketing, given that the CEO says i"
 slug: who-should-own-the-platform-product-and-its-marketing-given-that-the-ceo
 created: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:36.461675+00:00"
@@ -32,7 +33,9 @@ A named product or platform owner and a marketing owner, with scope boundaries a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Marketing ownership is clearer than product: the incoming Head of Marketing is to support every market centrally from Dubai with no marketing roles in the Asia and Europe offices (2026-10-15). On product, the priority hire was set on 2026-11-19 as a BIM modeler rather than a platform product officer, so no platform product owner has been named. Still missing: a named platform product owner.
+
+Evidence: [[no-marketing-headcount-outside-dubai]], [[bim-modeler-before-platform-product-officer]], [[tech-org-layering-infrastructure-platform-model]]
 
 ## Sources
 

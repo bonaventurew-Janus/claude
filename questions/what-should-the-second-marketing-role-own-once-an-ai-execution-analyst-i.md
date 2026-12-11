@@ -3,7 +3,8 @@ type: question
 title: "What should the second marketing role own once an AI-execution analyst is added,"
 slug: what-should-the-second-marketing-role-own-once-an-ai-execution-analyst-i
 created: 2026-08-14
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T08:31:34.197297+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written role scope from Andrew Soane defining the second position's ownership 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: On 2026-08-14 the AI-execution analyst was added as extra headcount alongside the senior search. On 2026-09-02 the marketing number-two role was specified around commercial, business-development and investor-facing pitch collateral for high-touch conversations, not brand, campaign or account-based marketing. Marketing runs centrally from Dubai, with no marketing headcount in the overseas offices (2026-10-15).
+
+Evidence: [[marketing-analyst-as-additional-headcount]], [[marketing-number-two-commercial-collateral-profile]], [[no-marketing-headcount-outside-dubai]]
 
 ## Sources
 

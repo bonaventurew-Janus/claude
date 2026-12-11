@@ -3,6 +3,7 @@ type: question
 title: "When and where should Steve Gray be physically based once he starts, given that"
 slug: when-and-where-should-steve-gray-be-physically-based-once-he-starts-give
 created: 2026-07-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:24.164141+00:00"
@@ -32,7 +33,9 @@ An owner decision recorded in the offer, naming base location, remote period and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The start date is settled: 1 September 2026 as Chief Platform Officer, with accounts provisioned from 17 August. Base location is less clear. The role was framed as Dubai-based with Singapore as the first market and heavy travel (2026-06-25). He was to start remote and relocate as soon as possible (2026-07-10, 2026-07-21). A 2026-07-27 decision, whose transcript renders the name as 'Steve Kramer', deploys him with the client in Singapore rather than Dubai first, with relocation timing still open. No final base location or relocation date is recorded.
+
+Evidence: [[chief-platform-officer-based-in-dubai-singapore-first-market]], [[steve-gray-owns-ui-ux-and-data-presentation-layer]], [[steve-gray-offer-with-early-august-start]], [[steve-kramer-start-september-singapore]], [[steve-gray-chief-platform-officer]], [[provision-steve-gray-ahead-of-september-start]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Should Janus run its own open-weight models on its own infrastructure, or rely o"
 slug: should-janus-run-its-own-open-weight-models-on-its-own-infrastructure-or
 created: 2026-09-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:33.699924+00:00"
@@ -32,7 +33,9 @@ An architecture decision record comparing self-hosted open-weight models against
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing posture is to rent frontier models rather than build or own them ("own the data, rent the model"), and Janus decided not to build its own LLM for internal operations. Separately, on 2026-11-09 Prime Radiant was put on an on-site edge MVP before any cloud move. No decision on self-hosting open-weight models has been recorded.
+
+Evidence: [[own-the-data-rent-the-model]], [[ai-native-buy-existing-models-not-build]], [[prime-radiant-edge-mvp-before-cloud]]
 
 ## Sources
 

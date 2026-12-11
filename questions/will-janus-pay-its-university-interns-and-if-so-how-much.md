@@ -3,6 +3,7 @@ type: question
 title: "Will Janus pay its university interns, and if so how much?"
 slug: will-janus-pay-its-university-interns-and-if-so-how-much
 created: 2026-08-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:47.167133+00:00"
@@ -33,6 +34,8 @@ A policy covering paid or unpaid status, rate and duration, checked against empl
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an intern compensation decision (the 2026-08-10 programme was agreed in principle only, with a role profile still to be written).
 
 ## Sources
 

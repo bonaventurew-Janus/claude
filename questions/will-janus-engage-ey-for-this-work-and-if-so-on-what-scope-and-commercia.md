@@ -3,6 +3,7 @@ type: question
 title: "Will Janus engage EY for this work, and if so on what scope and commercial terms"
 slug: will-janus-engage-ey-for-this-work-and-if-so-on-what-scope-and-commercia
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:30.437326+00:00"
@@ -33,6 +34,8 @@ A decision to engage or not, supported by an EY scope and fee proposal for the h
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an engagement letter, fee proposal or adviser-selection decision for the UAE tax work.
 
 ## Sources
 

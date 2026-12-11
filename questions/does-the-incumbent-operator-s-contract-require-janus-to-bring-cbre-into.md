@@ -3,6 +3,7 @@ type: question
 title: "Does the incumbent operator's contract require Janus to bring CBRE into the Sout"
 slug: does-the-incumbent-operator-s-contract-require-janus-to-bring-cbre-into
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:42.082465+00:00"
@@ -33,6 +34,8 @@ Answers from the POC questionnaire on operator contract length, scope and techno
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the South Point operator/CBRE contract terms or a statement from the owner on CBRE's role in the POC.
 
 ## Sources
 

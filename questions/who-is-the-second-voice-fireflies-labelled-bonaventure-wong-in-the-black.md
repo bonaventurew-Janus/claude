@@ -3,6 +3,7 @@ type: question
 title: Who is the second voice Fireflies labelled Bonaventure Wong in the Blackstone meeting?
 slug: who-is-the-second-voice-fireflies-labelled-bonaventure-wong-in-the-black
 created: 2026-11-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-19T07:24:01.856522+00:00"
@@ -32,7 +33,9 @@ Owner confirmation of the speaker, then a Fireflies speaker-label fix.
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The vault records the general cause - Fireflies identifies speakers by logged-in account, so co-located voices on one device collapse into one label and cannot be separated afterwards - and the 2026-10-19 rule to record from personal devices and tag speakers in Fireflies after each meeting. The identity of the second voice labelled Bonaventure Wong in the 2026-11-18 Blackstone meeting is still unconfirmed and needs an attendee's confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

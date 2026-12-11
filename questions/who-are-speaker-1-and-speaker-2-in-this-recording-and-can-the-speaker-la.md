@@ -3,6 +3,7 @@ type: question
 title: "Who are Speaker 1 and Speaker 2 in this recording, and can the speaker labels be"
 slug: who-are-speaker-1-and-speaker-2-in-this-recording-and-can-the-speaker-la
 created: 2026-08-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:17:21.173434+00:00"
@@ -33,6 +34,8 @@ The meeting owner renames the speakers in Fireflies and confirms the external co
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the meeting owner renaming the speakers and confirming the counterparty's name and organisation.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How do we motivate on-the-ground facility-management operators to adopt and act
 slug: how-do-we-motivate-on-the-ground-facility-management-operators-to-adopt
 created: 2026-08-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:50.121734+00:00"
@@ -32,7 +33,9 @@ An operator incentive and engagement design - contractual, commercial or certifi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Certification inside the POC was chosen on 2026-09-28 partly because client teams felt left out. Training and certifying them gives ownership of the rollout, and certified engineers carry Janus forward. The 2026-07-13 lesson favours entering through the owner, whose incentive is change. No tested operator-incentive mechanism is recorded.
+
+Evidence: [[certification-as-poc-engagement-mechanism]], [[top-down-entry-via-asset-owner-not-operator]], [[certify-client-engineers-instead-of-deploying-labour]]
 
 ## Sources
 

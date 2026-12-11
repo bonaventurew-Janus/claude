@@ -3,6 +3,7 @@ type: question
 title: "What does Janus Digital's outcome-based model cover beyond chiller efficiency, a"
 slug: what-does-janus-digital-s-outcome-based-model-cover-beyond-chiller-effic
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:15:18.052168+00:00"
@@ -32,7 +33,9 @@ The KSC outcome-based proposal itself, listing measured outcomes beyond energy, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The stated sequence is a recovery fee for model access, then outcome monetisation starting with electricity, then labour, then additional features, varying by market. Keppel-specific scope beyond energy was not agreed.
+
+Evidence: [[electricity-first-outcome-sleeve-then-labour]], [[keppel-white-label-partnership-70-30]]
 
 ## Sources
 

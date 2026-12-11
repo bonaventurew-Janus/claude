@@ -3,6 +3,7 @@ type: question
 title: Where should the modelling function permanently sit - inside the center/sister c
 slug: where-should-the-modelling-function-permanently-sit-inside-the-center-si
 created: 2026-07-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:13.541530+00:00"
@@ -32,7 +33,9 @@ A sourcing decision naming the permanent home of modelling, with the quality-con
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-07-22 modelling was parked inside the center/sister-company block as an optional item, on the argument that in-house output can be held to the client's standard. Later records pull in different directions: offshore outsourcing of modelling was rejected on 2026-07-27 (AI builds, a local engineer verifies), but on 2026-09-01 POC BIM modelling was outsourced to low-cost China capacity. No permanent home or attached quality-control mechanism has been recorded.
+
+Evidence: [[modelling-stays-inside-the-center-company-for-now]], [[no-outsourcing-of-modeling-work]], [[outsource-bim-modelling-for-pocs]]
 
 ## Sources
 

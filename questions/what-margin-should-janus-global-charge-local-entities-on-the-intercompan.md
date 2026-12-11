@@ -3,6 +3,7 @@ type: question
 title: What margin should Janus Global charge local entities on the intercompany invoic
 slug: what-margin-should-janus-global-charge-local-entities-on-the-intercompan
 created: 2026-07-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:13.108169+00:00"
@@ -33,7 +34,9 @@ A transfer-pricing policy confirmed with tax advisers, stating the cost-plus per
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-07-28 it was agreed that Janus Global pays all costs and invoices each local entity monthly on actuals, with a cost-plus transfer-pricing margin to be added later as more markets come online. No margin percentage per entity, tax-adviser confirmation or documentation list is recorded yet.
+
+Evidence: [[global-pays-all-with-monthly-intercompany-invoicing]], [[airwallex-xero-multi-entity-accounting]]
 
 ## Sources
 

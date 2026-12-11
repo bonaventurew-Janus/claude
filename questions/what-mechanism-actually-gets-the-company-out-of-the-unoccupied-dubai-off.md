@@ -3,6 +3,7 @@ type: question
 title: What mechanism actually gets the company out of the unoccupied Dubai office leas
 slug: what-mechanism-actually-gets-the-company-out-of-the-unoccupied-dubai-off
 created: 2026-08-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:48:01.542186+00:00"
@@ -32,7 +33,9 @@ A negotiated surrender or novation term sheet from the landlord, or a legal opin
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The posture is set (2026-08-11): negotiate an exit rather than default, offering The Executive Centre the chance to relet or sell the space to offset its loss, and escalate to the landlord's management or owners in Hong Kong if needed. On 2026-08-12 the landlord's counsel said a reduced payment was not acceptable and proposed starting with monthly rent instalments, setting the USD 122,000 deposit aside; the matter stays pre-litigation. No agreed surrender, novation, payment plan or legal opinion is recorded.
+
+Evidence: [[dubai-office-lease-exit-posture]], [[dubai-office-lease-exit]], [[terminate-executive-centre-contract]], [[2026-08-12-executive-centre-lease-exit-landlord-counsel]]
 
 ## Sources
 

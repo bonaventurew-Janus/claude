@@ -3,6 +3,7 @@ type: question
 title: What is the right certification model for the solution delivery consultant role?
 slug: what-is-the-right-certification-model-for-the-solution-delivery-consulta
 created: 2026-08-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.842764+00:00"
@@ -32,7 +33,9 @@ An agreed certification model for the role - gates, competency levels, or a hybr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The SDC path carries three certification levels (Digitalization Engineer two), within persona-led, role-based learning paths, and certifications are organised as distinct types aligned to sequential delivery stages that an individual accumulates. Whether SDC progression is gated by stage, by competency level or a hybrid is not explicitly documented alongside the PM and design engineer models.
+
+Evidence: [[certification-depth-per-delivery-role]], [[persona-led-certification-not-generic-modules]], [[sequential-certification-types-by-delivery-stage]], [[role-based-certification-over-generic-training]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What is the commercial model once a client's optimisation gain plateaus — how do"
 slug: what-is-the-commercial-model-once-a-client-s-optimisation-gain-plateaus
 created: 2026-04-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:24.993424+00:00"
@@ -32,7 +33,9 @@ A pricing and renewal model agreed between marketing and finance, tied to the AR
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The objection-handling narrative exists: value is a pre-trained model that adjusts continuously, so there is no single optimisation event, and the pitch has moved from savings to asset value, margin and acquisition capacity. Post-roll-out pricing is a fixed per-building recovery fee plus 30% of value proven. A pricing and renewal model tied to the ARR target and agreed with finance is not recorded.
+
+Evidence: [[sell-the-pre-trained-model-not-the-optimisation-event]], [[asset-value-narrative-over-savings-optimisation]], [[poc-journey]]
 
 ## Sources
 

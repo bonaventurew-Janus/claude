@@ -3,7 +3,8 @@ type: question
 title: "What procedure will Keppel's legal group require to transfer the existing agreem"
 slug: what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin-f96989
 created: 2026-08-03
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:21:17.654069+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written letter of request from Keppel describing the transfer mechanism, follo
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: On 2026-11-16 Keppel set out three asks: a formal sign-off of the last POC, going straight into a service agreement (master service agreement plus scope of work) with no NDA, and a minuted handover meeting between Persegi, Janus and Keppel. Vendor status carries over from Persegi, so no re-registration is needed. Janus accepted all three, with the service agreement as the go/no-go item that must be cleared before Janus signs anything or brings Persegi into the handover meeting.
+
+Evidence: [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]], [[route-keppel-contract-transfer-through-joyce-and-brian]]
 
 ## Sources
 

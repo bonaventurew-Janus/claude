@@ -3,6 +3,7 @@ type: question
 title: "What documentation format should teams use to capture their processes for ISO: w"
 slug: what-documentation-format-should-teams-use-to-capture-their-processes-fo
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:40.462407+00:00"
@@ -32,7 +33,9 @@ A documentation standard recommended by the ISO lead and demonstrated on the lea
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Processes are to be captured as text or markdown specs rendered to flowcharts when needed, and the ISO rollout goes source, input, activity, output, one layer at a time from one sample flow. No later company-wide format decision by the ISO lead is recorded.
+
+Evidence: [[processes-as-text-specs]], [[source-first-iso-rollout]], [[iso-start-with-one-sample-flow]]
 
 ## Sources
 

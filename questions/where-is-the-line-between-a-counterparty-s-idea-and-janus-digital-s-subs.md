@@ -3,6 +3,7 @@ type: question
 title: "Where is the line between a counterparty's idea and Janus Digital's substance under an NDA or consultancy agreement?"
 slug: where-is-the-line-between-a-counterparty-s-idea-and-janus-digital-s-subs
 created: 2026-10-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:04.694210+00:00"
@@ -32,7 +33,9 @@ A legal position from Peter on how the consultancy agreement defines ownership o
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The structure is agreed: a consultancy agreement covers discovery so that everything created from day one belongs to Janus, converting to a full contract after the POC (2026-10-07). On 2026-10-08 Janus's counsel told Keppel it will not sign an NDA that carves generalised ideas, concepts or residuals out of confidential information, and on 2026-11-16 Keppel agreed to skip the NDA and define roles and IP in a service agreement, with Janus recording its own contributions so their origin is documented. Still missing: the written consultancy-agreement template defining ownership of discovery output, and the release layers for client-facing material.
+
+Evidence: [[consultancy-agreement-before-discovery-contract-after-poc]], [[janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]], [[ideas-from-discussions-stay-confidential-in-keppel-nda]], [[accept-keppel-three-asks-for-persegi-handover]]
 
 ## Sources
 

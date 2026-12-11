@@ -3,6 +3,7 @@ type: question
 title: "Who should present the Keppel workshop in May, the CEO or Andrew, and when is it"
 slug: who-should-present-the-keppel-workshop-in-may-the-ceo-or-andrew-and-when
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:35.935069+00:00"
@@ -32,7 +33,9 @@ Confirmed workshop date and audience seniority profile, and a named presenter wi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The presenter was narrowed to the CEO or Andrew depending on audience seniority (2026-04-09). The date moved: locked for end of May (2026-05-12), then re-planned for end June or early July after the POC closed (2026-05-25), then delayed by Keppel (2026-06-09). Still missing: a record that the workshop took place and who presented it.
+
+Evidence: [[keppel-may-workshop-presented-by-ceo-or-marketing-lead]], [[keep-keppel-workshop-end-may]], [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]], [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]]
 
 ## Sources
 

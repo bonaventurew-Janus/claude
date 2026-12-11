@@ -3,7 +3,8 @@ type: question
 title: What are the commercial economics of the Morgan Stanley private equity Endura pa
 slug: what-are-the-commercial-economics-of-the-morgan-stanley-private-equity-e
 created: 2026-08-26
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:22.276735+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A commercial model decision covering revenue share or referral terms, what Janus
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus will not take a share of Endora's GP carry; it charges normal cash fees and takes upside deal by deal at the portfolio-company level, asks Endora to fund one or two engineers, and offers equity in the markets Endora opens.
+
+Evidence: [[endora-partnership-fees-not-gp-carry]], [[endora-joint-venture]]
 
 ## Sources
 

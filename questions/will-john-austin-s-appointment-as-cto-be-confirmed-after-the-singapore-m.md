@@ -3,6 +3,7 @@ type: question
 title: "Will John Austin's appointment as CTO be confirmed after the Singapore meeting,"
 slug: will-john-austin-s-appointment-as-cto-be-confirmed-after-the-singapore-m
 created: 2026-08-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:27:52.502997+00:00"
@@ -32,7 +33,9 @@ An owner confirmation from Bonaventure after the Singapore meeting, ideally reco
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The appointment went ahead: John Austin is recorded as CTO, with his remit focused on Singapore on 2026-09-01, and his person page records a move from part-time to a full-time remote start on 1 Oct 2026. Still missing: a confirmed date from which IT/Operations formally reports to him.
+
+Evidence: [[john-austin]], [[focus-cto-remit-on-singapore-only]]
 
 ## Sources
 

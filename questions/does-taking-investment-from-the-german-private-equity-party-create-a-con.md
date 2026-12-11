@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
 related: [can-the-jll-global-ceo-join-the-volkers-led-german-entry-without-creatin]
-updated: 2026-09-20
+updated: 2026-11-26
 ---
 # Does taking investment from the German private-equity party create a conflict of interest given his close association with the CEO of JLL Global, and if so should Janus decline the money?
 
@@ -32,7 +32,9 @@ A legal and commercial conflict assessment, followed by a recorded decision to a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The German PE route was flagged as a possible conflict with the JLL relationship in August 2026. On 2026-08-24 the JLL engagement was focused on Singapore and the UK rather than the German-market introduction, and on 2026-09-08 the position was to decline JLL investment in favour of a bespoke operating layer for about 30% of value created. No source records whether the German PE money itself was declined.
+
+Evidence: [[jll-engagement-focus-singapore-and-uk-not-germany]], [[jll-operating-layer-over-jll-investment]], [[jll-technology-partnership]]
 
 ## Sources
 

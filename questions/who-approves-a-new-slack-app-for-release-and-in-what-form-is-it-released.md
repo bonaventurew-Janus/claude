@@ -3,6 +3,7 @@ type: question
 title: "Who approves a new Slack app for release, and in what form is it released - a ch"
 slug: who-approves-a-new-slack-app-for-release-and-in-what-form-is-it-released
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:49.544929+00:00"
@@ -33,6 +34,8 @@ A written Slack app approval and release policy naming the approver, the require
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a written Slack app approval and release policy naming the approver and release channel.
 
 ## Sources
 

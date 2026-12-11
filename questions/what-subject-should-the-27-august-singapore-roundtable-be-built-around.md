@@ -3,7 +3,8 @@ type: question
 title: What subject should the 27 August Singapore roundtable be built around?
 slug: what-subject-should-the-27-august-singapore-roundtable-be-built-around
 created: 2026-06-24
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:06.871950+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A one-page topic and context note that can be circulated with the invitation.
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The event did not run on 27 August: it moved to the third week of September and then to 1 October 2026. Its framing went from where AI takes asset management over five years (2026-07-10), to the data-silos-to-predictive-correlation topic (2026-08-26), and on 2026-08-27 it was settled on an AI-readiness theme instead of the climate-adaptation angle, with the title and discussion guide rewritten. It runs as a general cross-segment industry conversation.
+
+Evidence: [[roundtable-theme-ai-readiness-not-climate]], [[roundtable-topic-data-silos-to-predictive-correlation]], [[roundtable-topic-broadened-beyond-m-and-a]], [[singapore-roundtable-rescheduled-to-october]], [[roundtable-kept-as-general-industry-conversation]]
 
 ## Sources
 

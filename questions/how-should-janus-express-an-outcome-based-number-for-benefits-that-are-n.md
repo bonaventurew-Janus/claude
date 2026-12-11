@@ -3,6 +3,7 @@ type: question
 title: How should Janus express an outcome-based number for benefits that are not a dir
 slug: how-should-janus-express-an-outcome-based-number-for-benefits-that-are-n
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:19:20.624147+00:00"
@@ -32,7 +33,9 @@ A pricing policy or commercial framework defining measurable proxies per outcome
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Monetisation is sequenced: electricity first, then labour, then other features, with the mix varying by market (2026-06-25), and unverifiable claims are framed as third-party industry benchmarks (2026-04-20). Still missing: measurable proxies per outcome class agreed with finance and reflected in contracts.
+
+Evidence: [[electricity-first-outcome-sleeve-then-labour]], [[frame-unverified-claims-as-industry-benchmarks]]
 
 ## Sources
 

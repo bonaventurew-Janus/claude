@@ -3,6 +3,7 @@ type: question
 title: Which Singapore statutory body or institution should Janus Digital target first
 slug: which-singapore-statutory-body-or-institution-should-janus-digital-targe
 created: 2026-10-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:16.203681+00:00"
@@ -32,7 +33,9 @@ A prioritised Singapore target-account list with a named first pursuit, the intr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-10-16 Janus added the Singapore Institute of Technology to its existing NUS approach and treated those two as the only university partnerships for now, with the SIT proposal written first and sent to Winston for his read before a first call with NUS professors. A prioritised target-account list covering statutory bodies, and a named owner, are not recorded.
+
+Evidence: [[approach-sit-alongside-nus-as-the-first-universities]], [[write-the-sit-proposal-before-opening-nus]], [[nus]]
 
 ## Sources
 

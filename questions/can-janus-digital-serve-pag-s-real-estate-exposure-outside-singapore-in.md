@@ -3,13 +3,14 @@ type: question
 title: "Can Janus Digital serve PAG's real-estate exposure outside Singapore, in Austral"
 slug: can-janus-digital-serve-pag-s-real-estate-exposure-outside-singapore-in
 created: 2026-08-25
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:21.887488+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-08-25-pag-private-equity-intro-real-estate-fit]
 related: []
+updated: 2026-11-26
 ---
 
 # Can Janus Digital serve PAG's real-estate exposure outside Singapore, in Australia, Japan and India, given that only Singapore and the UK are live markets today?
@@ -32,7 +33,9 @@ A decision on whether PAG's Australian portfolio represents enough demand to pul
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: For now PAG is a Singapore-only account. Any first PAG engagement is scoped to the fund's Singapore assets rather than its Australian, Japanese or Indian exposure (2026-08-25). Later decisions require proving one Singapore building, 60 Anson Road, before any PAG portfolio conversation.
+
+Evidence: [[start-pag-engagement-with-singapore-portfolio]], [[prove-one-building-before-any-pag-portfolio-rollout]], [[pag-hold-expanded-scope-until-data-returns]]
 
 ## Sources
 

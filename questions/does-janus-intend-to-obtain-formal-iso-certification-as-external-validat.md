@@ -3,13 +3,14 @@ type: question
 title: "Does Janus intend to obtain formal ISO certification as external validation, or"
 slug: does-janus-intend-to-obtain-formal-iso-certification-as-external-validat
 created: 2026-07-15
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:27:59.687686+00:00"
 captured_by: bonaventure-wong
 raised_by: fawad-mahmood
 sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
 related: [iso-certification]
+updated: 2026-11-26
 ---
 
 # Does Janus intend to obtain formal ISO certification as external validation, or only internal conformance without a certificate?
@@ -32,7 +33,9 @@ A decision record stating whether Janus pursues an accredited certificate, for w
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No. Conformance without certification is the target: the ISO programme is not run as a certification exercise for capital or investor requirements. ISO 9001 is the foundation layer for mapping internal processes and embedding the standard into Janus's AI agents (2026-07-15). The Head of ISO role has a global, process-first remit.
+
+Evidence: [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]], [[iso-programme-is-agent-embedded-not-certification-driven]], [[head-of-iso-role-scoped-global-and-process-first]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What price would DemandLogic's founders actually accept?"
 slug: what-price-would-demandlogic-s-founders-actually-accept
 created: 2026-10-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:34.191977+00:00"
@@ -33,6 +34,8 @@ A price indication from the DemandLogic founders themselves, with a view on cash
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a price indication from the DemandLogic founders, including cash versus equity (the vault records only that any deal must work across all markets).
 
 ## Sources
 

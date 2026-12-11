@@ -3,6 +3,7 @@ type: question
 title: "Which Singapore insurer, if any, will write life policies for UAE-resident insur"
 slug: which-singapore-insurer-if-any-will-write-life-policies-for-uae-resident
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:34.216999+00:00"
@@ -33,6 +34,8 @@ Confirmation from the advisers of the named underwriter, plus a check of the UAE
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the advisers' confirmation of a named underwriter plus a UAE distribution-licensing check.
 
 ## Sources
 

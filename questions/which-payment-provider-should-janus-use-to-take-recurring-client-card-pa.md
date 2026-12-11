@@ -3,6 +3,7 @@ type: question
 title: "Which payment provider should Janus use to take recurring client card payments, given that Airwallex is a payment or e-money issuer rather than a licensed bank?"
 slug: which-payment-provider-should-janus-use-to-take-recurring-client-card-pa
 created: 2026-11-04
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-05T08:20:53.067213+00:00"
@@ -32,7 +33,9 @@ A gateway decision with a treasury rule for how balances are swept and spread ac
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): As of the week of 2026-11-02, recurring platform and POC fees are to be charged monthly to a client credit card rather than invoiced, but the gateway was still open between a preferred short-term provider without a bank licence and a fallback with heavy onboarding. No gateway decision or treasury sweep rule is recorded.
+
+Evidence: [[2026-11-02 - Week 45]], [[airwallex]], [[stripe]]
 
 ## Sources
 

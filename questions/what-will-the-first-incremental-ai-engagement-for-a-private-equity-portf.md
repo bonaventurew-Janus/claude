@@ -3,6 +3,7 @@ type: question
 title: What will the first incremental AI engagement for a private equity portfolio ass
 slug: what-will-the-first-incremental-ai-engagement-for-a-private-equity-portf
 created: 2026-07-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:51.580974+00:00"
@@ -32,7 +33,9 @@ A costed and phased scope for a single-asset engagement, with delivery duration 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The commercial principle is set: with Endora, Janus charges normal cash fees and takes upside deal by deal at the portfolio-company level rather than a share of GP carry, and asks Endora to fund one or two engineers (2026-09-28). With a UK PE counterparty, the first step is screening portfolio companies for candidate sites (2026-09-16). No costed and phased single-asset scope, duration or quote is recorded.
+
+Evidence: [[endora-partnership-fees-not-gp-carry]], [[endora-joint-venture]], [[janus-uk-pe-engagement-starts-with-portfolio-screening]]
 
 ## Sources
 

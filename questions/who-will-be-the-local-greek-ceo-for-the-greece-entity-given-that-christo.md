@@ -3,6 +3,7 @@ type: question
 title: "Who will be the local Greek CEO for the Greece entity, given that Christos has r"
 slug: who-will-be-the-local-greek-ceo-for-the-greece-entity-given-that-christo
 created: 2026-04-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:10.628602+00:00"
@@ -33,6 +34,8 @@ A named candidate assessed against the country-CEO requirements, or a decision o
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a named Greek CEO candidate, or a decision on Greece's place in the market sequence (later sequencing pages list Singapore, London, Malaysia and Spain).
 
 ## Sources
 

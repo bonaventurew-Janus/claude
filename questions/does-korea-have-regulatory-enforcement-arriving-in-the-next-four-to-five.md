@@ -3,6 +3,7 @@ type: question
 title: Does Korea have regulatory enforcement arriving in the next four to five years that would require more efficient management and sub-metering of commercial real estate?
 slug: does-korea-have-regulatory-enforcement-arriving-in-the-next-four-to-five
 created: 2026-10-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T13:18:36.787036+00:00"
@@ -33,6 +34,8 @@ A short regulatory brief on Korean building energy efficiency, sub-metering and 
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a market read on Korean building-energy, metering or disclosure regulation and its timeline (the October 2026 Korea partnership brief still poses this as an open ask).
 
 ## Sources
 

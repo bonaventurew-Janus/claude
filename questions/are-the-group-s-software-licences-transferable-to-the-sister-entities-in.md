@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: [microsoft]
+updated: 2026-11-26
 ---
 
 # Are the group's software licences transferable to the sister entities in each market, and is Janus permitted to buy centrally and on-sell them as a service?
@@ -32,7 +33,9 @@ A per-vendor review of licence terms confirming transferability and resale right
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Microsoft 365 runs on a single global tenant for all offices, with licences itemised per entity and user so cost can be allocated to each office (decided 2026-05-19). That settles cost allocation but not legal transferability or resale rights between separately owned market entities; no per-vendor licence-terms review or legal audit result is recorded.
+
+Evidence: [[single-global-m365-tenant]], [[m365-monthly-trial-then-annual]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: Should Janus Digital extend its go-to-market upstream into the design and constr
 slug: should-janus-digital-extend-its-go-to-market-upstream-into-the-design-an
 created: 2026-09-23
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-24T13:17:34.457751+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A go-to-market decision or segment brief stating whether design and construction
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. On 2026-09-14 the offering was split into three commercial stages (design, construct/BIM and operate), each with its own revenue. The 2026-11-05 town hall confirmed the stack is being decoupled into separately priced design, construction and operations applications on a shared platform. Architecture practices were also named as BIM channel partners.
+
+Evidence: [[decouple-offering-into-design-construct-operate-stages]], [[decouple-janus-digital-stack-into-standalone-products]], [[unbundle-bim-from-operating-pricing]], [[architects-as-bim-channel-partner]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which Slack licence tier is Janus actually on, and which AI and admin features d"
 slug: which-slack-licence-tier-is-janus-actually-on-and-which-ai-and-admin-fea
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:33.697726+00:00"
@@ -33,6 +34,8 @@ A confirmed plan name, seat count and renewal date from the Slack admin console 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the plan name, seat count and renewal date from the Slack admin console.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Who is the second person speaking under the shared 'jdg-cr01 DXB Office' Firefli"
 slug: who-is-the-second-person-speaking-under-the-shared-jdg-cr01-dxb-office-f
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:12.429509+00:00"
@@ -32,7 +33,9 @@ A curator confirming in Fireflies which named individuals the room account cover
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault establishes that a shared room-account recording binds everyone present to one identity that cannot be split back into individuals afterwards, and on 2026-10-19 the team decided to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after each meeting. Who actually spoke as the second person under jdg-cr01 in this recording is still unconfirmed; that needs an attendee's written confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

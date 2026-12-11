@@ -3,6 +3,7 @@ type: question
 title: "Should the knowledge platform be multi-tenant or single-tenant, and can a client"
 slug: should-the-knowledge-platform-be-multi-tenant-or-single-tenant-and-can-a
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:36.052577+00:00"
@@ -32,7 +33,9 @@ An architecture decision record covering tenancy, data residency per market, and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The platform default is multi-tenant with the model held centrally, and on-premise deployment is a red line in every market. Single tenancy is treated as negotiable at a higher price or tier rather than refused outright, so a client that pays enough can get it; no client-specific tenancy decision for the knowledge platform has been recorded.
+
+Evidence: [[no-on-prem-or-single-tenant-offering]], [[no-on-premise-deployment-red-line]], [[bank-grade-vault-standard-for-client-context]]
 
 ## Sources
 

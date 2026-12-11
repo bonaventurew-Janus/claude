@@ -3,6 +3,7 @@ type: question
 title: Will PAG and Wanda build in-house AI and IT capability or continue outsourcing d
 slug: will-pag-and-wanda-build-in-house-ai-and-it-capability-or-continue-outso
 created: 2026-07-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:11.707151+00:00"
@@ -33,6 +34,8 @@ A stated PAG/Wanda IT operating-model decision, or the AI strategy document due 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs PAG's or Wanda's decision on an in-house functional team versus outsourced delivery.
 
 ## Sources
 

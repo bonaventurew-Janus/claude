@@ -3,6 +3,7 @@ type: question
 title: "What does Janus earn when it introduces retrofit and capital deals to Keppel, as"
 slug: what-does-janus-earn-when-it-introduces-retrofit-and-capital-deals-to-ke
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:12.785489+00:00"
@@ -33,6 +34,8 @@ A defined origination or referral economics model for the Keppel partnership - f
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a Keppel origination or referral economics model (fee, share of contract value or share of outcome) agreed and written into the master arrangement; the vault only records the 70/30 net platform split, not introduction economics.
 
 ## Sources
 

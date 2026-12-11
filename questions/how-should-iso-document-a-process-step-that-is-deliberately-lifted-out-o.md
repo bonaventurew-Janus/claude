@@ -3,6 +3,7 @@ type: question
 title: How should ISO document a process step that is deliberately lifted out of the ma
 slug: how-should-iso-document-a-process-step-that-is-deliberately-lifted-out-o
 created: 2026-04-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:26.944286+00:00"
@@ -33,6 +34,8 @@ Guidance from Simon on how ISO 9004 handles externalised or system-implemented p
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs ISO guidance on externalised or system-implemented process steps, worked through on the expense approval example.
 
 ## Sources
 

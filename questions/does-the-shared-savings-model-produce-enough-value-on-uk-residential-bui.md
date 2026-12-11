@@ -3,6 +3,7 @@ type: question
 title: Does the shared-savings model produce enough value on UK residential buildings with no air conditioning and little controllable plant?
 slug: does-the-shared-savings-model-produce-enough-value-on-uk-residential-bui
 created: 2026-10-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:03.748639+00:00"
@@ -32,7 +33,9 @@ Measured before-and-after results from a European, non-air-conditioned residenti
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Long Harbour pushed back on Singapore cooling examples because its buildings have no air conditioning (2026-10-07). The savings share was confined to operating savings, and savings must be computed against the landlord's metered boundary. A three-building POC including a no-BMS asset was agreed in principle on 2026-11-18, but no value figure for UK residential exists yet.
+
+Evidence: [[climate-comparable-case-studies-for-uk-buyers]], [[scope-energy-savings-to-the-landlord-metered-boundary]], [[savings-share-applies-to-operating-savings-not-exit-uplift]], [[long-harbour-poc-three-varied-buildings]]
 
 ## Sources
 

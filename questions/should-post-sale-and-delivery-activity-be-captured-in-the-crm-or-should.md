@@ -3,6 +3,7 @@ type: question
 title: "Should post-sale and delivery activity be captured in the CRM, or should the CRM"
 slug: should-post-sale-and-delivery-activity-be-captured-in-the-crm-or-should
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:48.046373+00:00"
@@ -32,7 +33,9 @@ A CRM scope decision, resolved alongside the client onboarding workflow, definin
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On the same day, CRM licence expansion was frozen, including the requested seat for the delivery-side user, until the CEO's own capture works and the CRM shows output. Separately, Prime Radiant, not the CRM, holds the reasoning. The boundary question (whether post-sale and delivery activity belongs in the CRM) was not resolved.
+
+Evidence: [[no-new-crm-licences-until-capture-proves-value]], [[prime-radiant-canonical-store-of-reasoning]], [[crm-as-single-source-of-truth-for-client-data]]
 
 ## Sources
 

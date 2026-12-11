@@ -3,6 +3,7 @@ type: question
 title: "What justifies a $50 million valuation for a Janus market entity that has no revenue in that country yet, when the local partner is only exposed to that one country's profits?"
 slug: what-justifies-a-50-million-valuation-for-a-janus-market-entity-that-has
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-11T08:15:30.828290+00:00"
@@ -32,7 +33,9 @@ A written valuation rationale per market entity: the sibling-round comparable, t
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): As of 2026-08-12 each market raises about USD 5M at about USD 50M post-money with a 10% local cap; local investors earn their return by driving that market's revenue into the group at IPO. Morgan Stanley flagged that pre-revenue deep tech is hard to value without an anchor strategic shareholder. A written per-entity valuation rationale is not recorded.
+
+Evidence: [[janus-global-expansion]], [[cap-local-market-equity-dilution-at-ten-percent]]
 
 ## Sources
 

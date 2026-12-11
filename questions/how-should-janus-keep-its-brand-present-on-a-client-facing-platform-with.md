@@ -3,7 +3,8 @@ type: question
 title: How should Janus keep its brand present on a client-facing platform without sitt
 slug: how-should-janus-keep-its-brand-present-on-a-client-facing-platform-with
 created: 2026-04-21
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-28T08:19:24.993424+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A brand architecture decision covering ingredient-brand versus white-label treat
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus takes the ingredient-brand route: engagements are sold as the client's own platform, powered by Janus (2026-07-13), and Keppel is served as 'Keppel powered by Janus' via Keppel Urban Solutions (2026-07-28). Detailed dashboard brand rules are not yet written.
+
+Evidence: [[client-owned-platform-powered-by-janus]], [[sell-client-owned-platform-powered-by-janus]], [[keppel-powered-by-janus-engine-model]]
 
 ## Sources
 

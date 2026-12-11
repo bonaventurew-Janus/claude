@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md]
 related: [haier, starhill, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
+updated: 2026-11-26
 ---
 
 # Does Haier's 15-year Starhill contract give it a right of first refusal over Starhill's Malaysia and Australia assets?
@@ -33,6 +34,8 @@ Confirmation from Starhill, or a review of the Haier contract terms covering fol
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs confirmation from Starhill or a review of the Haier contract terms covering follow-on assets.
 
 ## Sources
 

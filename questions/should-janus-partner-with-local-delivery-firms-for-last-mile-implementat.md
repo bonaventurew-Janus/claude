@@ -3,6 +3,7 @@ type: question
 title: Should Janus partner with local delivery firms for last-mile implementation work
 slug: should-janus-partner-with-local-delivery-firms-for-last-mile-implementat
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:19.318600+00:00"
@@ -32,7 +33,9 @@ A decision on the delivery model, with a partner shortlist and an economic split
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Standing decisions keep physical implementation out of Janus scope. Janus certifies and trains third-party integrators instead of deploying its own labour. Clients source constructors and hardware suppliers against Janus's compatibility requirements. Janus builds and transfers rather than maintaining. No decision names or formalises partnerships with local SME delivery firms for last-mile work.
+
+Evidence: [[certify-integrators-not-deploy-hardware]], [[third-party-construction-and-hardware-out-of-janus-scope]], [[certification-delivered-through-external-integrators]], [[build-and-transfer-not-maintain]]
 
 ## Sources
 

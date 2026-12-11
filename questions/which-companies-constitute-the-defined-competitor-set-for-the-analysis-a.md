@@ -3,6 +3,7 @@ type: question
 title: "Which companies constitute the defined competitor set for the analysis, and do g"
 slug: which-companies-constitute-the-defined-competitor-set-for-the-analysis-a
 created: 2026-09-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T13:37:06.773131+00:00"
@@ -33,6 +34,7 @@ An agreed list of named competitors with their category placement, signed off by
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs an agreed list of named competitors with category placement, signed off before the comparison is built (the vault only records rejection of the platform-style feature grid).
 
 ## Sources
 

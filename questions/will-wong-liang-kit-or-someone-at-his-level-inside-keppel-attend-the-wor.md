@@ -3,6 +3,7 @@ type: question
 title: "Will Wong Liang Kit, or someone at his level inside Keppel, attend the workshop"
 slug: will-wong-liang-kit-or-someone-at-his-level-inside-keppel-attend-the-wor
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:51.735823+00:00"
@@ -32,7 +33,9 @@ Confirmation from Sammy of the workshop attendee list and seniority, or an expli
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The workshop was delayed by Keppel (2026-06-09), but Wong Liang Kit took part in the 2026-06-25 Keppel partnership introduction meeting, where Janus planned to open and then hand the account to Joyce Woo. By October, Keppel decisions involved Brian, the Keppel Real Estate CEO and the legal lead. Still missing: whether the workshop itself took place and who attended.
+
+Evidence: [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]], [[2026-06-25-keppel-partnership-introduction-outcome-model]], [[bonaventure-opens-keppel-meeting-then-hands-to-joyce]], [[2026-10-19-singapore-pipeline-country-role-review]]
 
 ## Sources
 

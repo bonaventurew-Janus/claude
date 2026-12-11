@@ -3,6 +3,7 @@ type: question
 title: Should the entity sitting under the Cayman holding company be incorporated in BV
 slug: should-the-entity-sitting-under-the-cayman-holding-company-be-incorporat
 created: 2026-07-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:13.106158+00:00"
@@ -32,7 +33,9 @@ A written jurisdiction recommendation from Peter Swire comparing BVI and UAE on 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-01 Cayman was confirmed as the holding structure with the DWTC (UAE) entity linked under it, and the UAE entity was kept as is for a year. The BVI-versus-UAE advice from external counsel was blocked pending engagement sign-off, and no explicit ruling against BVI is recorded.
+
+Evidence: [[cayman-holding-structure-malaysia-thailand-on-hold]], [[retain-uae-entity-and-revisit-in-a-year]], [[cayman-holding-company-setup]]
 
 ## Sources
 

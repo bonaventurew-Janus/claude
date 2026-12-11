@@ -3,14 +3,14 @@ type: question
 title: "Does Janus take the Hong Kong and Macau markets, or are they left with Persige?"
 slug: does-janus-take-the-hong-kong-and-macau-markets-or-are-they-left-with-pe
 created: 2026-01-05
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:20.064902+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
 related: [entity-separation-clarity, persige, shangri-la]
-updated: 2026-09-20
+updated: 2026-11-26
 ---
 # Does Janus take the Hong Kong and Macau markets, or are they left with Persige?
 
@@ -32,7 +32,9 @@ A territory allocation agreed between Bonaventure Wong and Dr. Jiang, recorded a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Hong Kong and Macau stay with the sister company's territory. As of the March 2026 structuring work, the ADGM/UAE holding company owns the global IP for every market outside China, Hong Kong and Macau, and the IP-licensing structure keeps the China/Hong Kong/Macau territory separate from Janus's market subsidiaries.
+
+Evidence: [[no-chinese-institutional-shareholders-on-global-cap-table]], [[ip-licensing-structure]]
 
 ## Sources
 

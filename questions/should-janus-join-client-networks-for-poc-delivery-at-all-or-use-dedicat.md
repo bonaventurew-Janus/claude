@@ -3,6 +3,7 @@ type: question
 title: "Should Janus join client networks for POC delivery at all, or use dedicated high"
 slug: should-janus-join-client-networks-for-poc-delivery-at-all-or-use-dedicat
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:28:00.842323+00:00"
@@ -33,6 +34,8 @@ A CTO decision on the POC connectivity and device model, expressed as a standard
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an IT or security decision on dedicated POC machines versus joining client networks (for example from the Keppel onboarding).
 
 ## Sources
 

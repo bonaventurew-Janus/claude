@@ -3,6 +3,7 @@ type: question
 title: Who should deliver the blueprint and sensor data to Janus - an internal team or
 slug: who-should-deliver-the-blueprint-and-sensor-data-to-janus-an-internal-te
 created: 2026-06-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:27.013353+00:00"
@@ -32,7 +33,9 @@ A decision on the delivery and pricing model for data preparation, naming whethe
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The split is partly settled: Janus keeps 3D/BIM model production in house from client-supplied material, and the client's scope is limited to connecting existing sensors and submitting correct sensor data (2026-06-08). The BIM product is to be led by a senior BIM modeller hired remotely on a consultant basis (2026-10-20). Still missing: how gathering the source material is priced and whether that work sits with an internal or external team.
+
+Evidence: [[janus-builds-client-bim-model-in-house]], [[bim-product-led-by-domain-expert-with-project-engineer]], [[bim-modeler-before-platform-product-officer]]
 
 ## Sources
 

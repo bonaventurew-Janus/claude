@@ -3,7 +3,8 @@ type: question
 title: "Does Singapore need an in-country marketing hire, or is the real requirement com"
 slug: does-singapore-need-an-in-country-marketing-hire-or-is-the-real-requirem
 created: 2026-04-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-28T08:19:30.593187+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A role definition agreed between Bonaventure and Andrew after Andrew has spent t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No in-country marketing hire. As stated in the 2026-10-15 Head of Marketing interview, overseas offices (including Asia) get no marketing roles and the incoming Head of Marketing supports every market centrally from Dubai. The communications-versus-marketing distinction was not separately ruled on.
+
+Evidence: [[no-marketing-headcount-outside-dubai]]
 
 ## Sources
 

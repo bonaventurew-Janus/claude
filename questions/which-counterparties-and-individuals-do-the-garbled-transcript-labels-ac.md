@@ -3,6 +3,7 @@ type: question
 title: Which counterparties and individuals do the garbled transcript labels actually r
 slug: which-counterparties-and-individuals-do-the-garbled-transcript-labels-ac
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-21T08:20:19.320604+00:00"
@@ -33,6 +34,7 @@ Owner confirmation of each real name, plus a Fireflies custom-vocabulary update 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs owner confirmation of each real name behind the garbled labels, plus a Fireflies custom-vocabulary update.
 
 ## Sources
 

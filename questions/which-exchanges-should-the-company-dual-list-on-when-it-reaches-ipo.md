@@ -3,6 +3,7 @@ type: question
 title: Which exchanges should the company dual-list on when it reaches IPO?
 slug: which-exchanges-should-the-company-dual-list-on-when-it-reaches-ipo
 created: 2026-04-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:02.589835+00:00"
@@ -32,7 +33,9 @@ A decision record naming the primary and secondary exchanges with the entity and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The preferred exit is a consolidated global listing with per-market or regional listings kept open as an option (2026-06-10), and the Cayman holdco was set up on advice that it gives flexibility to list on major exchanges (2026-06-03). No primary or secondary exchange has been named.
+
+Evidence: [[multi-listing-option-kept-open]], [[set-up-cayman-holdco-now]], [[cayman-island-holding-company-setup]]
 
 ## Sources
 

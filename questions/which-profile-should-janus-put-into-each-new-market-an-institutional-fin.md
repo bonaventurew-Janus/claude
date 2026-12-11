@@ -3,6 +3,7 @@ type: question
 title: Which profile should Janus put into each new market - an institutional financial
 slug: which-profile-should-janus-put-into-each-new-market-an-institutional-fin
 created: 2026-05-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:10.309510+00:00"
@@ -32,7 +33,9 @@ A written country commercial role definition that states the required background
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Decisions since point to a financial profile: country CEO candidates need real estate, fund or asset-management finance experience rather than an operator background (2026-05-19); the commercial and country-CEO search targets strategy-consultancy backgrounds strong on proptech and investor relations (2026-08-14); and the Singapore/SEA commercial hire is an experienced asset manager with relationships, not a sales profile (2026-11-09). How domain gaps are covered by the team, and which profile leads versus supports, is not written down.
+
+Evidence: [[country-ceo-profile-financial-services-background]], [[commercial-hire-target-consultancy-proptech-profile]], [[head-of-commercial-profile-is-an-asset-manager]]
 
 ## Sources
 

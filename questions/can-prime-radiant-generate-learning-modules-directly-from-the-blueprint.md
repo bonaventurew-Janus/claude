@@ -3,13 +3,14 @@ type: question
 title: "Can Prime Radiant generate learning modules directly from the blueprint, removing the storyboard step, without losing module quality?"
 slug: can-prime-radiant-generate-learning-modules-directly-from-the-blueprint
 created: 2026-10-28
-status: open
+status: resolved
 audience: department
 captured_at: "2026-11-06T05:28:36.561999+00:00"
 captured_by: bonaventure-wong
 raised_by: emma-mccall
 sources: [2026-10-28-certification-programme-ceo-check-in, 2026-10-19-townhall, sources/meetings/2026-10-28-certification-programme-ceo-check-in.md]
 related: [prime-radiant, 2026-10-28-certification-programme-ceo-check-in]
+updated: 2026-11-26
 ---
 
 # Can Prime Radiant generate learning modules directly from the blueprint, removing the storyboard step, without losing module quality?
@@ -32,7 +33,9 @@ An experiment on the clean module: build it both ways or blueprint-direct only, 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: Yes. On 2026-11-13 the team decided to build new certification modules without storyboards, generating them from written guidelines and principles and using the first module and its storyboard as the working example. Storyboards were a bottleneck because they had to be updated on every regeneration. A failed build can now simply be restarted.
+
+Evidence: [[certification-modules-built-without-storyboards]], [[baseline-module-production-time-before-committing-certification-timeline]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Who owns a global key account relationship: the in-country team or the strategic"
 slug: who-owns-a-global-key-account-relationship-the-in-country-team-or-the-st
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:05.669316+00:00"
@@ -32,7 +33,9 @@ A documented key-account ownership policy naming the default owner, the handover
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-16 the team decided every cross-border key account belongs to the group, managed by the chief commercial officer with the market CEOs, while each market supports the assets it delivers; in practice the Singapore office was made global owner of Keppel (2026-06-25). An earlier rule had the local CEO of the account's HQ country own it. The handover trigger from global to in-country is not documented.
+
+Evidence: [[global-key-account-ownership-model]], [[singapore-office-owns-keppel-global-account]], [[key-account-ownership-by-local-ceo]]
 
 ## Sources
 

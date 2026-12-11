@@ -3,6 +3,7 @@ type: question
 title: Does Round Hill have a business platform or online booking system at Fairfax tha
 slug: does-round-hill-have-a-business-platform-or-online-booking-system-at-fai
 created: 2026-06-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:55.723206+00:00"
@@ -32,7 +33,9 @@ A direct confirmation from Tom France at the 10 June meeting naming the platform
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The 2026-06-10 review made a systems data-discovery session with Round Hill/Allsop's systems owners the next step. On 2026-06-11 the Fairfax engagement was slowed until occupancy recovers. No source confirms whether Fairfax has a booking or business platform, or on what terms Janus could integrate with it.
+
+Evidence: [[fairfax-next-step-is-systems-data-discovery-not-workshops]], [[slow-down-round-hill-fairfax-until-occupancy-recovers]]
 
 ## Sources
 

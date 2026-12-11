@@ -3,6 +3,7 @@ type: question
 title: "How should Janus identify which Keppel counterparts to certify and train, and ho"
 slug: how-should-janus-identify-which-keppel-counterparts-to-certify-and-train
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:21.026537+00:00"
@@ -32,7 +33,9 @@ An agreed approach with Keppel HR: what inputs they hand over (CVs, video, inter
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus hands Keppel the role personas and job descriptions so Keppel identifies fitting internal people (2026-07-15); for the POC the Janus team does the setup, with identifying and training Keppel's own trainers targeted for Q2 next year (2026-09-28). Still missing: the input/scoring approach with Keppel HR and whether mapping is priced.
+
+Evidence: [[share-role-personas-and-job-descriptions-with-keppel]], [[keppel-poc-delivered-by-janus-team-not-client-trainers]]
 
 ## Sources
 

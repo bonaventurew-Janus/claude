@@ -3,7 +3,8 @@ type: question
 title: Does the company need a COO now that Bonaventure is spending more time outside t
 slug: does-the-company-need-a-coo-now-that-bonaventure-is-spending-more-time-o
 created: 2026-07-10
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-14T13:45:43.411254+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An org design decision naming the role, its scope relative to market-level comme
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No human COO. At the 2026-07-27 town hall the CEO chose to turn the AI project-management layer into a virtual COO, backed by a small rotating committee running day-to-day product and delivery, instead of continuing the COO search. This continues the earlier Office-of-the-CEO approach.
+
+Evidence: [[virtual-coo-instead-of-hiring-a-human-coo]], [[office-of-ceo-instead-of-a-coo]], [[coo-as-an-office-not-a-person]]
 
 ## Sources
 

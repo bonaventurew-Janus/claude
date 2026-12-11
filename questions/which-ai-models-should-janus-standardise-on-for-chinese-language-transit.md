@@ -3,6 +3,7 @@ type: question
 title: Which AI models should Janus standardise on for Chinese-language transition mate
 slug: which-ai-models-should-janus-standardise-on-for-chinese-language-transit
 created: 2025-12-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:14.609788+00:00"
@@ -33,6 +34,7 @@ A short model comparison for Chinese-language technical documents, ending in a r
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a model comparison on Chinese-language technical documents ending in a recommended default per document type.
 
 ## Sources
 

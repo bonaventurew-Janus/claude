@@ -3,6 +3,7 @@ type: question
 title: Where should Janus sit on the synchronous-to-asynchronous spectrum for its opera
 slug: where-should-janus-sit-on-the-synchronous-to-asynchronous-spectrum-for-i
 created: 2026-09-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.991428+00:00"
@@ -33,6 +34,7 @@ A stated operating-model position with defined overlap windows and handover expe
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a stated operating-model position on synchronous versus asynchronous working, with overlap windows and handover expectations (remote hiring was opened in September 2026, but no async policy is recorded).
 
 ## Sources
 

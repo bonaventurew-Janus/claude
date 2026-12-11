@@ -3,6 +3,7 @@ type: question
 title: "What legal and infrastructure boundary separates Janus's platform from the joint"
 slug: what-legal-and-infrastructure-boundary-separates-janus-s-platform-from-t
 created: 2026-09-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:30:13.959248+00:00"
@@ -32,7 +33,9 @@ A legal opinion paired with an infrastructure architecture note defining the whi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Keppel is a technology-partner model, not a legal JV; platform IP stays Janus IP under bespoke contract terms; platforms are sold as client-owned and powered by Janus, start on janusd subdomains, and are never deployed on-premise. A legal opinion and tenancy architecture note for JV deployments are not recorded.
+
+Evidence: [[keppel-technology-partner-not-joint-venture]], [[keppel-ip-boundary-documented-in-contract]], [[client-owned-platform-powered-by-janus]], [[default-client-deployments-to-janusd-subdomains]], [[no-on-premise-deployment-red-line]]
 
 ## Sources
 

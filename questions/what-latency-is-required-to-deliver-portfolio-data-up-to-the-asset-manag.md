@@ -3,6 +3,7 @@ type: question
 title: What latency is required to deliver portfolio data up to the asset-manager layer
 slug: what-latency-is-required-to-deliver-portfolio-data-up-to-the-asset-manag
 created: 2026-04-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:31.830858+00:00"
@@ -32,7 +33,9 @@ An architecture position stating target latency tiers and the delivery client, b
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Latency is a pricing dimension: the portfolio-layer matrix charges by data points, volume and real-time delivery latency tier. No target latency tiers or decision on the client delivery form is recorded.
+
+Evidence: [[usage-matrix-pricing-not-subscription]]
 
 ## Sources
 

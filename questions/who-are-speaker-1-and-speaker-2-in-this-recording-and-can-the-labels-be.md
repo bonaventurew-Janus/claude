@@ -3,6 +3,7 @@ type: question
 title: "Who are Speaker 1 and Speaker 2 in this recording, and can the labels be correct"
 slug: who-are-speaker-1-and-speaker-2-in-this-recording-and-can-the-labels-be
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:09.209311+00:00"
@@ -33,6 +34,8 @@ Owner confirmation: a human who was present naming both voices, or corrected spe
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an attendee naming both voices or corrected labels at the recording source.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How can the roughly 55 candidates who applied through Workable be scored by the
 slug: how-can-the-roughly-55-candidates-who-applied-through-workable-be-scored
 created: 2026-08-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:16.989808+00:00"
@@ -32,7 +33,9 @@ A technical route (Workable API or integration export), a policy decision to sco
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The 2026-08-03 workaround was to port the rubric into Workable as the interim screen, so all candidates are scored on one basis. The in-house engine was to be validated by parallel-scoring the top five Workable candidates. No route for exporting the ~55 Workable applicants into the in-house engine is recorded.
+
+Evidence: [[workable-rubric-as-interim-candidate-screening]], [[benchmark-in-house-rubric-engine-against-workable-top-five]], [[single-unified-candidate-screening-process]]
 
 ## Sources
 

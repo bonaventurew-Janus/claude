@@ -3,6 +3,7 @@ type: question
 title: "What does a 'POC' concretely mean for Reuben Brothers, given that connecting to"
 slug: what-does-a-poc-concretely-mean-for-reuben-brothers-given-that-connectin
 created: 2026-04-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:20:20.656464+00:00"
@@ -32,7 +33,9 @@ A written POC scope agreed with Reuben Brothers - which asset, what is connected
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): At the 2026-11-18 pitch the POC was defined as two London buildings going through discovery (12 months of utility bills, sub-meter details and plans), a no-touch proposal, then one building chosen, run on Janus's balance sheet with any retrofit funded by Janus. Reuben Brothers' acceptance is not recorded.
+
+Evidence: [[2026-11-18-reuben-brothers-building-ai-poc-pitch]], [[reuben-brothers-uk-only-scope]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Which parts of the Prime Radiant context are the IP that must be decoupled before anything is productised?
 slug: which-parts-of-the-prime-radiant-context-are-the-ip-that-must-be-decoupl
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T08:21:14.332176+00:00"
@@ -32,7 +33,9 @@ A decision defining the IP boundary, listing which categories of context are dec
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-10 decisions): Prime Radiant goes to the cloud for the whole internal team first, and decoupling/productising work only starts after that. If Prime Radiant is offered externally it will map to each customer's existing data classification framework, leaving classification responsibility with the customer. The IP boundary itself - which categories of context are decoupled - has not been defined.
+
+Evidence: [[internal-prime-radiant-cloud-before-product]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What will businesses and consumers actually pay for in a streaming, real-time re"
 slug: what-will-businesses-and-consumers-actually-pay-for-in-a-streaming-real
 created: 2026-02-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:21:54.116164+00:00"
@@ -33,6 +34,8 @@ Willingness-to-pay evidence from a pilot in a chosen vertical (electricity or ai
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs willingness-to-pay evidence from a pilot in a chosen vertical, or a pricing hypothesis tested with real customers (the batch-to-streaming-economy concept page records only the framing).
 
 ## Sources
 

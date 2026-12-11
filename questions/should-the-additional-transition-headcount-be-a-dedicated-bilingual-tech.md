@@ -3,6 +3,7 @@ type: question
 title: "Should the additional transition headcount be a dedicated bilingual technical writer plus a separate code and infrastructure reviewer, or a single internal product owner who also does the code review?"
 slug: should-the-additional-transition-headcount-be-a-dedicated-bilingual-tech
 created: 2026-02-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T13:19:46.676206+00:00"
@@ -33,6 +34,8 @@ A role specification from Rosa for each additional hire — scope, language and 
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a hiring decision on the transition reviewer/technical-writer role structure (for example from a later P-to-J transition meeting).
 
 ## Sources
 

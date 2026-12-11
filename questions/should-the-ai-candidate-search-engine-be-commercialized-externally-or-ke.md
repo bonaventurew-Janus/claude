@@ -3,6 +3,7 @@ type: question
 title: "Should the AI candidate search engine be commercialized externally, or kept as a"
 slug: should-the-ai-candidate-search-engine-be-commercialized-externally-or-ke
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:21.026537+00:00"
@@ -33,6 +34,8 @@ An owner decision on internal-only versus productized, with a view on the data-p
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a product decision on offering the Assessify/Accessify candidate search engine as a paid external service.
 
 ## Sources
 

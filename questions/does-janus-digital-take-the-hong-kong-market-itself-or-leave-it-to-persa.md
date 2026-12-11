@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-01-05-group-ai-tooling-policy-keppel-transition]
 related: [persagy]
+updated: 2026-11-26
 ---
 
 # Does Janus Digital take the Hong Kong market itself, or leave it to Persagy?
@@ -32,7 +33,9 @@ A territory agreement with Dr John naming the markets each side covers, confirme
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Per the week of 2026-01-05 summary, the current agreement assigns Hong Kong and Macau to Janus, but the territory conversation with Dr. Jiang was deferred. Janus has since decided to decouple from Persagy within 12 months. No territory agreement naming each side's markets is recorded.
+
+Evidence: [[persagy-technology-decoupling-within-12-months]], [[dr-jiang-updates-only-after-proxy-instruction-sign-off]]
 
 ## Sources
 

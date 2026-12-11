@@ -3,13 +3,14 @@ type: question
 title: Can Keppel appoint Janus Digital under a consultancy agreement before any initial technical assessment has been made?
 slug: can-keppel-appoint-janus-digital-under-a-consultancy-agreement-before-an
 created: 2026-10-08
-status: open
+status: resolved
 audience: department
 captured_at: "2026-11-09T08:20:52.674275+00:00"
 captured_by: bonaventure-wong
 raised_by: ng-wai-hong-legal
 sources: [2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
 related: [keppel]
+updated: 2026-11-26
 ---
 
 # Can Keppel appoint Janus Digital under a consultancy agreement before any initial technical assessment has been made?
@@ -32,7 +33,9 @@ Confirmation from Brian, after checking with the Keppel business owner, of wheth
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: Yes, in the form of a service agreement. Keppel initially called a modular consulting agreement premature (2026-10-08). By 2026-11-16 it had chosen to skip the NDA and go straight into a service agreement (master service agreement plus scope of work) with no vendor re-registration. The 2026-11-20 town hall reported the NDA impasse over. Brian's written confirmation was still pending.
+
+Evidence: [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]], [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]]
 
 ## Sources
 

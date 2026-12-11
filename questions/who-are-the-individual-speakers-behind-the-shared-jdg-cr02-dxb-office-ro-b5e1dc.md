@@ -3,6 +3,7 @@ type: question
 title: "Who are the individual speakers behind the shared 'jdg-cr02 DXB Office' room acc"
 slug: who-are-the-individual-speakers-behind-the-shared-jdg-cr02-dxb-office-ro-b5e1dc
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:51.751666+00:00"
@@ -32,7 +33,9 @@ A curator splitting the room account into named speakers in Fireflies, or a part
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault establishes that a shared room-account recording binds everyone present to one identity that cannot be split back into individuals afterwards, and on 2026-10-19 the team decided to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after each meeting. Who actually spoke which calls under jdg-cr02 in this recording is still unconfirmed; that needs an attendee's written confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

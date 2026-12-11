@@ -3,6 +3,7 @@ type: question
 title: "For each POC account, will Janus perform the integration work, or will the clien"
 slug: for-each-poc-account-will-janus-perform-the-integration-work-or-will-the
 created: 2026-09-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:50.584691+00:00"
@@ -32,7 +33,9 @@ A per-account confirmation of integration scope and owner, feeding the Singapore
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing model is that Janus certifies and trains client and integrator engineers rather than doing low-margin integration labour (2026-04-08). Janus advises on installation but does not perform it (2026-06-29). No per-account assignment (Keppel, OUE, PAG, Foo family) of who performs integration is recorded.
+
+Evidence: [[certify-client-engineers-instead-of-deploying-labour]], [[certify-train-integrator-engineers]], [[advisory-only-scope-for-on-site-construction]]
 
 ## Sources
 

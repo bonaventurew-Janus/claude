@@ -3,6 +3,7 @@ type: question
 title: "Does Janus participate in Keppel's new developments, or only in existing operati"
 slug: does-janus-participate-in-keppel-s-new-developments-or-only-in-existing
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:14.283539+00:00"
@@ -33,6 +34,8 @@ A scope decision in the master agreement stating whether Janus engages at develo
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a Keppel scoping statement or contract SOW naming whether new developments are in scope alongside operating assets.
 
 ## Sources
 

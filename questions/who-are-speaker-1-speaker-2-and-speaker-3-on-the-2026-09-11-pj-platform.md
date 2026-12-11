@@ -3,7 +3,8 @@ type: question
 title: "Who are Speaker 1, Speaker 2 and Speaker 3 on the 2026-09-11 PJ-Platform recordi"
 slug: who-are-speaker-1-speaker-2-and-speaker-3-on-the-2026-09-11-pj-platform
 created: 2026-09-11
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-27T13:18:02.236410+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An owner confirmation plus a recording policy: either speakers renamed in Firefl
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26 (recording policy): On 2026-10-19 the team adopted the standing rule the question asks for - meetings are recorded from personal devices rather than the shared Dubai room account, and every speaker is tagged in Fireflies afterwards, because a room recording cannot be split back into individuals. The three speakers on this 2026-09-11 call remain unnamed in the vault.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

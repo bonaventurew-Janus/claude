@@ -3,7 +3,8 @@ type: question
 title: How does the Keppel contractual relationship transition from the sister company
 slug: how-does-the-keppel-contractual-relationship-transition-from-the-sister
 created: 2025-12-11
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:15.991201+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision with legal input specifying the novation or new-contract route, the p
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Via a Keppel-requested handover into a fresh Janus service agreement. On 2026-11-16 Janus accepted Keppel's three asks: formal sign-off of the last POC, a direct move into a service agreement (MSA plus SOW) with no NDA, and a minuted handover meeting between Persegi, Janus and Keppel. No vendor re-registration is needed, which settles the onboarding question. The first contract was to be positioned as a non-material outsourcer (2026-08-04).
+
+Evidence: [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]], [[enter-keppel-as-non-material-outsourcer]]
 
 ## Sources
 

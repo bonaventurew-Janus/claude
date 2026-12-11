@@ -3,6 +3,7 @@ type: question
 title: "Would the Janus platform be net accretive to NOI on Long Harbour's UK assets after fees?"
 slug: would-the-janus-platform-be-net-accretive-to-noi-on-long-harbour-s-uk-as
 created: 2026-11-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-19T07:24:02.506131+00:00"
@@ -33,6 +34,8 @@ POC results showing NOI impact per building against the portfolio-level fee.
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs POC results from the three Long Harbour buildings showing savings net of fees.
 
 ## Sources
 

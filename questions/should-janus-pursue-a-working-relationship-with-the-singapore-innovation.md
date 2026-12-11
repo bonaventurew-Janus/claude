@@ -3,6 +3,7 @@ type: question
 title: Should Janus pursue a working relationship with the Singapore innovation and sta
 slug: should-janus-pursue-a-working-relationship-with-the-singapore-innovation
 created: 2026-08-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:27:52.923640+00:00"
@@ -33,6 +34,8 @@ A view from the Temasek Trust meeting on whether the hub has appetite, and a dec
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an outcome of the Temasek Trust meeting showing whether the innovation and startup hub relationship was pursued.
 
 ## Sources
 

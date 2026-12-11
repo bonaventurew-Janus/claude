@@ -3,6 +3,7 @@ type: question
 title: Which counterparties in Greece and the surrounding European markets are credible
 slug: which-counterparties-in-greece-and-the-surrounding-european-markets-are
 created: 2026-02-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:16:40.740147+00:00"
@@ -33,6 +34,7 @@ A shortlist of named Greek and regional real-estate families or investor groups 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs the shortlist of named Greek and regional counterparties with a reputational assessment from the follow-up with Christos Vlachos (the vault only records that he is an introducer, not the Greece CEO).
 
 ## Sources
 

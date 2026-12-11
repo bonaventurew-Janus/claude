@@ -3,6 +3,7 @@ type: question
 title: "What level of full-time commitment can Bjorn Niclas make, and by when, to be rea"
 slug: what-level-of-full-time-commitment-can-bjorn-niclas-make-and-by-when-to
 created: 2026-02-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:32.916222+00:00"
@@ -33,6 +34,8 @@ A confirmed start date and commitment level from Bjorn, plus a decision on wheth
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a confirmed start date and commitment level from Bjorn Niclas (the sweden-market project records nothing after the 2026-02-19 call).
 
 ## Sources
 

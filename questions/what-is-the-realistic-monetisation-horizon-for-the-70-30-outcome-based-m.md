@@ -3,6 +3,7 @@ type: question
 title: What is the realistic monetisation horizon for the 70/30 outcome-based model in
 slug: what-is-the-realistic-monetisation-horizon-for-the-70-30-outcome-based-m
 created: 2026-07-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.229694+00:00"
@@ -32,7 +33,9 @@ A modelled revenue timeline from the Keppel South Central POC through to outcome
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The Keppel South Central POC has run since November 2025 without converting because the Green Mark baseline needs about 65% occupancy, the Keppel POC lapsed on 31 July, and on 2026-11-03 outcome-based revenue discussions were parked until value is proven. This points to a longer horizon than six months, but no modelled revenue timeline agreed with finance exists.
+
+Evidence: [[poc-journey]], [[defer-outcome-based-commercial-model]], [[2026-07-27 - Week 31]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How should information captured in one meeting be routed to the correct departme
 slug: how-should-information-captured-in-one-meeting-be-routed-to-the-correct
 created: 2026-04-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:00.920083+00:00"
@@ -32,7 +33,9 @@ An architecture and policy brief defining department knowledge-base boundaries, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The architecture is set: per-department instances share information across each other (2026-08-31) via Slack as the inter-vault bus (2026-07-27), with meetings held once at department level under sources (2026-07-20). Still missing: the classification/flagging mechanism for routable content and a worked cross-department example.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[slack-as-inter-department-agent-bus]], [[meetings-stored-at-department-level-under-sources]]
 
 ## Sources
 

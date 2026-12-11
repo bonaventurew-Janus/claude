@@ -3,6 +3,7 @@ type: question
 title: "Who are the OUE-side participants recorded only as Speaker 2 and Speaker 3, and"
 slug: who-are-the-oue-side-participants-recorded-only-as-speaker-2-and-speaker
 created: 2026-09-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:15.496918+00:00"
@@ -33,6 +34,8 @@ Curator confirmation of the OUE attendee names and roles, plus a Fireflies speak
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs curator confirmation of the OUE attendee names and roles.
 
 ## Sources
 

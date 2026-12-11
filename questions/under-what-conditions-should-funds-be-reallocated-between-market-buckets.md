@@ -3,6 +3,7 @@ type: question
 title: Under what conditions should funds be reallocated between market buckets if a ma
 slug: under-what-conditions-should-funds-be-reallocated-between-market-buckets
 created: 2026-05-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:15:36.309617+00:00"
@@ -32,7 +33,9 @@ A policy or decision setting the threshold and approval route for moving funds b
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Funds are held in one central account and allocated to entities by accounting entry rather than per-country floats, and the Singapore raise was later ring-fenced to Singapore. No trigger or approval route for moving money between market buckets has been defined.
+
+Evidence: [[uk-raise-fund-buckets]], [[single-funding-account-not-per-country-floats]], [[singapore-raise-funds-ring-fenced-to-singapore]]
 
 ## Sources
 

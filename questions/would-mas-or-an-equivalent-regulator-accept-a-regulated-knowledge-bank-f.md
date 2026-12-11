@@ -3,6 +3,7 @@ type: question
 title: Would MAS or an equivalent regulator accept a regulated knowledge-bank framework
 slug: would-mas-or-an-equivalent-regulator-accept-a-regulated-knowledge-bank-f
 created: 2026-09-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:55.614827+00:00"
@@ -33,6 +34,8 @@ Regulatory guidance or a legal opinion on whether a knowledge custody service fa
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs engagement with MAS or another regulator on a regulated knowledge-bank category.
 
 ## Sources
 

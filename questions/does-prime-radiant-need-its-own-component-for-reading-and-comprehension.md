@@ -3,6 +3,7 @@ type: question
 title: "Does Prime Radiant need its own component for reading and comprehension, or will model improvements cover it?"
 slug: does-prime-radiant-need-its-own-component-for-reading-and-comprehension
 created: 2026-11-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:46:25.569912+00:00"
@@ -32,7 +33,9 @@ A technical assessment from the AI Office comparing forced retrieval against mod
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The standing posture is model-agnostic. Janus treats frontier LLMs as interchangeable, puts its defensibility in its own data and knowledge (2026-07-20), and benchmarks models continuously. That leans towards relying on model improvements, but no source decides on a dedicated reading and comprehension component for Prime Radiant.
+
+Evidence: [[own-the-data-rent-the-model]], [[stay-model-agnostic-and-benchmark-continuously]]
 
 ## Sources
 

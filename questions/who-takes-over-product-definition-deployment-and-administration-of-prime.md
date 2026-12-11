@@ -3,6 +3,7 @@ type: question
 title: "Who takes over product definition, deployment and administration of Prime Radiant from the AI office?"
 slug: who-takes-over-product-definition-deployment-and-administration-of-prime
 created: 2026-10-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:40.213534+00:00"
@@ -32,7 +33,9 @@ A named owner or team, with the handover boundary written down - what the AI off
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The operating model is set: whatever the AI office builds for another department is transferred to that department to run (2026-10-27), and Prime Radiant goes to the cloud for the whole internal team before any decoupling or productising begins (2026-11-10), with the AWS move tied to the new engineer joining (2026-10-19). Still missing: the named receiving team or owner for Prime Radiant's product definition, deployment and administration.
+
+Evidence: [[build-and-transfer-operating-model]], [[internal-prime-radiant-cloud-before-product]], [[move-prime-radiant-off-laptops-to-aws]]
 
 ## Sources
 

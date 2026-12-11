@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: [own-the-knowledge-vocabulary, tsinghua]
-updated: 2026-09-27
+updated: 2026-11-26
 ---
 # Can captured operating knowledge be recognised and valued as a balance-sheet asset rather than an expense, and by what valuation method?
 
@@ -32,7 +32,9 @@ An accounting and valuation opinion, ideally with a precedent transaction or aud
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The thesis has been carried forward as an ambition: the 2026-11-09 session framed building context as a new asset class, an intangible balance-sheet asset clients could use for financing, insurance and REIT purposes, on a one-year horizon. No accounting or valuation opinion, precedent transaction or audit position is recorded, and the Tsinghua paper has not been filed.
+
+Evidence: [[2026-11-09-ai-native-ceo-decision-layer-value-metrics]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Which documentation and translation tooling is accurate enough to be relied on a
 slug: which-documentation-and-translation-tooling-is-accurate-enough-to-be-rel
 created: 2026-02-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:19:34.083253+00:00"
@@ -33,6 +34,7 @@ An accuracy assessment over a sample of the real corpus, with a go or no-go reco
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs an accuracy assessment of the documentation and translation tool over a sample of the real corpus, with a go or no-go recommendation.
 
 ## Sources
 

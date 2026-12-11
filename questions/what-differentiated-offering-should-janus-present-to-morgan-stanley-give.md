@@ -3,7 +3,8 @@ type: question
 title: "What differentiated offering should Janus present to Morgan Stanley, given how d"
 slug: what-differentiated-offering-should-janus-present-to-morgan-stanley-give
 created: 2026-07-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T14:21:33.738804+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A positioning decision after the 3 August meeting: either a defined Morgan Stanl
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The knowledge side. Janus entered a joint venture with Endora, the team spun out of Morgan Stanley, to introduce and commercialise the Prime Radiant knowledge product, with certification work seen as transferable, and offered Endora an early Prime Radiant POC.
+
+Evidence: [[endora-joint-venture]], [[endura-family-pool-over-large-raise]], [[partner-with-ex-morgan-stanley-apac-pe-team]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Who on Wanda's side actually verifies and audits the pilot data that the ESG cla"
 slug: who-on-wanda-s-side-actually-verifies-and-audits-the-pilot-data-that-the
 created: 2026-05-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:47.436711+00:00"
@@ -33,6 +34,8 @@ Named verification owner and process on the Wanda side, plus evidence of what is
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a named Wanda-side verification owner and evidence of what is checked.
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-05-25-townhall-singapore-launch-ai-tooling]
 related: [adia, data-rating]
+updated: 2026-11-26
 ---
 
 # Does a AA-rated institution such as ADIA using and confirming Janus data mean that the data itself carries equivalent credibility?
@@ -33,6 +34,8 @@ A reasoned position, ideally reviewed externally, on what counterparty verificat
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a reasoned position, ideally reviewed externally, on what counterparty verification certifies and what wording institutional material may use.
 
 ## Sources
 

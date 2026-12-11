@@ -3,6 +3,7 @@ type: question
 title: "How can Janus participate in the private equity owner's roughly 30 percent upsid"
 slug: how-can-janus-participate-in-the-private-equity-owner-s-roughly-30-perce
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:15.321310+00:00"
@@ -32,7 +33,9 @@ A commercial model decision or brief comparing fee-only, success-fee, carry part
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-07-13 Janus chose to front the China PE mandate as lead contractor and subcontract delivery to the sister company. For PE partners, the 2026-09-28 Endora structure takes cash fees plus deal-by-deal upside at portfolio-company level rather than a share of GP carry. No mechanism for sharing the China PE owner's ~30% upside is recorded.
+
+Evidence: [[janus-leads-china-pe-mandate-sister-company-subcontracts]], [[endora-partnership-fees-not-gp-carry]]
 
 ## Sources
 

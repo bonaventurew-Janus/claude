@@ -3,6 +3,7 @@ type: question
 title: Will Janus indemnify or insure a client against availability penalties caused by the control layer in a critical facility?
 slug: will-janus-indemnify-or-insure-a-client-against-availability-penalties-c
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-17T08:19:49.973368+00:00"
@@ -32,7 +33,9 @@ A decision and a contractual position: whether Janus offers an indemnity cap, ca
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The first phase sidesteps the exposure: it works offline from existing building and usage data without taking control of any system, with live AI control a later step (2026-11-10). Still missing: Janus's position on indemnity or insurance once live control begins in critical facilities.
+
+Evidence: [[offline-diagnostic-before-live-ai-control]], [[enter-equitix-assets-through-the-fm-contractor]]
 
 ## Sources
 

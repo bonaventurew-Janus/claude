@@ -3,6 +3,7 @@ type: question
 title: How do the separate departmental Prime Radiant instances share and synchronise k
 slug: how-do-the-separate-departmental-prime-radiant-instances-share-and-synch
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:05.670320+00:00"
@@ -32,7 +33,9 @@ An architecture decision on cross-instance sharing, naming which departments con
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-31 the instances were kept separate per department and allowed to share information with each other, rather than merged. The cloud move (2026-10-19, 2026-11-10) removes the laptop-bound constraint. The actual synchronisation mechanism replacing markdown-over-Slack transfer is not documented.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[move-prime-radiant-off-laptops-to-aws]], [[internal-prime-radiant-cloud-before-product]]
 
 ## Sources
 

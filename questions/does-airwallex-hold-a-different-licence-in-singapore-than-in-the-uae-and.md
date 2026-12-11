@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-22-offboarding]
 related: [airwallex, janus-digital-singapore, first-abu-dhabi-bank]
+updated: 2026-11-26
 ---
 
 # Does Airwallex hold a different licence in Singapore than in the UAE, and does that explain why only the UAE credit fails as proof of employment?
@@ -33,6 +34,8 @@ Confirmation from Airwallex of its licence and local corridor per market, plus a
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs confirmation from Airwallex of its licence and local corridor per market, plus a test salary credit in each market.
 
 ## Sources
 

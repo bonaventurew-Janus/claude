@@ -3,6 +3,7 @@ type: question
 title: "Should the company buy or partner for a global payroll solution, or build payrol"
 slug: should-the-company-buy-or-partner-for-a-global-payroll-solution-or-build
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:40.041108+00:00"
@@ -32,7 +33,9 @@ A buy-versus-build comparison covering per-country compliance coverage, cost, la
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault shows payroll being built in-house in Accessify: per-country tax brackets for the UAE, Singapore and UK, and payouts through Airwallex. As of 2026-08-31 zero-payslip defects and the payroll-period UI were still open. No final buy-versus-build decision on a global payroll vendor has been recorded.
+
+Evidence: [[accessify]]
 
 ## Sources
 

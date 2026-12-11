@@ -3,6 +3,7 @@ type: question
 title: Should the method that turns captured data into learning be kept confidential as
 slug: should-the-method-that-turns-captured-data-into-learning-be-kept-confide
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:47.083869+00:00"
@@ -32,7 +33,9 @@ An IP and disclosure policy stating which layers are publishable and which are p
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault now treats how the Janus ontology works as a trade secret never shown to clients, with only a macro account of model outputs shared, and a lesson records the pattern of publishing derived knowledge while withholding source code. Neither explicitly names the data-to-learning method as the closed component.
+
+Evidence: [[ontology-stays-out-of-client-material]], [[publish-derived-knowledge-withhold-source-code]], [[keep-prime-radiant-internal-until-commercialised]]
 
 ## Sources
 

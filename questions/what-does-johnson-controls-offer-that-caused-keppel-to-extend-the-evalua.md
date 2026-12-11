@@ -3,6 +3,7 @@ type: question
 title: What does Johnson Controls offer that caused Keppel to extend the evaluation rat
 slug: what-does-johnson-controls-offer-that-caused-keppel-to-extend-the-evalua
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:32.576627+00:00"
@@ -32,7 +33,9 @@ A competitive read on Johnson Controls' scope in this building, ideally includin
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records that Keppel's extension request (end of June to year end) was driven by its Green Mark application needing an occupancy rate it had not reached (about 80 percent), with a planned head-to-head in which Janus and Johnson Controls would alternate control of the building. Janus's stated differentiator was converting operating data into verified financial data for Keppel's REIT. What Johnson Controls actually offered Keppel (features, price) is not documented, and the Keppel POC later lapsed on 31 July 2026.
+
+Evidence: [[keppel-poc-extension-counter-not-commit]], [[johnson-controls]], [[2026-07-27 - Week 31]]
 
 ## Sources
 

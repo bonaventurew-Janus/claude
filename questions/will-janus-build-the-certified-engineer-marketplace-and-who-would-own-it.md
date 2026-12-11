@@ -3,6 +3,7 @@ type: question
 title: "Will Janus build the certified-engineer marketplace, and who would own it?"
 slug: will-janus-build-the-certified-engineer-marketplace-and-who-would-own-it
 created: 2026-01-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:56.220252+00:00"
@@ -32,7 +33,9 @@ A strategy decision on whether the marketplace is in scope, with an owner named 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The marketplace remains a planned product line: the 'Uber for engineers' concept recurs across strategy conversations, and on 2026-05-22 it was set as a distinct campaign likely starting in Singapore. Still missing: a build decision, a timeline and a named owner.
+
+Evidence: [[uber-for-engineers]], [[certify-train-integrator-engineers]]
 
 ## Sources
 

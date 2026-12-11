@@ -3,6 +3,7 @@ type: question
 title: "Who owns the canonical knowledge base, and on which platform should it live so t"
 slug: who-owns-the-canonical-knowledge-base-and-on-which-platform-should-it-li
 created: 2026-06-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:00.377934+00:00"
@@ -32,7 +33,9 @@ A named owner for the knowledge base plus a decision on the storage platform and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The platform question has largely settled on Prime Radiant: meeting notes were consolidated into a single department-level sources tree (2026-07-20), Monday.com was adopted as the work tracker fed automatically from call ingestion via Prime Radiant (2026-07-20), Prime Radiant is to move off individual laptops to an AWS cloud deployment (2026-10-19), and training and certification gets its own dedicated Prime Radiant instance (2026-10-19). Still missing: a named owner for the canonical knowledge base and a record of whether Lysander's store was adopted as the interim main source.
+
+Evidence: [[meetings-stored-at-department-level-under-sources]], [[monday-com-rollout-wired-to-prime-radiant]], [[move-prime-radiant-off-laptops-to-aws]], [[separate-prime-radiant-instance-for-training-certification]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How should Janus quantify and price an outcome that is not an obvious cost savin
 slug: how-should-janus-quantify-and-price-an-outcome-that-is-not-an-obvious-co
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:18:00.389080+00:00"
@@ -32,7 +33,9 @@ A pricing methodology or decision defining measurement proxies and contractual l
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The commercial model is sequenced electricity first, then labour, above a per-floor recovery fee for model access, because electricity is the clearest measurable saving. No vault page defines a measurement basis or share for soft outcomes such as productivity uplift; that pricing rule is still missing.
+
+Evidence: [[electricity-first-outcome-sleeve-then-labour]], [[outcome-based-revenue-split-with-asset-owners]]
 
 ## Sources
 

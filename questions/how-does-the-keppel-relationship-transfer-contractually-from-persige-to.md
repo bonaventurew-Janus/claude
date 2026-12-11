@@ -3,7 +3,8 @@ type: question
 title: How does the Keppel relationship transfer contractually from Persige to Janus?
 slug: how-does-the-keppel-relationship-transfer-contractually-from-persige-to
 created: 2026-01-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:20.064902+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A legal position or novation approach agreed with Persige and confirmed acceptab
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Via formal POC sign-off, a new service agreement and a minuted three-party handover. On 2026-11-16 Janus accepted Keppel's three asks: sign-off of the last POC, straight into a service agreement (MSA plus SOW) with no NDA, and a minuted Persegi-Janus-Keppel handover meeting with no vendor re-registration. The service agreement must be cleared before Janus signs anything or brings Persegi in.
+
+Evidence: [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]], [[route-keppel-contract-transfer-through-joyce-and-brian]]
 
 ## Sources
 

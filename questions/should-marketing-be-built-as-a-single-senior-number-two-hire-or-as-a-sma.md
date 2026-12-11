@@ -3,7 +3,8 @@ type: question
 title: "Should marketing be built as a single senior number-two hire, or as a small team"
 slug: should-marketing-be-built-as-a-single-senior-number-two-hire-or-as-a-sma
 created: 2026-09-02
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-08T08:24:54.406244+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An agreed marketing team shape and headcount with role splits, tied to the head-
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: A single senior hire. On 2026-09-15 the role was set as a senior, global-calibre marketing leader with number-two succession potential rather than an analyst. On 2026-09-22 the additional junior marketing hire was not authorised.
+
+Evidence: [[hire-senior-marketing-leader-not-analyst]], [[junior-marketing-hire-not-approved]], [[ceo-final-interview-for-marketing-number-two]]
 
 ## Sources
 

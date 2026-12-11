@@ -3,6 +3,7 @@ type: question
 title: "Should Janus move its group base to Singapore on an interim basis, and what woul"
 slug: should-janus-move-its-group-base-to-singapore-on-an-interim-basis-and-wh
 created: 2026-03-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:22.181779+00:00"
@@ -32,7 +33,9 @@ An explicit decision or stated trigger condition from the CEO, with the implicat
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Activity has moved towards Singapore: the delivery team relocates there from October, the regional raise runs through Singapore, new investor money goes into the Singapore account, and other markets were deferred to next quarter to focus on Singapore. No formal decision to move the group base or headquarters to Singapore, interim or otherwise, has been recorded.
+
+Evidence: [[relocate-delivery-team-to-singapore]], [[run-regional-raise-through-singapore]], [[new-investor-money-into-singapore-account]], [[focus-singapore-defer-other-markets-to-next-quarter]]
 
 ## Sources
 

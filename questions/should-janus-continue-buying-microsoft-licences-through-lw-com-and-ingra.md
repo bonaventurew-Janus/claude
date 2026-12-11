@@ -3,6 +3,7 @@ type: question
 title: Should Janus continue buying Microsoft licences through lw.com and Ingram after
 slug: should-janus-continue-buying-microsoft-licences-through-lw-com-and-ingra
 created: 2026-04-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:28.680065+00:00"
@@ -32,7 +33,9 @@ A vendor evaluation comparing lw.com/Ingram against a direct or single-tier Micr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On the same day Janus decided to prepay lw.com for monthly Microsoft licences instead of using the Microsoft Store on a personal card. By 2026-06-17 all M365 licences had moved onto the company tenant and personal-card licences were cancelled. A lesson recorded that multi-hop reseller chains break escalation. Nothing found confirms whether lw.com and Ingram stayed the channel for every market, or whether a direct supplier replaced them.
+
+Evidence: [[microsoft-licences-funded-through-lw-com]], [[m365-monthly-trial-then-annual]], [[cancel-personal-m365-licences]], [[multi-hop-reseller-chains-break-escalation]]
 
 ## Sources
 

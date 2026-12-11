@@ -3,6 +3,7 @@ type: question
 title: "Does Janus want to enter the Hong Kong market, and if not, who takes over the Hong Kong Airport Authority relationship?"
 slug: does-janus-want-to-enter-the-hong-kong-market-and-if-not-who-takes-over
 created: 2026-01-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:51.616329+00:00"
@@ -32,7 +33,9 @@ A CEO decision recorded against the global expansion plan, naming either an owne
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The structuring work from March 2026 places Hong Kong (with China and Macau) outside Janus's IP territory, so Hong Kong appears to sit with the sister company. Nothing in the vault says who now holds the Hong Kong Airport Authority relationship or whether it was formally handed over.
+
+Evidence: [[no-chinese-institutional-shareholders-on-global-cap-table]], [[ip-licensing-structure]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-27-iso-standards-role-candidate-assessment]
 related: []
+updated: 2026-11-26
 ---
 
 # Can Janus itself act as an AI-driven certifying body for other companies rather than only being a certified company, and what accreditation would that require?
@@ -33,6 +34,8 @@ A business case or brief covering the accreditation route for acting as a certif
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a business case on the accreditation route to act as a certification body and the regulatory limits on AI-performed audits.
 
 ## Sources
 

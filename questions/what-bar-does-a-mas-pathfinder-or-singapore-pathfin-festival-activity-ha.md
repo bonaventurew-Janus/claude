@@ -3,6 +3,7 @@ type: question
 title: What bar does a MAS Pathfinder or Singapore Pathfin Festival activity have to cl
 slug: what-bar-does-a-mas-pathfinder-or-singapore-pathfin-festival-activity-ha
 created: 2026-06-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:56.706329+00:00"
@@ -33,6 +34,8 @@ An explicit participation threshold - expected pipeline, audience, cost ceiling 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a stated return or timing threshold for MAS or festival commitments.
 
 ## Sources
 

@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, sources/meetings/2026-06-12-druul-proposals.md]
 related: [choose-brand-systems-for-in-house-reproducibility, 2026-06-12-druul-proposals]
-updated: 2026-09-27
+updated: 2026-11-26
 ---
 # Can Janus Digital reproduce the proposed brand imagery and gradient system in-house with its own AI tooling, or will every new asset require going back to Druul?
 
@@ -32,7 +32,9 @@ A practical test producing sample brand assets in-house, plus a reproduction met
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The reproducibility concern decided the brand choice: the team took Druul Concept 1, inverted to a white background, over Concept 2 on practical replication and cost grounds. No in-house AI test, Druul reproduction method or cost comparison is recorded.
+
+Evidence: [[druul-design-concept-one]], [[choose-brand-systems-for-in-house-reproducibility]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What can Janus Digital offer a capital-raising partner when it cannot pay cash fees?
 slug: what-can-janus-digital-offer-a-capital-raising-partner-when-it-cannot-pa
 created: 2026-11-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-05T08:20:59.069480+00:00"
@@ -32,7 +33,9 @@ A defined partner compensation policy for the regional raise, specifying what mi
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Earlier precedents offer non-cash options: equity in the markets a partner opens (Endora), introducer fees paid by Janus rather than the investor, and deferring fees until interest is gauged. No compensation model for the regional raise's placement partner has been decided.
+
+Evidence: [[endora-partnership-fees-not-gp-carry]], [[janus-pays-introducer-fee-not-the-investor]], [[defer-finexis-referral-fees-until-investor-interest-gauged]]
 
 ## Sources
 

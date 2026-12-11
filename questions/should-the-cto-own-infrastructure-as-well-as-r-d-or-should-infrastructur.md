@@ -3,7 +3,8 @@ type: question
 title: "Should the CTO own infrastructure as well as R&D, or should infrastructure sit u"
 slug: should-the-cto-own-infrastructure-as-well-as-r-d-or-should-infrastructur
 created: 2026-01-01
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:17.441687+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An org-design decision defining CTO scope versus operations scope, written into 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Infrastructure gets its own senior head. On 2026-04-07 Janus decided the technology C-suite will include a dedicated senior head of infrastructure, covering production and AI-native infrastructure, separate from the platform and AI research functions. It does not sit under operations.
+
+Evidence: [[dedicated-senior-head-of-infrastructure]]
 
 ## Sources
 

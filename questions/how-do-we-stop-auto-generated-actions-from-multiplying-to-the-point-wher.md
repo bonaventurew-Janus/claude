@@ -3,6 +3,7 @@ type: question
 title: How do we stop auto-generated actions from multiplying to the point where they b
 slug: how-do-we-stop-auto-generated-actions-from-multiplying-to-the-point-wher
 created: 2026-04-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:00.922086+00:00"
@@ -33,6 +34,8 @@ A design principle plus thresholds for action generation, a human review checkpo
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a rule or setting that caps or deduplicates auto-generated actions (e.g. in the Monday/Prime Radiant action pipeline).
 
 ## Sources
 

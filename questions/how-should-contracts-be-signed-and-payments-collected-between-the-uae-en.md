@@ -3,6 +3,7 @@ type: question
 title: How should contracts be signed and payments collected between the UAE entity and
 slug: how-should-contracts-be-signed-and-payments-collected-between-the-uae-en
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:18.767169+00:00"
@@ -32,7 +33,9 @@ A decision plus a legal/commercial structure document naming the contracting ent
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Payments run through the single Janus Global account, with local entities settled by monthly intercompany invoice and a transfer-pricing margin added later (2026-07-28); Wonder project revenue is booked in the UAE entity (2026-07-10). Still missing: the contracting entity and inter-company structure document for this deal.
+
+Evidence: [[global-pays-all-with-monthly-intercompany-invoicing]], [[book-wonder-project-revenue-in-uae-entity]]
 
 ## Sources
 

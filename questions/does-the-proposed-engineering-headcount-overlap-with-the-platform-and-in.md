@@ -3,6 +3,7 @@ type: question
 title: Does the proposed engineering headcount overlap with the platform and infrastruc
 slug: does-the-proposed-engineering-headcount-overlap-with-the-platform-and-in
 created: 2026-07-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:11.372543+00:00"
@@ -33,6 +34,8 @@ An owner-confirmed scope split between the engineering group and the AI office, 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a side-by-side of the proposed engineering roles against the AI Office's current platform and infrastructure scope.
 
 ## Sources
 

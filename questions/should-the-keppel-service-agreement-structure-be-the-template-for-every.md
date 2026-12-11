@@ -3,6 +3,7 @@ type: question
 title: Should the Keppel service-agreement structure be the template for every client engagement?
 slug: should-the-keppel-service-agreement-structure-be-the-template-for-every
 created: 2026-11-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:36.704577+00:00"
@@ -32,7 +33,9 @@ Decision on a standard contracting model after the Keppel agreement is signed.
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The Keppel structure (one master agreement plus per-building or per-market SOWs) was chosen partly because it gives Janus a repeatable contracting pattern if the model proves out, and the service agreement is the go/no-go gate for the transition. The 2026-11-20 town hall reported commercial sign-off done but the agreement still to be signed. No decision makes it the standard for every client.
+
+Evidence: [[keppel-master-contract-per-market-sows]], [[keppel-master-agreement-plus-per-building-sow]], [[keppel-service-agreement-gates-transition]], [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]]
 
 ## Sources
 

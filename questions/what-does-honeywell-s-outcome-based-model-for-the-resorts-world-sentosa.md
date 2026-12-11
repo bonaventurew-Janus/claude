@@ -3,6 +3,7 @@ type: question
 title: "What does Honeywell's outcome-based model for the Resorts World Sentosa programme actually commit the vendor to?"
 slug: what-does-honeywell-s-outcome-based-model-for-the-resorts-world-sentosa
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:35.569375+00:00"
@@ -33,6 +34,8 @@ A competitor analysis drawing on Honeywell's published material plus what the pr
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs the Honeywell programme introduction requested via the RWS CEO, or published pricing terms.
 
 ## Sources
 

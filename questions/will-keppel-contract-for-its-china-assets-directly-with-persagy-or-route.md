@@ -3,6 +3,7 @@ type: question
 title: "Will Keppel contract for its China assets directly with Persagy, or route every"
 slug: will-keppel-contract-for-its-china-assets-directly-with-persagy-or-route
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:15:18.051176+00:00"
@@ -32,7 +33,9 @@ A commercial structuring decision from Wong Liang Kit, confirmed by the contract
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus's stated position (2026-06-25) is that Joyce Woo and the Singapore office lead the Keppel partnership across all markets, including China work delivered through Persagy, so Keppel has one accountable partner. Still missing: Keppel's own choice of contracting structure for China.
+
+Evidence: [[singapore-office-owns-keppel-global-account]], [[2026-06-25-keppel-partnership-introduction-outcome-model]]
 
 ## Sources
 

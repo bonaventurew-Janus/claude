@@ -3,7 +3,8 @@ type: question
 title: "Should tier-one roundtable invitees be allowed to bring a plus-one, or should th"
 slug: should-tier-one-roundtable-invitees-be-allowed-to-bring-a-plus-one-or-sh
 created: 2026-08-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:23.126026+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An explicit invitation policy decision - a stated seat-allocation rule per organ
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Plus-ones are allowed only as a third tier at Janus's discretion. The invite list is rebuilt as tier one, tier two, then plus-one fillers offered once acceptances are known, by softly asking invitees whether they want to bring a colleague.
+
+Evidence: [[roundtable-tiered-invite-list]], [[singapore-roundtable-capped-lunch-format]]
 
 ## Sources
 

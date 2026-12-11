@@ -3,7 +3,8 @@ type: question
 title: "Should Janus Digital continue using Xero at all, or build its own finance and re"
 slug: should-janus-digital-continue-using-xero-at-all-or-build-its-own-finance
 created: 2026-07-28
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:21:13.111220+00:00"
 captured_by: bonaventure-wong
@@ -33,7 +34,9 @@ A build-versus-buy comparison covering statutory filing obligations per jurisdic
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Janus keeps Xero. The 2026-08-04 finance review reaffirmed staying on Xero and making entity itemisation non-manual rather than switching tools, and Xero is kept because Airwallex data syncs into it automatically. Each legal entity gets its own Xero organisation under one parent login. Automation work goes into integrating with Xero, not into replacing the ledger.
+
+Evidence: [[stay-on-xero]], [[stay-on-xero-for-airwallex-compatibility]], [[one-xero-organisation-per-legal-entity]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "For Bitdeer's leased Malaysian sites in Kuala Lumpur and Johor, can the platform"
 slug: for-bitdeer-s-leased-malaysian-sites-in-kuala-lumpur-and-johor-can-the-p
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:13.058751+00:00"
@@ -33,6 +34,8 @@ Confirmation from Bitdeer's Malaysia operations and deployment lead on what the 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Bitdeer's lease terms or a statement from Bitdeer on operator rights at the Kuala Lumpur and Johor sites.
 
 ## Sources
 

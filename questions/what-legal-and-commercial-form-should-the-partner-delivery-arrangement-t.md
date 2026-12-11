@@ -3,6 +3,7 @@ type: question
 title: What legal and commercial form should the partner-delivery arrangement take - wi
 slug: what-legal-and-commercial-form-should-the-partner-delivery-arrangement-t
 created: 2026-08-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:30:13.143392+00:00"
@@ -32,7 +33,9 @@ A drafted legal framework and commercial term structure from Peter Sawat, review
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): For Keppel: a technology-partner arrangement (not a JV) with a master MSA plus per-building SOWs, a white-label 70/30 net split, and bespoke contract terms stating platform IP stays Janus IP and client material stays the client's. Peter was engaged for legal and commercial agreements. No drafted framework with model-sharing and audit rights is recorded.
+
+Evidence: [[keppel-technology-partner-not-joint-venture]], [[keppel-master-agreement-plus-per-building-sow]], [[keppel-ip-boundary-documented-in-contract]], [[peter-part-time-legal-commercial-singapore]]
 
 ## Sources
 

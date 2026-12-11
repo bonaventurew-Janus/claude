@@ -3,13 +3,14 @@ type: question
 title: "Does a successful Singapore delivery actually transfer to the UK market, or only"
 slug: does-a-successful-singapore-delivery-actually-transfer-to-the-uk-market
 created: 2026-06-09
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-30T04:13:43.043639+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [uk-market]
+updated: 2026-11-26
 ---
 
 # Does a successful Singapore delivery actually transfer to the UK market, or only to other Asian markets?
@@ -32,7 +33,9 @@ Evidence from UK pipeline conversations on whether Singapore references are acce
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The company is not relying on Singapore proof for the UK. It is building separate UK references: London is the lighthouse market, with Janus-funded UK POCs (2026-11-10) and the JLL London office run as a normal POC. UK delivery hiring is also being shaped so UK prospects see people on the ground.
+
+Evidence: [[uk-lighthouse-poc-at-janus-expense]], [[janus-funds-the-first-uk-proof-of-concept]], [[jll-london-office-as-normal-poc]], [[uk-first-delivery-hiring-with-singapore-poc-rotation]]
 
 ## Sources
 

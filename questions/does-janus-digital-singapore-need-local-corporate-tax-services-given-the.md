@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
 related: [janus-digital-singapore, citadel]
+updated: 2026-11-26
 ---
 
 # Does Janus Digital Singapore need local corporate tax services, given there is no CFO in post and the Financial Controller hire is still in final assessment?
@@ -33,6 +34,8 @@ A decision once the FC candidate is confirmed, informed by the Citadel/audit-fir
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on the Singapore corporate tax service scope, informed by the audit-firm quote.
 
 ## Sources
 

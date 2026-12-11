@@ -3,6 +3,7 @@ type: question
 title: "Where is the line between educating clients and partners and protecting our IP, now that engagements are co-development rather than vendor work?"
 slug: where-is-the-line-between-educating-clients-and-partners-and-protecting
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T05:28:36.586207+00:00"
@@ -32,7 +33,9 @@ A legal and commercial position: an IP and disclosure policy for POCs, agreed wi
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Janus decided on 2026-09-08 to document bespoke in contract that its platform IP stays Janus IP and client material stays the client's; on 2026-09-09 it chose to share its own POC process material with prospects before an NDA, reserving the NDA for when the client shares its own data; and with Keppel, roles and IP are to be set in the service agreement with Janus recording what it contributes (2026-11-16). Still missing: a written IP and disclosure policy for POCs, agreed with counsel, covering what may be shown at each stage and how co-developed IP is owned.
+
+Evidence: [[keppel-ip-boundary-documented-in-contract]], [[share-poc-process-material-before-nda]], [[accept-keppel-three-asks-for-persegi-handover]], [[consultancy-agreement-before-discovery-contract-after-poc]]
 
 ## Sources
 

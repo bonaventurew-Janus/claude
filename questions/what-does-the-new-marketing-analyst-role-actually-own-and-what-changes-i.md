@@ -3,6 +3,7 @@ type: question
 title: "What does the new marketing analyst role actually own, and what changes in Andre"
 slug: what-does-the-new-marketing-analyst-role-actually-own-and-what-changes-i
 created: 2026-08-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:26.905122+00:00"
@@ -32,7 +33,9 @@ A written split of responsibilities between the function head and the embedded b
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The analyst was added as additional headcount (not replacing the senior search) and framed as a junior AI-fluent delivery analyst piloted first in marketing, to take transactional and delivery work off senior hires and bridge to the AI-native office. On 2026-09-15 the open marketing role was steered to a senior global-calibre leader. A written ownership split with Andrew Soane's role is not recorded.
+
+Evidence: [[marketing-analyst-as-additional-headcount]], [[marketing-delivery-analyst-pilot]], [[hire-senior-marketing-leader-not-analyst]]
 
 ## Sources
 

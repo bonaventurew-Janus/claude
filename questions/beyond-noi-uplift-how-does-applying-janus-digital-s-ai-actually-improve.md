@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: wayne-ang
 sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
 related: []
+updated: 2026-11-26
 ---
 
 # Beyond NOI uplift, how does applying Janus Digital's AI actually improve an asset's multiple through cap-rate compression rather than through earnings?
@@ -32,7 +33,9 @@ A worked valuation bridge - ideally the written assessment for this role - showi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault's valuation story still runs through NOI. The Wanda capital-uplift figure was derived by applying a cap rate to NOI uplift, not by arguing cap-rate compression, and a lesson warns that cap-rate and NOI assumptions will be challenged by sophisticated owners. No worked valuation bridge separating NOI uplift from risk-driven cap-rate compression is recorded.
+
+Evidence: [[present-900m-as-capital-uplift]], [[sell-on-asset-value-uplift-not-cost-savings]]
 
 ## Sources
 

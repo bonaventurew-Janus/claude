@@ -3,6 +3,7 @@ type: question
 title: What are the commercial terms for the Keppel lab building and the certification
 slug: what-are-the-commercial-terms-for-the-keppel-lab-building-and-the-certif
 created: 2026-07-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:58.599707+00:00"
@@ -32,7 +33,9 @@ An agreed commercial term sheet or decision covering the revenue split, cost sha
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The target shape was recorded as a white-label arrangement with Keppel keeping about 70% of net profit and Janus 30%, structured as a master agreement with per-building or per-market SOWs, with the outcome-based component still to be defined. The 2026-11-20 town hall reported commercial sign-off done with the service agreement still to be signed. Terms for the lab building and certification cost-sharing are not recorded.
+
+Evidence: [[keppel-white-label-partnership-70-30]], [[keppel-master-contract-per-market-sows]], [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline]]
 
 ## Sources
 

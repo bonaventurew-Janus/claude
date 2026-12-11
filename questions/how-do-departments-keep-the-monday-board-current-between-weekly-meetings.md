@@ -3,6 +3,7 @@ type: question
 title: How do departments keep the Monday board current between weekly meetings when mo
 slug: how-do-departments-keep-the-monday-board-current-between-weekly-meetings
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:34.719373+00:00"
@@ -32,7 +33,9 @@ A decision on Claude/knowledge-system access rollout plus an agreed interim upda
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Monday.com is fed automatically from call ingestion via Prime Radiant and rolled out to every head of department (2026-07-20), with a seat for every employee. The management setup was rebuilt on objective-based department boards (2026-08-18). How departments without Claude access keep boards current between meetings is not specified.
+
+Evidence: [[monday-com-rollout-wired-to-prime-radiant]], [[monday-com-seat-for-every-employee]], [[reset-monday-management-to-objective-boards]]
 
 ## Sources
 

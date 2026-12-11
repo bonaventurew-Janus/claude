@@ -3,6 +3,7 @@ type: question
 title: Should the agent layer be built on Hermes plugged into the Claude Agent SDK rath
 slug: should-the-agent-layer-be-built-on-hermes-plugged-into-the-claude-agent
 created: 2026-06-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.297659+00:00"
@@ -32,7 +33,9 @@ An architecture decision after the Hermes evaluation, naming the chosen abstract
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-11 the meeting assigned an evaluation and implementation of Hermes as the abstraction layer for agentic AI. No later record confirms Hermes was adopted, or whether it was plugged into the Claude Agent SDK rather than the alternatives.
+
+Evidence: [[adopt-hermes-framework]]
 
 ## Sources
 

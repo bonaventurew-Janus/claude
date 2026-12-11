@@ -3,6 +3,7 @@ type: question
 title: "Which scoring system becomes canonical for candidate assessment - Workable's bui"
 slug: which-scoring-system-becomes-canonical-for-candidate-assessment-workable
 created: 2026-08-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:16.989808+00:00"
@@ -32,7 +33,9 @@ A decision recorded after the five-candidate benchmark, comparing the two rankin
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-03 the team made Workable, scored against Andrew Soane's rubric, the interim screening system, and agreed to benchmark the in-house rubric engine on the same top five Workable-rated candidates before building further. No result of that benchmark or system-of-record decision is recorded.
+
+Evidence: [[workable-rubric-as-interim-candidate-screening]], [[benchmark-in-house-rubric-engine-against-workable-top-five]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Will Janus own training and certification delivery for the China rollout, or wil"
 slug: will-janus-own-training-and-certification-delivery-for-the-china-rollout
 created: 2026-06-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:08.667206+00:00"
@@ -33,6 +34,8 @@ A scope and ownership agreement with the China counterpart, ideally reflected in
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an agreed scope split with the China counterpart covering training and certification delivery.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What does the day-to-day operator experience look like for a traditional buildin
 slug: what-does-the-day-to-day-operator-experience-look-like-for-a-traditional
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:57.829938+00:00"
@@ -32,7 +33,9 @@ A description of the day-to-day operator view and escalation workflow, the train
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing model is that Janus engineers run the POC on site and, from roll-out, Janus trains and certifies the client's own engineers at no extra cost, with certification built role by role. PAG declined a single-building POC until Janus documents step by step how deployment works. No operator-view description, escalation workflow or statement of client headcount impact exists in the vault.
+
+Evidence: [[poc-journey]], [[certify-client-engineers-instead-of-deploying-labour]], [[pag-declines-single-building-poc-pending-deployment-walkthrough]], [[role-based-certification-over-generic-training]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How should Janus present itself as a local company in each market - local URL, o"
 slug: how-should-janus-present-itself-as-a-local-company-in-each-market-local
 created: 2026-08-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:30:13.143392+00:00"
@@ -32,7 +33,9 @@ A positioning and brand-architecture decision, backed by an entity, tax and pric
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Branding is settled: local national entities (2026-08-11) carrying a country-level Janus Digital brand under one identity (2026-10-15), with local domains for compliance-required functions and pricing set per market. Still missing: the entity, tax and price-point analysis.
+
+Evidence: [[local-national-brands-not-global-brand]], [[country-level-janus-digital-brands]], [[local-domain-for-compliance]], [[pricing-model-set-per-market]]
 
 ## Sources
 

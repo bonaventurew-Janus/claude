@@ -3,6 +3,7 @@ type: question
 title: Does the operating-data and ESG platform produce enough measurable technical and
 slug: does-the-operating-data-and-esg-platform-produce-enough-measurable-techn
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:13.058751+00:00"
@@ -33,6 +34,8 @@ A technical assessment with Bitdeer's EVP of Engineering naming target metrics s
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a Bitdeer site assessment or POC result; later Bitdeer activity in the vault shifted to the Oman AI data-centre mandate.
 
 ## Sources
 

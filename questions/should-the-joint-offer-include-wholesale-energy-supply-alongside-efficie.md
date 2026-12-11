@@ -3,6 +3,7 @@ type: question
 title: Should the joint offer include wholesale energy supply alongside efficiency savi
 slug: should-the-joint-offer-include-wholesale-energy-supply-alongside-efficie
 created: 2026-09-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:17.702673+00:00"
@@ -33,6 +34,8 @@ A commercial decision on scope, informed by who holds the supply relationships i
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on whether the Hummingbird joint offer bundles wholesale energy supply with efficiency savings.
 
 ## Sources
 

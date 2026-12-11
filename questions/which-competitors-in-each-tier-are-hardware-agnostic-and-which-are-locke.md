@@ -3,6 +3,7 @@ type: question
 title: Which competitors in each tier are hardware-agnostic and which are locked to the
 slug: which-competitors-in-each-tier-are-hardware-agnostic-and-which-are-locke
 created: 2026-03-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:21:43.595306+00:00"
@@ -33,6 +34,7 @@ A rebuilt competitive matrix with a hardware-agnostic axis and a per-competitor 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a rebuilt competitive matrix with a hardware-agnostic axis and per-competitor displacement battle cards.
 
 ## Sources
 

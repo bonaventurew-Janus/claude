@@ -3,7 +3,8 @@ type: question
 title: Should Janus build the platform to a regulated standard ahead of what its curren
 slug: should-janus-build-the-platform-to-a-regulated-standard-ahead-of-what-it
 created: 2026-09-15
-status: open
+status: resolved
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-15T08:30:13.959248+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An enterprise-level decision naming a target regulatory regime, with a cost mode
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. On 2026-08-04 Janus decided to design its data sovereignty, residency and assurance posture to the standard of a regulated financial institution rather than the lighter bar of a vendor serving one. A cost model and per-market phasing plan are not yet recorded.
+
+Evidence: [[design-platform-to-regulated-financial-institution-bar]]
 
 ## Sources
 

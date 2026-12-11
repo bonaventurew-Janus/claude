@@ -3,6 +3,7 @@ type: question
 title: Who should Janus hire in the UK early and move to Singapore to train on a live POC before the European rollout?
 slug: who-should-janus-hire-in-the-uk-early-and-move-to-singapore-to-train-on
 created: 2026-11-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-20T13:11:15.915008+00:00"
@@ -32,7 +33,9 @@ An HR and leadership decision naming roles, people and timing.
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The approach is set but not the people: the team will explore hiring delivery staff in the UK first and rotating them through the Singapore POC before they return (2026-11-19), and the three UK POC roles are to be based in or near London (2026-09-15). Still missing: which roles or named hires, and their timing.
+
+Evidence: [[uk-first-delivery-hiring-with-singapore-poc-rotation]], [[uk-poc-team-based-in-london]]
 
 ## Sources
 

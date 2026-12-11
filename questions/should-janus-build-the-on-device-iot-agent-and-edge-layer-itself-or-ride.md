@@ -4,6 +4,7 @@ title: "Should Janus build the on-device IoT agent and edge layer itself, or rid
 slug: should-janus-build-the-on-device-iot-agent-and-edge-layer-itself-or-ride
 created: 2026-06-10
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-10-02T03:07:14.021286+00:00"
 captured_by: bonaventure-wong
@@ -33,6 +34,8 @@ An architecture decision or technical brief comparing a Janus-built edge agent a
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an engineering architecture brief comparing a Janus-built edge agent with a chip-vendor route.
 
 ## Sources
 

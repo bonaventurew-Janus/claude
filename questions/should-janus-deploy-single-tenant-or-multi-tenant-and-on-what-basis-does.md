@@ -3,7 +3,8 @@ type: question
 title: "Should Janus deploy single-tenant or multi-tenant, and on what basis does that v"
 slug: should-janus-deploy-single-tenant-or-multi-tenant-and-on-what-basis-does
 created: 2026-08-04
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-14T13:45:45.746349+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A documented position in the sovereignty paper setting the default tenancy model
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Multi-tenant. Janus decided not to offer single-tenant or on-premise deployment. The platform stays multi-tenant, with the model held centrally and customers connecting to it. Market-level data residency is handled by the separate in-country data posture, not by tenancy.
+
+Evidence: [[no-on-prem-or-single-tenant-offering]], [[no-on-premise-deployment-red-line]], [[in-country-data-and-model-localisation-posture]]
 
 ## Sources
 

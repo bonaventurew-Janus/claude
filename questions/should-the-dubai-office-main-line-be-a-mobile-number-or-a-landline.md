@@ -3,6 +3,7 @@ type: question
 title: Should the Dubai office main line be a mobile number or a landline?
 slug: should-the-dubai-office-main-line-be-a-mobile-number-or-a-landline
 created: 2026-03-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:37.461438+00:00"
@@ -33,6 +34,8 @@ Owner confirmation from Andrew/Andre on the conclusion already reached, then an 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a recorded conclusion on Dubai office telephony (landline versus mobile main line).
 
 ## Sources
 

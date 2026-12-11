@@ -3,6 +3,7 @@ type: question
 title: How should Fireflies speaker labels be corrected for meetings where several part
 slug: how-should-fireflies-speaker-labels-be-corrected-for-meetings-where-seve
 created: 2026-01-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:20.072533+00:00"
@@ -32,7 +33,9 @@ An owner confirmation of the correct attribution for this meeting, plus a captur
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The capture practice is set: record from personal devices, not the room account, and tag every speaker in Fireflies afterwards (2026-10-19); Fireflies-only attribution ranks lowest. Still missing: owner confirmation of attribution for this specific meeting.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[multi-source-corroboration-sets-task-confidence]]
 
 ## Sources
 

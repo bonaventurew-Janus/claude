@@ -4,6 +4,7 @@ title: "Should Janus build its own technical team in Singapore, or continue rely
 slug: should-janus-build-its-own-technical-team-in-singapore-or-continue-relyi
 created: 2026-06-03
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-30T04:13:42.604419+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision record in September naming the model, the headcount and the handover 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Sister-company R&D and modelling support stay as backup for now (2026-07-27) and headcount is held flat during in-housing; Singapore client-facing hires must be local while technical delivery may be fly-in or hybrid, the PJ delivery team relocates to Singapore from October, and new engineering hires go to Thailand. No September decision naming a Singapore technical headcount is recorded.
+
+Evidence: [[defer-replacing-sister-company-rd-support]], [[hold-headcount-flat-during-in-housing]], [[singapore-client-facing-roles-hired-locally]], [[relocate-delivery-team-to-singapore]]
 
 ## Sources
 

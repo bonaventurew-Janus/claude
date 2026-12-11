@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-04-catch-up-am]
 related: [wheel-of-time-game]
+updated: 2026-11-26
 ---
 
 # Can Janus's labelled, provenance-verified building data model be used as the physical substrate for a game world to make it more realistic?
@@ -33,6 +34,8 @@ A technical feasibility assessment of whether the model's data structures can be
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a technical feasibility assessment of exporting the model into a game engine and a view on client data rights.
 
 ## Sources
 

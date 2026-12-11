@@ -3,7 +3,8 @@ type: question
 title: What mix of attendees should the September Singapore event target across investo
 slug: what-mix-of-attendees-should-the-september-singapore-event-target-across
 created: 2026-07-31
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T14:21:36.321300+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A drafted guest list grouped by category with an agreed event narrative, built a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The roundtable (moved to 1 October 2026) is set up as a cross-segment conversation among asset managers, operators, a MAS regulator and family offices, not a Janus pitch. The roughly twelve seats go to counterparties Janus is engaged with or expects to engage within 60 days, with selected non-clients such as Temasek admitted for strategic reasons. The invite list is rebuilt in three tiers, with plus-one fillers offered once acceptances are known.
+
+Evidence: [[october-roundtable-framed-as-cross-segment-conversation]], [[roundtable-kept-as-general-industry-conversation]], [[roundtable-invite-engaged-and-60-day-pipeline-clients]], [[roundtable-tiered-invite-list]], [[singapore-roundtable-rescheduled-to-october]]
 
 ## Sources
 

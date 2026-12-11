@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, sources/meetings/2026-03-02-office-admin-support-procurement-sync.md]
 related: [2026-03-02-office-admin-support-procurement-sync, fireflies]
+updated: 2026-11-26
 ---
 
 # Can Fireflies speaker diarization be trusted for calls where participants join from accounts registered under similar or identical names, and what check should run before a transcript is used as evidence?
@@ -32,7 +33,9 @@ A verification rule or pipeline check - for example flagging any multi-attendee 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault's working answer is no: lessons record that account-based labelling collapses co-located speakers and that a single transcript should not be trusted for attribution without corroboration, and the 2026-10-19 decision moves recording to personal devices with speakers tagged in Fireflies. Still missing: an automated pipeline check that flags implausible label shares, and confirmation of what account setup caused the single-label collapse in this call.
+
+Evidence: [[room-account-recordings-collapse-speaker-identity]], [[room-account-recordings-corrupt-people-identity]], [[stop-recording-meetings-on-the-room-account]]
 
 ## Sources
 

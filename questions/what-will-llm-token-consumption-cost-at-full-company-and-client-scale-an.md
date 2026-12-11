@@ -3,6 +3,7 @@ type: question
 title: "What will LLM token consumption cost at full company and client scale, and how s"
 slug: what-will-llm-token-consumption-cost-at-full-company-and-client-scale-an
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:18.769201+00:00"
@@ -32,7 +33,9 @@ A cost model with measured token usage per workload and an allocation rule acros
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Budgeting rules exist but no scale cost model. Every AI vendor is budgeted as a subscription line plus a separate token line (2026-07-30). As of late July the AI Office forecast used a USD 1,000 per month token placeholder, to be re-based on actuals, and no per-person figure existed. Scheduled and low-complexity jobs are moved to the cheapest capable model (2026-09-21), and token spend is not treated as an adoption metric. Still missing: measured usage per workload and an allocation rule across users, clients and markets.
+
+Evidence: [[ai-vendor-budget-split-subscription-and-tokens]], [[ai-token-budgets-rebaselined-on-actuals]], [[cheapest-capable-model-for-scheduled-runs]], [[token-spend-is-not-an-adoption-metric]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "How should Janus build a single repository of all meeting audio, transcripts and"
 slug: how-should-janus-build-a-single-repository-of-all-meeting-audio-transcri
 created: 2025-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:11.833788+00:00"
@@ -32,7 +33,9 @@ An architecture or platform decision naming where recordings, transcripts and de
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Fireflies is the group standard recorder (2026-01-05), tools that block audio export are disqualified (2025-12-11), and meetings are stored once at department level under sources (2026-07-20). But a later decision makes standardisation conditional on Singapore data residency. Still missing: a final platform decision with access rules.
+
+Evidence: [[fireflies-is-the-group-standard-recording-tool]], [[reject-closed-ai-tools-that-block-audio-export]], [[meetings-stored-at-department-level-under-sources]], [[meeting-recording-must-meet-singapore-data-residency]]
 
 ## Sources
 

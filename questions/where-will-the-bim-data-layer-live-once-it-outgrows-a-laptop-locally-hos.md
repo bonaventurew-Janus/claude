@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
 related: [prime-radiant, federated-departmental-prime-radiant-instances, should-the-bim-data-layer-be-a-purpose-built-relational-store-postgresql]
-updated: 2026-11-09
+updated: 2026-11-26
 ---
 # Where will the BIM data layer live once it outgrows a laptop - locally, hosted, or federated - and what data-sovereignty and access-hierarchy constraints apply?
 
@@ -32,7 +32,9 @@ An infrastructure decision from John Austin covering hosting model, jurisdiction
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-15 the team decided first to test whether Prime Radiant's existing linking can carry the BIM relationship graph, designing a dedicated relational store only if that test fails; Prime Radiant itself is moving to AWS (2026-10-19). Still missing: the hosting model, jurisdiction, tenancy and access-hierarchy decision for the BIM data layer.
+
+Evidence: [[test-prime-radiant-before-building-a-bim-database]], [[move-prime-radiant-off-laptops-to-aws]]
 
 ## Sources
 

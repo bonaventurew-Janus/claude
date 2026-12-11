@@ -3,6 +3,7 @@ type: question
 title: How should Janus price and assign responsibility when a client cannot supply the
 slug: how-should-janus-price-and-assign-responsibility-when-a-client-cannot-su
 created: 2026-06-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T13:20:43.923840+00:00"
@@ -32,7 +33,9 @@ A pricing and scope decision covering data-collection responsibility, written in
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The scope split is set: Janus builds BIM in house from client-supplied material, and the client connects sensors and submits correct sensor data (2026-06-08); outside POCs, third-party suppliers are client-sourced (2026-07-27). Still missing: pricing and responsibility when the client cannot supply the data.
+
+Evidence: [[janus-builds-client-bim-model-in-house]], [[third-party-construction-and-hardware-out-of-janus-scope]]
 
 ## Sources
 

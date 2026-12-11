@@ -3,6 +3,7 @@ type: question
 title: Should the Persagy patent and software copyright be filed in the UAE or in the United States?
 slug: should-the-persagy-patent-and-software-copyright-be-filed-in-the-uae-or
 created: 2026-01-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:51.645978+00:00"
@@ -32,7 +33,9 @@ Written advice from IP counsel comparing UAE and US filing for software original
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The technology and IP were placed in a common-law jurisdiction via the new UAE entity, IP filing for the Singapore entity was dropped, and a separate free-zone company is to hold group IP. No record confirms where the patent and software copyright were actually filed or which counsel was engaged.
+
+Evidence: [[ip-in-common-law-jurisdiction]], [[drop-singapore-ip-filing]], [[separate-entity-for-ip-holding]]
 
 ## Sources
 

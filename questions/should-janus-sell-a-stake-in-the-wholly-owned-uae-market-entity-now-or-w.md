@@ -3,6 +3,7 @@ type: question
 title: "Should Janus sell a stake in the wholly owned UAE market entity now, or wait for traction to build the valuation first?"
 slug: should-janus-sell-a-stake-in-the-wholly-owned-uae-market-entity-now-or-w
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T08:19:45.364299+00:00"
@@ -32,7 +33,9 @@ A decision from the office of the CEO on whether the UAE entity is in or out of 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The UAE holding company takes no outside capital. In June the 500-mall contract (about USD 60 million ARR) was booked into the 100% group-owned UAE free-zone entity. On 2026-09-01 the UAE entity was kept as is, to be revisited in a year. No decision to sell or offer a stake in the UAE market entity has been recorded.
+
+Evidence: [[no-capital-raise-at-uae-holdco-level]], [[book-500-mall-contract-in-uae-entity]], [[retain-uae-entity-and-revisit-in-a-year]]
 
 ## Sources
 

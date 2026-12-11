@@ -3,6 +3,7 @@ type: question
 title: "What does the Janus UK country CEO role actually require day to day, and what eq"
 slug: what-does-the-janus-uk-country-ceo-role-actually-require-day-to-day-and
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:21:41.844825+00:00"
@@ -32,7 +33,9 @@ A shared UK CEO job description plus an agreed scope on the follow-up call, cove
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Country CEOs are defined as the CEO's in-market ambassadors covering the local office, regulatory matters and key accounts, with marketing owned centrally; candidates must have real-estate, fund or asset-management financial experience; proptech and outcome-model exposure belongs on the country CEO description; options come from Janus Global equity. No UK-specific day-to-day spec or equity package is recorded.
+
+Evidence: [[marketing-runs-centrally-country-ceos-are-ambassadors]], [[country-ceo-profile-financial-services-background]], [[proptech-exposure-belongs-to-country-ceo-role]], [[country-ceo-options-funded-from-janus-equity-not-local-ten-percent]]
 
 ## Sources
 

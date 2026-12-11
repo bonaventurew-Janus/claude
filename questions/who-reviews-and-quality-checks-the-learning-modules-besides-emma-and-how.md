@@ -3,6 +3,7 @@ type: question
 title: "Who reviews and quality-checks the learning modules besides Emma, and how much of that capacity survives the Keppel POC?"
 slug: who-reviews-and-quality-checks-the-learning-modules-besides-emma-and-how
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T05:28:36.594197+00:00"
@@ -33,6 +34,8 @@ Named reviewers with committed time, confirmed after the PJ team catch-up and th
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a named reviewer (PJ technical reviewer or Singapore joiner) assigned to module QA and a statement of review capacity during the Keppel POC.
 
 ## Sources
 

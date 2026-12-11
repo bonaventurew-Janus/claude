@@ -3,6 +3,7 @@ type: question
 title: "Should Janus pitch the live digital twin to CBRE's advisory business, which owns disposal and acquisition, as a transaction and valuation tool?"
 slug: should-janus-pitch-the-live-digital-twin-to-cbre-s-advisory-business-whi
 created: 2026-10-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T13:19:37.499463+00:00"
@@ -32,7 +33,9 @@ A decision on whether to open a parallel advisory-side approach, with a named ad
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): After the 2026-10-16 meeting, Janus and CBRE agreed the platform will be assessed by CBRE's ESG and smart-buildings function, not by the building-operations division. Janus is positioned as the action layer above CBRE's twin. No decision to approach CBRE's advisory (transaction and valuation) business has been recorded.
+
+Evidence: [[cbre-opportunity-sits-with-the-smart-buildings-function]], [[pitch-janus-as-the-action-layer-above-the-cbre-twin]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which entity becomes the free-zone operating company once IP is separated, and w"
 slug: which-entity-becomes-the-free-zone-operating-company-once-ip-is-separate
 created: 2026-08-04
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:28:59.690502+00:00"
@@ -32,7 +33,9 @@ An entity map naming the free-zone operating company, the IP company and the exi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-04 Janus decided to incorporate a new, separate company to hold group IP, with a new operating entity inside the qualifying free zone, rather than convert the existing entity; on 2026-09-01 the UAE entity was retained as-is, with new hires pushed through it and alternative jurisdictions deferred for a year. Still missing: an entity map naming the free-zone operating company, the IP company and the DWTC entity, with activities and revenue streams assigned.
+
+Evidence: [[separate-entity-for-ip-holding]], [[retain-uae-entity-and-revisit-in-a-year]], [[cayman-holding-structure-malaysia-thailand-on-hold]]
 
 ## Sources
 

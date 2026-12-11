@@ -3,6 +3,7 @@ type: question
 title: "Which parts of the manual BIM modelling process can AI take over, and do the existing Revit files need converting into another format first?"
 slug: which-parts-of-the-manual-bim-modelling-process-can-ai-take-over-and-do
 created: 2026-10-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T08:19:02.547347+00:00"
@@ -32,7 +33,9 @@ A written feature set and conversion assessment from the incoming senior BIM mod
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-10-20 the team decided the BIM product should be led by a senior BIM modeller with hands-on domain expertise (hired remotely as a consultant) precisely so that person can judge what AI can take over, with a project-based engineer supporting. Earlier, file-format handling had been named the single bottleneck, and on 2026-10-28 Steve was given until end of November to wire the BIM front end and get it exporting. No written feature set or Revit conversion assessment exists yet; the modeller search is still open.
+
+Evidence: [[bim-product-led-by-domain-expert-with-project-engineer]], [[bim-as-sole-engineering-priority]], [[bim-build-end-of-november-gate]], [[own-component-library-not-3d-modelling]]
 
 ## Sources
 

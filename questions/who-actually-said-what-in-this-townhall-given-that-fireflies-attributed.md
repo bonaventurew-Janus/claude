@@ -3,7 +3,8 @@ type: question
 title: "Who actually said what in this townhall, given that Fireflies attributed almost"
 slug: who-actually-said-what-in-this-townhall-given-that-fireflies-attributed
 created: 2026-08-17
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T10:03:28.569319+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ Owner confirmation on the Fireflies room-account speaker configuration, plus a d
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Room-recorded meetings cannot be re-attributed: the room account stamps every in-room participant with one identity that cannot be split later. On 2026-10-19 the team decided to capture differently - record from personal devices rather than the Dubai room account and tag every speaker in Fireflies after the meeting. Statements in this townhall stay group-attributed.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

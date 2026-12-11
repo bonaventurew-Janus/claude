@@ -3,6 +3,7 @@ type: question
 title: "Will Janus commit to replacing Xero with an in-house ledger, and if so when and"
 slug: will-janus-commit-to-replacing-xero-with-an-in-house-ledger-and-if-so-wh
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:15.284330+00:00"
@@ -34,6 +35,8 @@ A go/no-go decision with a scoped project brief covering ledger scope, statutory
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a resourcing decision on the in-house ledger project, with timing and cost.
 
 ## Sources
 

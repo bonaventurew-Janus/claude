@@ -3,6 +3,7 @@ type: question
 title: Which CRM platform should Janus implement as the single source of truth for clie
 slug: which-crm-platform-should-janus-implement-as-the-single-source-of-truth
 created: 2026-06-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:06.869951+00:00"
@@ -32,7 +33,9 @@ A written recommendation comparing the shortlisted CRM options with an integrati
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-24 it was decided that whichever CRM is chosen will be the single source of truth for all client data, linked into the Slack and Claude layer. Twenty (open source) was preferred over Salesforce and HubSpot on 2026-06-11 and shortlisted against Attio; by 2026-08-24 a CRM (recorded as Twenty in the meeting digest) was live, but licence expansion was frozen until automatic capture proves value. Still missing: a written comparison of the shortlist and a recorded final selection decision.
+
+Evidence: [[crm-as-single-source-of-truth-for-client-data]], [[twenty-crm-over-salesforce]], [[twenty-crm]], [[no-new-crm-licences-until-capture-proves-value]]
 
 ## Sources
 

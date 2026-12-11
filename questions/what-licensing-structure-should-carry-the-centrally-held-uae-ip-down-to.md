@@ -3,6 +3,7 @@ type: question
 title: What licensing structure should carry the centrally held UAE IP down to roughly
 slug: what-licensing-structure-should-carry-the-centrally-held-uae-ip-down-to
 created: 2026-03-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:30.436326+00:00"
@@ -32,7 +33,9 @@ An EY transfer-pricing recommendation covering licence model, royalty basis and 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The sequence is set: EY's accounting advisory team settles IFRS revenue recognition first, and the corporate tax and transfer-pricing positions follow from it (2026-03-27). As of 2026-06-03 the market OpCos stay in the UAE for tax and substance, with revenue rolling up to the Cayman holdco via transfer pricing. No licence model, royalty basis, pricing range or free-zone qualifying-income confirmation is recorded yet.
+
+Evidence: [[ifrs-revenue-recognition-before-tax-position]], [[opco-revenue-rolls-up-to-cayman]], [[global-pays-all-with-monthly-intercompany-invoicing]]
 
 ## Sources
 

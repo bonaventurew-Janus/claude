@@ -3,7 +3,8 @@ type: question
 title: "What is the mobile phone and data policy for globally distributed staff, and doe"
 slug: what-is-the-mobile-phone-and-data-policy-for-globally-distributed-staff
 created: 2025-11-25
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:46.005861+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A handbook policy stating a monthly allowance amount, whether it varies by level
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: On 2026-10-28 the policy was set narrowly: the base mobile plan is reimbursed only for the two IT engineers expected to be on call, at about AED 167 per month on monthly billing, and for nobody else. It varies by on-call duty, not seniority, and is not a general staff benefit.
+
+Evidence: [[cover-mobile-plans-for-on-call-it-staff-only]]
 
 ## Sources
 

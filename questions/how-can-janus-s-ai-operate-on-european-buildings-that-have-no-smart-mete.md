@@ -3,6 +3,7 @@ type: question
 title: "How can Janus's AI operate on European buildings that have no smart meters or ma"
 slug: how-can-janus-s-ai-operate-on-european-buildings-that-have-no-smart-mete
 created: 2026-08-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:48.339782+00:00"
@@ -32,7 +33,9 @@ A qualification framework or market study segmenting European target stock by in
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The 2026-06-29 posture is that older European buildings need retrofit, which the client or a retrofit partner performs while Janus advises and can source hardware. The Long Harbour POC deliberately includes a no-BMS building (2026-11-18). No estimate of what share of European stock is addressable today is recorded.
+
+Evidence: [[advisory-only-scope-for-on-site-construction]], [[long-harbour-poc-three-varied-buildings]]
 
 ## Sources
 

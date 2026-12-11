@@ -3,6 +3,7 @@ type: question
 title: What back-end architecture and data-sensitivity handling does Janus need before
 slug: what-back-end-architecture-and-data-sensitivity-handling-does-janus-need
 created: 2026-07-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:13.278203+00:00"
@@ -32,7 +33,9 @@ An architecture or data-governance decision covering tenancy, data residency and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The posture is now defined: design to a regulated financial institution's bar, a bank-grade vault standard with audited access and provable non-training on client data, and per-market forked deployments with no cross-border operating data. The built architecture against that posture is not documented.
+
+Evidence: [[design-platform-to-regulated-financial-institution-bar]], [[bank-grade-vault-standard-for-client-context]], [[per-market-forked-deployment-no-cross-border-operating-data]]
 
 ## Sources
 

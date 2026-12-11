@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: christos-vlachos
 sources: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: []
+updated: 2026-11-26
 ---
 
 # Can Christos Vlachos attend one of the London investor meetings as a silent observer without creating a conflict with the UK counterparties?
@@ -33,6 +34,8 @@ A yes or no from the UK team, with a stated rule on cross-market introducer atte
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a yes or no from the UK team and a stated rule on cross-market introducer attendance at investor meetings.
 
 ## Sources
 

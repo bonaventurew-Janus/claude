@@ -3,7 +3,8 @@ type: question
 title: "What is the staffing model for Singapore: hybrid, remote, or relocated delivery"
 slug: what-is-the-staffing-model-for-singapore-hybrid-remote-or-relocated-deli
 created: 2026-08-31
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T10:03:40.041108+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An operating-model decision naming the working pattern, headcount per function a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Relocated delivery staff: on 2026-09-01 the whole PJ delivery team was moved to Singapore from October so POCs run continuously, with housing budgeted as a new expense line. The Singapore delivery team was about seven people in September 2026 growing to 12, with development remaining in Dubai.
+
+Evidence: [[relocate-delivery-team-to-singapore]], [[poc-journey]]
 
 ## Sources
 

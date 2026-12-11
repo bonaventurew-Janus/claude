@@ -3,6 +3,7 @@ type: question
 title: What outcome and KPI should the marketing programme be built to deliver?
 slug: what-outcome-and-kpi-should-the-marketing-programme-be-built-to-deliver
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:35.919724+00:00"
@@ -32,7 +33,9 @@ An agreed set of marketing KPIs tied to the UK and Singapore commercial objectiv
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Direction is clearer, but no KPI set has been signed off. Headline claims lead with outcome metrics (NOI and operations impact), not volume counts (2026-04-21). A 2026-09-01 lesson records that enterprise leads come from the founders' networks rather than LinkedIn outbound, so marketing's job is to supply collateral (ammunition), not leads. In August marketing was redirected to the client leave-behind pack. The country-level KPI is five POCs converted per market (ten paying buildings in year one), owned by the country CEO, not marketing. Still missing: agreed marketing KPIs tied to the UK and Singapore objectives.
+
+Evidence: [[outcome-metrics-over-volume-vanity-metrics]], [[marketing-supplies-ammunition-not-leads]], [[marketing-prioritises-client-leave-behind-pack]], [[five-pocs-per-market-conversion-playbook]]
 
 ## Sources
 

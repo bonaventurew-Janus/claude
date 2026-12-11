@@ -3,6 +3,7 @@ type: question
 title: Should Janus keep Rippling or replace it with Accessify integrated directly into
 slug: should-janus-keep-rippling-or-replace-it-with-accessify-integrated-direc
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:49.147799+00:00"
@@ -32,7 +33,9 @@ A decision with a cost comparison and an explicit readiness gate on Accessify pa
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus is building Accessify as its in-house HR, recruiting and payroll platform. As of 2026-08-31 the payroll module could pull UAE, Singapore and UK tax brackets and pay out through Airwallex, but zero-value payslips and the payroll-period UI were unresolved. No recorded decision cancels or keeps the Rippling subscription.
+
+Evidence: [[accessify]], [[rippling]]
 
 ## Sources
 

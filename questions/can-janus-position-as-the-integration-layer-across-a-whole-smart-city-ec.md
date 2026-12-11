@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]
 related: [keppel]
+updated: 2026-11-26
 ---
 
 # Can Janus position as the integration layer across a whole smart-city ecosystem rather than as a single-building solution?
@@ -33,6 +34,8 @@ A strategy decision or brief assessing whether the model extends across connecte
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a strategy decision or brief on extending the model across connected infrastructure and the platform-owner partners it would need.
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: Should the next POC be scoped to a single Wanda Plaza or run at portfolio level?
 slug: should-the-next-poc-be-scoped-to-a-single-wanda-plaza-or-run-at-portfoli
 created: 2026-07-07
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-17T10:44:11.707151+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A scoping decision from the Wanda management discovery session naming the asset 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Single plaza. Janus and PAG agreed to run a discovery with Wanda Commercial management to choose one or two concrete use cases and pilot them in a single mall, rather than a portfolio-wide or financial-layer rollout.
+
+Evidence: [[wanda-single-mall-poc-before-portfolio-rollout]]
 
 ## Sources
 

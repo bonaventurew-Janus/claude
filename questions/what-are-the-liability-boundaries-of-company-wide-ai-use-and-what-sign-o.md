@@ -3,6 +3,7 @@ type: question
 title: "What are the liability boundaries of company-wide AI use, and what sign-off mode"
 slug: what-are-the-liability-boundaries-of-company-wide-ai-use-and-what-sign-o
 created: 2025-11-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:11.839298+00:00"
@@ -32,7 +33,9 @@ A written AI usage policy with a per-group sign-off rule, reviewed by compliance
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The rule that whoever publishes AI output is responsible for it was adopted alongside centralising AI tooling with Michael Bruck, and a handbook section on approved tools was planned. The wider liability boundaries and per-group sign-off rules are recorded as still being worked through.
+
+Evidence: [[michael-bruck-owns-company-ai-tooling]], [[2025-11-november]]
 
 ## Sources
 

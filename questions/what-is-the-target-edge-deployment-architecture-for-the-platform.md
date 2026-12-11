@@ -3,6 +3,7 @@ type: question
 title: What is the target edge deployment architecture for the platform?
 slug: what-is-the-target-edge-deployment-architecture-for-the-platform
 created: 2026-07-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:44.513145+00:00"
@@ -32,7 +33,9 @@ An architecture decision record covering edge data collection, buffering and pro
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Constraints are set: per-market forks with no cross-border operating data, no on-premise platform deployment, the client deploys and pays for the in-building edge server from production (Janus may cycle its own units during POCs), and Prime Radiant runs as an MVP on the on-site edge computer before cloud. An edge architecture decision record covering collection, buffering and provenance is not recorded.
+
+Evidence: [[per-market-forked-deployment-no-cross-border-operating-data]], [[customer-owns-production-edge-cost-and-responsibility]], [[prime-radiant-edge-mvp-before-cloud]], [[no-on-premise-deployment-red-line]]
 
 ## Sources
 

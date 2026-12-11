@@ -3,6 +3,7 @@ type: question
 title: "Who were the additional Janus participants speaking in the room, whose contribut"
 slug: who-were-the-additional-janus-participants-speaking-in-the-room-whose-co
 created: 2026-06-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:55.734965+00:00"
@@ -33,6 +34,8 @@ Confirmation from an attendee of who was physically in the room, followed by spe
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs confirmation from an attendee of who else spoke under the Andrew Soane label in this call.
 
 ## Sources
 

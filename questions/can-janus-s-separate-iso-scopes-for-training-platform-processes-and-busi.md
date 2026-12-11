@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 related: [pm-workflow-agent]
+updated: 2026-11-26
 ---
 
 # Can Janus's separate ISO scopes for training, platform processes and business systems be combined into a single certification, or must each be certified against its own standard?
@@ -32,7 +33,9 @@ A written scoping position from Simon naming the specific standards in play and 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The ISO programme was later anchored on ISO 9001 as the foundation layer for mapping internal processes into ISO-conformant agents, not certification (2026-07-15). The PM workflow agent remains gated on joint AI Office and ISO review. No written scoping position on whether one integrated management system covers training, platform and business-system scopes is recorded.
+
+Evidence: [[iso-mandate-scoped-to-internal-process-and-agents-not-certification]], [[head-of-iso-role-scoped-global-and-process-first]], [[gate-pm-workflow-agent-on-ai-office-and-iso-review]]
 
 ## Sources
 

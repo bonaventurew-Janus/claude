@@ -3,6 +3,7 @@ type: question
 title: Who are the second and third voices in the 2026-06-03 certification briefing tha
 slug: who-are-the-second-and-third-voices-in-the-2026-06-03-certification-brie
 created: 2026-06-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:15:36.568355+00:00"
@@ -33,6 +34,8 @@ Corrected Fireflies speaker labels on transcript 01KT3MHHN0DR5KSNZMEGTB5AD9, or 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs corrected Fireflies labels or an attendee mapping each voice.
 
 ## Sources
 

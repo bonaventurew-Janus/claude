@@ -3,6 +3,7 @@ type: question
 title: What economics and incentive structure will the Singapore commercial team be off
 slug: what-economics-and-incentive-structure-will-the-singapore-commercial-tea
 created: 2026-07-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.230712+00:00"
@@ -33,6 +34,8 @@ A written Singapore compensation and equity framework - base, outcome-linked com
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a documented Singapore commercial-team compensation and incentive plan (base, variable, equity) approved by the CEO.
 
 ## Sources
 

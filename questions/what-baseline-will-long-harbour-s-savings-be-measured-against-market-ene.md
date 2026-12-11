@@ -3,6 +3,7 @@ type: question
 title: "What baseline will Long Harbour's savings be measured against: market energy rates or Long Harbour's own supply contracts?"
 slug: what-baseline-will-long-harbour-s-savings-be-measured-against-market-ene
 created: 2026-10-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:43:53.864340+00:00"
@@ -32,7 +33,9 @@ A written measurement method in the proposal, naming the reference data source, 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The savings share covers measured operating savings, not exit uplift, and where an incumbent savings arrangement exists the share is priced above that baseline. At the 2026-11-18 meeting Long Harbour framed its test as accretion against roughly 200,000 a year of utility spend per asset. The specific baseline for a Long Harbour asset is not agreed.
+
+Evidence: [[savings-share-applies-to-operating-savings-not-exit-uplift]], [[value-share-above-incumbent-savings-baseline]], [[2026-11-18-janus-digital-and-long-harbour-in-person-meeting-google]]
 
 ## Sources
 

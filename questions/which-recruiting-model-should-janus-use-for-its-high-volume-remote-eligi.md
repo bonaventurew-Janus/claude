@@ -3,6 +3,7 @@ type: question
 title: "Which recruiting model should Janus use for its high-volume, remote-eligible rol"
 slug: which-recruiting-model-should-janus-use-for-its-high-volume-remote-eligi
 created: 2026-03-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:21:41.844825+00:00"
@@ -32,7 +33,9 @@ A written comparison of the two engagement models with commercials, followed by 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records a hybrid model decided on 2026-06-08 - paid external agencies fill Singapore roles while the incoming recruiter works the global roles - and an earlier choice to keep several tech recruiting agencies in parallel. There is no written comparison of embedded delivery versus exclusive external search with commercials, and Talent Niche's terms are not recorded.
+
+Evidence: [[fund-recruitment-agencies-for-singapore-only]], [[multiple-tech-recruiters-in-parallel]], [[global-recruitment-on-hold]]
 
 ## Sources
 

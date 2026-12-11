@@ -3,6 +3,7 @@ type: question
 title: Which Abu Dhabi sovereign should be the anchor target for the Endura raise - ADI
 slug: which-abu-dhabi-sovereign-should-be-the-anchor-target-for-the-endura-rai
 created: 2026-07-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:51.580974+00:00"
@@ -32,7 +33,9 @@ A decision on the anchor sovereign supported by evidence of that institution's c
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): ADIA was deprioritised as a sole channel on 2026-06-16 after no reply, and on 2026-09-26 Janus declined Endura's offer of a large raise, opting instead for a small pool of family investors from target markets in exchange for an early Prime Radiant POC. That makes an anchor-sovereign choice for a large Endura raise largely moot, but no explicit ADIA-versus-Mubadala decision is recorded.
+
+Evidence: [[adia-deprioritise-pivot-to-multi-channel]], [[endura-family-pool-over-large-raise]]
 
 ## Sources
 

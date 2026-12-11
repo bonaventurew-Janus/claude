@@ -3,6 +3,7 @@ type: question
 title: Does the proposed onshore / onshore-plus-cross-region / centralised country matr
 slug: does-the-proposed-onshore-onshore-plus-cross-region-centralised-country
 created: 2026-08-04
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:45.747352+00:00"
@@ -33,6 +34,8 @@ Legal review of the matrix per jurisdiction, ideally with local counsel in the m
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a legal review or named counsel sign-off of the data-sovereignty country matrix.
 
 ## Sources
 

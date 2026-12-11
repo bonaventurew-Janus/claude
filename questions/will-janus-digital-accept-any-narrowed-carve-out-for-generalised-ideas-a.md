@@ -3,7 +3,8 @@ type: question
 title: "Will Janus Digital accept any narrowed carve-out for generalised ideas and concepts in the Keppel mutual NDA, or only proceed under a consulting agreement?"
 slug: will-janus-digital-accept-any-narrowed-carve-out-for-generalised-ideas-a
 created: 2026-10-08
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-11-09T08:20:52.661494+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A Janus Digital decision agreed between Joyce and Janus's counsel, with the draf
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: No. Janus's counsel refused the carve-out (2026-10-08), weekly Keppel calls were paused until the clause was settled, and on 2026-11-16 Janus accepted Keppel's asks to go straight into a service agreement (master service agreement plus scope of work) with no NDA. The service agreement is now the go/no-go item before anything is signed.
+
+Evidence: [[janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out]], [[pause-keppel-weekly-calls-until-nda-resolved]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

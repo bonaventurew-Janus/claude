@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: christophe-lai-wai
 sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
 related: [data-rating, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
+updated: 2026-11-26
 ---
 
 # Does an internationally recognised 'data rating' standard or KPI already exist in the ISO or AI standards world, and if not should Janus work with standards bodies to create one?
@@ -33,6 +34,8 @@ A survey of existing data-quality and AI-assurance standards, plus a decision on
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a survey of existing data-quality and AI-assurance standards and a decision to adopt, extend or propose a rating scheme.
 
 ## Sources
 

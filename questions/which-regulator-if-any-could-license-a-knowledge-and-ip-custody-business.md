@@ -3,6 +3,7 @@ type: question
 title: "Which regulator, if any, could license a knowledge and IP custody business, and"
 slug: which-regulator-if-any-could-license-a-knowledge-and-ip-custody-business
 created: 2026-09-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T13:22:36.047652+00:00"
@@ -34,6 +35,8 @@ A regulatory position paper naming a candidate regulator or regime per priority 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a regulatory position paper per market (MAS first) or a recorded decision to self-regulate.
 
 ## Sources
 

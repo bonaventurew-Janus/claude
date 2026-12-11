@@ -3,6 +3,7 @@ type: question
 title: "Does the ESOP require its own legal entity, or can the carved-out pool be docume"
 slug: does-the-esop-require-its-own-legal-entity-or-can-the-carved-out-pool-be
 created: 2026-08-04
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:28:59.690502+00:00"
@@ -32,7 +33,9 @@ A structuring recommendation from counsel on whether an ESOP trust or separate e
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The 2026-07-10 finance review chose to hold the ESOP in a separate, newly set-up company with a pre-allocated pool, with UAE or BVI still open as the jurisdiction. The August outcomes still list entity structure and ESOP as at risk, and country entities reserve about 5% for a local ESOP. No later source confirms the vehicle was incorporated or whether an existing entity was used instead.
+
+Evidence: [[esop-held-in-separate-pre-allocated-vehicle]], [[country-ceo-options-funded-from-janus-equity-not-local-ten-percent]]
 
 ## Sources
 

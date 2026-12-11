@@ -3,6 +3,7 @@ type: question
 title: "Which documents is Dr. Jiang actually being asked to sign, and when will the pac"
 slug: which-documents-is-dr-jiang-actually-being-asked-to-sign-and-when-will-t
 created: 2025-12-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:14.608785+00:00"
@@ -32,7 +33,9 @@ A named document package with owner and delivery date, confirmed by Stanley Wang
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-11-16 Dr Jiang is being asked to sign the proxy agreement instruction; regular updates are withheld until he signs, and all documents are to be hand-delivered to him in person in December 2026. Holding-company and Dr Jiang matters have routed through Stanley Wang since 2025-12-08. Still missing: the full named document package and a confirmed delivery date.
+
+Evidence: [[dr-jiang-updates-only-after-proxy-instruction-sign-off]], [[stanley-wang-owns-holding-company-and-dr-jiang-track]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: Should the modelling team currently supplied by the sister company be replaced o
 slug: should-the-modelling-team-currently-supplied-by-the-sister-company-be-re
 created: 2026-07-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A verified comparison of AI modelling output against the sister company's work, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not yet. Janus decided to keep the sister company's R&D, hardware procurement and modelling support as backup while the team focuses on the front end, with AI progress as the trigger to revisit. Modelling is not to be offshored to other low-cost locations; for the POCs, modelling was later outsourced directly to China capacity.
+
+Evidence: [[defer-replacing-sister-company-rd-support]], [[no-outsourcing-of-modeling-work]], [[outsource-bim-modelling-for-pocs]]
 
 ## Sources
 

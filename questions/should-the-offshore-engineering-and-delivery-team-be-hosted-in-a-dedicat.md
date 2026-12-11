@@ -3,7 +3,8 @@ type: question
 title: Should the offshore engineering and delivery team be hosted in a dedicated tech
 slug: should-the-offshore-engineering-and-delivery-team-be-hosted-in-a-dedicat
 created: 2026-09-15
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T10:03:49.420163+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A cost-benefit comparison of hosting options versus staying distributed, plus a 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes, in Thailand. After the Vacuum Labs tech-hub compromise, Janus decided Thailand becomes the tech-team office, with new engineering hires batched there at local rates, nobody relocating from the current office, and strict legal and financial separation from the sister company.
+
+Evidence: [[stay-in-dubai-pursue-tech-hub-compromise]], [[thailand-office-for-the-tech-team-only]], [[thailand-as-engineering-hiring-hub]]
 
 ## Sources
 

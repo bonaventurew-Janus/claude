@@ -3,6 +3,7 @@ type: question
 title: "Who are the two voices in this recording, and which of them is the participant o"
 slug: who-are-the-two-voices-in-this-recording-and-which-of-them-is-the-partic
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:10.108213+00:00"
@@ -33,6 +34,8 @@ Curator confirmation of the two speakers in Fireflies, after which the digest ca
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs curator confirmation of the two speakers in Fireflies.
 
 ## Sources
 

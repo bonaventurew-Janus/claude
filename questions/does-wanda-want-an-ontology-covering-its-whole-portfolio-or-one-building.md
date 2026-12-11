@@ -3,7 +3,8 @@ type: question
 title: "Does Wanda want an ontology covering its whole portfolio, or one building at a t"
 slug: does-wanda-want-an-ontology-covering-its-whole-portfolio-or-one-building
 created: 2026-05-20
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-01T01:13:47.431494+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ Confirmation from Wanda on ontology scope, ideally captured as a scoping decisio
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: One building first. On 2026-07-07 Janus and PAG agreed to start the Wanda engagement with a discovery exercise run with Wanda Commercial management, picking one or two use cases as a single-mall pilot. A portfolio-wide rollout is held until that pilot builds internal conviction.
+
+Evidence: [[wanda-single-mall-poc-before-portfolio-rollout]]
 
 ## Sources
 

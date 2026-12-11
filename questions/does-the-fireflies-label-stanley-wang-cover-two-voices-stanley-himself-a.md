@@ -3,6 +3,7 @@ type: question
 title: "Does the Fireflies label 'Stanley Wang' cover two voices - Stanley himself and a"
 slug: does-the-fireflies-label-stanley-wang-cover-two-voices-stanley-himself-a
 created: 2026-06-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:11.405922+00:00"
@@ -32,7 +33,9 @@ A curator identity ruling merging or separating the dr-jiang and stanley-wang pa
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault treats Stanley Wang and Dr. Jiang as two different people. Stanley owns the Dr. Jiang and holding-company track, and appears alongside Dr. Jiang in the 2026-02-06 meeting, so they are not the same person. Whether the 'Stanley Wang' label also captures an interpreter's voice has not been confirmed. The dr-jiang page still flags it as an open curator check, consistent with the room-account lesson.
+
+Evidence: [[stanley-wang-owns-holding-company-and-dr-jiang-track]], [[dr-jiang]], [[stanley-wang]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

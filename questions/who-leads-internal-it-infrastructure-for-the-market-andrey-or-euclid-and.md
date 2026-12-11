@@ -3,6 +3,7 @@ type: question
 title: Who leads internal IT infrastructure for the market — Andrey or Euclid — and who
 slug: who-leads-internal-it-infrastructure-for-the-market-andrey-or-euclid-and
 created: 2026-05-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:44:55.413261+00:00"
@@ -32,7 +33,9 @@ An owner confirmation grounded in the existing IT employment contracts and role 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records a split of IT responsibilities rather than a single lead: domain, GoDaddy, DUNS and Apple developer accounts moved to Euclid Wong (2025-11-17), and Andrey Timokhov holds the admin account for every SaaS platform while budget-owning department heads approve spend (2026-07-30). Who leads IT infrastructure overall, and whether a head-of-IT role is created, is not decided.
+
+Evidence: [[domain-and-developer-accounts-move-to-euclid]], [[saas-admin-and-approver-split]]
 
 ## Sources
 

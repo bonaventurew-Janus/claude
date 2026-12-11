@@ -3,7 +3,8 @@ type: question
 title: "Should Johnson Controls, Honeywell and Schneider Electric be approached as chann"
 slug: should-johnson-controls-honeywell-and-schneider-electric-be-approached-a
 created: 2026-08-31
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T09:06:23.510116+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A partnering posture decision plus a named entry point in one OEM business unit.
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. Janus will publicly position Johnson Controls, Honeywell and peers as channel partners it supports, not competitors it displaces. Separately, Head of Commercial candidates from these OEMs are no longer pursued.
+
+Evidence: [[controls-vendors-positioned-as-channel-partners]], [[head-of-commercial-sourced-from-transformation-consultancies]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Which AWS commitment term and coverage level should Janus take, given that upfro"
 slug: which-aws-commitment-term-and-coverage-level-should-janus-take-given-tha
 created: 2026-08-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:37.754062+00:00"
@@ -32,7 +33,9 @@ A comparison from John of one-year no-upfront options showing coverage level, pr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-03 Janus ruled that any AWS savings plan must be no-upfront and rejected the three-year option (up to about 52% discount) as too long a tie-in. Still missing: the comparison of one-year no-upfront options showing coverage level, projected monthly saving and flexibility cost, and the approved selection.
+
+Evidence: [[no-upfront-payment-on-cloud-commitment-plans]]
 
 ## Sources
 

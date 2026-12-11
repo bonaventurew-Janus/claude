@@ -3,6 +3,7 @@ type: question
 title: How should Janus generate revenue from acting as the autonomous maintenance and
 slug: how-should-janus-generate-revenue-from-acting-as-the-autonomous-maintena
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:18:00.390080+00:00"
@@ -33,6 +34,8 @@ A pricing decision or commercial model covering device-management scope, whether
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a pricing decision on device-management scope (bundled into recovery fee, per device, or outcome share).
 
 ## Sources
 

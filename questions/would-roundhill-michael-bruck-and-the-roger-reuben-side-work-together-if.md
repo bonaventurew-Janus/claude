@@ -3,6 +3,7 @@ type: question
 title: Would Roundhill/Michael Bruck and the Roger Reuben side work together if both be
 slug: would-roundhill-michael-bruck-and-the-roger-reuben-side-work-together-if
 created: 2026-04-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:30.594203+00:00"
@@ -33,6 +34,8 @@ A judgement from Bonaventure and William after the Michael call and the Livingst
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a conversation with both parties after the UK hold (2026-05-05) on working together as clients.
 
 ## Sources
 

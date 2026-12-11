@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-14-singapore-investor-round-platform-roadmap]
 related: []
+updated: 2026-11-26
 ---
 
 # Can the company deliver a strategy engagement for George Taylor's football club, given it has never done this type of work before?
@@ -33,6 +34,8 @@ A scoped feasibility view of the club engagement — data available, effort requ
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a scoped feasibility view of the club engagement (data available, effort, delivery owner) against the investment it would unlock.
 
 ## Sources
 

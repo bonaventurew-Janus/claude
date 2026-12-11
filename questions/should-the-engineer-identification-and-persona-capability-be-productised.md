@@ -3,6 +3,7 @@ type: question
 title: Should the engineer-identification and persona capability be productised as a st
 slug: should-the-engineer-identification-and-persona-capability-be-productised
 created: 2026-08-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:50.121734+00:00"
@@ -33,6 +34,8 @@ A scoping brief sizing the demand and the build cost, with an explicit decision 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a product decision on offering engineer-identification and persona work as a standalone service to European counterparties.
 
 ## Sources
 

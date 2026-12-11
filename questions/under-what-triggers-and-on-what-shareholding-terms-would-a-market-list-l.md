@@ -3,6 +3,7 @@ type: question
 title: Under what triggers and on what shareholding terms would a market list locally r
 slug: under-what-triggers-and-on-what-shareholding-terms-would-a-market-list-l
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:10.106898+00:00"
@@ -33,6 +34,8 @@ A listing policy stating the conditions under which a local listing is permitted
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision setting listing criteria, sequencing and the parent's retained percentage (only the open option itself is recorded in multi-listing-option-kept-open).
 
 ## Sources
 

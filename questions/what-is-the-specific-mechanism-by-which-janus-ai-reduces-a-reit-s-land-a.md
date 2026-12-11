@@ -3,6 +3,7 @@ type: question
 title: "What is the specific mechanism by which Janus AI reduces a REIT's land and real-"
 slug: what-is-the-specific-mechanism-by-which-janus-ai-reduces-a-reit-s-land-a
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:41.225827+00:00"
@@ -32,7 +33,9 @@ A written value-proposition brief that traces a causal chain from Janus capabili
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The REIT pitch was reframed on 2026-06-16 from savings to margin: the stated REIT pain is margin erosion from property tax and a plateauing share price, and Janus leads with extracting more asset value, growing margin and raising capital to acquire more. A causal chain from Janus capabilities to tax burden or margin with named measurable quantities is not written.
+
+Evidence: [[reit-value-prop-margin-not-savings]], [[asset-value-narrative-over-savings-optimisation]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Would deploying into the US market require Janus people on the ground, or can Hu"
 slug: would-deploying-into-the-us-market-require-janus-people-on-the-ground-or
 created: 2026-09-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:17.702673+00:00"
@@ -33,6 +34,8 @@ A resourcing decision backed by an assessment of Hummingbird's and Curtis Stout'
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Hummingbird's answer on in-house versus outsourced deployment resource and a US delivery-model decision.
 
 ## Sources
 

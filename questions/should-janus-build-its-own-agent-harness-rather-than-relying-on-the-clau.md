@@ -4,6 +4,7 @@ title: Should Janus build its own agent harness rather than relying on the Claud
 slug: should-janus-build-its-own-agent-harness-rather-than-relying-on-the-clau
 created: 2026-09-14
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-14T13:45:52.203051+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A technical decision brief comparing building on provider SDKs against wrapping 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-10-07 Prime Radiant was positioned as a governed knowledge-bank add-on to Claude and Gemini rather than Janus building its own front-end app, model or agents, consistent with the earlier buy-and-bridge stance. No technical brief comparing provider SDKs against wrapping existing harnesses exists.
+
+Evidence: [[prime-radiant-as-add-on-to-ai-platforms]], [[ai-native-buy-existing-models-not-build]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: andrey-timokhov
 sources: [2026-05-25-it-meeting, sources/meetings/2026-05-25-it-meeting.md]
 related: [fireflies, prime-radiant, 2026-05-25-it-meeting]
+updated: 2026-11-26
 ---
 
 # Does Fireflies grant recording access to people invited to a meeting via a group, or only to individually listed participants?
@@ -33,6 +34,8 @@ A test result from Andrey confirming whether group-invited members receive Firef
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Andrey's test result on whether group-invited members receive Fireflies recording access, and the workaround if not.
 
 ## Sources
 

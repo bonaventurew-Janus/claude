@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-15-cto-update-audio-failure]
 related: [fireflies]
+updated: 2026-11-26
 ---
 
 # Are the names 'John' and 'Johnny' in this transcript Fireflies mis-transcriptions of Jona, the only other participant on the call?
@@ -32,7 +33,9 @@ Owner confirmation plus a Fireflies speaker-vocabulary rename so 'Jona' transcri
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault already resolves 'Jona'/'jona' as aliases on the jon-austin person page, and jona@janusd.com appears across internal people pages, which supports the mis-transcription reading. But the jon-austin page carries low identity confidence, and no owner confirmation or Fireflies vocabulary rename is recorded.
+
+Evidence: [[jon-austin]], [[jono-austin]]
 
 ## Sources
 

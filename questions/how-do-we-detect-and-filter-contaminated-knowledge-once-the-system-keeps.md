@@ -3,6 +3,7 @@ type: question
 title: How do we detect and filter contaminated knowledge once the system keeps learnin
 slug: how-do-we-detect-and-filter-contaminated-knowledge-once-the-system-keeps
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T14:21:34.716374+00:00"
@@ -32,7 +33,9 @@ A quality-gate design — provenance rules, validation or review steps for inges
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Specific contamination has been caught and purged. One ingest run found the queue 98% self-referential junk and purged 1,071 poisoned entries. Shared room accounts were identified as corrupting the people graph. Reasoning is kept in one store to avoid multi-system drift (2026-07-27). A general, ongoing detection-and-filter mechanism is not documented.
+
+Evidence: [[janus-brain-update-aio-report]], [[room-account-recordings-corrupt-people-identity]], [[prime-radiant-canonical-store-of-reasoning]]
 
 ## Sources
 

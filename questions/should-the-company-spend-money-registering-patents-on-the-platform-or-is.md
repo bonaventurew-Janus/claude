@@ -3,6 +3,7 @@ type: question
 title: "Should the company spend money registering patents on the platform, or is regist"
 slug: should-the-company-spend-money-registering-patents-on-the-platform-or-is
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:54.649222+00:00"
@@ -32,7 +33,9 @@ A decision recorded with tax and legal input weighing registration cost and disc
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The recorded lesson from the same meeting is that defensible IP no longer sits in registrable patents. AI changed the methodology, and registration would force disclosure of internals. Value sits in revenue, clientele and branding. Janus had earlier dropped IP filing for the Singapore entity. Whether any patent spend is made (tax was the only remaining reason) is still undecided.
+
+Evidence: [[ai-era-defensibility-shifts-from-patents-to-knowledge]], [[drop-singapore-ip-filing]]
 
 ## Sources
 

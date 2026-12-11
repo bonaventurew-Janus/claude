@@ -3,6 +3,7 @@ type: question
 title: "Should Prime Radiant be mirrored in every market, or federated per market with a master index controlling what is shared?"
 slug: should-prime-radiant-be-mirrored-in-every-market-or-federated-per-market
 created: 2026-10-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:40.203493+00:00"
@@ -32,7 +33,9 @@ An architecture decision taken after the legal classification and Jono's infrast
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Related decisions keep separate departmental instances that share across each other, and keep customer data and models in-country, which leans towards federation. Prime Radiant is moving to the cloud internally first. No decision settles full per-market mirroring versus federation with a master index.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[in-country-data-and-model-localisation-posture]], [[internal-prime-radiant-cloud-before-product]]
 
 ## Sources
 

@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: jono-austin
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy]
 related: [certify-client-engineers-instead-of-deploying-labour, janus-builds-client-bim-model-in-house, outsource-bim-modelling-for-pocs, certification-not-training]
-updated: 2026-10-02
+updated: 2026-11-26
 ---
 # Can BIM creation be genuinely self-serve if it depends on certified architects and engineers, and what happens when the counterparty is non-technical?
 
@@ -32,7 +32,9 @@ A definition of the self-serve boundary - which steps a certified third party pe
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Direction is set but the boundary is not. Certification is role-based, with learning paths and multiple levels per role (2026-09-21). POC BIM modelling is outsourced, and the priority hire is a BIM modeller who can build automation (2026-11-19). No definition of which steps a certified third party performs unaided, and no decision on adding a training tier, is recorded.
+
+Evidence: [[role-based-certification-over-generic-training]], [[outsource-bim-modelling-for-pocs]], [[bim-modeler-before-platform-product-officer]]
 
 ## Sources
 

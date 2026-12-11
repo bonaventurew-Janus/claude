@@ -3,6 +3,7 @@ type: question
 title: "Where should the senior AI engineer hire be based - Singapore, the UK or Hong Ko"
 slug: where-should-the-senior-ai-engineer-hire-be-based-singapore-the-uk-or-ho
 created: 2026-06-03
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:42.604419+00:00"
@@ -32,7 +33,9 @@ An owner confirmation naming the base location, ideally paired with the Septembe
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No base location for this specific hire is recorded. Related direction since June: hiring was opened to remote candidates rather than requiring relocation (September 2026), and new engineering hires are to be batched into Thailand (2026-10-20). Still missing: an owner confirmation of the base for the senior AI engineer.
+
+Evidence: [[open-hiring-to-remote-candidates]], [[remote-first-hiring-pivot]], [[thailand-as-engineering-hiring-hub]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: "How can Janus satisfy Keppel's requirement for a single uniform key account acro"
 slug: how-can-janus-satisfy-keppel-s-requirement-for-a-single-uniform-key-acco
 created: 2026-06-16
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T08:59:41.742681+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A structural decision plus Keppel-confirmed compliance requirements: either a ho
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Cross-border key accounts belong centrally, while delivery is federated per market (2026-06-16). Janus Digital Singapore owns the Keppel relationship globally, including China work delivered through Persagy, with Keppel free to contract Persagy directly for China (2026-06-25). Contracting runs through one Singapore-owned master agreement with per-market SOWs (2026-08-17). This gives Keppel one counterpart without merging the entities.
+
+Evidence: [[global-key-account-ownership-model]], [[singapore-office-owns-keppel-global-account]], [[keppel-single-master-contract-owned-by-singapore]]
 
 ## Sources
 

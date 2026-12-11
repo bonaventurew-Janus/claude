@@ -3,6 +3,7 @@ type: question
 title: What is the commercial model for certification - does Janus certify for free ind
 slug: what-is-the-commercial-model-for-certification-does-janus-certify-for-fr
 created: 2026-06-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:53.715148+00:00"
@@ -32,7 +33,9 @@ A pricing and commercial-model decision for certification, backed by first-year 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus decided to certify client and partner engineers free for the first year and start charging once the programme is right, and to certify students free as a talent pool offered to clients; client engineers are certified at no extra cost from roll-out. No post-year-one pricing or first-year effectiveness data is recorded.
+
+Evidence: [[free-certification-in-year-one]], [[free-student-certification-as-talent-and-branding-engine]], [[poc-journey]]
 
 ## Sources
 

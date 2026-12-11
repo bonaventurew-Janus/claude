@@ -3,6 +3,7 @@ type: question
 title: Who was actually speaking on the jdg-cr01 DXB Office room account in this meetin
 slug: who-was-actually-speaking-on-the-jdg-cr01-dxb-office-room-account-in-thi
 created: 2026-06-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:11.405922+00:00"
@@ -33,6 +34,8 @@ A curator confirmation of who sat in the Dubai room on 2026-06-05, plus a standi
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs confirmation from an attendee or a corroborating Slack/email record of who spoke on the jdg-cr01 account in this call.
 
 ## Sources
 

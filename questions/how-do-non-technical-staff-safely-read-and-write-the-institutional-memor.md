@@ -3,7 +3,8 @@ type: question
 title: How do non-technical staff safely read and write the institutional memory withou
 slug: how-do-non-technical-staff-safely-read-and-write-the-institutional-memor
 created: 2026-06-11
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-27T13:17:29.216282+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A validated access-layer choice — Nanobot versus Hermes versus something else 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Through a guarded agent. Non-technical staff reach the institutional memory through a sandboxed, containerized agent (Nanobot-style, Docker with limited filesystem access) surfaced in Slack. They are not put directly in front of Claude Cowork, and per-group routing limits each department to its own system (2026-06-11).
+
+Evidence: [[guard-non-technical-access-behind-containerized-agent]], [[adopt-hermes-framework]]
 
 ## Sources
 

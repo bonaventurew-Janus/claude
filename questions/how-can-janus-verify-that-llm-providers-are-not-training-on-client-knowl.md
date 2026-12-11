@@ -3,6 +3,7 @@ type: question
 title: "How can Janus verify that LLM providers are not training on client knowledge, be"
 slug: how-can-janus-verify-that-llm-providers-are-not-training-on-client-knowl
 created: 2026-09-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:33.699924+00:00"
@@ -33,6 +34,8 @@ A technical and contractual control model: what is detectable, what is only cont
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a technical or audit control (e.g. zero-retention configuration, provider audit rights, or a self-hosted model path) beyond contractual commitments.
 
 ## Sources
 

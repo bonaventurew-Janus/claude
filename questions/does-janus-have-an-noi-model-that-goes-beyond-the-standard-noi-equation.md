@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-round-hill-fairfax-revised-deck]
 related: [round-hill]
+updated: 2026-11-26
 ---
 
 # Does Janus have an NOI model that goes beyond the standard NOI equation, incorporating additional data streams such as public review sentiment?
@@ -32,7 +33,9 @@ A product or engineering confirmation of the NOI model's inputs and formulation,
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The positioning was adopted: the Round Hill proposal leads with a proprietary real-time NOI model driven by multiple data streams (2026-06-05). No product or engineering confirmation of the model's inputs and formulation, or a decision to build it, is recorded.
+
+Evidence: [[position-janus-on-real-time-noi]]
 
 ## Sources
 

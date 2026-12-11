@@ -3,6 +3,7 @@ type: question
 title: Should the client-facing POC one-pager disclose the cost of the three-month proo
 slug: should-the-client-facing-poc-one-pager-disclose-the-cost-of-the-three-mo
 created: 2026-09-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-09T08:13:54.258234+00:00"
@@ -32,7 +33,9 @@ A decision on standard POC collateral content, ideally recorded against the POC 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The context has shifted: Janus decided there will be no free POCs. Singapore moved to paid discovery (about USD 25,000 per property), and new prospects are waitlisted unless they fund their POC, though Janus still funds UK lighthouse POCs. No decision on disclosing Janus's own POC cost in the one-pager has been recorded.
+
+Evidence: [[no-free-pocs]], [[sell-paid-discovery-consultancy-instead-of-free-pocs]], [[waitlist-new-poc-prospects-unless-paid]]
 
 ## Sources
 

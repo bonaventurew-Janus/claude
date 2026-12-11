@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-08-18-al-tajir-park-tower-platform-discussion]
 related: [data-provenance]
+updated: 2026-11-26
 ---
 
 # Does a UK hotel asset qualify for the carbon-credit and certification uplift that Janus's audited data supports?
@@ -33,6 +34,8 @@ A short UK regulatory position: which certification and carbon schemes apply to 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a UK regulatory position on which certification and carbon schemes cover hotel assets and whether Janus's audited data counts as evidence.
 
 ## Sources
 

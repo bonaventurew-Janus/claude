@@ -3,6 +3,7 @@ type: question
 title: How does a certified engineer with no POC experience run the building discovery without the practitioner who designed it?
 slug: how-does-a-certified-engineer-with-no-poc-experience-run-the-building-di
 created: 2026-10-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-07T13:19:40.245305+00:00"
@@ -32,7 +33,9 @@ A documented discovery instrument — question set, prompts and a decision rule 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Discovery was standardised on 2026-10-19 so it does not depend on one practitioner. It opens with a short yes/no checklist of documents and systems, then a recorded ~90-minute working session structured by role that needs no client preparation. The lesson ties this explicitly to certified engineers running it per building. Whether an uncertified-in-POC engineer has run it unaided is not yet recorded.
+
+Evidence: [[lead-poc-onboarding-with-a-yes-no-checklist]], [[run-poc-discovery-as-a-recorded-working-session]], [[start-discovery-with-a-yes-no-checklist]]
 
 ## Sources
 

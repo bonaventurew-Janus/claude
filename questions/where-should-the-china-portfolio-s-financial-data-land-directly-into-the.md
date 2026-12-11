@@ -3,6 +3,7 @@ type: question
 title: "Where should the China portfolio's financial data land - directly into the Janus"
 slug: where-should-the-china-portfolio-s-financial-data-land-directly-into-the
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:12.580462+00:00"
@@ -33,6 +34,7 @@ An architecture decision on landing-zone topology and latency tiers, backed by t
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs an architecture decision on landing-zone topology and latency tiers for the China portfolio's financial data, plus the data-export approval terms (the vault only records that Janus owns the financial data layer).
 
 ## Sources
 

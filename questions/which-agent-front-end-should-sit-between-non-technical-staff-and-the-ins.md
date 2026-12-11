@@ -3,6 +3,7 @@ type: question
 title: Which agent front end should sit between non-technical staff and the institution
 slug: which-agent-front-end-should-sit-between-non-technical-staff-and-the-ins
 created: 2026-06-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T13:23:36.758737+00:00"
@@ -32,7 +33,9 @@ A comparison and platform decision between Nanobot, Hermes and a bespoke Claude 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Direction was set on 2026-06-11: non-technical staff reach the memory system through a sandboxed containerised agent (Nanobot) surfaced in Slack rather than Claude Cowork directly, with Hermes to be evaluated as a provider-agnostic abstraction layer; this builds on the April 2026 decision to make Slack the single AI front end. Still missing: the documented comparison of Nanobot, Hermes and a bespoke Claude Agent SDK harness, and a final platform decision.
+
+Evidence: [[guard-non-technical-access-behind-containerized-agent]], [[adopt-hermes-framework]], [[slack-as-single-front-end-for-ai-tooling]], [[ai-native-transformation]]
 
 ## Sources
 

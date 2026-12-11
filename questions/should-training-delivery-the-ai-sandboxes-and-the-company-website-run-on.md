@@ -3,6 +3,7 @@ type: question
 title: "Should training delivery, the AI sandboxes and the company website run on owned"
 slug: should-training-delivery-the-ai-sandboxes-and-the-company-website-run-on
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:12.429509+00:00"
@@ -32,7 +33,9 @@ A hosting decision per workload (server versus cloud, and region) with a named o
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The knowledge system's first cloud deployment runs on Hostinger (Malaysia) with AWS as the long-term platform, n8n is self-hosted on Hostinger for development, and training and certification run inside the single Janus portal. Whether the three workloads share or separate hosting, and the website's hosting, is not recorded.
+
+Evidence: [[hostinger-first-aws-long-term-platform]], [[n8n-hosted-on-hostinger-for-development]], [[learning-delivered-through-single-janus-portal]]
 
 ## Sources
 

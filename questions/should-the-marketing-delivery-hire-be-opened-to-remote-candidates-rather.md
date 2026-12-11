@@ -3,7 +3,8 @@ type: question
 title: Should the marketing delivery hire be opened to remote candidates rather than re
 slug: should-the-marketing-delivery-hire-be-opened-to-remote-candidates-rather
 created: 2026-09-15
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T08:30:13.961260+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An owner confirmation from Bonaventure either extending or declining the outside
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. The marketing search was re-cast as a fully remote role first, with hybrid held in reserve until the remote pool is seen, and a week later remote hiring was adopted across functions after relocation was identified as the root cause of weak pools. Note the separate 2026-10-15 decision that marketing support stays centralised rather than placed in the overseas offices.
+
+Evidence: [[marketing-search-remote-first-hybrid-reserve]], [[remote-first-hiring-pivot]], [[open-hiring-to-remote-candidates]], [[no-marketing-headcount-outside-dubai]]
 
 ## Sources
 

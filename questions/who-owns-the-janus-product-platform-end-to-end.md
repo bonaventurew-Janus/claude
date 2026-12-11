@@ -3,6 +3,7 @@ type: question
 title: Who owns the Janus product platform end to end?
 slug: who-owns-the-janus-product-platform-end-to-end
 created: 2026-10-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:01:49.609985+00:00"
@@ -32,7 +33,9 @@ An ownership decision naming a single platform owner, with the scope boundary ag
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No single end-to-end product owner has been named. The 2026-07-28 layering put infrastructure under the CTO and the platform layer under an incoming hire; the BIM product is to be owned by a senior BIM modeller (2026-10-20); and on 2026-11-19 the priority hire was set as a BIM modeler rather than a platform product officer, which defers a dedicated platform owner. Still missing: a named owner accountable across BIM, certification and Prime Radiant.
+
+Evidence: [[tech-org-layering-infrastructure-platform-model]], [[bim-product-led-by-domain-expert-with-project-engineer]], [[bim-modeler-before-platform-product-officer]], [[platform-repo-and-release-process-owned-by-john]]
 
 ## Sources
 

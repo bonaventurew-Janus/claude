@@ -3,6 +3,7 @@ type: question
 title: "Where should Janus base its insourced engineering team, and what headcount and budget does it need?"
 slug: where-should-janus-base-its-insourced-engineering-team-and-what-headcoun
 created: 2026-11-04
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-05T08:20:53.076302+00:00"
@@ -32,7 +33,9 @@ A location and headcount decision carried in the next-year finance budget, with 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Location is largely settled: new engineering hires are to be batched into Thailand at local rates, and Thailand becomes the tech team's office with nobody relocating from the current office (decisions of 2026-10-19 and 2026-10-20). No vault page records the headcount, the next-year budget line, a milestone-based review or a tax substance opinion; note the earlier position that Dubai development capability exists partly to create UAE tax substance.
+
+Evidence: [[thailand-as-engineering-hiring-hub]], [[thailand-office-for-the-tech-team-only]], [[dubai-only-source-control-for-tax-substance]]
 
 ## Sources
 

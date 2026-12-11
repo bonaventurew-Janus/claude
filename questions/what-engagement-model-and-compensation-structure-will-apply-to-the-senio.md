@@ -3,6 +3,7 @@ type: question
 title: What engagement model and compensation structure will apply to the senior legal
 slug: what-engagement-model-and-compensation-structure-will-apply-to-the-senio
 created: 2026-06-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:07.956921+00:00"
@@ -32,7 +33,9 @@ An agreed engagement structure - scope, location, time commitment and compensati
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Peter (recorded as Peter Sawat) was taken on for legal support on institutional and PE engagements (2026-07-13), and on 2026-08-10 terms were agreed for a part-time engagement from Kuala Lumpur covering legal and commercial agreements and opening Keppel and the wider Singapore market, with a governance caveat over his Mubadala role. The compensation form is not recorded in the vault.
+
+Evidence: [[engage-peter-sawat-as-legal-support]], [[peter-part-time-legal-commercial-singapore]], [[peter-sawaqed]]
 
 ## Sources
 

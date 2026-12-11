@@ -3,6 +3,7 @@ type: question
 title: What energy and operational outcomes can Janus commit to at Crowne Plaza Changi Airport with only BMS plant data and no guest-room sensors?
 slug: what-energy-and-operational-outcomes-can-janus-commit-to-at-crowne-plaza
 created: 2026-11-12
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-17T08:19:53.721616+00:00"
@@ -32,7 +33,9 @@ A Janus statement of achievable outcomes and KPIs tied to the data point list, i
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): As of 2026-11-19 outcomes are not sized: the hotel has no guest-room sensors, only monthly utilities plus new-plant BMS telemetry, and both sides agreed to exchange the data point list before an NDA-backed POC so Janus can size achievable outcomes. Guest comfort, not only energy, was discussed internally as the committed hotel outcome. No KPI commitment exists yet.
+
+Evidence: [[oue-crowne-plaza-changi-airport-poc]], [[oue-crowne-plaza-changi-data-list-exchange-before-poc]]
 
 ## Sources
 

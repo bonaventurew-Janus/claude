@@ -3,13 +3,14 @@ type: question
 title: "Can a client-facing Prime Radiant run on the on-premise edge computer at a client site, or must it sit in the cloud?"
 slug: can-a-client-facing-prime-radiant-run-on-the-on-premise-edge-computer-at
 created: 2026-10-28
-status: open
+status: resolved
 audience: department
 captured_at: "2026-11-04T13:22:48.185231+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-28-p-to-j-transition-ceo-weekly-meeting]
 related: [prime-radiant]
+updated: 2026-11-26
 ---
 
 # Can a client-facing Prime Radiant run on the on-premise edge computer at a client site, or must it sit in the cloud?
@@ -32,7 +33,9 @@ An architecture decision covering edge versus cloud placement, what is encrypted
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: Yes, for the initial stage. On 2026-11-09 the team decided to deliver Prime Radiant as an early MVP on the edge computer already on site, proved on one or two buildings and managed remotely, before any move to the cloud. Any external Prime Radiant offering will follow the customer's own data classification. The detailed design of what is hidden or encrypted on the client machine is not yet documented.
+
+Evidence: [[prime-radiant-edge-mvp-before-cloud]], [[align-external-offering-with-customer-data-classification]], [[no-on-premise-deployment-red-line]]
 
 ## Sources
 

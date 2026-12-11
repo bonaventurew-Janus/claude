@@ -3,6 +3,7 @@ type: question
 title: "Will Keppel mirror Janus's recommended delivery-team structure of Project Manage"
 slug: will-keppel-mirror-janus-s-recommended-delivery-team-structure-of-projec
 created: 2026-08-13
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:51.431058+00:00"
@@ -33,7 +34,9 @@ Confirmation from Keppel naming the internal roles and named people it will comm
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): For the current phase Keppel is not supplying the roles: the Janus delivery team sets up the Keppel POC and no Keppel staff are trained in this phase, with Keppel's own trainers targeted for the start of next year's second quarter (2026-09-28). Still missing: whether Keppel will adopt the three-role structure with its own staff.
+
+Evidence: [[keppel-poc-delivered-by-janus-team-not-client-trainers]], [[mirror-keppel-operating-structure-instead-of-preassigning-contacts]]
 
 ## Sources
 

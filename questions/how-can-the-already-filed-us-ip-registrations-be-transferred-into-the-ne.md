@@ -3,6 +3,7 @@ type: question
 title: How can the already-filed US IP registrations be transferred into the new holdin
 slug: how-can-the-already-filed-us-ip-registrations-be-transferred-into-the-ne
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:17.446299+00:00"
@@ -32,7 +33,9 @@ Legal and tax advice setting out the US transfer mechanism, timeline and cost, p
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The target is settled: on 2026-08-04 group IP was assigned to a new, separate IP-holding company rather than the existing operating entity. No source covers the mechanism or cost of assigning the already-filed US registrations into it.
+
+Evidence: [[separate-entity-for-ip-holding]], [[ip-in-common-law-jurisdiction]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What IT controls are required to lock down remote contributors working on their
 slug: what-it-controls-are-required-to-lock-down-remote-contributors-working-o
 created: 2026-09-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.990430+00:00"
@@ -32,7 +33,9 @@ A group IT controls standard covering endpoint management, access and data handl
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Company endpoints run Microsoft Defender for Endpoint from the M365 licence, local admin elevation is via Admin By Request with self-approval only for two delivery leads, and IT retains imaging, software and security. No controls standard for contributors on their own hardware is recorded.
+
+Evidence: [[microsoft-defender-for-endpoint-over-third-party-edr]], [[admin-by-request-self-approval-for-delivery-leads]], [[hardware-inventory-owned-by-facilities]]
 
 ## Sources
 

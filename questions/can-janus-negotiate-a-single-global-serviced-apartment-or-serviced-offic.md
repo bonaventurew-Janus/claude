@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
 related: [can-janus-negotiate-a-single-global-serviced-office-and-serviced-apartme]
-updated: 2026-09-27
+updated: 2026-11-26
 ---
 # Can Janus negotiate a single global serviced-apartment or serviced-office contract covering all markets rather than booking ad hoc per trip?
 
@@ -32,7 +32,9 @@ A comparison of global serviced-apartment and flexible-workspace providers again
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The office side is moving to a single account: Euclid Wong owns the WeWork relationship as one account across countries (2026-10-22), new local entities onboard to WeWork first, and a central register of country office contracts is kept. No serviced-apartment framework, provider comparison or indicative rates are recorded.
+
+Evidence: [[wework-account-ownership]], [[central-facilities-contract-register]], [[onboard-local-entity-to-wework-first]]
 
 ## Sources
 

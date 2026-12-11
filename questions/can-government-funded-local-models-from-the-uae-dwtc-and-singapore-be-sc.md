@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
 related: [dwtc]
+updated: 2026-11-26
 ---
 
 # Can government-funded local models from the UAE (DWTC) and Singapore be scaled across every Janus market through the platform, and on what grant terms?
@@ -33,6 +34,8 @@ Written grant or partnership terms from at least one government counterparty cov
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs written grant or partnership terms from a government counterparty covering IP ownership and model portability.
 
 ## Sources
 

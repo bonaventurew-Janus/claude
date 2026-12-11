@@ -3,6 +3,7 @@ type: question
 title: "What can Janus deliver for Wanda Commercial above the operating layer, given tha"
 slug: what-can-janus-deliver-for-wanda-commercial-above-the-operating-layer-gi
 created: 2026-07-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:11.707151+00:00"
@@ -32,7 +33,9 @@ A worked, asset-specific example on a single Wanda mall showing a decision an ex
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The response was to prove value through a discovery and a single-mall pilot of one or two concrete use cases rather than argue the financial layer in the abstract. What that pilot delivers above the operating layer is not yet recorded.
+
+Evidence: [[wanda-single-mall-poc-before-portfolio-rollout]], [[persagy-operating-layer-janus-financial-layer]]
 
 ## Sources
 

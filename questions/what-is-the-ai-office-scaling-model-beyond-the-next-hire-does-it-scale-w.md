@@ -3,7 +3,8 @@ type: question
 title: What is the AI Office scaling model beyond the next hire - does it scale with th
 slug: what-is-the-ai-office-scaling-model-beyond-the-next-hire-does-it-scale-w
 created: 2026-07-30
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:21:15.284330+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A stated staffing model for the AI Office in the 12-month forecast - either a he
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: It stays roughly flat rather than scaling per department: the AI Office adds one person (two to three including the lead) around September/October 2026, because workload is not proportional to departments served given AI coding efficiency and a roadmap centred on the Prime Radiant knowledge layer. Real build-up was deferred to next year.
+
+Evidence: [[ai-office-adds-one-headcount-only]]
 
 ## Sources
 

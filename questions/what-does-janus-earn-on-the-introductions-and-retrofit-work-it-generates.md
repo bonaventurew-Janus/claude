@@ -3,6 +3,7 @@ type: question
 title: What does Janus earn on the introductions and retrofit work it generates for Kep
 slug: what-does-janus-earn-on-the-introductions-and-retrofit-work-it-generates
 created: 2026-07-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:28:00.843446+00:00"
@@ -32,7 +33,9 @@ A commercial term sheet or partnership agreement clause defining introduction ec
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The target Keppel structure gives Keppel about 70% of net profit and Janus 30%, with Janus absorbing feature build and support and the outcome-based component still undefined. Retrofit is delivered by third parties outside Janus's scope. Janus's specific earnings on introductions and retrofit work are not defined.
+
+Evidence: [[keppel-white-label-partnership-70-30]], [[keppel-commercial-joint-venture-70-30]], [[retrofit-delivery-outside-poc-scope]]
 
 ## Sources
 

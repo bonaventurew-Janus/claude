@@ -3,6 +3,7 @@ type: question
 title: What premium reduction would insurers actually offer for a Janus-managed buildin
 slug: what-premium-reduction-would-insurers-actually-offer-for-a-janus-managed
 created: 2026-04-20
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:12.182513+00:00"
@@ -33,6 +34,8 @@ A written indication from one or more insurers on premium treatment for building
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a written indication from an insurer on premium treatment and the evidence it requires (the only related record, frame-unverified-claims-as-industry-benchmarks, softens insurance-premium claims into directional industry benchmarks because Janus cannot evidence them).
 
 ## Sources
 

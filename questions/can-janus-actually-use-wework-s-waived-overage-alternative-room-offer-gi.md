@@ -40,6 +40,8 @@ A decision from Bonaventure, communicated to Ganesh Rao, either accepting the wa
 - **Janus stayed at WeWork.** On 2026-06-04 an operations team member asked WeWork how to buy extra meeting-room credits, and WeWork replied that they come in monthly bundles. In October 2026 the finance controller forwarded the signed WeWork lease agreement for the One Central global office. So Janus continues as a WeWork member in Dubai, with no sign that the dispute led to a move.
 - **Not found.** Whether the door vibration was fixed, and any alternative remedy anchored on the Janus room. If the vibration is still an issue, reopen this page.
 
+Triage 2026-11-26: no vault evidence found; needs a recorded decision accepting the waiver or proposing an alternative remedy to WeWork.
+
 ## Sources
 
 - [[2026-04-10-wework-dubai-service-level-hvac-escalation]]

@@ -3,6 +3,7 @@ type: question
 title: Which cross-sector recognised standard or certification body can Janus use to ce
 slug: which-cross-sector-recognised-standard-or-certification-body-can-janus-u
 created: 2026-05-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T09:00:11.544179+00:00"
@@ -33,6 +34,7 @@ A shortlist of candidate ISO or equivalent standards and certification bodies, w
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a shortlist of candidate ISO or equivalent standards and certification bodies with an assessment of cross-sector recognition and qualifying work.
 
 ## Sources
 

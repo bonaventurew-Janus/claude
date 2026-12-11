@@ -3,7 +3,8 @@ type: question
 title: "How should Janus position itself when the incumbent facilities operator, such as"
 slug: how-should-janus-position-itself-when-the-incumbent-facilities-operator
 created: 2026-09-01
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-08T13:19:53.736333+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A go-to-market position, ideally tested at South Point, stating the default oper
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The default play is partner, not bypass: Janus sits behind the operator under the FM contract and never takes the last mile itself (2026-02-19). It pitched itself to CBRE as the action and write-back layer above CBRE's own twin and let CBRE lead discovery (2026-10-07), and entered Equitix assets via the FM contractor (2026-11-10).
+
+Evidence: [[sell-through-operators-behind-the-facility-management-contract]], [[pitch-janus-as-the-action-layer-above-the-cbre-twin]], [[let-cbre-lead-the-first-conversation]], [[enter-equitix-assets-through-the-fm-contractor]]
 
 ## Sources
 

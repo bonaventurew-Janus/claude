@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-stanley]
 related: [data-rating, adia]
+updated: 2026-11-26
 ---
 
 # Can a Janus data rating be correlated with the rating frameworks that ADIA, Wonder, Temasek and GIC already use to make financial decisions?
@@ -33,6 +34,8 @@ A methodology brief for the data rating plus a named validation route - regulato
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a data-rating methodology brief and a named validation route (regulator, index provider or LP risk function); the vault records only the decision to adopt a data rating as a moat.
 
 ## Sources
 

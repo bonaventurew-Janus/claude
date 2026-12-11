@@ -3,6 +3,7 @@ type: question
 title: Should Janus extend from optimisation and control into autonomous downstream act
 slug: should-janus-extend-from-optimisation-and-control-into-autonomous-downst
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:56.448183+00:00"
@@ -33,6 +34,8 @@ A product scope decision or roadmap entry stating whether autonomous procurement
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a product-scope decision on autonomous supply-chain actions (spare-part ordering, maintenance procurement) beyond optimisation and control.
 
 ## Sources
 

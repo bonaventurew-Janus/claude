@@ -3,6 +3,7 @@ type: question
 title: What is the coordination layer that connects department-level memory vaults up t
 slug: what-is-the-coordination-layer-that-connects-department-level-memory-vau
 created: 2026-06-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:29.216282+00:00"
@@ -32,7 +33,9 @@ An architecture decision record covering how department vaults federate upward, 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-31 Prime Radiant was kept as separate per-department instances that share information with each other rather than merged into one company instance, and the vault schema uses entities/departments pages as the lightweight federation layer, with a CEO-tier read-only brain deferred. What is promoted versus summarised, cross-department read rights and where aggregation runs are not decided.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[internal-prime-radiant-cloud-before-product]]
 
 ## Sources
 

@@ -3,7 +3,8 @@ type: question
 title: Should Janus take an anchor strategic shareholder such as Keppel now for credibi
 slug: should-janus-take-an-anchor-strategic-shareholder-such-as-keppel-now-for
 created: 2026-08-12
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-08T08:24:50.113596+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision on anchor-investor strategy with terms and timing - Keppel equity now
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not now. Janus declined Keppel's request to invest. Keppel stays a client and anchor partner, with equity deferred to a possible pre-IPO round. The same stance was applied to Blackstone in November (client, not investor).
+
+Evidence: [[keppel-client-before-investor]], [[blackstone-client-not-investor]]
 
 ## Sources
 

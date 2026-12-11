@@ -3,6 +3,7 @@ type: question
 title: "How do we keep Bonaventure's and Andrew's Prime Radiant instances aligned so bot"
 slug: how-do-we-keep-bonaventure-s-and-andrew-s-prime-radiant-instances-aligne
 created: 2026-08-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:22.276735+00:00"
@@ -32,7 +33,9 @@ A decision and configuration on shared content: what is federated between instan
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Prime Radiant is moving off individual laptops onto AWS (2026-10-19) and onto the cloud for the whole internal team before any productising (2026-11-10). That would put both on shared infrastructure, but departmental instances are kept separate and only share across each other (2026-08-31). A specific alignment mechanism for the two instances is not recorded.
+
+Evidence: [[move-prime-radiant-off-laptops-to-aws]], [[internal-prime-radiant-cloud-before-product]], [[federated-departmental-prime-radiant-instances]]
 
 ## Sources
 

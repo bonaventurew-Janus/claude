@@ -3,6 +3,7 @@ type: question
 title: Who should be the local investor or family office for the Australia market?
 slug: who-should-be-the-local-investor-or-family-office-for-the-australia-mark
 created: 2026-06-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T13:21:07.958299+00:00"
@@ -33,6 +34,8 @@ A named investor or family office with capacity for roughly $5 million and local
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a named Australian investor or family office committed to the per-market model, or a decision to drop or defer Australia.
 
 ## Sources
 

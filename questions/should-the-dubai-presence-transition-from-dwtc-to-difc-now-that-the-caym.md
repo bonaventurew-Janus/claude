@@ -3,7 +3,8 @@ type: question
 title: Should the Dubai presence transition from DWTC to DIFC now that the Cayman holdi
 slug: should-the-dubai-presence-transition-from-dwtc-to-difc-now-that-the-caym
 created: 2026-09-01
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-08T13:19:52.164974+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A structuring recommendation from KPMG or PwC comparing DWTC, DIFC and the Cayma
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not now. On 2026-09-01 the UAE entity was kept as it is, with new hires pushed through it, and alternative jurisdictions deferred for review in a year. The DWTC entity is linked across to the Cayman holding company.
+
+Evidence: [[retain-uae-entity-and-revisit-in-a-year]], [[cayman-holding-structure-malaysia-thailand-on-hold]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What does retrofitting cost per asset across Long Harbour's varied portfolio, and is it closer to £20,000 or half a million?"
 slug: what-does-retrofitting-cost-per-asset-across-long-harbour-s-varied-portf
 created: 2026-10-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-16T10:18:03.744884+00:00"
@@ -33,6 +34,8 @@ A retrofit sensitivity analysis by building type and age, giving indicative cost
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a costed retrofit estimate per Long Harbour asset type, likely from discovery on the three varied POC buildings.
 
 ## Sources
 

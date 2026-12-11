@@ -3,6 +3,7 @@ type: question
 title: What legal and governance layer should sit over Prime Radiant once agents are making decisions across countries and about personnel?
 slug: what-legal-and-governance-layer-should-sit-over-prime-radiant-once-agent
 created: 2026-10-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-09T08:21:14.988268+00:00"
@@ -32,7 +33,9 @@ A written governance position from the legal function covering jurisdiction, per
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Prime Radiant is positioned as a governed knowledge bank with KYC/AML-style access, authorisation and audit logs over which agents use it, and policy and legal are global functions with local entities adapting compliance. No legal-function position on jurisdiction, personnel data or agent approval gates exists.
+
+Evidence: [[prime-radiant-as-add-on-to-ai-platforms]], [[global-policy-set-centrally-adapted-locally]]
 
 ## Sources
 

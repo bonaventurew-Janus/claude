@@ -3,6 +3,7 @@ type: question
 title: How should Janus measure whether a Prime Radiant instance has ingested enough knowledge to be useful to its owner?
 slug: how-should-janus-measure-whether-a-prime-radiant-instance-has-ingested-e
 created: 2026-11-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T01:23:03.299027+00:00"
@@ -32,7 +33,9 @@ A defined readiness measure for a Prime Radiant instance - an evaluation set, a 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Prime Radiant knowledge-layer changes are treated as evals, back-tested and scored before launch (2026-11-09), which provides the mechanism. Still missing: a defined readiness measure (evaluation set or coverage score) and owner for instances such as Endura.
+
+Evidence: [[prime-radiant-upgrades-validated-as-evals]]
 
 ## Sources
 

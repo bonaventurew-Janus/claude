@@ -3,13 +3,14 @@ type: question
 title: "Do we keep Fireflies given the sign-in failures and file loss, or move to an alt"
 slug: do-we-keep-fireflies-given-the-sign-in-failures-and-file-loss-or-move-to
 created: 2026-06-09
-status: open
+status: resolved
 audience: department
 captured_at: "2026-10-02T03:07:12.437290+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
 related: [fireflies]
+updated: 2026-11-26
 ---
 
 # Do we keep Fireflies given the sign-in failures and file loss, or move to an alternative such as Whisper?
@@ -32,7 +33,9 @@ A vendor decision backed by a comparison of Fireflies against at least one alter
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Fireflies was kept. After the 2026-06-09 call it was to be debugged, with Whisper as the fallback, but on 2026-06-24 Fireflies recording was mandated on all meetings with usage audits. The 2026-10-19 room-account decision still builds on tagging speakers in Fireflies. No formal comparison against Whisper is recorded.
+
+Evidence: [[fireflies-debug]], [[mandate-fireflies-recording-on-all-meetings]], [[fireflies-is-the-group-standard-recording-tool]], [[stop-recording-meetings-on-the-room-account]]
 
 ## Sources
 

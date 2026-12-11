@@ -3,6 +3,7 @@ type: question
 title: Who actually said what in this meeting - can the Fireflies speaker labels be ren
 slug: who-actually-said-what-in-this-meeting-can-the-fireflies-speaker-labels
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:56.192023+00:00"
@@ -33,6 +34,8 @@ The meeting owner renames the speakers in Fireflies (or confirms the mapping in 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the meeting owner renaming the speakers in Fireflies or confirming the mapping in writing.
 
 ## Sources
 

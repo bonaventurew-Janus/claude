@@ -3,6 +3,7 @@ type: question
 title: "Does Keppel require the certification, training materials and delivery method to"
 slug: does-keppel-require-the-certification-training-materials-and-delivery-me
 created: 2026-06-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T13:20:43.923840+00:00"
@@ -32,7 +33,9 @@ Owner confirmation from Rosa on Keppel's internal procurement position, ideally 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus's own sequencing moved several times: on 2026-07-10 the Singapore deployment was gated on Keppel piloting certification, on 2026-09-22 training was put after a won POC, and on 2026-09-28 certification was pulled into the POC itself. On 2026-11-16 Keppel asked to go straight from POC sign-off into a service agreement (MSA plus SOW). No source records Keppel itself requiring certification materials before a turnkey contract.
+
+Evidence: [[singapore-deployment-gated-on-keppel-certification]], [[poc-before-training-sequencing]], [[certification-as-poc-engagement-mechanism]], [[accept-keppel-three-asks-for-persegi-handover]]
 
 ## Sources
 

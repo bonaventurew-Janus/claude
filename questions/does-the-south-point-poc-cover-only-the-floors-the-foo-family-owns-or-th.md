@@ -3,6 +3,7 @@ type: question
 title: "Does the South Point POC cover only the floors the Foo family owns, or the whole"
 slug: does-the-south-point-poc-cover-only-the-floors-the-foo-family-owns-or-th
 created: 2026-09-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:26.026540+00:00"
@@ -33,6 +34,8 @@ A client-confirmed scope statement, ideally captured through the new intended-sc
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the client's answer to the intended-scope question in the POC questionnaire (Foo-family floors vs. the whole MCST building).
 
 ## Sources
 

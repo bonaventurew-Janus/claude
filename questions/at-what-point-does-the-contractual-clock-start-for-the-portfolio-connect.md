@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
 related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+updated: 2026-11-26
 ---
 
 # At what point does the contractual clock start for the portfolio connection window that triggers the penalty: at signature, at the start of the POC, or at POC completion?
@@ -32,7 +33,9 @@ A contract-term decision, ideally with legal review, fixing the trigger event an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The window length has a working answer: the intended REIT structure is free platform access conditional on onboarding the whole portfolio within twelve months, with a penalty if not (2026-06-25). Later terms charge nothing on the first building until agreed KPIs are met. The trigger event that starts the twelve-month clock is still not fixed in a standard agreement, and no legal review is recorded.
+
+Evidence: [[free-platform-for-full-portfolio-onboarding]], [[charge-only-after-first-building-kpis-are-met]]
 
 ## Sources
 

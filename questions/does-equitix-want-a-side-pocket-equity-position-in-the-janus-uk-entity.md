@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-11-10-10-00-meeting-janus-equitix]
 related: [equitix]
+updated: 2026-11-26
 ---
 
 # Does Equitix want a side-pocket equity position in the Janus UK entity?
@@ -33,6 +34,8 @@ A decision from the Office of CEO on whether strategic side-pocket investment in
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs an Office of CEO decision on whether a side-pocket stake in the UK entity is on offer, then Equitix's answer; the vault records only that it was floated without reply.
 
 ## Sources
 

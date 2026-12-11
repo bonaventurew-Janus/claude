@@ -3,6 +3,7 @@ type: question
 title: "Should the competitive analysis ship as fixed collateral, or as an internal tool"
 slug: should-the-competitive-analysis-ship-as-fixed-collateral-or-as-an-intern
 created: 2026-09-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T13:37:06.773131+00:00"
@@ -32,7 +33,9 @@ A decision on build versus document, with scope and owner if built, plus a rule 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Content and framing were decided on 2026-09-11: six differentiation criteria, no SaaS-style tick-and-cross grid, and no subjective timelines. Whether it ships as fixed collateral or as an internal Prime Radiant tool generating targeted one-pagers is not recorded.
+
+Evidence: [[six-differentiation-criteria-for-competitive-analysis]], [[reject-platform-style-competitor-feature-grid]], [[exclude-subjective-timelines-from-competitive-collateral]]
 
 ## Sources
 

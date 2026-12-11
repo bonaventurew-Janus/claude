@@ -3,7 +3,8 @@ type: question
 title: What equity percentage should Janus Digital give up in the Singapore entity for the initial US$5M raise?
 slug: what-equity-percentage-should-janus-digital-give-up-in-the-singapore-ent
 created: 2026-01-05
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-11-06T08:25:43.529503+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A valuation and equity range for the Singapore entity, decided by Bonaventure wi
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: 10%. Janus Digital caps dilution at no more than 10% of each local market entity when raising that market's operating capital, and the Singapore USD 5M raise is framed on that basis (about USD 50M post-money). The Singapore round was later held near 10%, with concessions offered on structure rather than valuation.
+
+Evidence: [[cap-local-market-equity-dilution-at-ten-percent]], [[singapore-round-held-at-ten-percent-with-structural-concessions]], [[janus-global-expansion]]
 
 ## Sources
 

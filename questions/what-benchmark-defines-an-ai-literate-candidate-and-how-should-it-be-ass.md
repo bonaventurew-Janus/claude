@@ -3,6 +3,7 @@ type: question
 title: "What benchmark defines an \"AI literate\" candidate, and how should it be assessed"
 slug: what-benchmark-defines-an-ai-literate-candidate-and-how-should-it-be-ass
 created: 2026-09-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:54.402358+00:00"
@@ -32,7 +33,9 @@ A written screening standard: named tools and expected usage depth per role fami
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Domain knowledge stays the first filter with AI proficiency second, and proficiency is tested in a roughly 45-minute live build on the candidate's own AI tools at the final stage. A written definition of the AI-literate benchmark is still missing.
+
+Evidence: [[domain-knowledge-over-ai-literacy-for-now]], [[live-ai-tool-assessment-final-interview-stage]]
 
 ## Sources
 

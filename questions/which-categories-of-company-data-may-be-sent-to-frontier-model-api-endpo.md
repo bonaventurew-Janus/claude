@@ -3,6 +3,7 @@ type: question
 title: "Which categories of company data may be sent to frontier-model API endpoints, an"
 slug: which-categories-of-company-data-may-be-sent-to-frontier-model-api-endpo
 created: 2026-08-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:48.804549+00:00"
@@ -32,7 +33,9 @@ A written data-classification and model-routing policy naming which data classes
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Related positions exist: Slack is the single AI front end (2026-04-06), non-technical access goes through a guarded containerised agent (2026-06-11), and any external Prime Radiant offering will map to the customer's own data classification (2026-11-10). Still missing: a written internal data-classification and model-routing policy naming permitted data classes, approved endpoints per class, the exception approver, and controls on consumer front-end use.
+
+Evidence: [[slack-as-single-front-end-for-ai-tooling]], [[guard-non-technical-access-behind-containerized-agent]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

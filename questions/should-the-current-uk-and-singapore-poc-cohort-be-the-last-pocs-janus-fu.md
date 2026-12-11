@@ -3,7 +3,8 @@ type: question
 title: "Should the current UK and Singapore POC cohort be the last POCs Janus funds, or"
 slug: should-the-current-uk-and-singapore-poc-cohort-be-the-last-pocs-janus-fu
 created: 2026-09-21
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-21T08:20:19.315614+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision with an explicit exit criterion - either a named final POC list plus 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not strictly the last, but Janus-funded POCs are now limited. In November Janus agreed to fund the first UK lighthouse POC itself (30% of measured savings once value is proven). New POC prospects are told slots are full unless they pay. POCs run only in Singapore and London as regional hubs, and Singapore moved to paid discovery.
+
+Evidence: [[janus-funds-the-first-uk-proof-of-concept]], [[uk-lighthouse-poc-at-janus-expense]], [[waitlist-new-poc-prospects-unless-paid]], [[singapore-and-london-as-regional-poc-hubs]], [[sell-paid-discovery-consultancy-instead-of-free-pocs]]
 
 ## Sources
 

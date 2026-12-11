@@ -3,7 +3,8 @@ type: question
 title: "Should the knowledge-vault build be productised as a standalone consultancy or '"
 slug: should-the-knowledge-vault-build-be-productised-as-a-standalone-consulta
 created: 2026-07-27
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T14:21:34.716374+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision or short brief naming the offering, the owning entity and market, the
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not now. Prime Radiant stays internal (Endura is the only external exception) and will not be commercialised until it has delivered certification, BIM and POC work for Janus itself. When it does go commercial, it is positioned as an add-on knowledge bank that connects to existing AI platforms, not a standalone application.
+
+Evidence: [[prime-radiant-commercial-only-after-internal-delivery]], [[keep-prime-radiant-internal-until-commercialised]], [[prime-radiant-as-add-on-to-ai-platforms]]
 
 ## Sources
 

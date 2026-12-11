@@ -3,6 +3,7 @@ type: question
 title: "Who are the four unlabelled voices in this meeting, and specifically which Janus"
 slug: who-are-the-four-unlabelled-voices-in-this-meeting-and-specifically-whic
 created: 2026-10-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:16.203681+00:00"
@@ -33,6 +34,8 @@ Owner confirmation from Joyce Woo naming the attendees, plus corrected speaker l
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Joyce Woo's confirmation of attendees plus corrected Fireflies labels.
 
 ## Sources
 

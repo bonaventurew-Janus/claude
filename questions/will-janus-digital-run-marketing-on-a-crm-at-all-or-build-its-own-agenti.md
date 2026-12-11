@@ -3,6 +3,7 @@ type: question
 title: "Will Janus Digital run marketing on a CRM at all, or build its own agentic tooling instead?"
 slug: will-janus-digital-run-marketing-on-a-crm-at-all-or-build-its-own-agenti
 created: 2026-10-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-09T08:21:01.438040+00:00"
@@ -33,6 +34,8 @@ A decision, with an owner, on build versus buy for marketing and sales systems, 
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a decision after 2026-10-15 on the marketing CRM versus in-house agentic tooling (the last CRM decision, 2026-08-24, froze new licences).
 
 ## Sources
 

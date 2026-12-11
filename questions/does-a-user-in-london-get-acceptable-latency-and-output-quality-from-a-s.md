@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-28-cto-update-prime-radiant-cloud-it-spend]
 related: [prime-radiant]
+updated: 2026-11-26
 ---
 
 # Does a user in London get acceptable latency and output quality from a Singapore-hosted Prime Radiant, especially when the answer has to be assembled from several federated instances?
@@ -33,6 +34,8 @@ A measured latency and output-quality comparison between a local and a remote us
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a measured latency and output-quality comparison between local and remote users and between single and federated queries.
 
 ## Sources
 

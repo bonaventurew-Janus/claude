@@ -3,6 +3,7 @@ type: question
 title: What metric should express the time Prime Radiant saves its users?
 slug: what-metric-should-express-the-time-prime-radiant-saves-its-users
 created: 2026-11-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T08:21:14.332176+00:00"
@@ -33,6 +34,8 @@ A defined metric and calculation for time saved per task or output, with the sur
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a defined time-saved metric and calculation, plus the product surface where it is shown.
 
 ## Sources
 

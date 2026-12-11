@@ -3,6 +3,7 @@ type: question
 title: Should Janus invest in building the missing residential business platform layer
 slug: should-janus-invest-in-building-the-missing-residential-business-platfor
 created: 2026-06-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:55.723206+00:00"
@@ -33,6 +34,8 @@ A commercial decision with an investment threshold - for example, build only whe
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a product or capital-allocation decision on building residential leasing, contracting and payment tooling (for example after Round Hill data discovery).
 
 ## Sources
 

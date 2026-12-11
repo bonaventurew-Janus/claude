@@ -3,6 +3,7 @@ type: question
 title: Should the office-administrator role Joyce Woo is hiring for carry IT responsibi
 slug: should-the-office-administrator-role-joyce-woo-is-hiring-for-carry-it-re
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:58.312423+00:00"
@@ -32,7 +33,9 @@ A role definition and hiring decision from Joyce Woo and HR, validated against t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The same meeting decided that hardware custody, check-in/check-out and inventory sit with Facilities/office administration under HR in every market, while IT keeps specification, imaging, software and security. Whether marketing support is split into a second role, and the resulting job spec and band, is not recorded.
+
+Evidence: [[hardware-inventory-owned-by-facilities]]
 
 ## Sources
 

@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: michael-chung
 sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 related: [endura, capital-raising, endura-korea-partner-economics-deferred-until-intros-convert]
-updated: 2026-11-09
+updated: 2026-11-26
 ---
 # What economic participation would Endura receive for helping Janus Digital land multi-asset clients in Korea?
 
@@ -33,6 +33,8 @@ A documented referral or equity participation structure for market introducers, 
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs agreed Endura participation terms for Korea (fee, carry or equity); the vault only records Endura's Prime Radiant POC reciprocity and fee-not-carry terms for the separate Endora relationship.
 
 ## Sources
 

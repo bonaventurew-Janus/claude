@@ -3,6 +3,7 @@ type: question
 title: "Which CRM should Janus adopt group-wide, and at what point does the certificatio"
 slug: which-crm-should-janus-adopt-group-wide-and-at-what-point-does-the-certi
 created: 2025-12-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:15.989621+00:00"
@@ -32,7 +33,9 @@ A decision naming the CRM and the trigger condition for adopting it, with the se
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): CRM adoption was deferred in December 2025 until the certification and ecosystem-partner funnels exist, then kept off the critical path for the marketing rollout (2026-05-12). Twenty was preferred over Salesforce and HubSpot (2026-06-11), a CRM recorded as Twenty was live by 2026-08-24, and further licences are frozen until automatic capture proves value. Still missing: an explicit group-wide selection, the trigger condition, and the test against the AI tool checklist.
+
+Evidence: [[defer-crm-selection]], [[crm-off-critical-path]], [[twenty-crm-over-salesforce]], [[no-new-crm-licences-until-capture-proves-value]]
 
 ## Sources
 

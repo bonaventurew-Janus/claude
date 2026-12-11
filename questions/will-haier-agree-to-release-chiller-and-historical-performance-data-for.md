@@ -3,6 +3,7 @@ type: question
 title: Will Haier agree to release chiller and historical performance data for integrat
 slug: will-haier-agree-to-release-chiller-and-historical-performance-data-for
 created: 2026-07-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:10.843751+00:00"
@@ -33,6 +34,8 @@ A written data-sharing position from Haier, or a Starhill instruction authorisin
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs Haier's or Starhill's response to the data request routed through Starhill as asset owner.
 
 ## Sources
 

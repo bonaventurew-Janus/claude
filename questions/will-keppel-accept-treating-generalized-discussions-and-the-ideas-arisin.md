@@ -3,7 +3,8 @@ type: question
 title: Will Keppel accept treating generalized discussions and the ideas arising from them as confidential information under the mutual NDA?
 slug: will-keppel-accept-treating-generalized-discussions-and-the-ideas-arisin
 created: 2026-10-08
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-11-09T08:20:57.580414+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written commercial answer from Keppel on the confidentiality clause, confirmed
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: Keppel did not accept it, and the NDA route was abandoned. After both sides' lawyers deadlocked (2026-10-08), Janus accepted Keppel's asks on 2026-11-16 to go straight into a service agreement with no NDA, alongside formal sign-off of the last POC and a minuted handover meeting.
+
+Evidence: [[ideas-from-discussions-stay-confidential-in-keppel-nda]], [[pause-keppel-weekly-calls-until-nda-resolved]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: What will customers actually pay for the bespoke real-time dashboard?
 slug: what-will-customers-actually-pay-for-the-bespoke-real-time-dashboard
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:09.205551+00:00"
@@ -33,6 +34,8 @@ A pricing decision or pricing model, benchmarked against what institutional clie
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a pricing decision or benchmark for the real-time dashboard tied to agent-as-a-service packaging.
 
 ## Sources
 

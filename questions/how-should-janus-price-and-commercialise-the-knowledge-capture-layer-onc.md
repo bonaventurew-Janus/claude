@@ -3,6 +3,7 @@ type: question
 title: How should Janus price and commercialise the knowledge-capture layer once it sto
 slug: how-should-janus-price-and-commercialise-the-knowledge-capture-layer-onc
 created: 2026-09-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:55.599750+00:00"
@@ -32,7 +33,9 @@ A pricing decision or commercial brief covering the post-POC charging model for 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus Digital will be sold as three separately priced layers, the first being client knowledge/IP custody (2026-09-28), and Prime Radiant is framed as a governed knowledge bank add-on (2026-10-07). Still missing: actual pricing and the one-off audit versus recurring custody split.
+
+Evidence: [[unbundle-janus-digital-into-three-priced-layers]], [[prime-radiant-as-add-on-to-ai-platforms]]
 
 ## Sources
 

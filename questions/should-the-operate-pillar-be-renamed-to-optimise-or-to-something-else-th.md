@@ -3,6 +3,7 @@ type: question
 title: "Should the operate pillar be renamed to optimise, or to something else that read"
 slug: should-the-operate-pillar-be-renamed-to-optimise-or-to-something-else-th
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:52.200052+00:00"
@@ -33,6 +34,8 @@ A marketing recommendation naming each of the three pillars, with the vocabulary
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a marketing decision on the operate-stage label (the September 2026 outcomes still list it as open).
 
 ## Sources
 

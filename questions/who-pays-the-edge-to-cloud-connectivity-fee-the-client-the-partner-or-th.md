@@ -3,6 +3,7 @@ type: question
 title: "Who pays the edge-to-cloud connectivity fee - the client, the partner, or the op"
 slug: who-pays-the-edge-to-cloud-connectivity-fee-the-client-the-partner-or-th
 created: 2026-07-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:12.580462+00:00"
@@ -32,7 +33,9 @@ A pricing decision per market backed by Jon's connectivity requirements position
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-07-21, from production onwards the in-building edge server is deployed, paid for and operated by the client, itemised in the commercial contract, while Janus may cycle its own edge units during POCs. Still missing: who bears the recurring edge-to-cloud connectivity fee specifically, and any measurement of the data volume moving from edge to AWS.
+
+Evidence: [[customer-owns-production-edge-cost-and-responsibility]], [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-17-dubai-it-infrastructure-procurement-review, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: [fireflies]
+updated: 2026-11-26
 ---
 
 # Can Fireflies speaker labels be corrected so that Dubai IT commitments are attributable to named individuals rather than to the shared room account?
@@ -32,7 +33,9 @@ Owner confirmation from the Dubai IT team on who holds each item, plus a Firefli
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The configuration half is settled. Room-account recordings cannot be split afterwards, and from 2026-10-19 meetings are to be recorded from personal devices with speakers tagged in Fireflies. Still missing: owner confirmation from the Dubai IT team of who holds each of this meeting's action items and decision implementations.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

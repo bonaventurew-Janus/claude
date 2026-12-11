@@ -3,6 +3,7 @@ type: question
 title: How should Janus divide large federated markets such as the US and Canada - by s
 slug: how-should-janus-divide-large-federated-markets-such-as-the-us-and-canad
 created: 2026-08-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:48:02.461718+00:00"
@@ -33,6 +34,8 @@ A decision on the market unit for federated countries, with the entity and equit
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on the market unit for federated countries and the entity/equity structure that follows.
 
 ## Sources
 

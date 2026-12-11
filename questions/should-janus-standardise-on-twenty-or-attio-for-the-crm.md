@@ -3,6 +3,7 @@ type: question
 title: Should Janus standardise on Twenty or Attio for the CRM?
 slug: should-janus-standardise-on-twenty-or-attio-for-the-crm
 created: 2026-06-11
+updated: 2026-11-26
 status: resolved
 answered_at: 2026-12-11
 resolved_at: 2026-12-11

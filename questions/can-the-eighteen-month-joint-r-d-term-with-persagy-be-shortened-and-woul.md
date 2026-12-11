@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-01-06-p-to-j-transition-technical-team-and-code-handover]
 related: [persagy]
+updated: 2026-11-26
 ---
 
 # Can the eighteen-month joint R&D term with Persagy be shortened, and would that reduce the roughly USD 1m cost?
@@ -32,7 +33,9 @@ A negotiated term sheet with Dr. Jiang stating the duration, the monthly payment
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Janus later decided to fully decouple its technology stack from Persagy within 12 months, taking patches and fixes until cut-over (2026-07-10), and to hold the China source-code handover until restructuring. That points away from a full eighteen-month commitment, but no negotiated term sheet with Dr. Jiang on duration, payment schedule or deferral is recorded.
+
+Evidence: [[persagy-technology-decoupling-within-12-months]], [[hold-china-source-code-connection-until-restructuring]]
 
 ## Sources
 

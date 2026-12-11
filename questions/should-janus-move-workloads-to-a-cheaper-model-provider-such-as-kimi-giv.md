@@ -3,6 +3,7 @@ type: question
 title: "Should Janus move workloads to a cheaper model provider such as Kimi, given the"
 slug: should-janus-move-workloads-to-a-cheaper-model-provider-such-as-kimi-giv
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:15.281485+00:00"
@@ -32,7 +33,9 @@ A cost-per-outcome comparison across Anthropic, OpenAI and at least one cheaper 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing posture is model-agnostic ("own the data, rent the model"): Claude, ChatGPT, Gemini and Kimi were reported to perform equivalently and the knowledge system must be able to swap models. Janus will not build its own model. No cost-per-outcome evaluation or decision to move workloads to Kimi or another cheaper provider has been recorded.
+
+Evidence: [[own-the-data-rent-the-model]], [[ai-native-buy-existing-models-not-build]]
 
 ## Sources
 

@@ -4,6 +4,7 @@ title: "If Dubai technical hiring has not improved by the August decision point,
 slug: if-dubai-technical-hiring-has-not-improved-by-the-august-decision-point
 created: 2026-06-09
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-10-02T03:07:11.787328+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An August decision supported by the hiring-pipeline evidence plus a visa, tax an
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): New technical headcount was moved out of Dubai (decision of 2026-09-01, Thailand or Malaysia named), and October decisions name Thailand as the tech team's office with new engineering hires batched there at local rates and nobody relocating from the UAE. However, the 2026-11-04 CTO update records the insourced engineering team's location as Thailand-leading but not yet decided, and no visa/tax/entity comparison of Thailand versus Malaysia is in the vault.
+
+Evidence: [[new-technical-headcount-outside-dubai]], [[thailand-office-for-the-tech-team-only]], [[thailand-as-engineering-hiring-hub]], [[2026-11-04-cto-update-persagy-source-handover-engineering-budget]]
 
 ## Sources
 

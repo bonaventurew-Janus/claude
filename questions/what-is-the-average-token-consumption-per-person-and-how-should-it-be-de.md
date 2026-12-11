@@ -3,6 +3,7 @@ type: question
 title: "What is the average token consumption per person, and how should it be derived g"
 slug: what-is-the-average-token-consumption-per-person-and-how-should-it-be-de
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:15.281485+00:00"
@@ -33,6 +34,8 @@ A measured figure per user cohort (heavy coding users versus normal users) deriv
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a measured per-user token figure by cohort from vendor dashboards or internal metering; the vault only records that each AI vendor gets separate seat and token budget lines.
 
 ## Sources
 

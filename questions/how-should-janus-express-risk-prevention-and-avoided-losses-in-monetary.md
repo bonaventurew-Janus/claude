@@ -3,6 +3,7 @@ type: question
 title: How should Janus express risk prevention and avoided losses in monetary terms in
 slug: how-should-janus-express-risk-prevention-and-avoided-losses-in-monetary
 created: 2026-07-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:10.843751+00:00"
@@ -33,6 +34,8 @@ An agreed valuation method - stated probability assumptions plus an observable p
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an agreed valuation method (probability assumptions plus an observable proxy) in the proposal template.
 
 ## Sources
 

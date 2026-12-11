@@ -3,13 +3,14 @@ type: question
 title: "Does Janus need a separate investor teaser document, or are the business plan pl"
 slug: does-janus-need-a-separate-investor-teaser-document-or-are-the-business
 created: 2025-11-28
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:12.878227+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2025-11-28-singapore-market-entry-investor-plan]
 related: []
+updated: 2026-11-26
 ---
 
 # Does Janus need a separate investor teaser document, or are the business plan plus a short set of talking points sufficient for strategic-investor conversations?
@@ -32,7 +33,9 @@ A decision from Bonaventure and Michael on the investor collateral set - busines
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No separate teaser. The business plan is written for strategic investors, and because conversations are relationship-led, the plan plus a short set of key talking points was judged sufficient. The teaser was set aside. Later investor collateral took the form of an investment one-pager focused on the round and the POCs (2026-11-10).
+
+Evidence: [[business-plan-audience-strategic-investors]], [[focus-the-investment-one-pager-on-the-round-and-poc]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How do satellite offices across 10-20 countries stay connected to a deliberately
 slug: how-do-satellite-offices-across-10-20-countries-stay-connected-to-a-deli
 created: 2026-06-11
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:29.216282+00:00"
@@ -32,7 +33,9 @@ A rollout and sync design for distributed offices — hosting topology, what sta
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Satellite offices hold only delivery and commercial staff, with the back office in Dubai. Prime Radiant is being moved off laptops onto AWS (2026-10-19) and stood up in the cloud for the whole internal team (2026-11-10). Departmental instances share across each other (2026-08-31). A specific connection model for country offices is not documented.
+
+Evidence: [[move-prime-radiant-off-laptops-to-aws]], [[internal-prime-radiant-cloud-before-product]], [[federated-departmental-prime-radiant-instances]]
 
 ## Sources
 

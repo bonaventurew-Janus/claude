@@ -3,6 +3,7 @@ type: question
 title: "What is the written company policy for AI tool usage and token spend, and who ow"
 slug: what-is-the-written-company-policy-for-ai-tool-usage-and-token-spend-and
 created: 2026-05-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:11.183166+00:00"
@@ -32,7 +33,9 @@ A short written tool and AI-spend policy naming the default tools by use case, t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Approved tools are published in the company handbook with Gemini as default LLM and Fireflies as mandatory capture; the AI Office sandboxes and evaluates all other tools and new proposals go through its evaluation; each AI vendor is budgeted as separate seat and token lines. Spend thresholds and a named enforcement owner are not recorded.
+
+Evidence: [[ai-tool-selection-centralised-in-ai-office]], [[ai-tool-proposals-through-ai-office-evaluation]], [[ai-vendor-budget-split-subscription-and-tokens]]
 
 ## Sources
 

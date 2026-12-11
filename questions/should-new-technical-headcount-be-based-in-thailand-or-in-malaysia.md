@@ -3,7 +3,8 @@ type: question
 title: Should new technical headcount be based in Thailand or in Malaysia?
 slug: should-new-technical-headcount-be-based-in-thailand-or-in-malaysia
 created: 2026-09-01
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-08T13:19:52.164974+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A location decision supported by a tax nexus review from PwC and a cost comparis
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Thailand. In October Thailand became the tech team's office (nobody relocates there; only the PJ team goes), and new engineering hires are batched into Thailand at local rates. Malaysia and Thailand incorporations had been on hold in September.
+
+Evidence: [[thailand-as-engineering-hiring-hub]], [[thailand-office-for-the-tech-team-only]], [[cayman-holding-structure-malaysia-thailand-on-hold]]
 
 ## Sources
 

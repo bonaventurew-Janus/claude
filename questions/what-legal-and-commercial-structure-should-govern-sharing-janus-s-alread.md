@@ -3,6 +3,7 @@ type: question
 title: "What legal and commercial structure should govern sharing Janus's already-traine"
 slug: what-legal-and-commercial-structure-should-govern-sharing-janus-s-alread
 created: 2026-08-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:31:33.035696+00:00"
@@ -33,6 +34,8 @@ A legal and commercial framework decision covering licence type, IP ownership an
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a licence, IP and liability framework for sharing the trained model with innovation-fund startups, agreed with counsel.
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-11-10-10-00-meeting-janus-equitix]
 related: [outcome-based-model]
+updated: 2026-11-26
 ---
 
 # Can a defensible energy baseline be established at all, given that energy procurement and hedging on large estates has historically never been reliably right?
@@ -32,7 +33,9 @@ A documented baseline methodology - weather-normalised usage, agreed measurement
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The commercial model now assumes an agreed baseline: the first UK POC is Janus-funded and Janus takes 30% of measured savings against an agreed baseline. The first phase is an offline diagnostic that produces the baseline from existing data before any live control. Outcome-based pricing discussion is deferred until a POC proves value. No documented baseline methodology (weather normalisation, measurement period, independent verification) is recorded.
+
+Evidence: [[janus-funds-the-first-uk-proof-of-concept]], [[offline-diagnostic-before-live-ai-control]], [[defer-outcome-based-commercial-model]], [[value-share-above-incumbent-savings-baseline]]
 
 ## Sources
 

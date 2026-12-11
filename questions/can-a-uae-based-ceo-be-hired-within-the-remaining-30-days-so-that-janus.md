@@ -3,13 +3,14 @@ type: question
 title: Can a UAE-based CEO be hired within the remaining ~30 days so that Janus can ser
 slug: can-a-uae-based-ceo-be-hired-within-the-remaining-30-days-so-that-janus
 created: 2026-03-01
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-25T08:20:35.552751+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
 related: []
+updated: 2026-11-26
 ---
 
 # Can a UAE-based CEO be hired within the remaining ~30 days so that Janus can serve the UAE client without breaching onshore/offshore rules?
@@ -32,7 +33,9 @@ An owner confirmation with a named candidate and start date, or an explicit deci
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No UAE-based CEO hire is recorded. The window was effectively let lapse: the board paused the UAE launch after the February escalation and concentrated on Singapore, treating the UAE as a hold rather than an exit. The UAE entity was retained, with alternatives to be reviewed in a year.
+
+Evidence: [[pause-uae-launch-focus-singapore]], [[retain-uae-entity-and-revisit-in-a-year]]
 
 ## Sources
 

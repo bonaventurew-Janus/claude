@@ -3,6 +3,7 @@ type: question
 title: "Will Iran retaliate against the United States, and does the conflict escalate or"
 slug: will-iran-retaliate-against-the-united-states-and-does-the-conflict-esca
 created: 2026-03-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:20:35.552751+00:00"
@@ -33,6 +34,8 @@ A dated situation assessment with explicit trigger conditions — what developme
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a dated pulse entry or meeting record on how the conflict developed after 2026-03-01.
 
 ## Sources
 

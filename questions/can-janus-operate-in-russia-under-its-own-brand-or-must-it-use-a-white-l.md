@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: [long-harbour]
+updated: 2026-11-26
 ---
 
 # Can Janus operate in Russia under its own brand, or must it use a white-label or a separately incorporated and listed vehicle?
@@ -32,7 +33,9 @@ A board decision plus a legal opinion on sanctions and brand exposure, naming th
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Entry is limited to a three-building discovery with no commercial commitment while the board and brand questions stay open (2026-09-21). Separately, Janus decided to go to market under country-level Janus Digital brands that follow each market's legal entity (2026-10-15). No board decision or sanctions and brand legal opinion for Russia is recorded.
+
+Evidence: [[russia-entry-via-three-building-discovery]], [[country-level-janus-digital-brands]]
 
 ## Sources
 

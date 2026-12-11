@@ -3,7 +3,8 @@ type: question
 title: "Does Keppel want the Janus relationship handled entirely out of Singapore, or wi"
 slug: does-keppel-want-the-janus-relationship-handled-entirely-out-of-singapor
 created: 2026-06-22
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:06.373515+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A statement from Keppel of its preferred operating model per market, which Janus
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Out of Singapore. Janus Digital Singapore owns the Keppel relationship globally, including China work delivered through Persagy (2026-06-25). From 2026-08-17 Keppel is engaged through one Singapore-owned master contract with Joyce Woo as the single counterpart and per-market SOWs underneath. Operational contacts are paired to whatever structure Keppel puts forward rather than named up front (2026-06-22).
+
+Evidence: [[singapore-office-owns-keppel-global-account]], [[keppel-single-master-contract-owned-by-singapore]], [[keppel-master-contract-per-market-sows]], [[mirror-keppel-operating-structure-instead-of-preassigning-contacts]]
 
 ## Sources
 

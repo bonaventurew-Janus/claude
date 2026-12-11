@@ -3,6 +3,7 @@ type: question
 title: Would Joyce obtain UAE tax-residency benefit if she were hired through the UAE e
 slug: would-joyce-obtain-uae-tax-residency-benefit-if-she-were-hired-through-t
 created: 2026-08-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T08:32:19.120542+00:00"
@@ -33,6 +34,8 @@ A tax counsel opinion on the Singapore-UAE position plus a decision on the emplo
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs tax advice on Singapore-UAE treaty treatment and a decision on Joyce's employing entity.
 
 ## Sources
 

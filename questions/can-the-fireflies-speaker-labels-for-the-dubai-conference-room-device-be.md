@@ -3,13 +3,14 @@ type: question
 title: Can the Fireflies speaker labels for the Dubai conference-room device be split i
 slug: can-the-fireflies-speaker-labels-for-the-dubai-conference-room-device-be
 created: 2026-04-08
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-27T13:17:05.926219+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
 related: [fireflies]
+updated: 2026-11-26
 ---
 
 # Can the Fireflies speaker labels for the Dubai conference-room device be split into named participants so in-room meetings are attributable?
@@ -32,7 +33,9 @@ An owner confirmation from IT Ops on whether Fireflies speaker separation or voi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not for room-device captures. Fireflies binds everyone in the room to the room account and cannot separate them afterwards; voice prints are not a fallback. The documented policy (2026-10-19) is to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after the meeting.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]], [[room-account-recordings-corrupt-people-identity]]
 
 ## Sources
 

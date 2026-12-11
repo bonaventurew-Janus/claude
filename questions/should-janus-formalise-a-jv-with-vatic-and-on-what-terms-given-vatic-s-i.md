@@ -3,6 +3,7 @@ type: question
 title: "Should Janus formalise a JV with Vatic, and on what terms given Vatic's impaired"
 slug: should-janus-formalise-a-jv-with-vatic-and-on-what-terms-given-vatic-s-i
 created: 2026-04-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:32.036287+00:00"
@@ -33,6 +34,8 @@ A decision or term sheet covering structure, the data contribution from Janus, c
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a recorded decision on the Vatic JV proposal and its terms (cap-table position, timing around Janus's year-end readiness).
 
 ## Sources
 

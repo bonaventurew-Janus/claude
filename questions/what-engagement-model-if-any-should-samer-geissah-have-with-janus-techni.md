@@ -3,6 +3,7 @@ type: question
 title: "What engagement model, if any, should Samer Geissah have with Janus - technical"
 slug: what-engagement-model-if-any-should-samer-geissah-have-with-janus-techni
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:56.451783+00:00"
@@ -33,6 +34,8 @@ An explicit decision on role, scope, compensation or equity, and conflict handli
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision from the planned follow-up session on Samer Geissah's role, scope and compensation; as of 2026-09-08 no arrangement was agreed.
 
 ## Sources
 

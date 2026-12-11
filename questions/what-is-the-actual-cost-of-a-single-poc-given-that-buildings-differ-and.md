@@ -3,6 +3,7 @@ type: question
 title: "What is the actual cost of a single POC, given that buildings differ and scope m"
 slug: what-is-the-actual-cost-of-a-single-poc-given-that-buildings-differ-and
 created: 2026-09-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:36.461675+00:00"
@@ -32,7 +33,9 @@ A costed scope template from the first completed discovery, broken down by build
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The POC journey one-pager puts Janus's cost at US$290,000-350,000 for a three-month POC (about 350,000 in Singapore), and on 2026-09-18 Singapore moved to selling paid discovery at about USD 25,000 per property. No costed scope template split by whole building versus floors, or actuals from a completed POC, is recorded.
+
+Evidence: [[poc-journey]], [[sell-paid-discovery-consultancy-instead-of-free-pocs]]
 
 ## Sources
 

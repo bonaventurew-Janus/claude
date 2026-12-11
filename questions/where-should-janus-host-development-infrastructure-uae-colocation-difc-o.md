@@ -3,6 +3,7 @@ type: question
 title: "Where should Janus host development infrastructure - UAE colocation, DIFC, or a"
 slug: where-should-janus-host-development-infrastructure-uae-colocation-difc-o
 created: 2026-06-17
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:58.315424+00:00"
@@ -32,7 +33,9 @@ A location decision in August, supported by the DIFC/DWTC/Thailand infrastructur
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Development infrastructure will not sit in the Dubai WeWork office (2026-06-17). The cloud knowledge system was first deployed on Hostinger servers in Malaysia with AWS as the long-term platform (2026-08-24), the remaining Tencent Cloud assets are being consolidated into AWS, and Thailand was later named the tech team's office. No vault page records the DIFC/DWTC/Thailand comparison or a CTO proposal that formally closes the UAE-colocation-versus-DIFC question.
+
+Evidence: [[no-development-infrastructure-in-dubai-office]], [[defer-major-infra-to-august]], [[hostinger-first-aws-long-term-platform]], [[tencent-cloud-assets-consolidate-into-aws]], [[thailand-office-for-the-tech-team-only]]
 
 ## Sources
 

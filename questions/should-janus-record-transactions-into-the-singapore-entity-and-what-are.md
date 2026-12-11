@@ -3,6 +3,7 @@ type: question
 title: "Should Janus record transactions into the Singapore entity, and what are the tax"
 slug: should-janus-record-transactions-into-the-singapore-entity-and-what-are
 created: 2026-04-07
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:03.826503+00:00"
@@ -32,7 +33,9 @@ Written confirmation from the tax advisers on which entity transactions should b
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-07-28 Janus decided that all Airwallex funding, cards, reimbursements and payroll stay in Janus Global, with each local entity settled by a monthly intercompany invoice (transfer-pricing margin to follow). In November new investor money was routed into the Singapore account and the regional raise into Singapore. The tax-adviser view on booking transactions into the Singapore entity has not been recorded.
+
+Evidence: [[global-pays-all-with-monthly-intercompany-invoicing]], [[new-investor-money-into-singapore-account]], [[run-regional-raise-through-singapore]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Should Janus still plan for no revenue this year, given the Wanda and ADIA proje"
 slug: should-janus-still-plan-for-no-revenue-this-year-given-the-wanda-and-adi
 created: 2026-06-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:53.730138+00:00"
@@ -32,7 +33,9 @@ A revised revenue and budget forecast reviewed against Rosa Wu's Wanda/ADIA deta
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-06-26 the 500-mall (Wanda/ADIA) engagement, described as about USD 60 million ARR, was booked into the UAE entity. A first-building revenue share was later agreed to start only once KPIs are met. No revised revenue plan or budget for the year has been recorded.
+
+Evidence: [[book-500-mall-contract-in-uae-entity]], [[charge-only-after-first-building-kpis-are-met]]
 
 ## Sources
 

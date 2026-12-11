@@ -3,6 +3,7 @@ type: question
 title: "Which reports and metrics do REIT owners and portfolio managers already rely on,"
 slug: which-reports-and-metrics-do-reit-owners-and-portfolio-managers-already
 created: 2026-06-15
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:11.075561+00:00"
@@ -32,7 +33,9 @@ A documented inventory of the standard reports and metrics REIT portfolio manage
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records the language REIT and institutional buyers use - net operating income, distribution-per-unit drivers, income-side levers and avoided-loss risk mitigation - and the go-to-market decision to pitch REITs on margin and value creation, with an NOI dashboard demo used in proposals. A documented inventory of the standard reports portfolio managers use today, mapped against platform output with prioritised gaps, does not exist.
+
+Evidence: [[janus-platform-reit]], [[reit-and-financial-owner-go-to-market]], [[use-noi-dashboard-demo-in-client-proposals]]
 
 ## Sources
 

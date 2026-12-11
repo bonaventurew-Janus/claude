@@ -3,13 +3,14 @@ type: question
 title: "Can Singapore technical digital-delivery roles be hired locally at all, or must"
 slug: can-singapore-technical-digital-delivery-roles-be-hired-locally-at-all-o
 created: 2026-09-01
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-08T08:24:53.062042+00:00"
 captured_by: bonaventure-wong
 raised_by: jdg-cr02
 sources: [2026-09-01-p-to-j-transition-ceo-weekly]
 related: []
+updated: 2026-11-26
 ---
 
 # Can Singapore technical digital-delivery roles be hired locally at all, or must delivery run on a fly-in hybrid model from the UK and Dubai?
@@ -32,7 +33,9 @@ A resourcing decision or staffing plan for Singapore delivery roles, backed by a
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not reliably, and the model now splits by role. Client-facing Singapore hires stay local, while technical delivery may be fly-in or hybrid from the UK or Dubai (2026-09-01). Singapore hiring was opened to PRs and non-Singaporeans because the pool is too thin (2026-09-21), engineering hires are batched into Thailand (2026-10-20), and UK-first delivery hiring with a Singapore POC rotation is being explored (2026-11-19).
+
+Evidence: [[singapore-client-facing-roles-hired-locally]], [[singapore-hiring-open-to-prs-and-non-singaporeans]], [[thailand-as-engineering-hiring-hub]], [[uk-first-delivery-hiring-with-singapore-poc-rotation]]
 
 ## Sources
 

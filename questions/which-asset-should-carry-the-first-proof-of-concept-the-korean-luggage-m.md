@@ -3,6 +3,7 @@ type: question
 title: Which asset should carry the first proof of concept - the Korean luggage manufac
 slug: which-asset-should-carry-the-first-proof-of-concept-the-korean-luggage-m
 created: 2026-07-22
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-20T08:11:51.581976+00:00"
@@ -33,6 +34,7 @@ A selection of the lead proof-of-concept asset with reasoning on data availabili
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs a selection of the lead proof-of-concept asset with reasoning (the vault only records the general single-asset-POC-before-rollout approach).
 
 ## Sources
 

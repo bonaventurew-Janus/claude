@@ -3,7 +3,8 @@ type: question
 title: Should Oman be added to the 2026 market plan if the Omani counterparty funds the
 slug: should-oman-be-added-to-the-2026-market-plan-if-the-omani-counterparty-f
 created: 2026-02-09
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:27:20.718805+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A go/no-go decision on Oman with the funding condition stated, plus a rule for h
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No. On 2026-03-12 Janus decided not to enter Oman this year on regulatory and market grounds, sequencing the UK and then Europe instead. The later Oman discussion (October) concerns a separate Bitdeer data-centre and mining arrangement with no Omani capital, not a Janus market entry.
+
+Evidence: [[drop-oman-from-this-year-market-entry-sequence]], [[oman-side-contributes-licence-and-power-no-capital]]
 
 ## Sources
 

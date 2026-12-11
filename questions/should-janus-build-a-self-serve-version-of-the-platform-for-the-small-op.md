@@ -4,6 +4,7 @@ title: Should Janus build a self-serve version of the platform for the small ope
 slug: should-janus-build-a-self-serve-version-of-the-platform-for-the-small-op
 created: 2026-09-01
 status: open
+updated: 2026-11-26
 audience: department
 captured_at: "2026-09-16T10:03:42.082465+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A strategy brief comparing partner or integrator delivery against a self-serve p
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): In the short term Janus will only run POCs with high-AUM, single-decision-maker owners and will not engage small operators (2026-09-01); certification through external integrators is the partner route. No self-serve strategy brief exists.
+
+Evidence: [[poc-pipeline-restricted-to-high-aum-targets]], [[certification-delivered-through-external-integrators]]
 
 ## Sources
 

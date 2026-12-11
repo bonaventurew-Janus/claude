@@ -3,7 +3,8 @@ type: question
 title: "Where should the Singapore office be located, and is proximity to Keppel South a"
 slug: where-should-the-singapore-office-be-located-and-is-proximity-to-keppel
 created: 2025-11-28
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:12.878227+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A shortlist with a selected location, decided by Bonaventure after viewing optio
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The Singapore office is in WeWork (decided 2026-06-04), following an initial 16-desk lease decision in December 2025; on 2026-06-08 the team chose two permanent rooms in the building (a seven-to-ten desk office plus a small room fitted out as a conference room) over buying more coworking credits. Proximity to Keppel South is not recorded as a selection criterion.
+
+Evidence: [[wework-singapore-office]], [[two-permanent-singapore-offices-over-coworking-credits]], [[singapore-office-lease-16-desks-upgrading-to-18]]
 
 ## Sources
 

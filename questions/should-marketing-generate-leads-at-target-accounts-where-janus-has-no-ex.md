@@ -3,6 +3,7 @@ type: question
 title: Should marketing generate leads at target accounts where Janus has no existing r
 slug: should-marketing-generate-leads-at-target-accounts-where-janus-has-no-ex
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:48.046373+00:00"
@@ -33,6 +34,8 @@ A go-to-market decision, ideally after the engagement workflow is drafted, stati
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a recorded decision on whether marketing may run cold demand generation at Tier 1 accounts without an existing relationship.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: When an AI assistant reaches for locally licensed applications to process docume
 slug: when-an-ai-assistant-reaches-for-locally-licensed-applications-to-proces
 created: 2026-02-18
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-24T13:16:41.339235+00:00"
@@ -32,7 +33,9 @@ A written check of which applications the AI workflows actually invoke, against 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The practical direction reduces the exposure but does not settle the licensing question. From 2026-05-08 the team stopped having AI produce Word and PowerPoint files and standardised on text formats such as Markdown and Mermaid. From 2026-05-25 decks are made with a branded HTML skill printed to PDF instead of driving PowerPoint. No audit of which applications AI workflows invoke against licence terms, and no policy on permitted automated use, is recorded.
+
+Evidence: [[avoid-word-powerpoint-formats]], [[branded-html-deck-skill-replaces-claude-powerpoint]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Should Janus software licenses be purchased through the Singapore entity, and wh"
 slug: should-janus-software-licenses-be-purchased-through-the-singapore-entity
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:38.070557+00:00"
@@ -32,7 +33,9 @@ A finance/tax position confirming the purchasing entity for software licenses, w
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The immediate payment was approved and further procurement frozen pending three RFQs. Licences later moved onto a single global company M365 tenant. From 2026-07-28 all spend is paid from Janus Global and recharged to local entities by monthly intercompany invoice. No ruling on routing licence purchases through the Singapore entity for audit has been recorded.
+
+Evidence: [[hold-further-it-procurement-pending-three-rfq-review]], [[single-global-m365-tenant]], [[cancel-personal-m365-licences]], [[global-pays-all-with-monthly-intercompany-invoicing]]
 
 ## Sources
 

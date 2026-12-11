@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-12-singapore-update-oman-deal-investor-pipeline]
 related: [keppel]
+updated: 2026-11-26
 ---
 
 # Can Janus own and reuse the IP it builds inside shared-upside client engagements, and at what royalty?
@@ -32,7 +33,9 @@ An agreed commercial term sheet covering IP ownership and a reuse royalty, teste
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Janus will document its platform IP bespoke in contract rather than use a template (2026-09-08). In the Keppel deal now moving to a service agreement, Keppel takes 70% of the upside and Janus records what it contributes so origin is documented. The service agreement's IP terms are not yet known, and no reuse royalty is agreed.
+
+Evidence: [[keppel-ip-boundary-documented-in-contract]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

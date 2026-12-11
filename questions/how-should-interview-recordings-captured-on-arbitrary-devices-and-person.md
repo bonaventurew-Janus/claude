@@ -3,6 +3,7 @@ type: question
 title: How should interview recordings captured on arbitrary devices and personal accou
 slug: how-should-interview-recordings-captured-on-arbitrary-devices-and-person
 created: 2026-08-31
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:49.148805+00:00"
@@ -33,6 +34,8 @@ An ingestion design plus a policy on which account records interviews and how ca
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an interview ingestion design plus a policy on recording account, candidate consent and retention.
 
 ## Sources
 

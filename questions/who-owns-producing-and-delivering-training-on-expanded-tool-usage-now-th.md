@@ -3,6 +3,7 @@ type: question
 title: "Who owns producing and delivering training on expanded tool usage, now that it sits outside the tooling policy role?"
 slug: who-owns-producing-and-delivering-training-on-expanded-tool-usage-now-th
 created: 2026-01-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:42:49.106201+00:00"
@@ -32,7 +33,9 @@ A named owner for tool enablement and training, or a line in the published tooli
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-01-05 the AI Office kept tool policy but placed training for expanded usage with a separate owner, starting from curated public videos for Fireflies and Gemini; on 2026-04-01 training delivery was assigned to a head of training per market under one global programme. No named owner for tool-enablement training is recorded.
+
+Evidence: [[tool-training-sits-outside-the-ai-office]], [[curate-external-tool-tutorials]], [[per-market-head-of-training-global-programme]]
 
 ## Sources
 

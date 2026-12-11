@@ -3,6 +3,7 @@ type: question
 title: Should non-engineering departments be encouraged or required to adopt the daily
 slug: should-non-engineering-departments-be-encouraged-or-required-to-adopt-th
 created: 2026-04-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:21:00.921125+00:00"
@@ -33,6 +34,8 @@ A decision on operating cadence, ideally backed by evidence from applying the lo
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a decision on whether daily capture or standups are mandated across non-engineering departments or retrofitted onto existing meetings.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: How should in-month token spend spikes be handled in the forecast when budgeting
 slug: how-should-in-month-token-spend-spikes-be-handled-in-the-forecast-when-b
 created: 2026-07-30
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:15.279478+00:00"
@@ -33,7 +34,9 @@ A finance policy: either a contingency/spike allowance inside the token line, a 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Token spend is now a separate per-vendor consumption line (2026-07-30), and the lesson from the same review sets a 10-20% acceptable variance band and calls for re-baselining on actuals. Still missing: an explicit spike-handling policy (contingency, supplementary budget or variance trigger).
+
+Evidence: [[ai-vendor-budget-split-subscription-and-tokens]], [[ai-token-budgets-rebaselined-on-actuals]], [[quarterly-budget-rebaseline]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy]
 related: [keppel-poc, keppel]
+updated: 2026-11-26
 ---
 
 # At what point should Jono Austin be engaged to take the product from pilot into production?
@@ -32,7 +33,9 @@ A staged resourcing plan tied to the POC benchmark gates, with a named trigger p
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Jono Austin is now treated as the external incoming CTO, named as responsible for infrastructure, hosting, the POC roadmap and Prime Radiant architecture as of October 2026, with the CTO remit scoped to Singapore. No signed engagement agreement, headcount figure or POC-gate trigger for moving to production is recorded.
+
+Evidence: [[jono-austin]], [[focus-cto-remit-on-singapore-only]]
 
 ## Sources
 

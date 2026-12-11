@@ -3,6 +3,7 @@ type: question
 title: "Will Janus receive video from clients' security cameras, and on what privacy and"
 slug: will-janus-receive-video-from-clients-security-cameras-and-on-what-priva
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:19:20.625097+00:00"
@@ -33,6 +34,8 @@ A data-access and privacy policy per market, backed by a decision on whether vid
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a data-protection or contract decision on camera feeds and their legal basis.
 
 ## Sources
 

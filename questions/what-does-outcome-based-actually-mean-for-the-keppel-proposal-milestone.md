@@ -3,6 +3,7 @@ type: question
 title: "What does 'outcome-based' actually mean for the Keppel proposal - milestone-gate"
 slug: what-does-outcome-based-actually-mean-for-the-keppel-proposal-milestone
 created: 2026-07-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:10.843751+00:00"
@@ -32,7 +33,9 @@ An owner confirmation from Bonaventure plus a written pricing decision naming th
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Across the vault, 'outcome-based' means a share of measured savings rather than milestone-gated fees: Janus takes roughly 30% of the verified savings delta against a jointly agreed benchmark (client keeps 70%), applied to operating savings rather than exit uplift, with a cost-recovery fee and electricity as the first outcome sleeve. For Keppel specifically the 70/30 is on net profit and unpapered, and on 2026-11-03 the team parked outcome-based discussions until value is proven, so no Keppel-specific definition has been agreed.
+
+Evidence: [[outcome-based-thirty-percent-delta-pricing]], [[keppel-white-label-partnership-70-30]], [[electricity-first-outcome-sleeve-then-labour]], [[savings-share-covers-operating-savings-not-exit-uplift]], [[defer-outcome-based-commercial-model]], [[poc-journey]]
 
 ## Sources
 

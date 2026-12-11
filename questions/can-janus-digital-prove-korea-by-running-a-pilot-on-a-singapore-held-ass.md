@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 related: [resorts-world-sentosa]
+updated: 2026-11-26
 ---
 
 # Can Janus Digital prove Korea by running a pilot on a Singapore-held asset owned by a Korean family, before standing anything up in Korea?
@@ -32,7 +33,9 @@ A check of whether any target Korean family or institution holds Singapore comme
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Korea is now tied to Singapore proof: the raise is pitched as a regional Asia round with Korea lined up, and Asian investor introductions (including Korea) depend on success in the Singapore POC. Other markets move to next quarter. No check of Korean owners holding Singapore assets, and no decision to route a Korean pilot through Singapore, is recorded.
+
+Evidence: [[fundraise-on-regional-asia-story]], [[focus-on-seven-anchor-owners-per-region]], [[focus-singapore-defer-other-markets-to-next-quarter]]
 
 ## Sources
 

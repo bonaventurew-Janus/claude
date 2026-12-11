@@ -3,6 +3,7 @@ type: question
 title: Which corporate-services provider should administer the Cayman holding company?
 slug: which-corporate-services-provider-should-administer-the-cayman-holding-c-7ae021
 created: 2026-06-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-30T04:13:43.041633+00:00"
@@ -32,7 +33,9 @@ A provider comparison on fee, turnaround and scope of ongoing corporate-secretar
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The Cayman holding company is now in place (confirmed 2026-09-01), with DWTC linked across and the Malaysia and Thailand incorporations on hold. As of 2026-06-09 a three-way provider benchmark (Trafalgar against Harney's and one more) on fees and turnaround was requested, but no page records the comparison or which provider was appointed.
+
+Evidence: [[cayman-holding-structure-malaysia-thailand-on-hold]], [[trafalgar]], [[cayman-island-holding-company-setup]]
 
 ## Sources
 

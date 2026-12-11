@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
 related: [can-janus-negotiate-a-single-global-serviced-apartment-or-serviced-offic]
-updated: 2026-09-27
+updated: 2026-11-26
 ---
 # Can Janus negotiate a single global serviced-office and serviced-apartment contract covering every market at a better rate than booking market by market?
 
@@ -32,7 +32,9 @@ A comparison of global framework agreements against per-market bookings with ind
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The office side has a named owner and a single account: Euclid Wong runs WeWork as one account across countries (2026-10-22), with a central register of country office contracts, so it is no longer a CEO decision. No serviced-apartment framework or comparison of global providers against per-market bookings is recorded.
+
+Evidence: [[wework-account-ownership]], [[central-facilities-contract-register]]
 
 ## Sources
 

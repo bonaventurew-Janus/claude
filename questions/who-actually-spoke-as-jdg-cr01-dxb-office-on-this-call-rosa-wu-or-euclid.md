@@ -3,6 +3,7 @@ type: question
 title: "Who actually spoke as 'jdg-cr01 DXB Office' on this call - Rosa Wu or Euclid Won"
 slug: who-actually-spoke-as-jdg-cr01-dxb-office-on-this-call-rosa-wu-or-euclid
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:30.943453+00:00"
@@ -32,7 +33,9 @@ Bonaventure (or the room owner) renames the speaker in Fireflies to the real per
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault establishes that a shared room-account recording binds everyone present to one identity that cannot be split back into individuals afterwards, and on 2026-10-19 the team decided to stop recording on the Dubai room account, record from personal devices and tag every speaker in Fireflies after each meeting. Who actually spoke as jdg-cr01 (Rosa Wu or Euclid Wong) in this recording is still unconfirmed; that needs an attendee's written confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

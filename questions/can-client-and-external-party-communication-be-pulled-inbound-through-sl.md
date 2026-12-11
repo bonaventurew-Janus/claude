@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
 related: [slack, ai-native]
+updated: 2026-11-26
 ---
 
 # Can client and external-party communication be pulled inbound through Slack into the Janus tech stack, rather than staff going out to external tools and back?
@@ -33,6 +34,8 @@ A design decision on Slack Connect versus guest access versus integration-mediat
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a design decision on Slack Connect versus guest access versus integration-mediated external channels, with data-capture and security implications.
 
 ## Sources
 

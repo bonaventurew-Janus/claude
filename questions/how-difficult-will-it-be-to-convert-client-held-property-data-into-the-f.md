@@ -3,6 +3,7 @@ type: question
 title: How difficult will it be to convert client-held property data into the form Janu
 slug: how-difficult-will-it-be-to-convert-client-held-property-data-into-the-f
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:52.202066+00:00"
@@ -32,7 +33,9 @@ An assessment from Steve's BIM work on the supplied file library, stating which 
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Practice since then is to request data before committing to a POC. OUE exchanges a data-point list first (2026-11-12), PAG's expanded scope is held until it returns BMS data (2026-11-19), and onboarding opens with a yes/no checklist of documents and systems (2026-10-19). How hard the conversion is, and whether NDA clients can be required to hand data over up front, is not settled.
+
+Evidence: [[oue-crowne-plaza-changi-data-list-exchange-before-poc]], [[pag-hold-expanded-scope-until-data-returns]], [[lead-poc-onboarding-with-a-yes-no-checklist]]
 
 ## Sources
 

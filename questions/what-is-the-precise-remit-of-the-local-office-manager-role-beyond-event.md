@@ -3,6 +3,7 @@ type: question
 title: What is the precise remit of the local office manager role beyond event support
 slug: what-is-the-precise-remit-of-the-local-office-manager-role-beyond-event
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:10.105068+00:00"
@@ -32,7 +33,9 @@ A job description defining responsibilities, reporting line, and the boundary ag
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Local markets will have no marketing function; the local need is an office manager or coordinator who can handle the business's day-to-day work, WeWork is the default office so no office manager is needed for facility setup, and physical hardware inventory sits with Facilities under HR. No job description or reporting line is recorded.
+
+Evidence: [[no-local-marketing-hire]], [[wework-default-office]], [[hardware-inventory-owned-by-facilities]]
 
 ## Sources
 

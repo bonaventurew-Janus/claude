@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-11-05-acrs-regional-capital-raise-europe-pipeline]
 related: [morgan-stanley]
+updated: 2026-11-26
 ---
 
 # Can George Taylor act for Janus Digital's Asia raise, and if so as Morgan Stanley or personally as an adviser?
@@ -33,6 +34,8 @@ A direct answer from George on the firm's appetite and fee structure, plus a vie
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+
+Triage 2026-11-26: no vault evidence found; needs a direct answer from George Taylor on Morgan Stanley's appetite and fee structure, plus a view on the conflict position of a personal advisory role.
 
 ## Sources
 

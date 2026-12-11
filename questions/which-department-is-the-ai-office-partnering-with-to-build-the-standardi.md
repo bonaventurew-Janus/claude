@@ -3,6 +3,7 @@ type: question
 title: Which department is the AI office partnering with to build the standardised in-h
 slug: which-department-is-the-ai-office-partnering-with-to-build-the-standardi
 created: 2026-04-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-28T08:19:22.657672+00:00"
@@ -32,7 +33,9 @@ A named owner and partner department confirmed by Bonaventure Wong or Euclid Won
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): A live do-the-work AI assessment was added as a final interview stage on 2026-09-02, decided in an HR recruitment-collateral review and owned by Mikel, which suggests the recruitment/HR side. Still missing: explicit confirmation of the partner department and owner for the standardised in-house assessment, and where the assessment material lives.
+
+Evidence: [[live-ai-tool-assessment-final-interview-stage]]
 
 ## Sources
 

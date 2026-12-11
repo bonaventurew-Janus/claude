@@ -3,6 +3,7 @@ type: question
 title: "Does Janus need on-site or regional IT presence in each market, or can user supp"
 slug: does-janus-need-on-site-or-regional-it-presence-in-each-market-or-can-us
 created: 2026-06-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-01T01:13:53.720520+00:00"
@@ -33,6 +34,8 @@ A written proposal and decision comparing headcount cost against the existing su
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a stated IT support model per market (central remote desk vs. local IT staff), e.g. from an IT-Ops or town-hall decision.
 
 ## Sources
 

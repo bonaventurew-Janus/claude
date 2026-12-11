@@ -3,6 +3,7 @@ type: question
 title: "Which Bitdeer entity would contract a proof of concept: the Singapore group pare"
 slug: which-bitdeer-entity-would-contract-a-proof-of-concept-the-singapore-gro
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-02T03:07:13.052715+00:00"
@@ -33,6 +34,7 @@ A named Bitdeer legal entity and signing authority, confirmed by the EVP of Engi
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Triage 2026-11-26: no vault evidence found; needs the named Bitdeer contracting entity and signing authority, confirmed by Bitdeer's EVP of Engineering or Bitdeer legal.
 
 ## Sources
 

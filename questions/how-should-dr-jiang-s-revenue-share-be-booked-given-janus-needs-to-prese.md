@@ -3,6 +3,7 @@ type: question
 title: "How should Dr. Jiang's revenue share be booked given Janus needs to present as a"
 slug: how-should-dr-jiang-s-revenue-share-be-booked-given-janus-needs-to-prese
 created: 2026-01-05
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:20.072533+00:00"
@@ -33,6 +34,8 @@ An entity and revenue-recognition structure confirmed with 2026-06-09-finance-pa
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an entity and revenue-recognition structure for the revenue share confirmed by finance and approved by the board.
 
 ## Sources
 

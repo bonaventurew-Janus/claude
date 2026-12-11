@@ -3,7 +3,8 @@ type: question
 title: "Should the Fairfax POC kick off in Q4 2026 as Janus proposed, or wait until occu"
 slug: should-the-fairfax-poc-kick-off-in-q4-2026-as-janus-proposed-or-wait-unt
 created: 2026-06-10
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:04.530359+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An agreed POC start date or an explicit occupancy trigger, confirmed by Tom Fran
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Wait. On 2026-06-11 the Round Hill/Fairfax engagement was deliberately slowed because, at 11-15% occupancy, no credible OPEX-savings case could be built. Near-term modelling was scoped to OPEX and energy. As of 2026-09-26 the project was stalled at data discovery.
+
+Evidence: [[slow-down-round-hill-fairfax-until-occupancy-recovers]], [[fairfax-near-term-modelling-scoped-to-opex-and-energy]], [[roundhill-fairfax]]
 
 ## Sources
 

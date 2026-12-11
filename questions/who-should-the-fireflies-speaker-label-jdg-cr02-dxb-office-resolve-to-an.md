@@ -3,6 +3,7 @@ type: question
 title: "Who should the Fireflies speaker label 'jdg-cr02 DXB Office' resolve to, and can"
 slug: who-should-the-fireflies-speaker-label-jdg-cr02-dxb-office-resolve-to-an
 created: 2026-04-21
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:13.692944+00:00"
@@ -32,7 +33,9 @@ An owner confirmation plus a Fireflies configuration change - map the jdg-cr02 r
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The process fix is decided: from 2026-10-19 meetings are to be recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards, because a room account stamps all participants with one identity. The related lesson notes the room accounts had been turned into person pages. Still missing: confirmation of who spoke under jdg-cr02 in this specific interview, and whether historical room-account recordings will be remapped.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-corrupt-people-identity]]
 
 ## Sources
 

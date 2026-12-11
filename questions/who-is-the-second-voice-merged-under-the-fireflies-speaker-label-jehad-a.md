@@ -3,6 +3,7 @@ type: question
 title: "Who is the second voice merged under the Fireflies speaker label 'Jehad Altoutou"
 slug: who-is-the-second-voice-merged-under-the-fireflies-speaker-label-jehad-a
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:40.470911+00:00"
@@ -32,7 +33,9 @@ Confirmation from an attendee plus a corrected speaker mapping in Fireflies so f
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The vault records the general cause - Fireflies identifies speakers by logged-in account, so co-located voices on one device collapse into one label and cannot be separated afterwards - and the 2026-10-19 rule to record from personal devices and tag speakers in Fireflies after each meeting. The identity of the second voice merged under the Jehad label is still unconfirmed and needs an attendee's confirmation.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

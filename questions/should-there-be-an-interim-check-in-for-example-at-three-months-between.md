@@ -3,6 +3,7 @@ type: question
 title: "Should there be an interim check-in, for example at three months, between initia"
 slug: should-there-be-an-interim-check-in-for-example-at-three-months-between
 created: 2026-06-29
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:00.376881+00:00"
@@ -33,6 +34,8 @@ A recertification policy stating the annual cadence, the trigger and timing for 
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs the certification lead's decision on post-trial check-in cadence and format.
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "Should Janus hire in-country marketing or communications people per market, or c"
 slug: should-janus-hire-in-country-marketing-or-communications-people-per-mark
 created: 2026-04-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:17:35.917201+00:00"
@@ -32,7 +33,9 @@ A written recommendation from Andrew with role scope, expected outputs and budge
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The working position is centralised marketing with PR presence on the ground, with the CMO holding the decision right on in-market presence. In September a senior global marketing leader was preferred over regional or analyst hires, and further marketing headcount (including a planned junior hire) was not authorised. No in-country marketing or communications hire per market has been approved, but no final per-market policy is recorded.
+
+Evidence: [[keep-marketing-central-with-pr-on-the-ground-cmo-to-settle]], [[hire-senior-marketing-leader-not-analyst]], [[junior-marketing-hire-not-approved]]
 
 ## Sources
 

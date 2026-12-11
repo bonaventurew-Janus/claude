@@ -3,7 +3,8 @@ type: question
 title: How should Janus convey what it does to senior candidates and recruiters who hav
 slug: how-should-janus-convey-what-it-does-to-senior-candidates-and-recruiters
 created: 2026-05-24
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-02T03:07:10.309510+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An owned candidate-facing pack or public footprint - what it contains, who write
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The CEO-authored company one-pager is released to the recruitment team as the source for candidate-facing content and as a pre-interview read for senior candidates (2026-09-02). A LinkedIn pilot package including a LinkedIn Life employer-branding page was also taken (2026-07-27).
+
+Evidence: [[ceo-one-pager-as-recruitment-collateral-source]], [[linkedin-pilot-hiring-package]]
 
 ## Sources
 

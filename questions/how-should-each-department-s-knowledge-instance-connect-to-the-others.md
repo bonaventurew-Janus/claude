@@ -3,7 +3,8 @@ type: question
 title: "How should each department's knowledge instance connect to the others?"
 slug: how-should-each-department-s-knowledge-instance-connect-to-the-others
 created: 2026-06-24
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-20T13:21:06.871950+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An architecture proposal for cross-instance federation with a stability and acce
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Prime Radiant stays as separate per-department expert instances that share information across each other rather than merging (2026-08-31). Vaults remain isolated, with Slack as the visible communication layer between them and the bots moved to the production workspace (2026-07-27).
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[slack-as-inter-department-agent-bus]]
 
 ## Sources
 

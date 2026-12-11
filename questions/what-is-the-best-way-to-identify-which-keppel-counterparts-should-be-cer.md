@@ -3,6 +3,7 @@ type: question
 title: What is the best way to identify which Keppel counterparts should be certified a
 slug: what-is-the-best-way-to-identify-which-keppel-counterparts-should-be-cer
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-16T10:03:31.441566+00:00"
@@ -33,6 +34,8 @@ An agreed selection method with Keppel - either their internal candidate list sc
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs an agreed selection method with Keppel and the certification levels per profile; the vault records only that the Keppel POC would test whether the client can staff delivery roles from existing headcount.
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-06-08-ai-native-ceo, sources/meetings/2026-06-08-ai-native-ceo.md]
 related: [2026-06-08-ai-native-ceo]
+updated: 2026-11-26
 ---
 
 # Do the low-end ARM microcontrollers used in sensors actually include a secure enclave, and is that IP present in the parts Broadcom, MediaTek or Qualcomm ship?
@@ -33,6 +34,8 @@ A technical answer from Alexander at ARM or from ARM's public MCU documentation,
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a technical answer from ARM or its public MCU documentation, captured as a source note.
 
 ## Sources
 

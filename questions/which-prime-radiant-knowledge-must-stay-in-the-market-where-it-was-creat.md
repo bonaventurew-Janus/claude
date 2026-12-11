@@ -3,6 +3,7 @@ type: question
 title: "Which Prime Radiant knowledge must stay in the market where it was created, and which may be replicated?"
 slug: which-prime-radiant-knowledge-must-stay-in-the-market-where-it-was-creat
 created: 2026-10-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:40.196087+00:00"
@@ -32,7 +33,9 @@ A classification policy listing document categories against residency rules, con
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The standing posture is that customer data and the serving model stay in the market they belong to (Singapore data stays in Singapore), with a per-market local model instance and entity; for any external offering, classification follows the customer's own framework. There is no category-by-category residency policy for Prime Radiant knowledge, and no legal confirmation.
+
+Evidence: [[in-country-data-and-model-localisation-posture]], [[per-market-local-model-and-entity]], [[keep-customer-data-local-as-differentiator]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

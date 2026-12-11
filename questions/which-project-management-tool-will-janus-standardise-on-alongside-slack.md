@@ -3,7 +3,8 @@ type: question
 title: Which project management tool will Janus standardise on alongside Slack?
 slug: which-project-management-tool-will-janus-standardise-on-alongside-slack
 created: 2026-01-06
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-11-06T08:25:51.648705+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A tooling decision naming the project management platform and how it integrates 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Resolved 2026-11-26: Janus standardised on Monday.com as its task and project system, migrating remaining Asana content (2026-06-24) and rolling it out to every head of department, fed automatically from call ingestion via Prime Radiant (2026-07-20). Monday.com holds task state while Prime Radiant holds the reasoning behind tasks; owners recorded on the decisions are Michael Bruck (migration) and Bonaventure Wong (rollout).
+
+Evidence: [[migrate-task-management-from-asana-to-monday]], [[monday-com-rollout-wired-to-prime-radiant]], [[prime-radiant-and-monday-system-of-record-split]]
 
 ## Sources
 

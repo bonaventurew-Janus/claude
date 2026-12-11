@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
 related: []
+updated: 2026-11-26
 ---
 
 # Can residents or tenants of a building collectively fund an energy retrofit when they already pay their own bills?
@@ -32,7 +33,9 @@ A worked commercial model for one residential asset showing who pays, who captur
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Retrofit financing went another way: tokenisation was deferred and the team will look for fixed-income or credit funders who back retrofits against measured data. Retrofit delivery is also outside POC scope. No worked residential model showing who pays and who captures the saving is recorded.
+
+Evidence: [[defer-tokenisation-of-retrofit-financing]], [[retrofit-delivery-outside-poc-scope]]
 
 ## Sources
 

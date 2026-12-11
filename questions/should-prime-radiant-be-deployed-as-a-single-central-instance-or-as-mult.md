@@ -3,6 +3,7 @@ type: question
 title: Should Prime Radiant be deployed as a single central instance or as multiple per-market instances for Singapore and London?
 slug: should-prime-radiant-be-deployed-as-a-single-central-instance-or-as-mult
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T13:22:48.169236+00:00"
@@ -32,7 +33,9 @@ An architecture decision record covering instance topology, data residency per j
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Later decisions set the sequence but not the topology. Prime Radiant goes to the cloud for the whole internal team first (AWS, off laptops) before productising. For buildings, an edge MVP on one or two sites comes before any cloud move. Departmental instances stay separate but share across each other. Whether Singapore and London get one central instance or separate per-market instances is not settled.
+
+Evidence: [[internal-prime-radiant-cloud-before-product]], [[move-prime-radiant-off-laptops-to-aws]], [[prime-radiant-edge-mvp-before-cloud]], [[federated-departmental-prime-radiant-instances]]
 
 ## Sources
 

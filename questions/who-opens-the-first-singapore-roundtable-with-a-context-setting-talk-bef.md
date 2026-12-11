@@ -3,7 +3,8 @@ type: question
 title: Who opens the first Singapore roundtable with a context-setting talk before the
 slug: who-opens-the-first-singapore-roundtable-with-a-context-setting-talk-bef
 created: 2026-07-10
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T13:17:00.759748+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A named opener with a confirmed slot and framing, or an explicit decision that B
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: The 2026-08-27 run of show opens with a five-minute CEO welcome from Bonaventure, then a 5-10 minute subject-matter-expert slot for Michael Bruck with no Q&A, followed by a discussion moderated by Andrew Soane and Joyce Woo. The event was moved to 1 October and framed as a cross-segment industry conversation.
+
+Evidence: [[roundtable-moderated-run-of-show]], [[roundtable-format-fireside-chat]], [[singapore-roundtable-rescheduled-to-october]], [[october-roundtable-framed-as-cross-segment-conversation]]
 
 ## Sources
 

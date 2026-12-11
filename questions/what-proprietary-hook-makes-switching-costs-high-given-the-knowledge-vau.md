@@ -3,6 +3,7 @@ type: question
 title: "What proprietary hook makes switching costs high, given the knowledge vault is b"
 slug: what-proprietary-hook-makes-switching-costs-high-given-the-knowledge-vau
 created: 2026-08-24
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T13:19:47.082867+00:00"
@@ -32,7 +33,9 @@ A product and architecture decision naming the specific lock-in layer, with evid
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-08-24 the team decided that clients keep full ownership of their data and that knowledge stays in open formats such as Markdown, not embedded in proprietary LLMs. Stickiness is meant to come from the Janus tooling, connectors and accumulated method needed to make the data usable. Still missing: evidence that this tool layer actually raises switching cost, and a more specific architecture decision on the lock-in layer.
+
+Evidence: [[lock-in-through-tools-not-data-ownership]], [[reject-proprietary-llm-knowledge-embedding]], [[client-context-is-the-moat-not-the-model]]
 
 ## Sources
 

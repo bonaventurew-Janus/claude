@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-19-townhall-prime-radiant-showcase]
 related: [prime-radiant]
+updated: 2026-11-26
 ---
 
 # Does Janus Digital still need a separate accounting system, or can Prime Radiant absorb it?
@@ -32,7 +33,9 @@ A build-versus-buy assessment for the accounting system naming what Prime Radian
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): The vault leans toward building the ledger in-house: a lesson records that Xero can be replaced in-house because it is just a ledger, while Airwallex cannot because it needs financial licences, with Xero named as the next replacement candidate. All subscriptions are also being re-justified before renewal (2026-11-17). No build-versus-buy assessment of what Prime Radiant would need to do, or a compliance comparison, is recorded.
+
+Evidence: [[build-the-ledger-buy-the-licensed-rails]], [[stay-on-xero-for-airwallex-compatibility]], [[reset-and-rejustify-all-software-subscriptions]]
 
 ## Sources
 

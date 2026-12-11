@@ -3,6 +3,7 @@ type: question
 title: "Who are the speakers on this recording, and can they be relabelled in Fireflies"
 slug: who-are-the-speakers-on-this-recording-and-can-they-be-relabelled-in-fir
 created: 2026-01-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-15T13:35:17.449001+00:00"
@@ -33,6 +34,8 @@ Owner confirmation of the attendee list plus corrected speaker labels in Firefli
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs owner confirmation of the attendee list plus corrected Fireflies labels.
 
 ## Sources
 

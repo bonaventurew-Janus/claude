@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-marketing-ceo-go-to-market-sync]
 related: [claude, roundhill]
+updated: 2026-11-26
 ---
 
 # Can Janus produce its own brand identity in-house with AI tooling, or does brand-level creative still require an external agency?
@@ -33,6 +34,8 @@ A side-by-side comparison of an AI-produced identity iteration against the agenc
 ## Answer
 
 Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+Triage 2026-11-26: no vault evidence found; needs a side-by-side comparison of AI-produced and agency identity work and a stated make-versus-buy policy for creative work.
 
 ## Sources
 

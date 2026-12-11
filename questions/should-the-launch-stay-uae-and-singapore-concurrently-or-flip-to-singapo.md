@@ -3,7 +3,8 @@ type: question
 title: "Should the launch stay UAE and Singapore concurrently, or flip to Singapore firs"
 slug: should-the-launch-stay-uae-and-singapore-concurrently-or-flip-to-singapo
 created: 2026-03-12
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-25T13:21:43.599307+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A go-to-market sequencing decision in the CMO strategic brief, tied to the third
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Flipped to Singapore first. UAE was treated as an entity play with capital steered to Singapore and the UK, Singapore was named the first launch market, and the UAE launch was later formally paused (a hold, not an exit) with the UK following Singapore.
+
+Evidence: [[treat-uae-as-entity-play-and-steer-capital-to-singapore-and-uk]], [[singapore-as-launch-market]], [[pause-uae-launch-focus-singapore]]
 
 ## Sources
 

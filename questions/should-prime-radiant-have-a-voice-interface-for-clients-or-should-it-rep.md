@@ -3,6 +3,7 @@ type: question
 title: "Should Prime Radiant have a voice interface for clients, or should it reply only in text?"
 slug: should-prime-radiant-have-a-voice-interface-for-clients-or-should-it-rep
 created: 2026-11-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:46:25.563881+00:00"
@@ -32,7 +33,9 @@ A CX and persona analysis covering buyer types and, if preferences vary by regio
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): On 2026-11-09 the team decided the client-facing interface, including whether Prime Radiant speaks, will be settled by a customer-experience and persona analysis rather than by picking a modality. The CX analysis result is not yet recorded.
+
+Evidence: [[prime-radiant-interface-decided-by-cx-analysis]]
 
 ## Sources
 

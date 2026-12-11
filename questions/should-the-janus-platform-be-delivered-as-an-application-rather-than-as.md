@@ -3,7 +3,8 @@ type: question
 title: Should the Janus platform be delivered as an application rather than as a web-ba
 slug: should-the-janus-platform-be-delivered-as-an-application-rather-than-as
 created: 2026-08-31
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T10:03:40.041108+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An architecture decision record with the latency, security, access-control and c
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes. On 2026-08-31 Janus decided the platform is delivered as an application (desktop and mobile, still cloud-served), with web as one optional channel rather than the primary form factor.
+
+Evidence: [[application-based-product-not-web-first]]
 
 ## Sources
 

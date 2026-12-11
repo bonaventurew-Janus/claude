@@ -3,6 +3,7 @@ type: question
 title: "What legal basis and client sign-off does Janus need in order to capture, retain and reorganise a client's raw operational building data?"
 slug: what-legal-basis-and-client-sign-off-does-janus-need-in-order-to-capture
 created: 2026-10-28
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-04T13:22:48.178203+00:00"
@@ -32,7 +33,9 @@ A legal opinion plus a standard contract clause covering data capture, retention
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Clients keep full ownership of their data, with stickiness from Janus tooling; engagements start under a consultancy agreement so everything created from day one belongs to Janus; the Keppel contract will document Janus IP versus client material; operating data stays in-country. No legal opinion or standard data-capture and retention clause is recorded.
+
+Evidence: [[lock-in-through-tools-not-data-ownership]], [[consultancy-agreement-before-discovery-contract-after-poc]], [[keppel-ip-boundary-documented-in-contract]], [[per-market-forked-deployment-no-cross-border-operating-data]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: Does the new owner intend to renovate the Crowne Plaza Changi hotel now that it is about ten years since the last renovation?
 slug: does-the-new-owner-intend-to-renovate-the-crowne-plaza-changi-hotel-now
 created: 2026-11-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T05:44:15.809221+00:00"
@@ -32,7 +33,9 @@ Confirmation from Adrian or Isaac at OUE of the capital plan for the asset over 
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Per the 2026-11-19 project page, the hotel was sold to the OUE / Tokyo Century JV (completed 2026-10-30). The IHG management contract expires in 2028 and rebranding capex is described as looming. Cooling towers, heat pumps and calorifiers have already been replaced, while AHUs and FCUs remain. The new owner's renovation intent is not confirmed.
+
+Evidence: [[oue-crowne-plaza-changi-airport-poc]], [[tokyo-century]]
 
 ## Sources
 

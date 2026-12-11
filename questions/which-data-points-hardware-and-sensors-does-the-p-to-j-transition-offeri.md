@@ -3,6 +3,7 @@ type: question
 title: "Which data points, hardware and sensors does the P to J Transition offering actually require per building, and what does connecting them cost?"
 slug: which-data-points-hardware-and-sensors-does-the-p-to-j-transition-offeri
 created: 2026-11-09
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-10T08:21:13.233600+00:00"
@@ -33,6 +34,7 @@ A scoped data-point and sensor list per asset class with an indicative connectio
 ## Answer
 
 Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Triage 2026-11-26: no vault evidence found; needs a per-asset-class data-point and sensor list with indicative connection cost, signed off by a named engineering owner.
 
 ## Sources
 

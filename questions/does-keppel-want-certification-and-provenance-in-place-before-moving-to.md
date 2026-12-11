@@ -3,6 +3,7 @@ type: question
 title: Does Keppel want certification and provenance in place before moving to a turnke
 slug: does-keppel-want-certification-and-provenance-in-place-before-moving-to
 created: 2026-06-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T13:17:27.011338+00:00"
@@ -32,7 +33,9 @@ Confirmation from Rosa on Keppel's internal position, ideally captured as a deci
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Janus later chose to run certification inside the POC rather than before or after it (2026-09-28). Keppel's stated asks on 2026-11-16 were a formal sign-off of the last POC, a direct move into a service agreement and a minuted handover meeting. Neither source says whether Keppel wants certification and provenance in place before a turnkey contract or written into that proposal.
+
+Evidence: [[certification-as-poc-engagement-mechanism]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]]
 
 ## Sources
 

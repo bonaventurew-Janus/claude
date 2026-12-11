@@ -3,7 +3,8 @@ type: question
 title: "What background should the country CEOs and heads of commercial come from, and m"
 slug: what-background-should-the-country-ceos-and-heads-of-commercial-come-fro
 created: 2026-08-31
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T10:03:40.041108+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An agreed role profile per market naming the required relationship network, seni
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Country CEOs are sought from strategy and transformation consultants who moved into traditional businesses, framed as a digital seat rather than real estate. Heads of commercial are experienced asset managers with existing relationships, not OEM or controls-vendor sales profiles.
+
+Evidence: [[ceo-search-runs-outside-real-estate-on-transformation-profiles]], [[head-of-commercial-profile-is-an-asset-manager]], [[head-of-commercial-sourced-from-transformation-consultancies]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What does Deel's HRIS-only package actually cover, and can it export payroll-rea"
 slug: what-does-deel-s-hris-only-package-actually-cover-and-can-it-export-payr
 created: 2026-05-19
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:44:51.134698+00:00"
@@ -32,7 +33,9 @@ Written confirmation from Deel of the HRIS package scope and available payroll d
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The question was overtaken: by 2026-06-24 Janus no longer expected to buy Deel because an in-house HR system was being built, and by 2026-07-30 Deel was recorded as replaced. Deel's HRIS-tier coverage and payroll export were never confirmed.
+
+Evidence: [[2026-06-24-company-townhall-singapore-market-hiring]], [[2026-07-30-ai-office-budget-token-cost-forecast]]
 
 ## Sources
 

@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade]
 related: [microsoft]
+updated: 2026-11-26
 ---
 
 # Can software licences purchased centrally by the group be transferred to, or resold as a service to, the sister entities in each market, and what licence-term and tax constraints apply?
@@ -32,7 +33,9 @@ A written answer from legal or the licence reseller covering transferability and
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): M365 runs on one global tenant with licences itemised per entity and user for cost allocation (2026-05-19), so entities draw on central licences operationally. Whether that is permitted under the enterprise terms, and resale or transfer rights per vendor, remain unconfirmed; no legal or reseller answer is recorded.
+
+Evidence: [[single-global-m365-tenant]], [[m365-monthly-trial-then-annual]]
 
 ## Sources
 

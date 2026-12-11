@@ -3,13 +3,14 @@ type: question
 title: Can Fireflies speaker labels be corrected so that contributions from the Dubai o
 slug: can-fireflies-speaker-labels-be-corrected-so-that-contributions-from-the
 created: 2026-09-21
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-21T08:20:19.681671+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
 related: [fireflies]
+updated: 2026-11-26
 ---
 
 # Can Fireflies speaker labels be corrected so that contributions from the Dubai office are attributed to individual speakers rather than collapsed into the jdg-cr03 room account?
@@ -32,7 +33,9 @@ Either per-speaker audio capture for the Dubai room or a documented post-recordi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Not after the fact. A room-account recording cannot be split back into individuals, so this session's Dubai-room contributions stay unattributed. Going forward, the 2026-10-19 decision is to stop recording on the jdg-cr03 room account, record from personal devices and tag every speaker in Fireflies. The lesson notes the room accounts had been wrongly created as person pages.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-corrupt-people-identity]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 
