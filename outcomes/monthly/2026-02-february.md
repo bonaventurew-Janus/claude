@@ -3,7 +3,7 @@ type: pulse
 title: "February 2026 — Office of CEO"
 slug: 2026-02-february
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-11
 period: 2026-02
 period_start: 2026-02-01
 period_end: 2026-02-28
@@ -15,7 +15,7 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 24
-decisions_count: 11
+decisions_count: 30
 meetings_count: 6
 meeting_hours: 3.5
 outputs_count: 1
@@ -25,22 +25,22 @@ generated_by: janus-brain
 # February 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **6** meetings (3.5 h) · **11** decisions (6 with no recorded decider) · **1** outputs · **24** highlights across 4 weekly report(s)
+> **6** meetings (3.5 h) · **30** decisions (11 with no recorded decider) · **1** outputs · **24** highlights across 4 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 2 Feb – 8 Feb | 1 | 3 | 0 | [[2026-02-02 - Week 6\|Week 6]] |
-| 9 Feb – 15 Feb | 1 | 0 | 0 | [[2026-02-09 - Week 7\|Week 7]] |
-| 16 Feb – 22 Feb | 3 | 5 | 0 | [[2026-02-16 - Week 8\|Week 8]] |
-| 23 Feb – 1 Mar | 1 | 3 | 1 | [[2026-02-23 - Week 9\|Week 9]] |
+| 2 Feb – 8 Feb | 1 | 6 | 0 | [[2026-02-02 - Week 6\|Week 6]] |
+| 9 Feb – 15 Feb | 1 | 2 | 0 | [[2026-02-09 - Week 7\|Week 7]] |
+| 16 Feb – 22 Feb | 3 | 17 | 0 | [[2026-02-16 - Week 8\|Week 8]] |
+| 23 Feb – 1 Mar | 1 | 5 | 1 | [[2026-02-23 - Week 9\|Week 9]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 6 (3.5 h) | 5 | 1 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 6 (3.5 h) | 16 | 1 |
 | [[joyce-woo\|Joyce Woo]] | 2 | 2 (1.7 h) | 0 | 0 |
 
 ## Highlights

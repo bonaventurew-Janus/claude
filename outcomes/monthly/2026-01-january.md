@@ -3,7 +3,7 @@ type: pulse
 title: "January 2026 — Office of CEO"
 slug: 2026-01-january
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-11
 period: 2026-01
 period_start: 2026-01-01
 period_end: 2026-01-31
@@ -15,7 +15,7 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 11
-decisions_count: 13
+decisions_count: 14
 meetings_count: 9
 meeting_hours: 11.2
 outputs_count: 6
@@ -25,7 +25,7 @@ generated_by: janus-brain
 # January 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **9** meetings (11.2 h) · **13** decisions (4 with no recorded decider) · **6** outputs · **11** highlights across 3 weekly report(s)
+> **9** meetings (11.2 h) · **14** decisions (5 with no recorded decider) · **6** outputs · **11** highlights across 3 weekly report(s)
 
 ## Week by week
 
@@ -33,7 +33,7 @@ generated_by: janus-brain
 | --- | --- | --- | --- | --- |
 | 29 Dec – 4 Jan | 2 | 0 | 0 | [[2025-12-29 - Week 1\|Week 1]] |
 | 5 Jan – 11 Jan | 6 | 13 | 6 | [[2026-01-05 - Week 2\|Week 2]] |
-| 26 Jan – 1 Feb | 1 | 0 | 0 | [[2026-01-26 - Week 5\|Week 5]] |
+| 26 Jan – 1 Feb | 1 | 1 | 0 | [[2026-01-26 - Week 5\|Week 5]] |
 
 ## By person
 
