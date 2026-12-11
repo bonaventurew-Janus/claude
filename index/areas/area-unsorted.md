@@ -2,7 +2,7 @@
 type: index
 title: "Unsorted"
 slug: area-unsorted
-created: 2026-12-10
+created: 2026-12-11
 generated_by: janus-brain
 ---
 
@@ -48,7 +48,6 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-bim-model-engine|Bim Model Engine]] (project) — 10 meetings
 - [[index/topics/topic-iso-compliance|Iso Compliance]] (project) — 3 decisions · 7 meetings — newest decision: Hire ISO lead for process documentation and standardization pilot (2026-06-16)
 - [[index/topics/topic-keppel-south-central|Keppel South Central]] (project) — 1 decision · 5 questions · 4 meetings — newest decision: Use Keppel South Central as the pilot for an outcome-based commercial model (2026-06-25)
-- [[index/topics/topic-singapore-launch|Singapore Launch]] (project) — 2 decisions · 1 question · 6 meetings · 1 outcomes — newest decision: Issue Steve Gray an offer with a start around 1 August (2026-07-21)
 - [[index/topics/topic-singapore-market-launch|Singapore Market Launch]] (project) — 5 decisions · 4 meetings · 1 outcomes — newest decision: Make Singapore the first flagship market (2026-05-05)
 - [[index/topics/topic-ai-native-infrastructure|Ai Native Infrastructure]] (project) — 1 decision · 1 question · 7 meetings — newest decision: Create a dedicated senior head of infrastructure in the technology C-suite (2026-04-07)
 - [[index/topics/topic-aws-migration|Aws Migration]] (project) — 9 meetings
@@ -58,6 +57,7 @@ To place a subject in an area, list it under that area's heading in `config/inde
 - [[index/topics/topic-keppel-singapore-poc|Keppel Singapore Poc]] (project) — 8 meetings · 1 lesson
 - [[index/topics/topic-keppel-urban-solutions|Keppel Urban Solutions]] (project) — 1 decision · 1 question · 7 meetings — newest decision: Sell Keppel an embedded outcome service, not a vendor product (2026-08-24)
 - [[index/topics/topic-manchester-asset|Manchester Asset]] (project) — 2 decisions · 2 questions · 4 meetings · 1 outcomes — newest decision: Request Manchester asset data from Round Hill via a structured questionnaire (2026-04-08)
+- [[index/topics/topic-singapore-launch|Singapore Launch]] (project) — 2 decisions · 1 question · 6 meetings — newest decision: Issue Steve Gray an offer with a start around 1 August (2026-07-21)
 - [[index/topics/topic-fairfax-proposal|Fairfax Proposal]] (project) — 1 question · 7 meetings
 - [[index/topics/topic-iso-programme|Iso Programme]] (project) — 1 decision · 1 question · 5 meetings · 1 brief — newest decision: Hire ISO lead for process documentation and standardization pilot (2026-06-16)
 - [[index/topics/topic-malaysia-market-entry|Malaysia Market Entry]] (project) — 7 meetings · 1 lesson
