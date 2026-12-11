@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-10T13:16:00Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-11T08:22:57Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-513 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+513 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (163; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (163; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Claude is signed out on the laptop
 
-3 time(s), 0 fixed by the machine; 2026-12-10T04:29 to 2026-12-10T13:04 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-10T13:04 to 2026-12-11T08:10 UTC.
 
 What the machine logged:
 
@@ -94,7 +94,7 @@ What the machine logged:
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -103,7 +103,7 @@ Pages (2; the first 2 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-133 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+133 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (114; the first 60 shown):
 
@@ -170,7 +170,7 @@ Pages (114; the first 60 shown):
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-45 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+45 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (36; the first 45 shown):
 
@@ -222,7 +222,7 @@ Pages (36; the first 45 shown):
 
 ### Pages cite a meeting that does not exist
 
-30 time(s), 0 fixed by the machine; 2026-12-10T04:54 to 2026-12-10T13:15 UTC.
+20 time(s), 0 fixed by the machine; 2026-12-10T13:15 to 2026-12-11T08:22 UTC.
 
 What the machine logged:
 
@@ -233,7 +233,7 @@ What the machine logged:
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-21 time(s), 0 fixed by the machine; 2026-12-10T04:34 to 2026-12-10T13:06 UTC.
+14 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
 
 What the machine logged:
 
@@ -243,33 +243,9 @@ What the machine logged:
 - meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
 - meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
 
-### Meetings skipped
-
-18 time(s), 0 fixed by the machine; 2026-12-10T04:34 to 2026-12-10T13:06 UTC.
-
-What the machine logged:
-
-- meeting skipped: 2026-05-08-<person> (Fireflies transcript has no speakers and no sentences (empty transcript) — nothi) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-04-re-1533475-h-b-<person> (Email thread with no spoken content and transcript unavailable from Fireflies MC) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-08-25-aug-25-03-09-pm-01m0vw1jtrtc8x9dmdwje1svnh (duplicate recording of 2026-08-25-<person> (same 2) — manifest=<file>.json; meeting_file=<<person>:.state>'I'll send you another deck just to let you have a little bit more on the case study side' and 'Let's meet later when I'm back'; existing note fireflies_id 01M0RYT03JN6XYWJ30NZ0QRDZ6 captured 25 min vs this bot's partial <
-- meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
-- meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
-
-### A meeting was held for the next sync
-
-15 time(s), 0 fixed by the machine; 2026-12-10T04:29 to 2026-12-10T13:04 UTC.
-
-What the machine logged:
-
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M91PB79JAC8SD0MJHERY9PN3 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M95KHK4K77XARBJ3GMPJDT20 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9A4MG2X5RA9N7Z0TJQ9X2GA transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M985V7VHSC90FHNRMX9YDFAD transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M97SSSEW841GSTDXJZS9HVZ2 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-
 ### Pages with no properties block [lint: frontmatter_present]
 
-13 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+13 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (13; the first 13 shown):
 
@@ -287,9 +263,21 @@ Pages (13; the first 13 shown):
 - `outputs/meeting-brief-2026-12-08.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-09.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 
+### Meetings skipped
+
+12 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
+
+What the machine logged:
+
+- meeting skipped: 2026-05-08-<person> (Fireflies transcript has no speakers and no sentences (empty transcript) — nothi) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-04-re-1533475-h-b-<person> (Email thread with no spoken content and transcript unavailable from Fireflies MC) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-08-25-aug-25-03-09-pm-01m0vw1jtrtc8x9dmdwje1svnh (duplicate recording of 2026-08-25-<person> (same 2) — manifest=<file>.json; meeting_file=<<person>:.state>'I'll send you another deck just to let you have a little bit more on the case study side' and 'Let's meet later when I'm back'; existing note fireflies_id 01M0RYT03JN6XYWJ30NZ0QRDZ6 captured 25 min vs this bot's partial <
+- meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
+- meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
+
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-10 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+10 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (10; the first 10 shown):
 
@@ -304,72 +292,21 @@ Pages (10; the first 10 shown):
 - `decisions/prime-radiant-cloud-hosted-master-copy.md`: Frontmatter source references missing meeting slug: 2026-08-31-company-townhall-apac-uk-pipeline-hiring
 - `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
 
-### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
+### A meeting was held for the next sync
 
-4 time(s), 0 fixed by the machine; 2026-12-10T04:10 to 2026-12-10T13:00 UTC.
-
-What the machine logged:
-
-- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
-
-### A sync ran without Claude
-
-3 time(s), 0 fixed by the machine; 2026-12-10T04:33 to 2026-12-10T13:06 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-10T13:04 UTC.
 
 What the machine logged:
 
-- degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=1). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
-
-### Obsidian Git pulls with Merge instead of Rebase
-
-3 time(s), 0 fixed by the machine; 2026-12-10T04:33 to 2026-12-10T13:06 UTC.
-
-What the machine logged:
-
-- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
-
-### Two pages may be one meeting recorded twice
-
-3 time(s), 0 fixed by the machine; 2026-12-10T04:35 to 2026-12-10T13:07 UTC.
-
-What the machine logged:
-
-- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
-
-### Meeting pages credit the wrong person
-
-3 time(s), 0 fixed by the machine; 2026-12-10T04:45 to 2026-12-10T13:09 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
-
-### Weekly report written without its AI part: Claude signed out
-
-3 time(s), 0 fixed by the machine; 2026-12-10T04:52 to 2026-12-10T13:14 UTC.
-
-What the machine logged:
-
-- 2026-W49 report has no AI part
-
-### Content was held back from publishing
-
-3 time(s), 0 fixed by the machine; 2026-12-10T04:54 to 2026-12-10T13:15 UTC.
-
-What the machine logged:
-
-- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 1 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
-- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 2 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
-- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 3 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
-
-Pages (2):
-
-- `decisions/internal-tool-handover-is-a-one-page-install-guide.md`
-- `decisions/selective-ingest-for-large-external-corpora.md`
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9F69GSWGEM1C0WFF547K7A5 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M91PB79JAC8SD0MJHERY9PN3 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M95KHK4K77XARBJ3GMPJDT20 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9A4MG2X5RA9N7Z0TJQ9X2GA transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
+- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M985V7VHSC90FHNRMX9YDFAD transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -377,34 +314,79 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
-### A maintenance step failed
+### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-10T04:51 to 2026-12-10T04:51 UTC.
-
-What the machine logged:
-
-- deterministic maintenance pass completed with 1 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=124; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> 
-- deterministic maintenance pass had failing step(s) — See <path-class:external>
-
-### The sync schedule had stopped and the watchdog restarted it
-
-1 time(s), 0 fixed by the machine; 2026-12-10T04:25 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-10T13:00 to 2026-12-11T08:00 UTC.
 
 What the machine logged:
 
-- watchdog <person> a dead sync scheduler — last-status was stale (>=21h); re-enabled + started JanusBrainSync; Task Scheduler confirms the fire launched.
+- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
 
-### The same meeting was recorded twice
+### A sync ran without Claude
 
-1 time(s), 0 fixed by the machine; 2026-12-10T04:35 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
 
 What the machine logged:
 
-- collapsed 1 duplicate meeting(s) sharing fireflies_id into 2026-08-05-<person> — fireflies_id=01KZ34VCQZR56VQ88VGB0PC9VW, 01KZ891WTR9W3ADYN232DM50KB; kept 2026-08-05-<person> (merge target: lists 01KZ891WTR9W3ADYN232DM50KB in alternate_fireflies_ids); merged 5 unique item(s) from + retired 2026-08-05-<person> (restorable: _retire.py restore). Likely a <person> race, a <person> parse, or the parser
+- degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=1). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
+
+### Obsidian Git pulls with Merge instead of Rebase
+
+2 time(s), 0 fixed by the machine; 2026-12-10T13:06 to 2026-12-11T08:13 UTC.
+
+What the machine logged:
+
+- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Two pages may be one meeting recorded twice
+
+2 time(s), 0 fixed by the machine; 2026-12-10T13:07 to 2026-12-11T08:14 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
+
+### Meeting pages credit the wrong person
+
+2 time(s), 0 fixed by the machine; 2026-12-10T13:09 to 2026-12-11T08:15 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
+### Weekly report written without its AI part: Claude signed out
+
+2 time(s), 0 fixed by the machine; 2026-12-10T13:14 to 2026-12-11T08:20 UTC.
+
+What the machine logged:
+
+- 2026-W49 report has no AI part
+
+### Content was held back from publishing
+
+2 time(s), 0 fixed by the machine; 2026-12-10T13:15 to 2026-12-11T08:22 UTC.
+
+What the machine logged:
+
+- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 3 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
+- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 4 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
+
+Pages (2):
+
+- `decisions/internal-tool-handover-is-a-one-page-install-guide.md`
+- `decisions/selective-ingest-for-large-external-corpora.md`
+
+### Meeting transcripts could not be fetched ahead of the sync
+
+1 time(s), 0 fixed by the machine; 2026-12-11T08:10 UTC.
+
+What the machine logged:
+
+- Headless Fireflies REST <person> failed — See <path-class:external>
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -412,7 +394,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -424,7 +406,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-10T13:15 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-11T08:22 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -438,7 +420,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-4 time(s), 4 fixed by the machine; 2026-12-10T04:10 to 2026-12-10T13:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-10T13:00 to 2026-12-11T08:00 UTC.
 
 What the machine logged:
 
