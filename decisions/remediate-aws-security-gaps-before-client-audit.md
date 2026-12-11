@@ -6,7 +6,7 @@ created: 2026-07-21
 updated: 2026-07-21
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
+owner: jono-austin
 decided_by: bonaventure-wong
 sources: [2026-07-21-cto-update-aws-security-and-cost-review]
 related: []
@@ -30,7 +30,7 @@ Bonaventure's first instinct was that the estate would be reviewed anyway once t
 
 ## When
 
-2026-07-21 · meeting [[2026-07-21-cto-update-aws-security-and-cost-review]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-07-21 · meeting [[2026-07-21-cto-update-aws-security-and-cost-review]] · decided by [[bonaventure-wong]] · owned by [[jono-austin|Jon Austin]]
 
 ## Implications
 

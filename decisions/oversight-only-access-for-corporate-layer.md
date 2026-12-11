@@ -6,7 +6,7 @@ created: 2026-07-10
 updated: 2026-07-10
 departments: [office-of-ceo]
 status: resolved
-owner: john-austin
+owner: jono-austin
 decided_by: bonaventure-wong
 sources: [2026-07-10-steve-gray-role-platform-strategy-equity]
 related: []
@@ -30,7 +30,7 @@ There was a live argument about whether a corporate viewer has the right to look
 
 ## When
 
-2026-07-10 · meeting [[2026-07-10-steve-gray-role-platform-strategy-equity]] · decided by [[bonaventure-wong]] · owned by [[john-austin]]
+2026-07-10 · meeting [[2026-07-10-steve-gray-role-platform-strategy-equity]] · decided by [[bonaventure-wong]] · owned by [[jono-austin|John Austin]]
 
 ## Implications
 

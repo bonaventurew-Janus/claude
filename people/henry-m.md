@@ -27,7 +27,7 @@ profile_inputs_sha: 936a78630554155c
 Platform reliability engineer at Janus Digital, introduced as a new joiner at the 13 Jul 2026 townhalls. He owns AWS resources and platform stability and works day to day with Rosa Wu. As of 4 Nov 2026 he is on the agreed pathway to rebuild the Persagy platform from source under the janusd.com entity.
 
 - **Role:** Platform reliability engineer · Janus Digital — platform engineering / infrastructure
-- **Relationship to Janus Digital:** Employee — Platform engineering, working under [[jon-austin]]; joined around July 2026, previously at Janus's China-based sister company
+- **Relationship to Janus Digital:** Employee — Platform engineering, working under [[jono-austin|Jon Austin]]; joined around July 2026, previously at Janus's China-based sister company
 - **Relevance:** High — Owns AWS resources and platform stability, and built much of the Persagy-side DevOps and build pipeline now central to the rebuild-from-source effort.
 - **Works on:** [[aws]] (AWS resources, reliability and cost); [[persagy]] (build pipeline; rebuild from source)
 - **Latest interactions:**

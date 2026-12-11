@@ -35,7 +35,7 @@ Legal counsel being onboarded to Janus Digital as of 11 Aug 2026, engaged on a c
   - 2026-07-10 · [[2026-07-10-finance-budget-entity-structure-review|Finance Budget and Entity Structure Review]] — his General Counsel role (full-time or part-time) was left unresolved; Bonaventure to meet him
 - **Open threads:**
   - NDA and legal workstream waiting on a named legal owner; NDA review still to be assigned (as of 10 Jul 2026) ([[2026-07-10-finance-budget-entity-structure-review]])
-  - Draft the legal and commercial framework for the JLL/Keppel partner-delivery arrangement, together with [[jon-austin]]
+  - Draft the legal and commercial framework for the JLL/Keppel partner-delivery arrangement, together with [[jono-austin|Jon Austin]]
   - Open Mubadala as a client account, starting with an NDA
 
 _As of 2026-11-26, from 3 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._

@@ -6,8 +6,8 @@ created: 2026-09-01
 updated: 2026-09-01
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
-decided_by: jon-austin
+owner: jono-austin
+decided_by: jono-austin
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 audience: department
@@ -30,7 +30,7 @@ Jon argued the coupling between BIM and the existing products is loose, so a lig
 
 ## When
 
-2026-09-01 · meeting [[2026-09-01-cto-update-singapore-poc-bim-strategy]] · decided by [[jon-austin]]
+2026-09-01 · meeting [[2026-09-01-cto-update-singapore-poc-bim-strategy]] · decided by [[jono-austin|Jon Austin]]
 
 ## Implications
 

@@ -7,7 +7,7 @@ status: open
 audience: department
 captured_at: "2026-09-14T13:45:45.747352+00:00"
 captured_by: bonaventure-wong
-raised_by: jon-austin
+raised_by: jono-austin
 sources: [2026-08-04-cto-update-data-sovereignty-engineering-insourcing]
 related: []
 ---

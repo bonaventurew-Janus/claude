@@ -25,7 +25,7 @@ Separate Janus's engineering and platform delivery from its offshore development
 
 - no-on-prem-or-single-tenant-offering — Janus drops single-tenant and on-premise deployment as an offering; the underlying driver (Keppel's Urban Solutions CEO) turned out to be data sovereignty, not infrastructure ownership, so the platform stays multi-tenant with the model held centrally.
 - phased-separation-from-offshore-dev-partner — Janus is already legally and financially disconnected from the offshore partner; ownership migrates now, with development staying offshore short-term behind a [[pj-group]] clean room for audit readiness.
-- tech-org-layering-infrastructure-platform-model — The technology org is structured in three layers: infrastructure (owned by [[jon-austin]]), platform (incoming [[steve-grey]]), then model and apps.
+- tech-org-layering-infrastructure-platform-model — The technology org is structured in three layers: infrastructure (owned by [[jono-austin|Jon Austin]]), platform (incoming [[steve-grey]]), then model and apps.
 - hold-headcount-flat-during-in-housing — Headcount and development cost are held flat through the transition until the end-state team shape is defined.
 - resequence-in-housing-plan-into-increments — [[rosa-wu]]'s six-phase transition plan is re-sequenced into smaller increments, shortening delivery cycles from four-to-six weeks toward roughly two weeks.
 

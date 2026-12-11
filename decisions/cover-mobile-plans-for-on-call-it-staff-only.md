@@ -6,10 +6,10 @@ created: 2026-10-28
 updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
-owner: jon-austin
+owner: jono-austin
 decided_by: bonaventure-wong
 sources: [2026-10-28-cto-update-prime-radiant-cloud-it-spend]
-related: [jon-austin, bonaventure-wong]
+related: [jono-austin, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,7 @@ The IT engineers use their personal phones to respond out of hours, so the subsc
 
 ## When
 
-2026-10-28 · meeting [[2026-10-28-cto-update-prime-radiant-cloud-it-spend]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-10-28 · meeting [[2026-10-28-cto-update-prime-radiant-cloud-it-spend]] · decided by [[bonaventure-wong]] · owned by [[jono-austin|Jon Austin]]
 
 ## Implications
 
