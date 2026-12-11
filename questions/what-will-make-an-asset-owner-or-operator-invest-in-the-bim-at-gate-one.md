@@ -3,6 +3,7 @@ type: question
 title: "What will make an asset owner or operator invest in the BIM at gate one, before"
 slug: what-will-make-an-asset-owner-or-operator-invest-in-the-bim-at-gate-one
 created: 2026-09-08
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-11T09:06:26.906822+00:00"
@@ -32,7 +33,9 @@ A phase-one value proposition with evidence - a decision on standalone BIM prici
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Direction set, without buyer evidence yet. BIM is to be a standalone, exportable offering (2026-09-01, 2026-09-28) and unbundled from operating pricing, so each stage is priced, with country CEOs free to discount (2026-09-14). The pitch is a 'live BIM' that bridges into operations (2026-09-08). The design platform goes free in year one to large firms in the network in exchange for feedback, and the architect application is indicatively about USD 1,000 per seat (2026-09-21). Still missing: standalone BIM pricing for asset owners and evidence of which differentiator a buyer will fund.
+
+Evidence: [[productise-bim-as-standalone-offering]], [[bim-as-standalone-exportable-offering]], [[unbundle-bim-from-operating-pricing]], [[position-bim-as-live-bim-through-operations]], [[free-first-year-design-platform-access]], [[architect-application-as-b2b-professional-product]]
 
 ## Sources
 

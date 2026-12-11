@@ -3,7 +3,8 @@ type: question
 title: "Should Janus retain a copy of client data for future model and commercial use, o"
 slug: should-janus-retain-a-copy-of-client-data-for-future-model-and-commercia
 created: 2026-07-15
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:27:59.115772+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A written data-ownership and retention policy position, reviewed against per-mar
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No. Clients keep full ownership of their data, and Janus's stickiness comes from its tooling rather than from holding data. Janus's client-data standard commits to provable non-training on client data under bank-grade vault controls. Customer data also stays in-country.
+
+Evidence: [[lock-in-through-tools-not-data-ownership]], [[bank-grade-vault-standard-for-client-context]], [[in-country-data-and-model-localisation-posture]]
 
 ## Sources
 

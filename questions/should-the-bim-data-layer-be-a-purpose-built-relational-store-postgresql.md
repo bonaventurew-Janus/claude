@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: steve-gray
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
 related: [postgresql, prime-radiant, test-prime-radiant-before-building-a-bim-database, ai-retrieval-needs-a-relational-accelerator-at-scale]
-updated: 2026-11-09
+updated: 2026-11-26
 ---
 # Should the BIM data layer be a purpose-built relational store (PostgreSQL with PostGIS and TimescaleDB), or can Prime Radiant's linked knowledge graph carry the relationships on its own?
 
@@ -32,7 +32,9 @@ A technical recommendation from Michael Bruck and John Austin plus a measured tr
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): On 2026-09-15 Janus decided to test whether Prime Radiant's existing linking can carry the BIM relationship graph first, and to design a dedicated relational store only if that test fails. The test result has not been recorded. The BIM front end was given until end of November.
+
+Evidence: [[test-prime-radiant-before-building-a-bim-database]], [[bim-build-end-of-november-gate]]
 
 ## Sources
 

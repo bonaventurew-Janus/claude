@@ -3,6 +3,7 @@ type: question
 title: Where is the boundary between the CRM as an interaction log and the Prime Radian
 slug: where-is-the-boundary-between-the-crm-as-an-interaction-log-and-the-prim
 created: 2026-07-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
@@ -33,7 +34,9 @@ A short architecture decision naming which system owns pre-sales interactions, w
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The split by content type is set: context, rationale, findings and open questions stay in Prime Radiant and are not copied into the CRM or Monday.com, which hold facts and task state only (2026-07-27). The CRM is the single source of truth for client data (2026-06-24), and CRM licence expansion is frozen until automatic capture proves value (2026-08-24). Still missing: which system owns pre-sales and which owns delivery, and what crosses when a prospect converts.
+
+Evidence: [[prime-radiant-canonical-store-of-reasoning]], [[crm-as-single-source-of-truth-for-client-data]], [[prime-radiant-and-monday-system-of-record-split]], [[no-new-crm-licences-until-capture-proves-value]]
 
 ## Sources
 

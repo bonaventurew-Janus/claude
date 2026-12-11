@@ -3,7 +3,8 @@ type: question
 title: "Should the Dubai meeting rooms keep their own Fireflies and Google accounts, or"
 slug: should-the-dubai-meeting-rooms-keep-their-own-fireflies-and-google-accou
 created: 2026-07-20
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-26T08:28:00.839321+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ An IT decision recorded as policy, specifying which account records room meeting
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: No, at least for recording. On 2026-10-19 Janus decided meetings should be recorded from personal devices rather than the Dubai room account, with every speaker tagged in Fireflies afterwards. A room account collapses all speakers into one identity.
+
+Evidence: [[stop-recording-meetings-on-the-room-account]], [[room-account-recordings-collapse-speaker-identity]]
 
 ## Sources
 

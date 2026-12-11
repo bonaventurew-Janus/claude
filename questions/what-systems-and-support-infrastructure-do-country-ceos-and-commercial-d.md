@@ -3,6 +3,7 @@ type: question
 title: What systems and support infrastructure do country CEOs and commercial directors
 slug: what-systems-and-support-infrastructure-do-country-ceos-and-commercial-d
 created: 2026-06-10
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:46:10.103064+00:00"
@@ -32,7 +33,9 @@ A defined support-systems scope (CRM, calendar, booking, expenses) with an owner
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Several company-wide systems have been chosen, though not as a defined country-CEO support scope. The CRM is the single source of truth for client data (2026-06-24). Every employee gets a Monday.com seat wired into Prime Radiant for tasks (2026-07-20). Prime Radiant holds reasoning, while CRM and Monday hold facts and task state (2026-07-27). An AI virtual COO replaces a human COO hire (2026-07-27). Entity finance runs through Airwallex and Xero with intercompany invoicing. Still missing: a defined scope for calendar, booking and expenses support, with an owner per item and a build-or-buy decision.
+
+Evidence: [[crm-as-single-source-of-truth-for-client-data]], [[monday-com-seat-for-every-employee]], [[prime-radiant-canonical-store-of-reasoning]], [[virtual-coo-instead-of-hiring-a-human-coo]], [[global-pays-all-with-monthly-intercompany-invoicing]]
 
 ## Sources
 

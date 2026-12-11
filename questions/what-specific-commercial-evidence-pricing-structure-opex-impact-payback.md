@@ -3,6 +3,7 @@ type: question
 title: "What specific commercial evidence — pricing structure, opex impact, payback peri"
 slug: what-specific-commercial-evidence-pricing-structure-opex-impact-payback
 created: 2026-10-02
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T01:45:13.009128+00:00"
@@ -32,7 +33,9 @@ A written commercial use case template with pricing mechanics, a measurement bas
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The engagement has advanced, but no commercial use-case template has been validated. On 2026-11-18 Long Harbour agreed in principle to a Janus-funded POC across three contrasting buildings. Price is the open issue: the 12,000-a-month one-building base looks large against UK assets spending about 200,000 a year on utilities. Janus argued that value also comes from labour, engineering and reporting, and that per-building price falls with portfolio size. The 70/30 share covers operating savings only, not exit uplift (2026-10-07). Open points recorded on the project: whether the platform is net NOI-accretive after fees, and how long the POC would take.
+
+Evidence: [[long-harbour-uk-poc]], [[long-harbour-poc-three-varied-buildings]], [[savings-share-applies-to-operating-savings-not-exit-uplift]]
 
 ## Sources
 

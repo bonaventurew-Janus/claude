@@ -3,7 +3,8 @@ type: question
 title: "Should the accounting stack move onto Xero with a connected bank feed, or stay o"
 slug: should-the-accounting-stack-move-onto-xero-with-a-connected-bank-feed-or
 created: 2025-11-25
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-15T13:35:46.005861+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A 2026-06-09-finance-payroll-budget-control-cayman-treasury stack decision recor
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Xero, with Airwallex feeding it. Janus kept Xero as its accounting system of record because Airwallex expense and reimbursement data syncs into it automatically. Each legal entity has its own Xero organisation under one parent login, and the August 2026 finance review reaffirmed staying on Xero.
+
+Evidence: [[stay-on-xero]], [[stay-on-xero-for-airwallex-compatibility]], [[one-xero-organisation-per-legal-entity]], [[airwallex-xero-multi-entity-accounting]]
 
 ## Sources
 

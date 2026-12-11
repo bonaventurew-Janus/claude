@@ -3,6 +3,7 @@ type: question
 title: What mechanism will grant departments access to the shared centralised knowledge
 slug: what-mechanism-will-grant-departments-access-to-the-shared-centralised-k
 created: 2026-07-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-17T10:44:11.370530+00:00"
@@ -32,7 +33,9 @@ An architecture decision record naming the access-control mechanism, the provisi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The architecture direction is set: every vault runs in the cloud with GitHub as the canonical record, synced down to local machines (2026-07-06); the tech-stack knowledge goes in a centralised vault departments subscribe to on top of their own (2026-07-06); and Prime Radiant is to move off laptops onto AWS (2026-10-19). The specific access-control and provisioning mechanism for department subscription is still listed as open on the department-federation project.
+
+Evidence: [[github-canonical-with-cloud-and-local-vaults]], [[centralised-shared-knowledge-vault-for-tech-stack]], [[move-prime-radiant-off-laptops-to-aws]], [[department-federation]]
 
 ## Sources
 

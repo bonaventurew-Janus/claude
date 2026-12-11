@@ -3,7 +3,8 @@ type: question
 title: "Should Janus hold and secure client property data itself, effectively becoming a"
 slug: should-janus-hold-and-secure-client-property-data-itself-effectively-bec
 created: 2026-06-15
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-10-05T01:46:11.071943+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A decision record on data custody and monetisation naming whether Janus stores c
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: Yes, as custodian rather than owner. Janus will handle client context and IP to a bank-grade vault standard (audited access, provable non-training on client data) and uses that posture as the reason clients choose Janus as custodian. Clients keep full ownership of their data, and lock-in comes from Janus tooling rather than holding the data. Any external Prime Radiant offering follows the client's own data classification.
+
+Evidence: [[bank-grade-vault-standard-for-client-context]], [[lock-in-through-tools-not-data-ownership]], [[align-external-offering-with-customer-data-classification]]
 
 ## Sources
 

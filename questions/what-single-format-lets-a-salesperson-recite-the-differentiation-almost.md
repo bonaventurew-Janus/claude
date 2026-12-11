@@ -3,7 +3,8 @@ type: question
 title: What single format lets a salesperson recite the differentiation almost verbatim
 slug: what-single-format-lets-a-salesperson-recite-the-differentiation-almost
 created: 2026-09-11
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-11T13:37:06.773131+00:00"
 captured_by: bonaventure-wong
@@ -32,7 +33,9 @@ A chosen format demonstrated on a real competitor example, reviewed by Bonaventu
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: A positioning graph in the style of a Gartner magic quadrant, with agentic AI as the headline axis and Janus in the top corner, instead of a comparison table or feature grid that would level Janus with the vendors it sits above (2026-09-11). It is built on six fixed criteria: physics-based model, BIM usage and deployment speed, cross-equipment data correlation, vendor agnosticism, outcome-based commercial model, and autonomous execution. A worked competitor example was produced in the Fifth Dimension brief (2026-09-24).
+
+Evidence: [[present-differentiation-as-positioning-graph]], [[reject-platform-style-competitor-feature-grid]], [[six-differentiation-criteria-for-competitive-analysis]], [[fifth-dimension-competitive-analysis]]
 
 ## Sources
 

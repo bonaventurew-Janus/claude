@@ -3,6 +3,7 @@ type: question
 title: "Should Janus charge clients per feature used, or take a share of the client's management fees based on measured efficiency and margin gains?"
 slug: should-janus-charge-clients-per-feature-used-or-take-a-share-of-the-clie
 created: 2026-01-06
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T08:25:51.624360+00:00"
@@ -32,7 +33,9 @@ A pricing decision supported by financial models built with the incoming CFO, co
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Later decisions moved away from per-feature charging towards an outcome-based share of measured savings (a cost-recovery fee plus roughly 30% of the savings delta), and the first UK POC was offered on a 30%/70% savings split. However, on 2026-11-03 the outcome-based model was parked until value is proven, an April decision favoured a data-volume and latency matrix at the portfolio layer, and no CFO financial model comparing per-feature revenue against a management-fee share has been found. A share of the client's management fees specifically has not been decided.
+
+Evidence: [[outcome-based-delta-pricing]], [[outcome-based-thirty-percent-delta-pricing]], [[usage-matrix-pricing-not-subscription]], [[defer-outcome-based-commercial-model]], [[charge-only-after-first-building-kpis-are-met]], [[janus-funds-the-first-uk-proof-of-concept]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What single noun should Janus own to describe its offering -- operating system,"
 slug: what-single-noun-should-janus-own-to-describe-its-offering-operating-sys
 created: 2026-09-14
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-14T13:45:52.199055+00:00"
@@ -32,7 +33,9 @@ A positioning recommendation from marketing with options, trade-offs and competi
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): As of 2026-09-14 MEOS was retired and the offering is presented as the 'Janus Digital Platform' while the final noun (OS, platform, system or a coined term) is researched by marketing. On the same day the business was defined as three stages: Design, Construct (BIM) and Operate. Lessons advise picking the word the buyer understands and comparing on terms competitors cannot co-opt. No ratified noun is recorded.
+
+Evidence: [[retire-meos-name-for-janus-digital-platform]], [[three-stage-market-positioning]], [[buyer-comprehension-beats-category-buzzwords]], [[compare-on-terms-competitors-cannot-co-opt]]
 
 ## Sources
 

@@ -3,6 +3,7 @@ type: question
 title: "What specific compliance, legal and capitalisation gates must Janus clear for Ke"
 slug: what-specific-compliance-legal-and-capitalisation-gates-must-janus-clear
 created: 2026-06-16
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-10-05T08:59:41.744856+00:00"
@@ -32,7 +33,9 @@ A written list of Keppel's supplier qualification requirements, obtained from th
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No written list of Keppel supplier-qualification gates is recorded. Known points: Janus chose full structural transparency with Keppel on the decoupling from Persegi (2026-06-16). The first contract is positioned to land in the non-material outsourcer classification to avoid full third-party risk assessment (2026-08-04). On 2026-11-16 Keppel confirmed that vendor status carries over from Persegi, so no re-registration is needed, and roles and IP will be set in a service agreement that is now the go/no-go gate. Capitalisation requirements and owner mapping are not recorded.
+
+Evidence: [[keppel-full-decoupling-frank-disclosure]], [[enter-keppel-as-non-material-outsourcer]], [[accept-keppel-three-asks-for-persegi-handover]], [[keppel-service-agreement-gates-transition]], [[structural-transparency-with-listed-company-procurement]]
 
 ## Sources
 

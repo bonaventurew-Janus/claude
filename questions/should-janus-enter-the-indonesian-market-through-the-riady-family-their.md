@@ -3,6 +3,7 @@ type: question
 title: Should Janus enter the Indonesian market through the Riady family - their assets
 slug: should-janus-enter-the-indonesian-market-through-the-riady-family-their
 created: 2026-08-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-08T08:24:52.768147+00:00"
@@ -32,7 +33,9 @@ A market-entry decision with a named structure - partner or investor role, entit
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The standing position (decided 2026-08-12) is to start with OUE in Singapore and prove delivery before entering any Lippo/Riady partnership for Indonesia. An earlier decision had dropped the Riady/Lippo family as Indonesia partner. No later decision commits to Indonesia entry or settles the terms.
+
+Evidence: [[prove-with-oue-before-indonesia-partnership]], [[drop-riady-lippo-as-indonesia-partner]]
 
 ## Sources
 

@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-27-ceo-prime-radiant-hosting-ip-review]
 related: [prime-radiant, who-ultimately-owns-the-knowledge-each-country-s-prime-radiant-produces]
-updated: 2026-11-09
+updated: 2026-11-26
 ---
 # Should Prime Radiant be mirrored and synchronised across every market, or should each country hold only its own knowledge with selective sharing through a master index?
 
@@ -32,7 +32,9 @@ An architecture decision with legal input, specifying the residency model, the c
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Related decisions keep separate departmental instances that share across each other, and keep customer data and models in-country. Prime Radiant is moving to the cloud internally first. No decision settles full per-market mirroring versus federation with a master index.
+
+Evidence: [[federated-departmental-prime-radiant-instances]], [[in-country-data-and-model-localisation-posture]], [[internal-prime-radiant-cloud-before-product]]
 
 ## Sources
 

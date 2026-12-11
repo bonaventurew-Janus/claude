@@ -3,6 +3,7 @@ type: question
 title: "Should Janus take the unsolicited oil-services AI engagement, where the client C"
 slug: should-janus-take-the-unsolicited-oil-services-ai-engagement-where-the-c
 created: 2026-04-01
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T08:27:32.031195+00:00"
@@ -32,7 +33,9 @@ A go/no-go from the UK country company against its own P&L, tested explicitly ag
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): No yes or no was recorded. The governing rule was set instead: new verticals are decided at country level, with global repeatability as the first filter. The October monthly outcomes show outreach to a Malaysian oil and gas group restarting, but no decision to take the oil-services engagement.
+
+Evidence: [[new-vertical-opportunities-decided-at-country-level]]
 
 ## Sources
 

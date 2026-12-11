@@ -3,6 +3,7 @@ type: question
 title: What ticket size will Guan Ong actually commit to the Singapore round?
 slug: what-ticket-size-will-guan-ong-actually-commit-to-the-singapore-round
 created: 2026-09-26
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-26T13:17:01.979767+00:00"
@@ -32,7 +33,9 @@ A confirmed indicative ticket and currency from Guan, ideally captured in a non-
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The ticket has not been confirmed. After the 2026-09-26 catch-up, the indicated floor or ceiling of about one million (currency unstated) was to be structured as a convertible instrument rather than equity (2026-09-28). On 2026-10-26 a written SAFE offer was sent (30% discount plus 1% advisory on the next round) after four weeks of no reply. In November the investor was still silent and one regional-structure re-approach was planned. This assumes the investor in these records (Guang) is Guan Ong; no confirmed amount, currency or term sheet is recorded.
+
+Evidence: [[guang-investment-as-convertible-not-equity]], [[2026-10-26-singapore-update]], [[2026-11-17-finance-cash-flow-fundraising-checkin]]
 
 ## Sources
 

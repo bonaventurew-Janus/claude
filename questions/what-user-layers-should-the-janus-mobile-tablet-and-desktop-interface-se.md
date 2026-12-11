@@ -3,6 +3,7 @@ type: question
 title: "What user layers should the Janus mobile, tablet and desktop interface serve, an"
 slug: what-user-layers-should-the-janus-mobile-tablet-and-desktop-interface-se
 created: 2026-06-25
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-09-27T08:18:00.390080+00:00"
@@ -32,7 +33,9 @@ A platform design brief or product decision enumerating user personas, their lay
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): Partly set. The platform is delivered as an application on desktop and mobile, with web as an optional channel (2026-08-31). Steve Gray owns UI/UX and data presentation as Chief Platform Officer (2026-07-10, 2026-08-10), and the front end follows the dynamically generated demo approach (2026-07-13). For Prime Radiant, access is scoped by persona, for example building manager, asset manager and investor (2026-09-28), and the client interface is to be settled by a CX and persona analysis (2026-11-09). A full persona and layer list with a per-layer delivery mechanism is not recorded.
+
+Evidence: [[application-based-product-not-web-first]], [[steve-gray-owns-ui-ux-and-data-presentation-layer]], [[steve-gray-chief-platform-officer]], [[live-generated-demos-as-platform-front-end-approach]], [[prime-radiant-always-on-cloud-agent]], [[prime-radiant-interface-decided-by-cx-analysis]]
 
 ## Sources
 

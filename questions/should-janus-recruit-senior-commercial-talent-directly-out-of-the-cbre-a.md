@@ -3,6 +3,7 @@ type: question
 title: Should Janus recruit senior commercial talent directly out of the CBRE and JLL teams it is currently in live commercial discussion with?
 slug: should-janus-recruit-senior-commercial-talent-directly-out-of-the-cbre-a
 created: 2026-10-27
+updated: 2026-11-26
 status: open
 audience: department
 captured_at: "2026-11-06T13:22:45.837311+00:00"
@@ -32,7 +33,9 @@ A CEO-level sourcing policy stating which firms are in and out of scope while co
 
 ## Answer
 
-Not answered yet. When a later meeting or decision settles it, janus-brain writes the answer here with its source. You can also answer it yourself and set `status: answered`.
+Partial (2026-11-26): Later hiring decisions did not take this route. The CEO search moved to transformation-consultant profiles outside real estate. The Singapore commercial hire was defined as an experienced asset manager. On 2026-11-19 commercial and country-head hiring was put on hold. No decision on recruiting from CBRE or JLL teams in live discussions has been recorded.
+
+Evidence: [[ceo-search-runs-outside-real-estate-on-transformation-profiles]], [[head-of-commercial-profile-is-an-asset-manager]], [[hold-commercial-and-country-head-hire]]
 
 ## Sources
 
