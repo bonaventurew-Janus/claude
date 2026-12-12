@@ -202,7 +202,7 @@ Enterprise Applications and Collaboration Platforms
 
 - Own and manage the enterprise application portfolio: Google Workspace,
 
-  Slack, ERP, HRIS, CRM, 2026-06-09-finance systems, and productivity tools
+  Slack, ERP, HRIS, CRM, 2026-06-09-finance-payroll-budget-control-cayman-treasury systems, and productivity tools
 
 
 
@@ -234,7 +234,7 @@ Enterprise Applications and Collaboration Platforms
 
 
 
-- Oversee ERP system (NetSuite, SAP, or equivalent) supporting 2026-06-09-finance,
+- Oversee ERP system (NetSuite, SAP, or equivalent) supporting 2026-06-09-finance-payroll-budget-control-cayman-treasury,
 
   procurement, and operations
 
@@ -1028,6 +1028,6 @@ for operational excellence and enabling global teams through technology.
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-it-administration-jd.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

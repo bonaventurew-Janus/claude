@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: [white-label-as-primary-product-strategy]
+related: [white-label-as-primary-product-strategy, wanda]
 confidence: high
 ---
 

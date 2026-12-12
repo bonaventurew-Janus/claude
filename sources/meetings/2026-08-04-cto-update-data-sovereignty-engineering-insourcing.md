@@ -29,7 +29,7 @@ child_meetings: [2026-08-18-cto-update]
 # CTO Update: Data Sovereignty and Engineering Insourcing
 
 **Date:** 2026-08-04
-**Attendees:** [[bonaventurew]], [[jona]], [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventurew]], [[jona]], [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 181 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KYM3GT0Q8KXJJBC5YBNMCX4J)
 
@@ -48,7 +48,7 @@ Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threa
 
 ## Action items
 
-- [ ] @jon-austin Finish edit of data sovereignty paper and share with Bonaventure
+- [ ] @jono-austin Finish edit of data sovereignty paper and share with Bonaventure
   - Why: The sovereignty paper is the guardrail document for market entry and client deployment; Bonaventure called it a key point to have before entering a market and getting that market funded.
   - Definition of done: Edited paper shared with Bonaventure, covering sovereignty location, single vs multi-tenant, cross-border resilience and the per-country onshore / cross-region / centralised matrix.
   - Depends / related: Depends on Jon's synthesis of prior CTO updates; downstream legal validation of the country matrix is still unscheduled.
@@ -57,7 +57,7 @@ Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threa
   - Related existing tasks: Data sovereignty guiding principles paper
   - Dedupe search terms: data sovereignty, single tenant, multi tenant, onshore matrix, MNPI
   - Evidence: Jon Austin: I've got a, an edit of this document that I'm working on right now to share with you
-- [ ] @jon-austin Give Bonaventure a technical assessment of Henry (due: 2026-08-18; raised by @bonaventure-wong)
+- [ ] @jono-austin Give Bonaventure a technical assessment of Henry (due: 2026-08-18; raised by @bonaventure-wong)
   - Why: Henry holds scarce sister-company platform and AWS domain knowledge, but low English proficiency is a delivery risk; the CEO wants a fit judgement before the insourcing hiring plan starts.
   - Definition of done: Assessment of Henry's technical level and working effectiveness delivered to Bonaventure with a recommendation on role fit.
   - Depends / related: Depends on further sessions with Henry and Rosa. Sensitive: individual performance assessment, keep restricted.
@@ -65,7 +65,7 @@ Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threa
   - Parent task hint: Engineering team assessment and insourcing plan
   - Dedupe search terms: Henry, technical assessment, English proficiency, platform engineer, Rosa
   - Evidence: Bonaventure Wong: So through this kind of stage, I like you to kind of assess him where you would want to see someone.
-- [ ] @jon-austin Return next-iteration feedback to Rosa and Henry on round-one findings
+- [ ] @jono-austin Return next-iteration feedback to Rosa and Henry on round-one findings
   - Why: Rosa and Henry closed short-term platform issues and sent detailed notes back; the review loop stays open until Jon responds, and they are already implementing against his input.
   - Definition of done: Next-iteration feedback delivered to Rosa and Henry on the round-one findings and closed issues.
   - Depends / related: Depends on Henry's investigation notes and the first-round review output.
@@ -74,7 +74,7 @@ Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threa
   - Related existing tasks: Platform review round one findings
   - Dedupe search terms: platform review, round one feedback, Henry, Rosa, next iteration
   - Evidence: Jon Austin: there's some action on my side to just provide some feedback on, on what they've discovered
-- [ ] @bonaventure-wong Confirm mid-August in-person dates with Jon once Joyce locks the schedule (raised by @jon-austin)
+- [ ] @bonaventure-wong Confirm mid-August in-person dates with Jon once Joyce locks the schedule (raised by @jono-austin)
   - Why: Jon is holding all bookings until dates are confirmed; the in-person session is where the sovereignty paper and engineering insourcing plan get worked through.
   - Definition of done: Dates for the week of 18 August confirmed to Jon so he can book travel.
   - Depends / related: Depends on Joyce Woo returning the locked August meeting schedule and on the UK launch and funding meetings.
@@ -86,13 +86,13 @@ Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threa
 
 - @bonaventure-wong Meet the CEO of Pinnacle on Thursday to explore delivering Janus across their UK facilities portfolio.
 - @bonaventure-wong Wrap up the UK market launch with funding in place over the next two weeks.
-- @jon-austin Hold off booking anything for the mid-August trip until Bonaventure confirms the dates.
+- @jono-austin Hold off booking anything for the mid-August trip until Bonaventure confirms the dates.
 - @Bonaventure Wong and Jon Austin Run a full working session at the mid-August in-person meeting to go through the sovereignty paper and the engineering insourcing plan, and to separate short-term from long-term plans. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 
-- Target deployment topology is a global hub plus a European hub for GDPR, with case-by-case onshore exceptions for roughly five or six countries, Indonesia being the clearest carve-out. (owner: @jon-austin; horizon: year)
-- Insource engineering and quality assurance from the outsourced development partner in phases - key hires first, then source-code management, then reasonably sized chunks - on an ambitious 90-day arc, building a smaller, more senior, AI-native team. (owner: @jon-austin; horizon: quarter)
+- Target deployment topology is a global hub plus a European hub for GDPR, with case-by-case onshore exceptions for roughly five or six countries, Indonesia being the clearest carve-out. (owner: @jono-austin; horizon: year)
+- Insource engineering and quality assurance from the outsourced development partner in phases - key hires first, then source-code management, then reasonably sized chunks - on an ambitious 90-day arc, building a smaller, more senior, AI-native team. (owner: @jono-austin; horizon: quarter)
 - Turn the Keppel Urban Solutions arrangement into a repeatable white-label playbook where the partner runs a platform powered by Janus as its own product, then replicate it with Accor, Radisson, Four Seasons and other operators and asset managers. (owner: @bonaventure-wong; horizon: year)
 - Commercialise the tooling Janus is currently building for itself within the next 12 months, on the basis that off-the-shelf products are expensive and do not do what is needed. (owner: @bonaventure-wong; horizon: year)
 - Use the BIM engine as a channel play: work with architects so that every BIM model built by Janus from next year onwards is Janus-ready, with onboarding running through the Janus portal. (owner: @bonaventure-wong; horizon: year)
@@ -101,22 +101,22 @@ Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threa
 
 ## Findings
 
-- Roughly 80 percent of data residency assurance can be inherited from the cloud provider under the shared responsibility model; the remaining 20 percent - retention, deletion, disposal and data handling on contract termination - is operational assurance Janus must document and provide itself. (stated by @jon-austin)
-- A Janus incident demonstrated that an AWS region assumed to be fully autonomous and redundant was not, which is a core input to the cross-border resilience section of the sovereignty paper. (stated by @jon-austin; confidence: medium)
-- AWS, GCP and Azure are now effectively identical on jurisdictional data movement: none will move data to another jurisdiction without an explicit customer action, and the boundary is written into their terms of use. This was not true of Azure six or seven years ago, when a Singapore availability zone sat in Malaysia. (stated by @jon-austin)
-- The platform is largely containerised, so moving between AWS, GCP and Azure is straightforward and does not require re-engineering what has already been built; on-premise remains a different and rejected proposition. (stated by @jon-austin)
-- Indonesia is the clearest onshore carve-out: OJK guidance is ambiguous so the default industry position is onshore deployment, though all three major cloud providers now have a presence there. Bonaventure ruled out entering Indonesia in the next 12 months on political and investment grounds. (stated by @jon-austin; confidence: medium)
-- Henry brings deep domain knowledge of the platform and AWS from years at the sister company and his written investigation notes are well thought out; the language barrier is real but he and Rosa work well together and act on discussion immediately. (stated by @jon-austin; confidence: medium)
+- Roughly 80 percent of data residency assurance can be inherited from the cloud provider under the shared responsibility model; the remaining 20 percent - retention, deletion, disposal and data handling on contract termination - is operational assurance Janus must document and provide itself. (stated by @jono-austin)
+- A Janus incident demonstrated that an AWS region assumed to be fully autonomous and redundant was not, which is a core input to the cross-border resilience section of the sovereignty paper. (stated by @jono-austin; confidence: medium)
+- AWS, GCP and Azure are now effectively identical on jurisdictional data movement: none will move data to another jurisdiction without an explicit customer action, and the boundary is written into their terms of use. This was not true of Azure six or seven years ago, when a Singapore availability zone sat in Malaysia. (stated by @jono-austin)
+- The platform is largely containerised, so moving between AWS, GCP and Azure is straightforward and does not require re-engineering what has already been built; on-premise remains a different and rejected proposition. (stated by @jono-austin)
+- Indonesia is the clearest onshore carve-out: OJK guidance is ambiguous so the default industry position is onshore deployment, though all three major cloud providers now have a presence there. Bonaventure ruled out entering Indonesia in the next 12 months on political and investment grounds. (stated by @jono-austin; confidence: medium)
+- Henry brings deep domain knowledge of the platform and AWS from years at the sister company and his written investigation notes are well thought out; the language barrier is real but he and Rosa work well together and act on discussion immediately. (stated by @jono-austin; confidence: medium)
 - Steve Grey joins on 1 September, bringing ten years at Tencent and ten years at EA, and has built a BIM engine; he will also drive the front-end and multi-platform data delivery layer across desktop, tablet and mobile. (stated by @bonaventure-wong)
 - The new BIM engine compresses model production from the normal two to four weeks down to about a day, which is the basis for disrupting BIM modelling on cost and speed and for using architects as a distribution channel. (stated by @bonaventure-wong; confidence: medium)
-- Singapore's investment budgeting cycle locks the following year's priorities around the end of Q3 and start of Q4, so proposals that miss that window get pushed to the next cycle. (stated by @jon-austin; confidence: medium)
+- Singapore's investment budgeting cycle locks the following year's priorities around the end of Q3 and start of Q4, so proposals that miss that window get pushed to the next cycle. (stated by @jono-austin; confidence: medium)
 - Singapore is the lighthouse market because buyers and regulators there move first and the rest of the region follows; MAS-linked initiatives also have a relationship with the UK regulator, which Bonaventure wants to leverage across both markets. (stated by @bonaventure-wong; confidence: medium)
 - Pinnacle operates around 700,000 UK facilities, mainly armed forces housing, and its CEO is interested in how Janus could serve that portfolio; the pitch used is capacity expansion rather than cost saving, because governments fear technology displacing jobs. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 
-- Should Janus deploy single-tenant or multi-tenant, and on what basis does that vary by market and by customer? (raised by @jon-austin)
-- Does the proposed onshore / onshore-plus-cross-region / centralised country matrix hold up legally, and who validates it? (raised by @jon-austin)
+- Should Janus deploy single-tenant or multi-tenant, and on what basis does that vary by market and by customer? (raised by @jono-austin)
+- Does the proposed onshore / onshore-plus-cross-region / centralised country matrix hold up legally, and who validates it? (raised by @jono-austin)
 
 ## Blockers
 

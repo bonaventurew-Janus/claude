@@ -9,6 +9,7 @@ attendees: [bonaventure-wong, ann-greed]
 duration_min: 23
 fireflies_id: 01KTNHF0AQ9HD4XAAFHB8WJ78K
 alternate_fireflies_ids: [01KT2TFDHMC360RTXV2ZWF2849]
+merged_recordings_section: [01KT2TFDHMC360RTXV2ZWF2849]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -198,6 +199,17 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
 - invoice-approval
 - singapore-first-hiring
 - capital-raising
+
+## Also in the second recording
+
+_Added by janus-brain from the other page "Finance: Xero entity setup, Airwallex reconciliation and treasury consolidation" of this meeting, merged into this page on 12 Dec 2026._
+
+- **Decisions:** [[xero-entity-setup|Xero Entity Configuration]]
+- [ ] **Trace the 17,000 inter-account transfer and matching outbound payment.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by [[ann-greed|Ann Greed]].
+- [ ] **Ask Andrey and Euclid to identify the Resolve domain-setup payment.** Owner: [[ann-greed|Ann Greed]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- **Longer horizon:** Treat Singapore as the proving market for Asia: success there is expected to open the rest of Asia before Europe, whereas UK demand remains unproven and London's tax direction argues against basing treasury there. (owner: @bonaventure-wong; horizon: year)
+- **Finding:** Several of the reconciliation queries were artefacts of a broken Xero/Airwallex feed rather than real discrepancies: Xero carried entries with no counterpart in Airwallex, and other Airwallex transactions had failed to sync into Xero at all. (stated by @bonaventure-wong)
+- **Finding:** Salary advances the CEO funded personally during September-November are being recovered through payroll deduction: the pay slip shows gross in full while the net is split into one payment to the employee and one to the CEO, evidenced by signed deduction authorisations held outside the payroll system. Roughly SGD 180k of advances is covered across a four-month period. (stated by @bonaventure-wong)
 
 ## Related
 

@@ -188,7 +188,7 @@ Income from Excluded Activities conducted by a Qualifying Free Zone Person is no
 
 - insurance activities, other than reinsurance activities, and captive insurance related activities forming part of headquarter services to Related Parties
 
-- 2026-06-09-finance and leasing activities, other than transactions in relation to:
+- 2026-06-09-finance-payroll-budget-control-cayman-treasury and leasing activities, other than transactions in relation to:
 
  ownership, management and operation of Ships
 
@@ -216,6 +216,6 @@ The compliance requirements for Corporate Tax purposes applicable to a Free Zone
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-basic-tax-information-bulletin-free-zone-person-english.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

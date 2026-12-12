@@ -147,7 +147,7 @@ Bonaventure ran his standing IT/Operations check-in with Euclid Wong and the Dub
 - Person: [[michael-bruck]] — referenced as 'Mike'/'Michael' - must confirm Peter's contract signature and Steve Gray's arrival plan; reported away for about two weeks
 - Person: [[rosa-wu]] — to be met on 11 August about the BIM model assets and to sit with the new hire during onboarding
 - Person: [[ann-greed]] — holds the stalled credit-card approval and planned to raise recurring payments with Bonaventure
-- Person: [[john-austin]] — incoming CTO the IT team is expected to report to from September, pending confirmation after the Singapore meeting
+- Person: [[jono-austin]] — incoming CTO the IT team is expected to report to from September, pending confirmation after the Singapore meeting
 - Person: [[steve-gray]] — new hire with a signed contract and a 1 September start, to be provisioned early by 14 August
 - Person: [[peter]] — new joiner whose equipment and accounts are prepared but held pending contract signature; surname not stated in the transcript
 - Vendor: [[microsoft]] — M365 monthly licence commitment and the expiry risk driving the payment

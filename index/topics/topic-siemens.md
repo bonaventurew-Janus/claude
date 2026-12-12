@@ -2,7 +2,7 @@
 type: index
 title: "Siemens"
 slug: topic-siemens
-created: 2026-11-13
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -24,8 +24,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[questions/how-does-janus-digital-s-model-layer-onto-jll-s-existing-digitalised-ass|How does Janus Digital's model layer onto JLL's existing digitalised asset data and the incumbent fault-detection…]] · open · 2026-11-02
 - [[questions/which-companies-constitute-the-defined-competitor-set-for-the-analysis-a|Which companies constitute the defined competitor set for the analysis, and do g]] · open · 2026-09-11
-- [[questions/what-single-format-lets-a-salesperson-recite-the-differentiation-almost-823974|What single format lets a salesperson recite the differentiation almost verbatim]] · open · 2026-09-11
 - [[questions/which-specialist-partners-could-give-janus-c-suite-influence-to-accelera|Which specialist partners could give Janus C-suite influence to accelerate go-to]] · open · 2026-04-08
+
+## Answered questions
+
+- [[questions/what-single-format-lets-a-salesperson-recite-the-differentiation-almost-823974|What single format lets a salesperson recite the differentiation almost verbatim]] · resolved · 2026-09-11
 
 ## Meetings
 

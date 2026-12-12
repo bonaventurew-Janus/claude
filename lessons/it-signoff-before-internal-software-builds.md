@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
-related: [it-signoff-gate-for-internal-software-builds, retire-inhouse-leave-app-for-slack-marketplace]
+related: [it-signoff-gate-for-internal-software-builds, retire-inhouse-leave-app-for-slack-marketplace, github, claude, hostinger, resend]
 confidence: high
 ---
 

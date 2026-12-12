@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-11-02-jll-janus-digital, 2026-10-27-ceo-roundtable]
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-11-02-jll-janus-digital, 2026-10-27-ceo-roundtable, oue-reit-singapore-real-estate-analysis, druul-creative-presentation-7fa4679f-efc5, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, skill-3, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -80,6 +80,18 @@ _As of 2026-11-27, from 15 sources. janus-brain keeps this section current from 
   - Evidence: that the JLL side believes Sodexo holds it, but both rest on this 2 Nov meeting alone and mark it a reported belief. Speaker said a competitor holds it; no independent source confi
 - [[2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`
   - Evidence: ation hub at Biopolis) and a P&G London corporate office. The pages, written 19 Nov 2026, mark the two-POC report as unverified, and the London address is not recorded. | | JLL's m
+- [[oue-reit-singapore-real-estate-analysis]] — `people/bonaventure-wong/sources/laptop/docs/oue-reit-singapore-real-estate-analysis.md`
+  - Evidence: n).<sup>8</sup> The buyer's own valuer, Savills, landed exactly at the S\$500.0 million mark.<sup>8</sup> However, the sale price crystallizes a nominal net accounting deficit of
+- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
+  - Evidence: **\ 01:22:37**\ Stuart Anthony\ Yeah, but please, if there's any. You can, you can mark labels on there as well, on the mirror as well. So if there's anything that's like, oh,
+- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+  - Evidence: ’t come, I’ll just walk out and just go to Spain and so on. So we’re not like stuck with mark market. I want to make sure we get ten percent because that is what we are giving the
+- [[skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`
+  - Evidence: Four lockup roles (from the rebuild): 1. **Standard** - content slides. The inline SVG mark, top-right. 2. **No-strapline** - navy section / divider / closing slides. Same mark; na
+- [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
+  - Evidence: tion expected early the following week.** Druul to share the Miro board link for Janus to mark up directly.
+- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
+  - Evidence: ew it. **\ 01:21:55**\ Stuart Anthony\ But please, if there's any. You can, you can mark labels on there as well, on the mirror as well. So if there's anything that's like, oh,
 
 ---
 

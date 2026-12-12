@@ -10,6 +10,7 @@ captured_by: bonaventure-wong
 raised_by: ollie-bowring
 sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
 related: [fairfax, round-hill]
+updated: 2026-11-26
 ---
 
 # Can Janus deliver value on portfolios of many small residential buildings - a 10-unit block in Finland - that do not have the sensor data the platform normally relies on?
@@ -32,7 +33,9 @@ A qualified product position for fragmented small-asset portfolios: minimum data
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Partial (2026-11-26): The question has been sidestepped rather than answered. Round Hill was reframed as an investor relationship (2026-04-27), Fairfax was slowed (2026-06-11), and from 2026-09-01 POCs are restricted to high-AUM owners, with no small operators in the short term. A lesson notes residential energy savings are confined to landlord-metered common areas. No product position for fragmented small-asset portfolios is recorded.
+
+Evidence: [[round-hill-targeted-as-investor-not-client]], [[slow-down-round-hill-fairfax-until-occupancy-recovers]], [[poc-pipeline-restricted-to-high-aum-targets]], [[scope-energy-savings-to-the-landlord-metered-boundary]]
 
 ## Sources
 

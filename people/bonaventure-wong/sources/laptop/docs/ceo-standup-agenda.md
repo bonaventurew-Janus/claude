@@ -453,7 +453,7 @@ justification.</p></th>
 
 - Cross-functional dependencies — what the region needs from HQ
 
-  (product, AI, legal, 2026-06-09-finance) that is stalling local execution
+  (product, AI, legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury) that is stalling local execution
 
 
 

@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [keppel-poc-extension, keppel, janus-digital-singapore]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ The original POC belonged to a different entity and the relationship is being tr
 
 ## Sources
 
-- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

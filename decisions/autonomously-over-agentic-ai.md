@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: [poc-collateral-stays-market-agnostic, poc-carries-no-recovery-fee, poc-journey-document-stays-technical, poc-pipeline-restricted-to-high-aum-targets, collateral-targets-gp-and-operator-not-lp, autonomous-not-agentic-positioning-language]
+related: [poc-collateral-stays-market-agnostic, poc-carries-no-recovery-fee, poc-journey-document-stays-technical, poc-pipeline-restricted-to-high-aum-targets, collateral-targets-gp-and-operator-not-lp, autonomous-not-agentic-positioning-language, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure has pitched both and found buyers ask what 'agentic' means, then und
 
 ## Sources
 
-- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
+- [[sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral|2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`

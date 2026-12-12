@@ -178,7 +178,7 @@ Bonaventure and the AI Office pair reviewed the state of Prime Radiant and the c
 - Person: [[emma-mccall]] — training group arriving 29 June, the week Bonaventure is preparing for
 - Person: [[lysander-liu]] — data-preparation sessions for Prime Radiant ingestion; the transcript renders the pair as 'Lysander Rosa'
 - Person: [[rosa-wu]] — data-preparation sessions for Prime Radiant ingestion; the transcript renders the pair as 'Lysander Rosa'
-- Person: [[john-austin]] — external, referred to as Jono; proposed as help on the cloud service structure, with an offer pending from Bonaventure
+- Person: [[jono-austin]] — external, referred to as Jono; proposed as help on the cloud service structure, with an offer pending from Bonaventure
 - Person: [[steve-monahan]] — external, visiting next week with a white paper that correlates with the REIT thesis; Bonaventure wants him to run a REIT trial
 - Concept candidate: Continual Learning — framed as the mechanism that makes the knowledge base compound and the network effect that retains clients
 

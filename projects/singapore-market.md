@@ -7,7 +7,7 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-02-19-sweden-market-expansion-bjorn-niclas, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,9 @@ Project stub. Replace this notice with real content as the project develops.
 - [[people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore|comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
 - [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
 - [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami|strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/singapore-building-inventory-statistics-v16|singapore-building-inventory-statistics-v16]] — `people/bonaventure-wong/sources/laptop/pdfs/singapore-building-inventory-statistics-v16.md`
+- [[people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1|meeting-agenda-janus-and-keppel-1]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1.md`
+- [[people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel|meeting-agenda-janus-and-keppel]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25|janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda|janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`

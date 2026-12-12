@@ -202,7 +202,7 @@ Bonaventure Wong and Joyce Woo ran their weekly Singapore review. Joyce reported
 - Person: [[bernard]] — route to Temasek Trust and a candidate roundtable guest
 - Person: [[steve]] — candidate fireside speaker on data at Tencent and expected to join in Dubai in August
 - Person: [[peter]] — head of oil and gas legal at Mubadala and part-time-first legal candidate Bonaventure speaks to on Monday
-- Person: [[john-austin]] — CTO already onboard on remote terms pending a Dubai move
+- Person: [[jono-austin]] — CTO already onboard on remote terms pending a Dubai move
 - Person: [[emma-mccall]] — owns internal and external onboarding for the new joiners and is one of the staff travelling to Singapore
 - Person: [[praveen]] — Unit Trust of India regional CEO based in Dubai whom Joyce is being introduced to
 - Person: [[wisam]] — working the roundtable logistics with Joyce over Slack

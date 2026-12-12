@@ -36,7 +36,7 @@ digest_body_sha: 17aa147b97a33885
 
 # CTO Update: Persagy Source Handover and Engineering Budget — 4 Nov 2026
 
-**Source:** Fireflies recording, 71 minutes, with [[jon-austin|Jon Austin]] and [[jdg-cr02|jdg-cr02 DXB Office]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 71 minutes, with [[jono-austin|Jon Austin]] and [[jdg-cr02|jdg-cr02 DXB Office]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -56,7 +56,7 @@ What stays open is where the insourced engineering team sits and what it costs. 
 
 ### This week
 
-- [ ] **Brief Andrey Timokhov on moving GitHub organisation management under janusd.com.** Owner: [[jon-austin|Jon Austin]].
+- [ ] **Brief Andrey Timokhov on moving GitHub organisation management under janusd.com.** Owner: [[jono-austin|Jon Austin]].
   - Why: The GitHub organisation has to sit under janusd.com before the team can compile Persagy source in-house and deploy it. Jon identified this as one of the first steps in the handover.
   - Definition of done: Andrey Timokhov has received the brief and confirmed the scope of the GitHub organisation move and access tightening.
   - Depends / related: Depends on Andrey Timokhov (IT Ops) and on the Persagy code-ownership transfer; part of the source-to-deploy pipeline work agreed with Rosa Wu, Euclid Wong and Henry.
@@ -65,7 +65,7 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - Related existing tasks: Persagy to Janus platform transition, GitHub access management
   - Search terms: github organisation, andrey, code ownership, janusd.com entity
   - Evidence: Jon Austin: Yeah, I'll brief Andre on what needs to be done.
-- [ ] **Walk the engineering insourcing headcount through with Ann Greed for next year's budget.** Owner: [[jon-austin|Jon Austin]].
+- [ ] **Walk the engineering insourcing headcount through with Ann Greed for next year's budget.** Owner: [[jono-austin|Jon Austin]].
   - Why: Ann Greed is firming up money and planning for next year. Jon does not want to follow her budget with a separate million-dollar engineering ask, so the headcount has to be inside her submission.
   - Definition of done: Engineering headcount and cost lines incorporated into the next-year finance budget before it reaches the CEO.
   - Depends / related: Depends on Ann Greed (Finance) and Michael Bruck, and on where the engineering base will sit. Bonaventure reviews the budget line by line on a milestone basis.
@@ -74,7 +74,7 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - Related existing tasks: Company budget forecast, Janus Digital hiring plan
   - Search terms: engineering headcount, ann greed, next year budget, insourcing
   - Evidence: Jon Austin: And then I come in with like an additional, you know, million dollar ask or whatever it is.
-- [ ] **Email Bonaventure the IT personal mobile billing case for a decision.** Owner: [[jon-austin|Jon Austin]]. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
+- [ ] **Email Bonaventure the IT personal mobile billing case for a decision.** Owner: [[jono-austin|Jon Austin]]. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
   - Why: Finance pushed back on Janus covering a monthly personal mobile bill because the account is not in the company's name. The item has been unresolved across two CTO updates.
   - Definition of done: Email sent to Bonaventure and a yes or no returned.
   - Depends / related: Depends on Ann Greed's cost position and jdg-cr02@janusd.com's decision.
@@ -82,7 +82,7 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - Related existing tasks: IT Ops expense policy
   - Search terms: mobile billing, personal phone account, expense approval, IT ops
   - Evidence: Jon Austin: Janice was going to cover the IT Personal mobile billing
-- [ ] **Follow up the AMD and Google Cloud leads from the Sydney AWS alumni lunch.** Owner: [[jon-austin|Jon Austin]].
+- [ ] **Follow up the AMD and Google Cloud leads from the Sydney AWS alumni lunch.** Owner: [[jono-austin|Jon Austin]].
   - Why: Two leads from the Sydney AWS alumni lunch: the APAC head of cloud sales at AMD, who flagged applicable programmes, and a senior Google Cloud account manager who is well connected in Australia.
   - Definition of done: Both contacted and the applicable partner programmes or introductions identified.
   - Depends / related: Relates to cloud cost and partner benefits for the platform; no internal dependency.
@@ -98,23 +98,23 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - Related existing tasks: Janus fundraising, Capital raising, UK market entry
   - Search terms: europe raise, richard livingston, staged rounds, fifty million
   - Evidence: jdg-cr02 DXB Office: So now the reason why is that Richard actually proposed to invest £50 million for the whole of Europe.
-- **Finish the code-ownership and build-pipeline move.** Jon expects the source-to-deploy route under janusd.com working within a week or two, with Rosa Wu, Euclid Wong, Henry and Andrey Timokhov on the pathway agreed today. Owner: [[jon-austin|Jon Austin]].
+- **Finish the code-ownership and build-pipeline move.** Jon expects the source-to-deploy route under janusd.com working within a week or two, with Rosa Wu, Euclid Wong, Henry and Andrey Timokhov on the pathway agreed today. Owner: [[jono-austin|Jon Austin]].
 - **Close the three Singapore POCs on the table.** Bonaventure will take stock next week of the three POCs in play and push to convert them. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
 - **Open technical-to-technical channels on the OUE side.** Set up direct counterpart contacts so delivery is not bottlenecked through the client's single contact, with Joyce Woo still owning the relationship. Owner: not confirmed. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
 - **Qualify the prospective advisory board member.** Bonaventure has invited a US-based contact onto his advisory board and wants Michael Bruck and Jon to assess the fit. Owner: Michael Bruck and Jon Austin. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
 
 ### Longer horizon
 
-- **Move platform development in-house.** Build an internal engineering capability to replace Persagy delivery, starting from roughly two more vendor releases in November, December and possibly January. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
-- **Stand up an offshore engineering base, Thailand first.** A small group of top-percentile engineers rather than volume hiring, with tax substance checked before scaling. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
-- **Enter the UK cleanly on the same pipeline.** Builds push to the UK as well as Singapore, which removes the dependency on Persagy for the UK rollout and tests Janus's data solidity. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
+- **Move platform development in-house.** Build an internal engineering capability to replace Persagy delivery, starting from roughly two more vendor releases in November, December and possibly January. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
+- **Stand up an offshore engineering base, Thailand first.** A small group of top-percentile engineers rather than volume hiring, with tax substance checked before scaling. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
+- **Enter the UK cleanly on the same pipeline.** Builds push to the UK as well as Singapore, which removes the dependency on Persagy for the UK rollout and tests Janus's data solidity. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
 - **Reach breakeven on paid POCs.** Around ten paying POCs would cover the cost base, provided the certification programme performs and headcount does not have to grow to compensate. Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Horizon: year.
 - **IHG as the platform-level prize.** Winning IHG would give Janus a global brand's platform to roll out, which is why the OUE engagement is being handled without taking sides. Owner: [[joyce-woo|Joyce Woo]]. Horizon: year.
 - **Prime Radiant becomes the product.** Bonaventure frames it as the vision that Janus has now built a product around, with the next stage still to be defined. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
 
 ## Blockers
 
-- The move of development in-house cannot progress past the pipeline work until Ann Greed, Jon Austin and Michael Bruck bring Bonaventure a costed budget for it. Blocks [[persagy-janus-transition]]. Owner: [[jon-austin|Jon Austin]].
+- The move of development in-house cannot progress past the pipeline work until Ann Greed, Jon Austin and Michael Bruck bring Bonaventure a costed budget for it. Blocks [[persagy-janus-transition]]. Owner: [[jono-austin|Jon Austin]].
 - Singapore POC ownership still sits with Bonaventure rather than with Joyce Woo, which he names as the reason the work needs chasing. Blocks [[singapore-poc-programme]]. Owner: [[joyce-woo|Joyce Woo]].
 
 ## Findings
@@ -163,7 +163,7 @@ Not checked: this meeting is private.
 
 ## External / other-department follow-ups
 
-- [ ] **Set company-level GitHub defaults and tighten access management.** Owner: [[andrey-timokhov|Andrey Timokhov]] (not certain). Raised by [[jon-austin|Jon Austin]].
+- [ ] **Set company-level GitHub defaults and tighten access management.** Owner: [[andrey-timokhov|Andrey Timokhov]] (not certain). Raised by [[jono-austin|Jon Austin]].
   - Why: GitHub is open and permissive by default. With source code and the build pipeline moving in-house, organisation defaults and access have to be tightened before the pipeline carries production artefacts.
   - Definition of done: Company-level GitHub defaults applied and access management restricted to named roles, reviewed by Jon Austin.
   - Depends / related: Depends on Jon Austin's brief and on the GitHub organisation sitting under janusd.com.

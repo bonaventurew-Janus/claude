@@ -244,7 +244,7 @@ Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, cov
 - Person: [[euclid-wong]] — still approving Airwallex payments for entities that have transferred
 - Person: [[theresa-wong]] — named as the person who told Ann she should not be sitting in on interviews
 - Person: [[william]] — runs the UK POC relationships with the CEO; surname not stated in the transcript
-- Person: [[john-austin]] — on Mission Plus until joining full time on 1 October to deliver the Singapore POCs
+- Person: [[jono-austin]] — on Mission Plus until joining full time on 1 October to deliver the Singapore POCs
 - Person: [[steve]] — must have the delivery team ready by end of September; surname not stated in the transcript
 - Person: [[victor-chu]] — the PAG China contact who went quiet on the shopping-centre project
 - Concept candidate: Green Mark — Singapore green building rating used as the benchmark above which savings are shared

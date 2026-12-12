@@ -7,7 +7,7 @@ updated: 2026-11-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-18-ai-native-ceo, sources/meetings/2026-05-18-ai-native-ceo.md]
+sources: [2026-05-18-ai-native-ceo, sources/meetings/2026-05-18-ai-native-ceo.md, druul-creative-topics]
 related: [2026-05-18-ai-native-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,4 @@ As of 2026-06-18, early build phase. The 2026-05-18 AI Native review decided to 
 ## Sources
 
 - [[sources/meetings/2026-05-18-ai-native-ceo|2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[people/bonaventure-wong/sources/laptop/notes/druul-creative-topics|druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`

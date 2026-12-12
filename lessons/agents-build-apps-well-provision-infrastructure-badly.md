@@ -10,7 +10,7 @@ departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: [cloudflare, janus-website-rebuild, ai-native-transformation]
+related: [cloudflare, janus-website-rebuild, ai-native-transformation, claude]
 confidence: high
 ---
 

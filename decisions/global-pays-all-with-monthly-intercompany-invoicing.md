@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: []
+related: [airwallex, transfer-pricing]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Per-entity Airwallex accounts would each have to be separately funded and predic
 
 ## Sources
 
-- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
+- [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`

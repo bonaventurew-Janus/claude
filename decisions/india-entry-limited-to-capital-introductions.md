@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
-related: []
+related: [unit-trust-of-india]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,5 +40,5 @@ Bonaventure judges India a very difficult market compared with Europe and does n
 
 ## Sources
 
-- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
-- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
+- [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

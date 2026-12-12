@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, hamad-al-badi-aldhaheri-bio-260310-104356, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-03-05-singapore-office-search-entity-setup-investor-deck]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, hamad-al-badi-aldhaheri-bio-260310-104356, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-03-05-singapore-office-search-entity-setup-investor-deck, janus-knowledge-handover, janus-project-handover, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,9 @@ _As of 2026-12-02, from 2 sources. janus-brain keeps this section current from t
 - [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 - [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
   - Evidence: idence: medium) - Bonaventure has a channel to an ex-ADIA contact, previously working for Hamad, who managed around USD 100bn of real estate and now serves only European, US and Mi
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+  - Evidence: tity-structure questions (**71 Capital**), and a capital/source-code transaction. Sue and Hamad are named parties; **Dr. Jiang's sign-off required**. Bonaventure's position: reachi
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+  - Evidence: ucture questions (71 Capital), and a capital/source-code transaction. Named parties: Sue, Hamad. Dr. Jiang's sign-off required. Position: outreach attempted (incl. Eid greeting, no
+- [[jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]] — `people/bonaventure-wong/sources/laptop/docs/jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53.md`
+  - Evidence: 01-26-04-04-53.docx` on 2026-06-08._ **\ 00:04**\ Speaker 1\ Just background of Janus Hamad and I, Bonaventure had invested in our sister company many years ago early stage and as

@@ -329,7 +329,7 @@ the group scales.</p></td>
 
 - Act as a trusted, commercial partner to leaders across product,
 
-  commercial, 2026-06-09-finance, and operations, embedding legal early in
+  commercial, 2026-06-09-finance-payroll-budget-control-cayman-treasury, and operations, embedding legal early in
 
   decision-making.
 

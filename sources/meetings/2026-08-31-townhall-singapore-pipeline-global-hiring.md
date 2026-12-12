@@ -9,6 +9,7 @@ attendees: [euclid-wong, theresa-wong, bonaventure-wong, rosa-wu, joyce-woo, sun
 duration_min: 83
 fireflies_id: 01M0RHDY3N0NSRP13RWR5TSA2Y
 alternate_fireflies_ids: [01M1B71A7NTEC3SXBSVNE6BTG5]
+merged_recordings_section: [01M1B71A7NTEC3SXBSVNE6BTG5]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -30,7 +31,7 @@ participant_emails: [michaelb@janusd.com, spikez@janusd.com, emmam@janusd.com, j
 # Company Townhall - Singapore Pipeline and Global Hiring
 
 **Date:** 2026-08-31
-**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[henry-m]], [[matthew-s]], [[michael-long]], [[michael-bruck]], [[john-austin]], [[emma-m]], jdg-cr03-dxb-office
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[henry-m]], [[matthew-s]], [[michael-long]], [[michael-bruck]], [[jono-austin]], [[emma-m]], jdg-cr03-dxb-office
 **Duration:** 83 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0RHDY3N0NSRP13RWR5TSA2Y)
 
@@ -183,6 +184,13 @@ Company-wide townhall run from Singapore by the CEO, with the Dubai office joini
 - prime-radiant-rollout
 - certification-programme
 
+## Also in the second recording
+
+_Added by janus-brain from the other page "Townhall" of this meeting, merged into this page on 12 Dec 2026._
+
+- **Decisions:** [[market-entry-sequence-singapore-london-malaysia-spain|Market entry order set as Singapore, London, Malaysia, then Spain]], [[poc-positioned-as-client-owned-journey|POCs are positioned as the client's POC and journey, not ours]], [[exclude-middle-east-based-controls-candidates-from-commercial-searches|Do not pursue Middle East-based controls-industry candidates for commercial leadership]], [[controls-vendors-positioned-as-channel-partners|Johnson Controls, Honeywell and peers are positioned as channel partners, not competitors]], [[prime-radiant-cloud-hosted-master-copy|Prime Radiant moves to a cloud-hosted master copy]], [[federated-departmental-prime-radiant-instances|Keep departmental Prime Radiant instances and share across them]], [[october-roundtable-framed-as-cross-segment-conversation|October roundtable framed as a cross-segment conversation, not a pitch]], [[free-student-certification-as-talent-and-branding-engine|Certify students on the platform for free as a talent and branding engine]]
+- **Blocker:** Singapore hiring is constrained by visa eligibility, forcing a large number of otherwise viable candidates into a tier-two pile that will not be progressed.
+
 ## Related
 
 - Project: [[prime-radiant]] — rollout status, the cross-department sharing experiment and the cloud-hosting need were discussed at length
@@ -204,7 +212,7 @@ Company-wide townhall run from Singapore by the CEO, with the Dubai office joini
 - Vendor: [[adia]] — named as a major LP in PAG
 - Vendor: [[mubadala]] — named as a major LP in PAG
 - Person: [[michael-riady]] — Riady family principal behind OUE and Lippo; messaged about meeting in two weeks and the Bayfront POC
-- Person: [[john-austin]] — second-stage interviewer for the Dubai AI developer role and the infrastructure and security contact for Prime Radiant cloud hosting
+- Person: [[jono-austin]] — second-stage interviewer for the Dubai AI developer role and the infrastructure and security contact for Prime Radiant cloud hosting
 - Person: [[steve]] — new joiner building out the BIM business, welcomed on the call, to get shared Prime Radiant access and three days with the CEO in Dubai
 - Person: [[rosa-wu]] — addressed directly about moving quickly on London NDAs and remote sessions
 - Person: [[euclid-wong]] — named as a candidate to be sent to London if on-site presence is needed

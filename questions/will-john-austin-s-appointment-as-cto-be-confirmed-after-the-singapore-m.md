@@ -35,7 +35,7 @@ An owner confirmation from Bonaventure after the Singapore meeting, ideally reco
 
 Partial (2026-11-26): The appointment went ahead: John Austin is recorded as CTO, with his remit focused on Singapore on 2026-09-01, and his person page records a move from part-time to a full-time remote start on 1 Oct 2026. Still missing: a confirmed date from which IT/Operations formally reports to him.
 
-Evidence: [[john-austin]], [[focus-cto-remit-on-singapore-only]]
+Evidence: [[jono-austin]], [[focus-cto-remit-on-singapore-only]]
 
 ## Sources
 

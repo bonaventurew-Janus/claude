@@ -19,3 +19,4 @@ sources: [ai-ipo-comps-analysis-request, 2026-04-06-ai-native-ceo]
 
 - ai-ipo-comps-analysis-request — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
 - [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request|ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

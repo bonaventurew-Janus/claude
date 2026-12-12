@@ -40,7 +40,7 @@ digest_body_sha: 9dcc671dc651b2bf
 
 # CEO-CTO Update: Prime Radiant Cloud and IT Spend — 28 Oct 2026
 
-**Source:** Fireflies recording, 89 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[jon-austin|Jon Austin]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 89 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[jono-austin|Jon Austin]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -72,14 +72,14 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
 
 ### This week
 
-- [ ] **Draft the technical and security pack for customer conversations.** Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Draft the technical and security pack for customer conversations.** Owner: [[jono-austin|Jon Austin]]. Due Fri 30 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Customer meetings including JLL on Monday need a technical and security pack; Bonaventure asked to be ahead of this rather than producing it under pressure.
   - Definition of done: First draft of the technical and security pack shared with Bonaventure Wong.
   - Depends / related: Depends on platform architecture detail and Bonaventure's review; related to the JLL meeting on Monday.
   - Owner reasoning: First-person commitment by Jon against an item Bonaventure had put on the list.
   - Search terms: security pack, technical pack, customer conversations, platform
   - Evidence: Jon Austin: So I'll have a first draft of that ready Friday.
-- [ ] **Present the PJ source-code and IP decoupling plan to Euclid, Rosa and Henry.** Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
+- [ ] **Present the PJ source-code and IP decoupling plan to Euclid, Rosa and Henry.** Owner: [[jono-austin|Jon Austin]]. Due Fri 30 Oct.
   - Why: Moving source-code management and IP under Janus Digital is the first step in decoupling from PJ; the people executing it need to sign off the plan first.
   - Definition of done: Plan presented to Euclid, Rosa and Henry with the first execution step agreed for the following week.
   - Depends / related: Depends on Euclid, Rosa and Henry; part of the P to J transition.
@@ -88,7 +88,7 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Related existing tasks: P To J Transition
   - Search terms: source code management, IP transfer, PJ decoupling, Janus Digital
   - Evidence: Jon Austin: So I'm going to present that with EU slid Rosa and Henry on Friday
-- [ ] **Finalise next year's technology budget with Ann and review it with Michael.** Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
+- [ ] **Finalise next year's technology budget with Ann and review it with Michael.** Owner: [[jono-austin|Jon Austin]]. Due Fri 30 Oct.
   - Why: Bonaventure wants costed departmental wish lists consolidated by finance; Jon wants a realistic proposition, not a guess.
   - Definition of done: Costed next-year technology budget agreed with Ann and reviewed with Michael.
   - Depends / related: Depends on Ann in finance and on Michael's review; part of the company budget forecast.
@@ -97,14 +97,14 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Related existing tasks: Company Budget Forecast
   - Search terms: budget, next year, technology spend, finance
   - Evidence: Jon Austin: she's still working on it, so I'll catch up with her either tomorrow or Friday.
-- [ ] **Cancel the 5G backup router in the Dubai office.** Owner: [[jon-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Cancel the 5G backup router in the Dubai office.** Owner: [[jono-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: About AED 300 a month for a backup that duplicates what staff phones already provide; WeWork resolves building outages quickly.
   - Definition of done: Service cancelled, monthly charge stopped, SIM returned to Bonaventure.
   - Depends / related: Depends on Andre in IT/Ops and on the SIM contract held by Bonaventure.
   - Owner reasoning: Jon proposed cancelling it and said he would take it back and cancel it; Bonaventure, who pays for it, agreed.
   - Search terms: 5G router, backup internet, Dubai office, WeWork
   - Evidence: Jon Austin: But my view is just get rid of it.
-- [ ] **Unblock the on-call IT mobile plans and move them to monthly billing.** Owner: [[jon-austin|Jon Austin]].
+- [ ] **Unblock the on-call IT mobile plans and move them to monthly billing.** Owner: [[jono-austin|Jon Austin]].
   - Why: Cover for on-call IT staff was agreed earlier but stalled in finance; a 12-month prepaid plan would breach the month-to-month policy.
   - Definition of done: Both engineers on monthly plans at about AED 167 per month, approved and reimbursed by finance.
   - Depends / related: Depends on Ann in finance and the two IT engineers; related to the no-annual-subscriptions decision.
@@ -118,7 +118,7 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Owner reasoning: Bonaventure delegated it through Jon to the IT engineer he called 'Andre'; only a first name was spoken, so no roster binding was made, and Jon is the relay rather than the owner.
   - Search terms: Huawei screen, WeWork screen, Logitech, meeting room, Dubai
   - Evidence: Bonaventure Wong: You've got to tell Andre, remove our Huawei screen and put back WeWork screen and connect it through WeWork.
-- [ ] **Source a spare iPhone on the latest iOS for mobile app testing.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by [[jon-austin|Jon Austin]].
+- [ ] **Source a spare iPhone on the latest iOS for mobile app testing.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by [[jono-austin|Jon Austin]].
   - Why: Mobile app testing needs an iOS device; the team only has Android and shipping a device internationally was ruled out.
   - Definition of done: An iPhone running the latest iOS handed to the mobile testing team.
   - Depends / related: Depends on finding a spare device locally; related to the mobile iOS app work.
@@ -127,14 +127,14 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Related existing tasks: Janus Mobile Ios App
   - Search terms: iPhone, iOS device, mobile testing, test device
   - Evidence: Jon Austin: No, they need an iOS device to test the mobile.
-- [ ] **Send finance the written rationale for the domain renewals.** Owner: [[jon-austin|Jon Austin]].
+- [ ] **Send finance the written rationale for the domain renewals.** Owner: [[jono-austin|Jon Austin]].
   - Why: Finance queried the renewal invoice; a written rationale stops the question recurring each cycle.
   - Definition of done: Email with the domain-portfolio rationale sent to finance, copying Bonaventure.
   - Depends / related: Depends on the current domain list and the GoDaddy invoice; precedes Bonaventure's call with Ann.
   - Owner reasoning: First-person commitment by Jon, who proposed sending the email before Bonaventure joins the conversation.
   - Search terms: domain rationale, GoDaddy invoice, domain portfolio, finance
   - Evidence: Jon Austin: Let me send the email and then you can jump in if you need to.
-- [ ] **Check with Rosa on the status of the Keppel POC change requests.** Owner: [[jon-austin|Jon Austin]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Check with Rosa on the status of the Keppel POC change requests.** Owner: [[jono-austin|Jon Austin]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Change turnaround through PJ runs two to four weeks; knowing how many Keppel asks are UI/UX versus core changes sizes the actual risk.
   - Definition of done: Keppel change-request list split into UI/UX and core changes with turnaround estimates.
   - Depends / related: Depends on Rosa and the PJ change-request process; part of the Keppel POC.
@@ -143,35 +143,35 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Related existing tasks: Keppel Poc, Keppel Singapore Poc
   - Search terms: Keppel, change requests, UI UX, POC, turnaround
   - Evidence: Bonaventure Wong: But do check with Rosa to see what's happened on that particular arrangement.
-- [ ] **Release the AED 2,000 laptop upgrade for Steve.** Owner: [[jon-austin|Jon Austin]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Release the AED 2,000 laptop upgrade for Steve.** Owner: [[jono-austin|Jon Austin]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Held request now approved by Bonaventure; the engineer needs the machine for his BIM and digital twin work.
   - Definition of done: Laptop upgrade ordered and the spend recorded against the IT budget.
   - Depends / related: Depends on IT/Ops to execute and finance to record; approved verbally by Bonaventure.
   - Owner reasoning: Bonaventure approved it in the meeting and Jon said he would summarise and follow up on all the administrative items with the IT team; the purchase itself will be executed by IT.
   - Search terms: laptop upgrade, Steve, AED 2000, hardware request
   - Evidence: Jon Austin: So there was still the pending request for an upgrade on Steve's laptop.
-- **Execute the first PJ decoupling step.** Move source-code management and the IP under Janus Digital once Friday's plan is agreed. Owner: [[jon-austin|Jon Austin]].
-- **Dig into certification with Emma.** Work out how the programme becomes a customer-facing tool and how its data reaches the digital platform. Owner: [[jon-austin|Jon Austin]].
-- **Country-level deployment automation.** Keep building it solo so a market like the UK does not take six weeks to stand up. Owner: [[jon-austin|Jon Austin]].
-- **Hold the cloud architecture for Naz.** Give him a week inside Prime Radiant, review it together, then bring Henry in to implement. Owner: [[jon-austin|Jon Austin]].
+- **Execute the first PJ decoupling step.** Move source-code management and the IP under Janus Digital once Friday's plan is agreed. Owner: [[jono-austin|Jon Austin]].
+- **Dig into certification with Emma.** Work out how the programme becomes a customer-facing tool and how its data reaches the digital platform. Owner: [[jono-austin|Jon Austin]].
+- **Country-level deployment automation.** Keep building it solo so a market like the UK does not take six weeks to stand up. Owner: [[jono-austin|Jon Austin]].
+- **Hold the cloud architecture for Naz.** Give him a week inside Prime Radiant, review it together, then bring Henry in to implement. Owner: [[jono-austin|Jon Austin]].
 - Decide on the Logitech purchase next week, after the device has been retested against a WeWork screen. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Send Bonaventure the IT year in review so it can go into Prime Radiant.** Owner: [[jon-austin|Jon Austin]].
+- **Send Bonaventure the IT year in review so it can go into Prime Radiant.** Owner: [[jono-austin|Jon Austin]].
 
 ### Longer horizon
 
-- **Bring software changes in-house.** Keep PJ for about three more releases, then transition the capability internally. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
+- **Bring software changes in-house.** Keep PJ for about three more releases, then transition the capability internally. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
 - **Data sovereignty as the product.** Per-jurisdiction Prime Radiant mirrors, synced over a private network, become something the company sells. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - **One brain across jurisdictions.** Every contribution compounds, so a user in any market draws on global rather than local decisions. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Certification to POC customers in three to six months, with its data flowing into the digital platform like BIM. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
+- Certification to POC customers in three to six months, with its data flowing into the digital platform like BIM. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
 - **Spin-outs need clean IT handoffs.** Certification and SSI are expected to be spun out and handed to their own IT departments. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Two-week change turnaround.** Any change raised in a customer conversation should be resolvable within two weeks. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
+- **Two-week change turnaround.** Any change raised in a customer conversation should be resolvable within two weeks. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
 - **Budget on a live dashboard.** Tooling and departmental spend visible to everyone rather than exchanged over email. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Blockers
 
-- Jon will not finalise the Prime Radiant cloud architecture until someone with low-level product knowledge can check it; he is waiting for Naz to spend a week inside Prime Radiant. Blocks [[prime-radiant]]. Owner: [[jon-austin|Jon Austin]].
-- The reimbursement for the on-call IT engineers' mobile plans is stuck in finance and the prepaid renewal is only a couple of weeks away. Owner: [[jon-austin|Jon Austin]].
-- Customer-driven changes during the Singapore POC have to go through PJ, which Jon names as an actual problem for turnaround time. Blocks [[keppel-poc]]. Owner: [[jon-austin|Jon Austin]].
+- Jon will not finalise the Prime Radiant cloud architecture until someone with low-level product knowledge can check it; he is waiting for Naz to spend a week inside Prime Radiant. Blocks [[prime-radiant]]. Owner: [[jono-austin|Jon Austin]].
+- The reimbursement for the on-call IT engineers' mobile plans is stuck in finance and the prepaid renewal is only a couple of weeks away. Owner: [[jono-austin|Jon Austin]].
+- Customer-driven changes during the Singapore POC have to go through PJ, which Jon names as an actual problem for turnaround time. Blocks [[keppel-poc]]. Owner: [[jono-austin|Jon Austin]].
 
 ## Findings
 

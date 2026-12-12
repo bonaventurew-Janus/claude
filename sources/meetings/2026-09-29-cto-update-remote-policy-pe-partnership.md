@@ -36,7 +36,7 @@ digest_body_sha: 70fb64905240f024
 # CTO Update: Remote Policy and PE Partnership
 
 **Date:** 2026-09-29
-**Attendees:** [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 22 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M36Q7A8Y9YWQ53M6GPXMJ3SA)
 
@@ -58,7 +58,7 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
 
 ## Action items
 
-- [ ] @jon-austin Complete second read of CTO contract and return it signed (due: 2026-09-30)
+- [ ] @jono-austin Complete second read of CTO contract and return it signed (due: 2026-09-30)
   - Why: Jon Austin's start as CTO is gated on the signed contract being returned. He has completed a first read, found nothing contentious, and has a second read scheduled for the afternoon of 2026-09-29. Multiple workstreams (IT reporting line, remote-working policy, Singapore delivery) are waiting on his formal start.
   - Definition of done: Signed CTO employment contract returned to Bonaventure Wong and acknowledged by HR.
   - Depends / related: Depends on Theresa in HR who issued the contract on 2026-09-28, and on Bonaventure Wong for countersignature. Related to the CTO onboarding sequence and to the IT-under-CTO reporting change agreed in this call.
@@ -66,7 +66,7 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
   - Parent task hint: CTO onboarding
   - Dedupe search terms: CTO contract, Jon Austin, employment contract, signed contract
   - Evidence: Jon Austin: My kind of immediate plan is just to get the contract signed and back to you
-- [ ] @jon-austin Draft remote-working IT controls and hardware policy with the IT team (raised by @bonaventure-wong)
+- [ ] @jono-austin Draft remote-working IT controls and hardware policy with the IT team (raised by @bonaventure-wong)
   - Why: Janus is moving toward remote hiring because the Dubai talent pool is constrained. Bonaventure is less worried about hardware cost than about IT controls and lockdown for remote contributors, and wants a policy in place before this scales over the next 12 to 18 months. Jon offered to be the pilot user.
   - Definition of done: A written remote-working policy covering device ownership, stipend treatment and IT lockdown controls, validated by running Jon Austin's own setup against it as the pilot.
   - Depends / related: Depends on the IT team now moving under the CTO department, on Bonaventure Wong for approval, and on HR for stipend and contract wording. Related to the decision to require prior remote-working experience in candidates, and to the Sydney-to-Ireland support coverage problem.
@@ -74,7 +74,7 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
   - Parent task hint: Remote operating model / group IT policy
   - Dedupe search terms: remote working policy, IT controls, device lockdown, equipment stipend, BYOD
   - Evidence: Bonaventure Wong: I'm less worried about the hardware, more worried about the IT controls.
-- [ ] @bonaventure-wong Review referred Dubai commercial candidate CV from Helen (raised by @jon-austin)
+- [ ] @bonaventure-wong Review referred Dubai commercial candidate CV from Helen (raised by @jono-austin)
   - Why: The senior marketing hire has exited and the replacement brief has changed to a commercial lead owning client relationships across all markets. This referral is currently the only named candidate against that brief.
   - Definition of done: CV reviewed and a yes/no on progressing the candidate communicated back to Helen or Jon Austin.
   - Depends / related: Depends on Helen making contact and sending the CV. Related to the decision to hire a commercial owner rather than backfill the marketing role, and to Bonaventure's stated preference for candidates who are not already Dubai-based.
@@ -97,8 +97,8 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
 - @bonaventure-wong Bonaventure meets OUE in Singapore tomorrow about the two buildings they have offered for a POC.
 - @bonaventure-wong Bonaventure meets the private-equity principal at 1:30pm in Singapore tomorrow to continue the partnership conversation started in Dubai on Friday.
 - @bonaventure-wong Bonaventure focuses on getting the Singapore engagement launched and then moving the delivery team over.
-- @Helen Helen contacts Bonaventure directly with the referred Dubai commercial candidate. (raised by @jon-austin)
-- @jon-austin Once the contract is returned, Jon starts full engagement rather than a phased ramp.
+- @Helen Helen contacts Bonaventure directly with the referred Dubai commercial candidate. (raised by @jono-austin)
+- @jono-austin Once the contract is returned, Jon starts full engagement rather than a phased ramp.
 
 ## 🏔️ Long horizon
 
@@ -107,7 +107,7 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
 - Carve the knowledge layer out as its own protected asset and turn it into a separate value and revenue stream. (owner: @bonaventure-wong; horizon: quarter)
 - Run the private-equity partnership as storytelling and buyer education for roughly six months, then move to portfolio-company deployment once their capital is being deployed. (owner: @bonaventure-wong; horizon: year)
 - Replace parachuting in and out of new markets with permanent people on the ground doing interviews and pre-work, since a local CEO will not be in place at market entry. (owner: @bonaventure-wong; horizon: quarter)
-- Treat the remote operating model as a 12 to 18 month programme with planned iterations rather than a one-off policy decision. (owner: @jon-austin; horizon: year)
+- Treat the remote operating model as a 12 to 18 month programme with planned iterations rather than a one-off policy decision. (owner: @jono-austin; horizon: year)
 - Shift the Keppel relationship from vendor to partner, with joint decisions on how their departments are served and an economics split discussed as roughly 30/70. (owner: @bonaventure-wong; horizon: quarter)
 
 ## Findings
@@ -127,12 +127,12 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
 
 - What should Janus's remote-working policy be on hardware: company-issued devices, or contributors using their own equipment with a usage stipend? (raised by @bonaventure-wong)
 - What IT controls are required to lock down remote contributors working on their own hardware across the group? (raised by @bonaventure-wong)
-- Where should Janus sit on the synchronous-to-asynchronous spectrum for its operating model, given a Sydney-to-Ireland team spread? (raised by @jon-austin)
+- Where should Janus sit on the synchronous-to-asynchronous spectrum for its operating model, given a Sydney-to-Ireland team spread? (raised by @jono-austin)
 - When should the knowledge layer be commercialised, and how should it be carved out so the underlying knowledge is protected while becoming its own revenue stream? (raised by @bonaventure-wong)
 
 ## Blockers
 
-- Jon Austin cannot start full engagement as CTO until his contract is signed and returned. (blocks: [[jon-austin]]; owner: @jon-austin)
+- Jon Austin cannot start full engagement as CTO until his contract is signed and returned. (blocks: [[jono-austin]]; owner: @jono-austin)
 - The additional share allocation cannot be distributed until the board agrees the milestone it vests against. (owner: @bonaventure-wong)
 - Cash flow limits how many proofs of concept Janus can run at once, forcing selectivity and reduced scope. (blocks: [[singapore-poc-programme]]; owner: @bonaventure-wong)
 
@@ -153,7 +153,7 @@ Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held
 
 ## Related
 
-- Person: [[jon-austin]] — incoming CTO; contract, IT reporting line and remote policy ownership all discussed
+- Person: [[jono-austin]] — incoming CTO; contract, IT reporting line and remote policy ownership all discussed
 - Person: [[helen-lamb]] — referred a Dubai commercial candidate and was to contact Bonaventure directly; transcript says only 'Helen', so this binding rests on the first name plus prior CTO-update context
 - Vendor: [[keppel]] — preferred first POC partner; vendor-to-partner reframing and 30/70 economics discussed
 - Vendor: [[oue]] — has offered two buildings for a POC; meeting scheduled the following day

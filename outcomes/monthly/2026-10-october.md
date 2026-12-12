@@ -3,7 +3,7 @@ type: pulse
 title: "October 2026 — Office of CEO"
 slug: 2026-10-october
 created: 2026-11-10
-updated: 2026-12-10
+updated: 2026-12-12
 period: 2026-10
 period_start: 2026-10-01
 period_end: 2026-10-31
@@ -25,7 +25,7 @@ generated_by: janus-brain
 # October 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **40** meetings (35.5 h) · **81** decisions (39 with no recorded decider) · **18** outputs · **37** highlights across 5 weekly report(s)
+> **40** meetings (35.5 h) · **81** decisions (40 with no recorded decider) · **18** outputs · **37** highlights across 5 weekly report(s)
 
 ## Week by week
 

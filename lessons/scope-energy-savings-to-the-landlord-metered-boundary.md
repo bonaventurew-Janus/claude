@@ -10,7 +10,7 @@ departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, offic
 status: observed
 stated_by: tom-france
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md]
-related: [qualify-existing-epc-contracts-before-savings-share-pricing, sell-reit-buyers-on-dpu-not-cost-savings, audit-contracts-before-optimizing, fairfax-proposal, round-hill-capital, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
+related: [qualify-existing-epc-contracts-before-savings-share-pricing, sell-reit-buyers-on-dpu-not-cost-savings, audit-contracts-before-optimizing, fairfax-proposal, round-hill-capital, 2026-03-25-round-hill-capital-uk-market-entry-pitch, round-hill, fairfax]
 confidence: high
 ---
 

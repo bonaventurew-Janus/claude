@@ -214,7 +214,7 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 - Person: [[richard-livingston]] — signalled GBP 50 million deployment conditional on taking hold of Europe
 - Person: [[damian-rubin]] — among Bonaventure's London meetings
 - Person: [[steve-gray]] — joining Janus on 1 September
-- Person: [[john-austin]] — moving to full time from 1 September
+- Person: [[jono-austin]] — moving to full time from 1 September
 - Person: [[dr-fu]] — prospective investor who has not responded to the first approach
 - Concept candidate: Just In Time Port Arrival — described as helping Singapore's port bring ships in just in time instead of wide waiting windows that waste fuel and pollute the water
 - Concept candidate: Singapore Climate Adaptation Consultation — public consultation on Singapore's adaptation approach proposed as a positioning and event hook

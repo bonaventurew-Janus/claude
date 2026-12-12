@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Bonaventure built a live dashboard mock-up for the Wonder pitch and showed asset
 
 ## When
 
-2026-07-13 · meeting `2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry` · decided by [[bonaventure-wong]]
+2026-07-13 · meeting `2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners` · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,5 @@ Bonaventure built a live dashboard mock-up for the Wonder pitch and showed asset
 
 ## Sources
 
-- `2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry` — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
+- `2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners` — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`

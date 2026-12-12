@@ -40,4 +40,4 @@ Absorbing the cost is what makes it a proof of concept for the client, and quant
 
 ## Sources
 
-- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+- [[sources/meetings/2026-09-01-south-point-poc-collateral-review|2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`

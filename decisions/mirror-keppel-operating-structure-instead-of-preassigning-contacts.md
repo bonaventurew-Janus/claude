@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review]
-related: []
+related: [keppel]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Keppel has not yet decided how it wants to staff the relationship, so naming Jan
 
 ## Sources
 
-- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
+- [[sources/meetings/2026-06-22-keppel-transition-deck-review|2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`

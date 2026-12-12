@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-07-29-country-head-commercial-sg-second-interview]
-related: [keppel, janus-singapore]
+related: [keppel, janus-singapore, data-sovereignty]
 confidence: high
 ---
 

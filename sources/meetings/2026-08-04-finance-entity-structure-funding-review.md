@@ -211,7 +211,7 @@ Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly 
 - Person: [[joyce-woo]] — prepping the Singapore counterparties ahead of the 3.3M tranche
 - Person: [[andrew-soane]] — named as CMO; redirected toward commercialisable work beyond the model
 - Person: [[emma-mccall]] — cited as an example of a more customer-facing, more demanding department
-- Person: [[john-austin]] — infrastructure lead; being brought to Singapore to discuss converting to full time
+- Person: [[jono-austin]] — infrastructure lead; being brought to Singapore to discuss converting to full time
 - Person: [[sally-airwallex]] — Airwallex contact handling the Singapore organisation application
 - Concept candidate: Qualifying Free Zone Person — the UAE 0% regime whose qualifying-income test the group currently fails
 - Concept candidate: Ai Native Department — the operating model Bonaventure wants Finance to adopt

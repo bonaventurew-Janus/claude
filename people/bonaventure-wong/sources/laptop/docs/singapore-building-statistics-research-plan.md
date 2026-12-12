@@ -657,7 +657,7 @@ condominiums are entirely self-funded entities. They rely exclusively on
 
 "sinking funds"—monthly maintenance fees collected from private
 
-owners—to 2026-06-09-finance long-term infrastructural upkeep.<sup>30</sup>
+owners—to 2026-06-09-finance-payroll-budget-control-cayman-treasury long-term infrastructural upkeep.<sup>30</sup>
 
 
 
@@ -671,7 +671,7 @@ old.<sup>26</sup> Projections suggest this aging cohort will climb to
 
 aging MCSTs face severe structural realities and chronic shortfalls in
 
-their sinking funds. They struggle immensely to 2026-06-09-finance major, legally
+their sinking funds. They struggle immensely to 2026-06-09-finance-payroll-budget-control-cayman-treasury major, legally
 
 required infrastructural overhauls such as elevator replacements,
 
@@ -1639,7 +1639,7 @@ socially cohesive, and environmentally resilient for the coming decades.
 
     Singapore - Yahoo Finance, accessed June 20, 2026,
 
-    [<u>https://sg.2026-06-09-finance.yahoo.com/news/evolving-demographics-international-property-investors-031601188.html</u>](https://sg.2026-06-09-finance.yahoo.com/news/evolving-demographics-international-property-investors-031601188.html)
+    [<u>https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/evolving-demographics-international-property-investors-031601188.html</u>](https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/evolving-demographics-international-property-investors-031601188.html)
 
 
 
@@ -1743,7 +1743,7 @@ socially cohesive, and environmentally resilient for the coming decades.
 
     2026,
 
-    [<u>https://sg.2026-06-09-finance.yahoo.com/news/too-many-malls-singapore-003058709--sector.html</u>](https://sg.2026-06-09-finance.yahoo.com/news/too-many-malls-singapore-003058709--sector.html)
+    [<u>https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/too-many-malls-singapore-003058709--sector.html</u>](https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/too-many-malls-singapore-003058709--sector.html)
 
 
 

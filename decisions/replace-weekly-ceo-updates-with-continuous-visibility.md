@@ -38,5 +38,5 @@ Bonaventure sees himself as a bottleneck layer when every department reports up 
 
 ## Sources
 
-- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
-- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync|2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+- [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`

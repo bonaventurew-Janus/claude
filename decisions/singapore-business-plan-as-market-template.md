@@ -40,4 +40,4 @@ Bonaventure wanted one narrowed-down base deck that can be adapted per market ra
 
 ## Sources
 
-- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+- [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`

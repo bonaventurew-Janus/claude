@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: []
+related: [round-hill, fairfax, round-hill-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ At 11-15% occupancy the building is not operating at anything like optimal load,
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
+- [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

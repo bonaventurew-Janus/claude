@@ -2,7 +2,7 @@
 type: index
 title: "Hubspot"
 slug: topic-hubspot
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -20,9 +20,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - 2026-06-11 · [[decisions/twenty-crm-over-salesforce|Select Twenty (open-source CRM) over Salesforce/HubSpot]] ← newest linked decision
 
-## Open questions
+## Answered questions
 
-- [[questions/does-janus-need-a-traditional-crm-at-all-or-should-its-ai-native-stack-s|Does Janus need a traditional CRM at all, or should its AI-native stack - Slack]] · open · 2026-04-27
+- [[questions/does-janus-need-a-traditional-crm-at-all-or-should-its-ai-native-stack-s|Does Janus need a traditional CRM at all, or should its AI-native stack - Slack]] · resolved · 2026-04-27
 
 ## Meetings
 

@@ -89,13 +89,13 @@ Bonaventure's Background
 
 Bonaventure brings over two decades of investment banking and entrepreneurial expertise to Janus. His 20-year career spans premier financial centres--New York, Abu Dhabi, and Hong Kong--with tenure at tier-one institutions including JP Morgan and Morgan Stanley, where he advised and raised capital across Private Equity, Venture Capital, Real Estate, and technology ventures. His deep relationships with Middle Eastern Sovereign Wealth Funds and Asian Family Offices provide Janus with access to institutional capital and strategic partnerships essential for global scaling.
 
-Before entering 2026-06-09-finance, Bonaventure demonstrated his entrepreneurial instincts by co-founding two pioneering telecom startups:
+Before entering 2026-06-09-finance-payroll-budget-control-cayman-treasury, Bonaventure demonstrated his entrepreneurial instincts by co-founding two pioneering telecom startups:
 
 � First venture: Revolutionised the prepaid calling card market in Hong Kong and was successfully acquired by Hong Kong Telecom (PCCW)
 
 � Second venture: Pioneered the minutes interconnect marketplace between carriers--attracting investment from Lord Young of Graffham (former Chairman of Cable and Wireless) and Morton Topfer (former Vice Chairman of Dell)--dramatically reducing transaction times from months to seconds
 
-This combination of deep tech entrepreneurship and institutional 2026-06-09-finance discipline now drives Janus's mission to revolutionise building intelligence through autonomous AI.
+This combination of deep tech entrepreneurship and institutional 2026-06-09-finance-payroll-budget-control-cayman-treasury discipline now drives Janus's mission to revolutionise building intelligence through autonomous AI.
 
 Global Expansion
 

@@ -161,7 +161,7 @@ We seek an exceptional Chief Financial Officer to architect and lead the
 
 financial strategy for Janus Digital's outcome-based AI partnership
 
-model. This role demands a 2026-06-09-finance leader who can build the systems,
+model. This role demands a 2026-06-09-finance-payroll-budget-control-cayman-treasury leader who can build the systems,
 
 controls, and analytical frameworks required to operate a hybrid revenue
 
@@ -177,7 +177,7 @@ Team, the CFO will be instrumental in defining the financial structures
 
 that enable Operating Profit Sharing partnerships, managing investor
 
-relations through a novel commercial model, and building the 2026-06-09-finance
+relations through a novel commercial model, and building the 2026-06-09-finance-payroll-budget-control-cayman-treasury
 
 organisation to support rapid international expansion.
 
@@ -335,7 +335,7 @@ Partner Financial Operations
 
 - Establish profit-share calculation and reconciliation processes with
 
-  partner 2026-06-09-finance teams
+  partner 2026-06-09-finance-payroll-budget-control-cayman-treasury teams
 
 
 
@@ -521,7 +521,7 @@ Finance Organisation Development
 
 
 
-- Build and lead global 2026-06-09-finance team spanning FP&A, Accounting,
+- Build and lead global 2026-06-09-finance-payroll-budget-control-cayman-treasury team spanning FP&A, Accounting,
 
   Treasury, Tax, and Partner Financial Operations
 
@@ -533,7 +533,7 @@ Finance Organisation Development
 
 
 
-- Develop 2026-06-09-finance business partners supporting Country CEOs and
+- Develop 2026-06-09-finance-payroll-budget-control-cayman-treasury business partners supporting Country CEOs and
 
   partnership teams on deal structuring
 
@@ -545,7 +545,7 @@ Finance Organisation Development
 
 
 
-- Build 2026-06-09-finance capabilities in each operating geography while
+- Build 2026-06-09-finance-payroll-budget-control-cayman-treasury capabilities in each operating geography while
 
   maintaining global standards
 
@@ -613,7 +613,7 @@ Experience
 
 
 
-- 15+ years of progressive 2026-06-09-finance leadership experience, including CFO
+- 15+ years of progressive 2026-06-09-finance-payroll-budget-control-cayman-treasury leadership experience, including CFO
 
   or VP Finance roles
 
@@ -631,7 +631,7 @@ Experience
 
 
 
-- Track record building 2026-06-09-finance functions for high-growth companies
+- Track record building 2026-06-09-finance-payroll-budget-control-cayman-treasury functions for high-growth companies
 
   scaling internationally
 
@@ -643,7 +643,7 @@ Experience
 
 
 
-- Multi-jurisdictional 2026-06-09-finance operations experience, ideally including
+- Multi-jurisdictional 2026-06-09-finance-payroll-budget-control-cayman-treasury operations experience, ideally including
 
   Middle East and Asia-Pacific
 
@@ -817,7 +817,7 @@ Qualified candidates should submit:
 
 - Resume/CV demonstrating experience with complex revenue models and
 
-  international 2026-06-09-finance operations
+  international 2026-06-09-finance-payroll-budget-control-cayman-treasury operations
 
 
 

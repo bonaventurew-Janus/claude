@@ -3,7 +3,8 @@ type: question
 title: "How do we assess whether a candidate from a large, institutionalised organisatio"
 slug: how-do-we-assess-whether-a-candidate-from-a-large-institutionalised-orga
 created: 2026-08-14
-status: open
+updated: 2026-11-26
+status: resolved
 audience: department
 captured_at: "2026-09-16T10:03:26.905122+00:00"
 captured_by: bonaventure-wong
@@ -33,7 +34,9 @@ An agreed assessment method - for example a live build or hands-on task inside t
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Resolved 2026-11-26: With a live do-the-work stage. From 2026-09-02 late-stage candidates are given real company context and must build a deliverable live on their own AI tools while interviewers watch, probe and record. This directly tests whether they can execute without corporate support functions.
+
+Evidence: [[live-ai-tool-assessment-final-interview-stage]], [[ai-assisted-written-tests-verified-by-live-walkthrough]]
 
 ## Sources
 

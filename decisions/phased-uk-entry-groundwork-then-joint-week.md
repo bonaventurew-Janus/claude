@@ -40,4 +40,4 @@ William argued that his usual method is to work his own network loose first - go
 
 ## Sources
 
-- [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+- [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`

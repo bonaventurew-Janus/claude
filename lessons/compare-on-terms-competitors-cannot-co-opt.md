@@ -10,7 +10,7 @@ departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo,
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
-related: [brand-pillars-message-house, six-differentiation-criteria-for-competitive-analysis, brainbox-ai, codelabs]
+related: [brand-pillars-message-house, six-differentiation-criteria-for-competitive-analysis, brainbox-ai, codelabs, brainbox]
 confidence: high
 ---
 

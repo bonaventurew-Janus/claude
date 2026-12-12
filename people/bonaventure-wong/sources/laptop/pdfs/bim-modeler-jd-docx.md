@@ -82,6 +82,6 @@ This is not a drafting job; it is a systems engineering role within a BIM enviro
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-bim-modeler-jd-docx.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

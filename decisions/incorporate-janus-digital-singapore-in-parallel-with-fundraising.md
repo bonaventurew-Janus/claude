@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [janus-digital-singapore]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Incorporation in Singapore is fast but opening the bank account is slow, and Jan
 
 ## Sources
 
-- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
+- [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`

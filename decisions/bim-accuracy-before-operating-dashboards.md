@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy]
-related: [position-bim-as-live-bim-through-operations, position-janus-as-data-company-not-proptech, own-component-library-not-3d-modelling, functional-names-for-ai-agents]
+related: [position-bim-as-live-bim-through-operations, position-janus-as-data-company-not-proptech, own-component-library-not-3d-modelling, functional-names-for-ai-agents, digital-twin]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Steve's prototypes showed that analysis modules over an existing BIM are quick t
 
 ## Sources
 
-- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`

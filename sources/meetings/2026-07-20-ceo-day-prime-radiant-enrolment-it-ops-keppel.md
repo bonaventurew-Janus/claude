@@ -9,6 +9,7 @@ attendees: [bonaventure-wong, michael-bruck, jehad-altoutou, andrey-timokhov, dh
 duration_min: 240
 fireflies_id: 01KXZ8ZR4KTJF4V0QGYHG5GHFB
 alternate_fireflies_ids: [01KXZKS4E779P0ATZ760W5K0K4]
+merged_recordings_section: [01KXZKS4E779P0ATZ760W5K0K4]
 audience: department
 departments: [ai-office, it-ops, office-of-ceo, pm, training]
 dept_scope: [ai-office, it-ops, office-of-ceo, pm, training]
@@ -245,7 +246,7 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 - The Google Meet room licence cannot be purchased because UAE distribution contracts force the sale through resellers, and neither engaged reseller has confirmed, so the Logitech room hardware cannot be tested at full function. (blocks: [[it-ops]]; owner: @dhyey-m)
 - Eight laptops are held on stock by the vendor pending payment while only one spare machine remains in the fleet, so device provisioning is blocked on Bonaventure Wong's invoice approval. (owner: @bonaventure-wong)
 - Michael Bruck has no user account on the production Monday.com workspace, so he receives none of the board notifications and cannot validate the rollout he is pushing for. (blocks: [[michael-bruck]]; owner: @andrey-timokhov)
-- The operations and reliability plan has been shared with John Austin in detail but he has not replied, so phase one sequencing and the test environment design are waiting on him. (blocks: [[persagy-janus-transition]]; owner: @john-austin)
+- The operations and reliability plan has been shared with John Austin in detail but he has not replied, so phase one sequencing and the test environment design are waiting on him. (blocks: [[persagy-janus-transition]]; owner: @jono-austin)
 - No test environment exists between the developers and production, so every change on the environment being taken over from Persagy goes straight into production. (blocks: [[persagy-janus-transition]]; owner: @rosa-wu)
 - Hiring in Dubai is blocked by an effectively empty candidate pipeline, with no meaningful flow of candidates over recent months. (blocks: [[janus-digital-hiring-plan]])
 
@@ -282,6 +283,14 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 - production environment takeover
 - certification curriculum
 
+## Also in the second recording
+
+_Added by janus-brain from the other page "P to J Transition CEO weekly meeting" of this meeting, merged into this page on 12 Dec 2026._
+
+- **Decisions:** [[no-work-with-steve-until-he-formally-joins|Give Steve no work until he has resigned and formally joined]]
+- **Longer horizon:** Use the joint venture with Keppel as the vehicle that carries this engine model into every buyer type - brand equities, real estate funds, operators and brand owners - and scale with a top-tier partner to earn reference rights for Janus. (owner: @bonaventure-wong; horizon: quarter)
+- **Finding:** The technical detail Janus shares with a client is what drives their perception of breach and risk; the CEO position is that clients should be sold on outcome, because explaining how the model works is itself complex and does not help the buyer. (confidence: medium)
+
 ## Related
 
 - Project: [[prime-radiant]] — the opening session was a walkthrough of the vault, its confidence model and the new digest sections
@@ -298,7 +307,7 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 - Vendor: [[keppel]] — white-label technology partner positioning and POC closure
 - Vendor: [[persagy]] — production environment and app days being taken over from them
 - Person: [[joyce-woo]] — to own the Keppel relationship build and to lead the Singapore proposal
-- Person: [[john-austin]] — CTO, to lead cloud hardening and the test environment, and has not yet replied to the reliability plan
+- Person: [[jono-austin]] — CTO, to lead cloud hardening and the test environment, and has not yet replied to the reliability plan
 - Person: [[steve-grey]] — joining from California, to receive no preparatory work until he formally resigns and joins
 - Person: [[emma-mccall]] — co-owns the delivery-process documents and the certification curriculum
 - Person: [[ann-greed]] — owns the three outstanding Airwallex card requests and the card limit increase

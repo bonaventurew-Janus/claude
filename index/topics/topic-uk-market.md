@@ -2,7 +2,7 @@
 type: index
 title: "Uk Market"
 slug: topic-uk-market
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -30,10 +30,13 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[questions/who-will-lead-janus-digital-s-uk-market|Who will lead Janus Digital's UK market?]] · open · 2026-10-22
 - [[questions/should-the-ex-ey-and-accenture-profile-michael-long-shared-be-approached|Should the ex-EY and Accenture profile Michael Long shared be approached as the]] · open · 2026-08-14
 - [[questions/will-keppel-mirror-janus-s-recommended-delivery-team-structure-of-projec|Will Keppel mirror Janus's recommended delivery-team structure of Project Manage]] · open · 2026-08-13
-- [[questions/does-a-successful-singapore-delivery-actually-transfer-to-the-uk-market|Does a successful Singapore delivery actually transfer to the UK market, or only]] · open · 2026-06-09
 - [[questions/which-uk-partner-should-janus-take-on-out-of-round-hill-capital-s-michae|Which UK partner should Janus take on out of Round Hill Capital's Michael Bickfo]] · open · 2026-04-09
 - [[questions/how-would-a-strategic-partnership-or-investment-between-janus-and-round|How would a strategic partnership or investment between Janus and Round Hill Cap]] · open · 2026-03-25
 - [[questions/what-does-the-janus-uk-country-ceo-role-actually-require-day-to-day-and|What does the Janus UK country CEO role actually require day to day, and what eq]] · open · 2026-03-05
+
+## Answered questions
+
+- [[questions/does-a-successful-singapore-delivery-actually-transfer-to-the-uk-market|Does a successful Singapore delivery actually transfer to the UK market, or only]] · resolved · 2026-06-09
 
 ## Meetings
 

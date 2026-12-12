@@ -18,7 +18,7 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami'
 language: en
 sensitivity_reason: "Public market-research report on Singapore energy consumption sourced from EMA, SingStat, and IEA data; no internal Janus financials."
-related: []
+related: ["strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami"]
 updated: 2026-09-28
 ---
 > **Related:** digital-twin, predictive-maintenance
@@ -613,7 +613,7 @@ fundamental difference in the nature of modern value creation. The
 
 commercial sector does not process physical crude oil; it processes
 
-data, manages global 2026-06-09-finance, and provides high-tier services. Its
+data, manages global 2026-06-09-finance-payroll-budget-control-cayman-treasury, and provides high-tier services. Its
 
 primary, irreducible "raw material" is electricity.
 

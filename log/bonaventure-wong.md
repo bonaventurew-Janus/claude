@@ -396,7 +396,7 @@ Obsidian embeds.
 - notes: Marketing-vantage draft (Michael Bruck) revised against Office-of-CEO decisions — lead-with-financial-data-layer, sell-to-fund-managers, UK primary market, six criteria, data-rating moat; timelines row dropped; Marketing-vault links remapped to local pages
 
 ## [2026-11-26 10:00] batch-triage | questions/ open-question triage | 920 items
-- scope: every `status: open` page in questions/ checked against decisions/, outcomes/, projects/, lessons/, sources/ and people/*/meetings/ (12-agent workflow, curator-requested).
+- scope: every `status: open` page in questions/ checked against decisions/, outcomes/, projects/, lessons/, sources/ and sources/meetings/ (12-agent workflow, curator-requested).
 - resolved: 154 (status -> resolved, Answer section cites evidence pages)
 - partial: 523 (still open; Answer section states what is known and what is missing)
 - no evidence: 243 (still open; Answer section notes what would settle it)

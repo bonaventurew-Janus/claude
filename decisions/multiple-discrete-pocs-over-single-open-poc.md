@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md]
-related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,5 +39,5 @@ A single bundled POC makes every feature stand or fall together and gives Keppel
 
 ## Sources
 
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp|2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`

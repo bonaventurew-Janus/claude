@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-04-09-ceo-marketing-onboarding-jll-positioning]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-04-09-ceo-marketing-onboarding-jll-positioning, readme, readme-1]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,5 @@ A key limitation surfaced in the meeting: Claude projects cannot be transferred 
 
 - [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
 - [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[people/bonaventure-wong/sources/laptop/notes/readme|readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
+- [[people/bonaventure-wong/sources/laptop/notes/readme-1|readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`

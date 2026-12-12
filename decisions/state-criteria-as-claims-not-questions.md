@@ -40,5 +40,5 @@ Bonaventure wanted the heading itself to carry the answer so the reader's conclu
 
 ## Sources
 
-- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
-- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
+- [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

@@ -10,7 +10,7 @@ departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo,
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
-related: [no-on-prem-or-single-tenant-offering, keppel]
+related: [no-on-prem-or-single-tenant-offering, keppel, data-sovereignty]
 confidence: high
 ---
 

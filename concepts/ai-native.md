@@ -35,4 +35,4 @@ It is the stated basis for Janus's own competitive claim to roughly a 70% profit
 
 ## Sources
 
-- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
+- [[sources/meetings/2026-04-21-marketing-brand-positioning-messaging|2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

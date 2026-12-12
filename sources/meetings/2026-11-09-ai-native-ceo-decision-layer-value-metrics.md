@@ -27,7 +27,7 @@ original_title: AI Native - CEO
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9796c2e70aacec4f
-related: [prime-radiant]
+related: [prime-radiant, ai-native]
 fact_checked_at: 2026-11-21
 fact_checked_claims: 45
 digest_body_sha: c7f95ff99fbec161

@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-26-singapore-update, 2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-26-singapore-update, 2026-10-08-keppel-mutual-nda-confidentiality-carve-out, janus-keppel-agenda-june-25, janus-keppel-agenda]
 related: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,7 @@ _As of 2026-11-30, from 5 sources. janus-brain keeps this section current from t
 - [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`
 - [[2026-10-08-keppel-mutual-nda-confidentiality-carve-out]] — `sources/meetings/2026-10-08-keppel-mutual-nda-confidentiality-carve-out.md`
+- [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
+  - Evidence: idential **Janus Digital:** Bonaventure Wong, Co-Founder and Global CEO **Keppel:** Wong Liang Kit, President, China and CEO, Keppel Urban Solutions *Purpose: a first introduction
+- [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
+  - Evidence: idential **Janus Digital:** Bonaventure Wong, Co-Founder and Global CEO **Keppel:** Wong Liang Kit, President, China and CEO, Keppel Urban Solutions *Purpose: a first introduction

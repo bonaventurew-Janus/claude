@@ -781,7 +781,7 @@ conglomerates
 
 
 
-• PropTech, smart building, or sustainable 2026-06-09-finance domain expertise
+• PropTech, smart building, or sustainable 2026-06-09-finance-payroll-budget-control-cayman-treasury domain expertise
 
 
 

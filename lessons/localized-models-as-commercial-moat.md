@@ -10,7 +10,7 @@ departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, offic
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-29-townhall-keppel-win-global-rollout]
-related: [keppel, keppel-key-account]
+related: [keppel, keppel-key-account, data-sovereignty, anthropic]
 confidence: high
 ---
 

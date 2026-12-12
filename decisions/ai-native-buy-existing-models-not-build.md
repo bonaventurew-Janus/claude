@@ -38,4 +38,4 @@ Bonaventure answered the candidate's direct question about an in-house model wit
 
 ## Sources
 
-- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
+- [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`

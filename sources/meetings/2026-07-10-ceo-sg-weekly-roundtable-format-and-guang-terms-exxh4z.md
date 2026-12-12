@@ -193,7 +193,7 @@ Bonaventure Wong and Joyce Woo ran their weekly Singapore review. Joyce reported
 - Person: [[andrew-soane]] — owns the roundtable topic Bonaventure approved and the audience definition Joyce found unfocused
 - Person: [[michael-bruck]] — proposed as a fireside speaker on the AI-native operating model, orchestration layer and memory
 - Person: [[steve-gray]] — incoming Chief Platform Officer joining in August, proposed to speak on how Tencent used data
-- Person: [[john-austin]] — described as already on board as CTO but working remotely rather than from Dubai
+- Person: [[jono-austin]] — described as already on board as CTO but working remotely rather than from Dubai
 - Person: [[emma-mccall]] — named as one of the two women in the Dubai group coming to Singapore and as making good progress on onboarding
 - Person: [[rosa-wu]] — named as one of the two women in the Dubai group coming to Singapore
 - Person: [[bernard-vantage-point]] — route to a Temasek Trust meeting and a candidate roundtable guest

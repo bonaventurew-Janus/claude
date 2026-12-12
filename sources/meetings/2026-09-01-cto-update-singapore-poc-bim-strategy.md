@@ -28,7 +28,7 @@ child_meetings: [2026-08-25-cto-update]
 # CTO Update: Singapore POCs and BIM Strategy
 
 **Date:** 2026-09-01
-**Attendees:** [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0Z5FHS7261NEDWAHD855XH7)
 
@@ -49,14 +49,14 @@ Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable
 
 ## Action items
 
-- [ ] @jon-austin Slack Bonaventure and Theresa to close off Matt Castro da Silva AI-hiring request (due: 2026-09-01)
+- [ ] @jono-austin Slack Bonaventure and Theresa to close off Matt Castro da Silva AI-hiring request (due: 2026-09-01)
   - Why: Matt Castro da Silva requested AI hiring support for Michael's team; Jon estimated 45 minutes of input but wants it routed through the CEO and HR rather than run informally against limited contracted hours.
   - Definition of done: Slack sent to Bonaventure and Theresa confirming Jon takes the AI hiring input; request closed.
   - Depends / related: Depends on Theresa Wong (HR), Michael Bruck (hiring team), Matt Castro da Silva (requester).
   - Owner reasoning: First-person commitment by Jon in the meeting; Bonaventure endorsed it immediately.
   - Dedupe search terms: Matt Castro da Silva, AI hiring, Jon Austin, Michael team
   - Evidence: Jon Austin: so I'll just send a slack now to you and Teresa and we can just close it off from here.
-- [ ] @jon-austin Reframe BIM with Steve Grey from internal capability to commercial product
+- [ ] @jono-austin Reframe BIM with Steve Grey from internal capability to commercial product
   - Why: BIM is framed internally as a capability, not a product; Jon and Bonaventure agreed the standalone commercial route is the fastest path to traction and revenue.
   - Definition of done: Agreed BIM product framing and architectural implications with Steve Grey.
   - Depends / related: Depends on Steve Grey ramping by end of September; related to the architect model-subscription offering.
@@ -65,14 +65,14 @@ Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable
   - Related existing tasks: BIM productisation
   - Dedupe search terms: Steve Grey, BIM, productisation, commercial product
   - Evidence: Jon Austin: I think the big thing for BIM right now is to kind of stop.
-- [ ] @jon-austin Contact Theresa and Mike to progress Jon's engagement conversion (raised by @bonaventure-wong)
+- [ ] @jono-austin Contact Theresa and Mike to progress Jon's engagement conversion (raised by @bonaventure-wong)
   - Why: HR has not yet contacted Jon; converting his engagement is planned once the Mission Plus contract completes, so the HR thread needs to be opened.
   - Definition of done: Jon has pinged Theresa and the conversion conversation is live.
   - Depends / related: Depends on Theresa Wong (HR), Michael Bruck, and completion of the Mission Plus contract.
   - Owner reasoning: Direct delegation: Jon asked whether he should reach out, and Bonaventure told him to talk to Mike or Theresa, then later to ping Theresa.
   - Dedupe search terms: Jon Austin, Theresa, engagement conversion, Mission Plus
   - Evidence: Bonaventure Wong: Talk to Mike or Teresa?
-- [ ] @jon-austin Hold deep-dive call with Michael Bruck on app versus web-based delivery (due: 2026-09-01; raised by @bonaventure-wong)
+- [ ] @jono-austin Hold deep-dive call with Michael Bruck on app versus web-based delivery (due: 2026-09-01; raised by @bonaventure-wong)
   - Why: Bonaventure questioned app versus web-based delivery and latency for field use; a technical position is needed before Keppel-scale rollouts.
   - Definition of done: Call with Michael Bruck completed and an app-versus-web recommendation given to Bonaventure.
   - Depends / related: Depends on Michael Bruck; related to the single- versus multi-tenant question and customer-domain hosting.
@@ -95,7 +95,7 @@ Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable
 - @certification team Finish the certification site this week so the programme can start rolling out. (raised by @bonaventure-wong)
 - @Emma / PJ team Have the first persona certification programme ready by the end of the week. (raised by @bonaventure-wong)
 - @Bonaventure Wong and Joyce Woo Continue preparing NDAs and scopes of work for the four POCs ahead of the 1 October roundtable. (raised by @bonaventure-wong)
-- @jon-austin Jon holds off starting any long-range work to preserve his limited remaining contracted hours.
+- @jono-austin Jon holds off starting any long-range work to preserve his limited remaining contracted hours.
 - @bonaventure-wong Bonaventure runs a London roadshow from 10 September aiming to lock the UK investment down quickly, returning on the 18th.
 
 ## 🏔️ Long horizon
@@ -112,9 +112,9 @@ Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable
 
 - BIM production is capped at roughly one model per month, making it the company's delivery bottleneck and the main reason the BIM go-to-market is stalled. (stated by @bonaventure-wong)
 - The four Singapore POC accounts - Keppel, OUE, the Foo family and PAG - give access to roughly 5,000 to 10,000 properties. (stated by @bonaventure-wong)
-- The certification documentation was a literal Chinese-to-English translation - thorough but too heavy and dense to hand to a customer team - so it has been decoupled and rebuilt in Prime Radiant as modules and syllabi for three personas. (stated by @jon-austin)
+- The certification documentation was a literal Chinese-to-English translation - thorough but too heavy and dense to hand to a customer team - so it has been decoupled and rebuilt in Prime Radiant as modules and syllabi for three personas. (stated by @jono-austin)
 - Singapore breaks even at around ten buildings, against roughly 100-120k a year up front per POC account. (stated by @bonaventure-wong; confidence: medium)
-- The current architecture pushes almost no IP to the customer: the front end requests data from the API and renders it in the browser, so the real IP sits in the back end. (stated by @jon-austin)
+- The current architecture pushes almost no IP to the customer: the front end requests data from the API and renders it in the browser, so the real IP sits in the back end. (stated by @jono-austin)
 - Keppel is the most valuable of the four POC partners because it is asset-light and operationally sophisticated, whereas PAG is a financial owner driven by LP returns rather than operating capability. (stated by @bonaventure-wong; confidence: medium)
 - The UAE entity delivers a near-zero effective tax rate only if substance is built, and the OECD is still debating what counts as substance - which teams and what percentage must sit in country. (stated by @bonaventure-wong; confidence: medium)
 - Headcount is currently around 15 and heading toward 40-plus, so relocating the team is materially easier now than after the next hiring wave. (stated by @bonaventure-wong)
@@ -123,7 +123,7 @@ Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable
 ## Open questions
 
 - Should the POC BIMs be produced traditionally or through the AI pipeline, given the roughly four-week difference? (raised by @bonaventure-wong)
-- Should the platform be single-tenant or multi-tenant when POC accounts scale from one building to a hundred? (raised by @jon-austin)
+- Should the platform be single-tenant or multi-tenant when POC accounts scale from one building to a hundred? (raised by @jono-austin)
 - Should the field product be delivered as a native application or remain web based? (raised by @bonaventure-wong)
 - For each POC account, will Janus perform the integration work, or will the client or a third party do it? (raised by @bonaventure-wong)
 

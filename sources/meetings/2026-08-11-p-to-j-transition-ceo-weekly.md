@@ -154,7 +154,7 @@ Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room
 ## Blockers
 
 - Steve cannot open the product-introduction package Rosa prepared because he has no Janus ID yet; the account was requested for the weekend but not confirmed. (blocks: [[bim-model-engine]]; owner: @michael-bruck)
-- The AWS operations workstream stalled for two weeks waiting on John Austin, who was hospitalised with flu; several items cannot proceed until his review comes back. (owner: @john-austin)
+- The AWS operations workstream stalled for two weeks waiting on John Austin, who was hospitalised with flu; several items cannot proceed until his review comes back. (owner: @jono-austin)
 
 ## Tool mentions
 
@@ -191,7 +191,7 @@ Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room
 - Vendor: [[obsidian]] — vault sharing and private-content handling discussed
 - Vendor: [[google-drive]] — holds the product package prepared for Steve
 - Person: [[steve]] — incoming platform hire receiving the product package; surname never stated in the transcript, role matches the incoming BIM and platform lead
-- Person: [[john-austin]] — prospective permanent hire whose AWS operations review was awaited for two weeks; Bonaventure asked Rosa and Euclid for a read on him
+- Person: [[jono-austin]] — prospective permanent hire whose AWS operations review was awaited for two weeks; Bonaventure asked Rosa and Euclid for a read on him
 - Person: [[matt]] — Singapore-based colleague who will pilot the training manuals; surname not stated
 - Person: [[henry-m]] — ran the AWS session with Rosa; named among recent hires whose first language is not English
 - Person: [[lysander-liu]] — catching up this week with the digitalization engineer's more detailed documentation

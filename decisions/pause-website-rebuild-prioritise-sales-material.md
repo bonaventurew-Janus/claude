@@ -42,4 +42,4 @@ The website was being worked on while the sales material Bonaventure Wong and Jo
 
 ## Sources
 
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup|2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`

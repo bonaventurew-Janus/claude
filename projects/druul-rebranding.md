@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-12-druul-proposals.md, sources/meetings/2026-06-12-druul-proposals-reit-bd.md]
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-12-druul-proposals.md, sources/meetings/2026-06-12-druul-proposals-reit-bd.md, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, druul-2]
 related: [2026-06-12-druul-proposals, 2026-06-12-druul-proposals-reit-bd]
 audience: department
 captured_by: bonaventure-wong
@@ -45,3 +45,6 @@ As of 2026-09-15, active. On 2026-06-12 Bonaventure Wong and Andrew Soane conver
 - [[sources/meetings/2026-06-12-druul-proposals-reit-bd|2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
 - [[sources/meetings/2026-06-10-druul-creative-presentation|2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
+- [[people/bonaventure-wong/sources/laptop/notes/druul-creative-topics|druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
+- [[people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf|druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
+- [[people/bonaventure-wong/sources/laptop/docs/druul-2|druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`

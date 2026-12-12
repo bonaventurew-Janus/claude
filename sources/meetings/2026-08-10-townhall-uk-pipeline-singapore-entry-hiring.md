@@ -29,7 +29,7 @@ people_review: pending
 # Townhall: UK Pipeline, Singapore Entry and Hiring
 
 **Date:** 2026-08-10
-**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[sunshine-v]], [[michael-long]], [[jon-austin]], [[matthew-lai]], [[matthew-s]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[sunshine-v]], [[michael-long]], [[jono-austin]], [[matthew-lai]], [[matthew-s]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jdg-cr03-dxb-office]]
 **Duration:** 53 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ2ETC1CRZ98A423ZMK5PE5A)
 
@@ -99,7 +99,7 @@ Company-wide townhall, almost entirely a CEO trip-and-pipeline report from Londo
 - Sequence market entry as UK closed out, Singapore now as the Asian proof-of-concept market, Spain next, with Joyce Woo working Malaysia in parallel, against a standing ambition of ten countries. (owner: @bonaventure-wong; horizon: quarter)
 - Share Janus's already-trained model with startups inside institutional innovation funds, starting with Ryan Tan's Temasek Trust programme and then London and other markets, so capital-constrained startups build on it instead of retraining, giving Janus a talent and application pipeline and a route to becoming the operating system for real assets. (owner: @bonaventure-wong; horizon: year)
 - Company thesis stated for the next twelve months: executed across ten to twenty countries, Janus would be the only company able to scale these applications across markets and clients, because trust-building through POCs is slow but the rollout afterwards is fast. (owner: @bonaventure-wong; horizon: year)
-- Continue the complete financial, legal and technological decoupling, with the timeline to be worked through with Jon Austin; the fourth quarter is expected to be the decisive period. (owner: @jon-austin; horizon: quarter)
+- Continue the complete financial, legal and technological decoupling, with the timeline to be worked through with Jon Austin; the fourth quarter is expected to be the decisive period. (owner: @jono-austin; horizon: quarter)
 - Build an internship and graduate pipeline with HR, screening for an existing AI foundation and pairing interns through a buddy system, with defined career paths as the company scales. (horizon: quarter)
 - Complete the senior team: bring William Aitken on for European markets and investor relations, continue courting Steve Monaghan as CFO, and put a full rollout strategy to the C-suite after the Singapore trip. (owner: @bonaventure-wong; horizon: quarter)
 

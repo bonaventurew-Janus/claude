@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: matthew-lai
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The invite list already spans Keppel, asset managers with operating entities, a 
 
 ## When
 
-2026-08-31 · meeting `2026-08-31-company-townhall-apac-uk-pipeline-hiring` · decided by [[matthew-lai]] · owned by [[andrew-soane]]
+2026-08-31 · meeting `2026-08-31-townhall-singapore-pipeline-global-hiring` · decided by [[matthew-lai]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -38,4 +38,5 @@ The invite list already spans Keppel, asset managers with operating entities, a 
 
 ## Sources
 
-- `2026-08-31-company-townhall-apac-uk-pipeline-hiring` — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- `2026-08-31-townhall-singapore-pipeline-global-hiring` — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

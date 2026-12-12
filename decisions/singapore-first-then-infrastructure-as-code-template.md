@@ -32,7 +32,7 @@ Singapore was hand-crafted under time pressure, but Jon judged that acceptable b
 
 ## When
 
-2026-07-21 · meeting [[2026-07-21-cto-update-aws-security-and-cost-review]] · decided by [[jon-austin]] · owned by [[jon-austin]]
+2026-07-21 · meeting [[2026-07-21-cto-update-aws-security-and-cost-review]] · decided by [[jono-austin]] · owned by [[jono-austin]]
 
 ## Implications
 
@@ -40,4 +40,4 @@ Singapore was hand-crafted under time pressure, but Jon judged that acceptable b
 
 ## Sources
 
-- [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
+- [[sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review|2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`

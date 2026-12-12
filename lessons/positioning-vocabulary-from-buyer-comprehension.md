@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-01-south-point-poc-collateral-review]
-related: [autonomous-not-agentic-positioning-language, south-point-poc-collateral-review]
+related: [autonomous-not-agentic-positioning-language, south-point-poc-collateral-review, agentic-ai]
 confidence: high
 ---
 

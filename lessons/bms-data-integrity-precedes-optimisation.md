@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
-related: [prime-radiant, singapore-poc-programme, certification-programme]
+related: [prime-radiant, singapore-poc-programme, certification-programme, rixos]
 confidence: high
 ---
 

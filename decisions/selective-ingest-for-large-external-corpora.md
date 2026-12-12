@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,10 +31,12 @@ Unlike Bonaventure's vault, where everything could simply be run through the ing
 
 ## When
 
-2026-06-08 · meeting [[2026-06-08-ai-native-ceo-m93gj0]] · decided by [[bonaventure-wong]]
+2026-06-08 · meeting [[2026-06-08-ai-native-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
 - (to be populated by the owner)
 
 ## Sources
+
+- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

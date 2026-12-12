@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
-related: []
+related: [iso-9001]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Wong explicitly closed off a regional reading of the job - it is not a UAE or GC
 
 ## Sources
 
-- [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
+- [[sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2|2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`

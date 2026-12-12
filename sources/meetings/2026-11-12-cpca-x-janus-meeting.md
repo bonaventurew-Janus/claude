@@ -136,7 +136,7 @@ Claims from the meeting and the open questions it raised, checked against the va
 
 | Claim | Finding |
 |---|---|
-| John Austin is in charge of Janus's infrastructure platform (CH [voice 1 of 2, shared name, unverified], unconfirmed) | Consistent with [[john-austin]], [[ai-native-infrastructure]]. The people page for John Austin lists him as CTO of Janus Digital. The infrastructure project page records him as infrastructure lead from his first working session on 2026-07-10. |
+| John Austin is in charge of Janus's infrastructure platform (CH [voice 1 of 2, shared name, unverified], unconfirmed) | Consistent with [[jono-austin]], [[ai-native-infrastructure]]. The people page for John Austin lists him as CTO of Janus Digital. The infrastructure project page records him as infrastructure lead from his first working session on 2026-07-10. |
 | Janus's platform is grounded in physics with 94% fidelity to reality (Janus, unconfirmed) | Unverified. Not in the vault. The concept page only records that Bonaventure Wong claimed "94% accuracy to reality" at the Round Hill Capital pitch (March 2026). No test, validation report or spec in the vault backs a 94% fidelity figure, so the vault shows the number was claimed before, not that it was measured. |
 | Janus's platform detects 99% of equipment risk before failure (CH [voice 2 of 2, shared name, unverified], unconfirmed) | Consistent with [[janus-digital-csuite-introduction-sept-2026]], [[janus-singapore-investor-one-pager-aug-2026]]. Janus's September 2026 C-suite introduction and the August 2026 investor one-pager both list "99% equipment-risk detection before failure" as a headline figure. These are company marketing materials, so they show the figure is Janus's standard claim, not independent validation. |
 | Janus delivers around 29% verified energy savings with no capital expenditure (Janus, unconfirmed) | Consistent with [[janus-digital-csuite-introduction-sept-2026]], [[janus-singapore-investor-one-pager-aug-2026]]. The Sept 2026 C-suite introduction and the Aug 2026 one-pager both give ~29% verified energy savings and describe the model as outcome-based with no CapEx, and Janus earning only on the value it adds. The vault figure is "~29%", matching "around 29%". |
@@ -201,7 +201,7 @@ Claims from the meeting and the open questions it raised, checked against the va
 - Vendor: [[green-mark]] — hotel holds Green Mark Gold Plus SLE and eyes Platinum SLE
 - Project: [[singapore-poc-programme]] — Crowne Plaza Changi Airport is a new Singapore POC prospect
 - Project: [[keppel-south-central-poc]] — cited as the ongoing Singapore reference project
-- Person: [[john-austin]] — introduced as in charge of Janus infrastructure platform; spoke on the POC intent
+- Person: [[jono-austin]] — introduced as in charge of Janus infrastructure platform; spoke on the POC intent
 
 ## Tool mentions
 

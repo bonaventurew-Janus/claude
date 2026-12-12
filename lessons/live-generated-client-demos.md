@@ -9,7 +9,7 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 related: [keppel-poc-extension, wonder, keppel]
 confidence: high
 ---
@@ -38,7 +38,7 @@ A standalone live demo is perception, not a production system - the gap between 
 
 ## Source
 
-- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]]
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]]
 
 ## Evidence
 

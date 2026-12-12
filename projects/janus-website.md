@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-04-21-marketing-brand-positioning-messaging]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-04-21-marketing-brand-positioning-messaging, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ Rebuild the Janus marketing website — moving from static HTML to a TypeScript/
 
 - [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
 - [[sources/meetings/2026-04-21-marketing-brand-positioning-messaging|2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
+- [[people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5|discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`

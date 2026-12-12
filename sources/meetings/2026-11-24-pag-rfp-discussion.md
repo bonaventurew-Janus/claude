@@ -42,7 +42,7 @@ digest_body_sha: 9bda9867dd17df5c
 
 # PAG RFP Response Review — 24 Nov 2026
 
-**Source:** Fireflies recording, 58 minutes, with [[joyce-woo|Joyce Woo]], [[howard-chen|Howard Chen]], [[jon-austin|Jon Austin]], [[jdg-cr02|jdg-cr02 DXB Office]], [[euclid-wong|Euclid Wong]], [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]] and [[jdg-cr01|jdg-cr01@janusd.com]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 58 minutes, with [[joyce-woo|Joyce Woo]], [[howard-chen|Howard Chen]], [[jono-austin|Jon Austin]], [[jdg-cr02|jdg-cr02 DXB Office]], [[euclid-wong|Euclid Wong]], [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]] and [[jdg-cr01|jdg-cr01@janusd.com]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 

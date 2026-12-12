@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: fawad-mahmood
 sources: [2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
-related: [iso-programme, iso-compliance]
+related: [iso-programme, iso-compliance, iso-9001]
 confidence: high
 ---
 

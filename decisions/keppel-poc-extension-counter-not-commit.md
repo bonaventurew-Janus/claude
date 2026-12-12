@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md]
-related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, keppel-poc-extension, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,5 +39,5 @@ Keppel asked to push the POC from end of June to end of the year without any new
 
 ## Sources
 
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp|2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`

@@ -16,7 +16,7 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:12Z"
 language: en
 sensitivity_reason: "Internal briefing document for Persagy on the ADIA/Lei Hao call — duplicate of the (1) version, same dept-shareable classification."
-related: [vault-maintenance-review]
+related: []
 ---
 # ADIA_Call_Briefing_for_Persagy
 
@@ -219,9 +219,3 @@ Janus + Persagy
 � Decide whether the in-person meeting between Janus and Wanda (referenced as the next milestone) should include ADIA -- Lei Hao offered to join "if appropriate."
 
 � Pre-empt the arm's-length question: any commercial proposal to Wanda must withstand scrutiny from ADIA's co-investors (PMG, Trustar) given the shared 60% control structure.
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-adia-call-briefing-for-persagy.md`
-
-Answer is required:

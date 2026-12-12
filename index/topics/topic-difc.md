@@ -2,7 +2,7 @@
 type: index
 title: "Difc"
 slug: topic-difc
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -22,8 +22,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Open questions
 
-- [[questions/should-the-dubai-presence-transition-from-dwtc-to-difc-now-that-the-caym|Should the Dubai presence transition from DWTC to DIFC now that the Cayman holdi]] · open · 2026-09-01
 - [[questions/where-should-janus-host-development-infrastructure-uae-colocation-difc-o|Where should Janus host development infrastructure - UAE colocation, DIFC, or a]] · open · 2026-06-17
+
+## Answered questions
+
+- [[questions/should-the-dubai-presence-transition-from-dwtc-to-difc-now-that-the-caym|Should the Dubai presence transition from DWTC to DIFC now that the Cayman holdi]] · resolved · 2026-09-01
 
 ## Meetings
 

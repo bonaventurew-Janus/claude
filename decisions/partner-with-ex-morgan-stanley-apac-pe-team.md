@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
-related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, morgan-stanley]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,5 +38,5 @@ The team approached Janus to help raise Middle East capital; the reciprocal valu
 
 ## Sources
 
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners|2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`

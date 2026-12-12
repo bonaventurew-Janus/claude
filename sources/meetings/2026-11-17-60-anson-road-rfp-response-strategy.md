@@ -43,7 +43,7 @@ digest_body_sha: 4e1f37954d4d6598
 
 # 60 Anson Road RFP Response Strategy — 17 Nov 2026
 
-**Source:** Fireflies recording, 33 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[jon-austin|Jon Austin]], [[howard-chen|Howard Chen]], [[jdg-cr01|jdg-cr01@janusd.com]], 30 Churchill Place - 2D, [[rosa-wu|Rosa Wu]], Speaker 4 (unconfirmed: John), Speaker 2 (unconfirmed) and Speaker 6 (unconfirmed). Not yet confirmed: Speaker 4, Speaker 2, Speaker 6. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 33 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[jono-austin|Jon Austin]], [[howard-chen|Howard Chen]], [[jdg-cr01|jdg-cr01@janusd.com]], 30 Churchill Place - 2D, [[rosa-wu|Rosa Wu]], Speaker 4 (unconfirmed: John), Speaker 2 (unconfirmed) and Speaker 6 (unconfirmed). Not yet confirmed: Speaker 4, Speaker 2, Speaker 6. Written by janus-brain from the transcript.
 
 ## Summary
 

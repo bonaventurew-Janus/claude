@@ -421,7 +421,7 @@ management team with deep real estate and capital markets expertise.
 
   Lei:** Ms. Lei instrumentalizes the REIT's capital management, hedging
 
-  structures, and corporate 2026-06-09-finance initiatives, supporting the CEO and
+  structures, and corporate 2026-06-09-finance-payroll-budget-control-cayman-treasury initiatives, supporting the CEO and
 
   CFO in executing the trust's complex divestment and acquisition
 
@@ -607,7 +607,7 @@ simultaneously:
 
     bike racks, catering directly to the demands of modern technology
 
-    and 2026-06-09-finance tenants.<sup>4</sup>
+    and 2026-06-09-finance-payroll-budget-control-cayman-treasury tenants.<sup>4</sup>
 
 
 
@@ -1149,7 +1149,7 @@ ensuring income continuity.<sup>8</sup>
 
 Third, counterintuitively, shrinking the asset base actually results in
 
-a core earnings upgrade due to the massive reduction in 2026-06-09-finance costs.
+a core earnings upgrade due to the massive reduction in 2026-06-09-finance-payroll-budget-control-cayman-treasury costs.
 
 Assuming the divestment and debt repayment occurred on January 1, 2025,
 
@@ -1289,9 +1289,9 @@ Despite the aggressive interest rate hiking cycle initiated by global
 
 central banks over the past few years, OUE REIT has managed the
 
-remarkable feat of actively *reducing* its total 2026-06-09-finance costs. For FY
+remarkable feat of actively *reducing* its total 2026-06-09-finance-payroll-budget-control-cayman-treasury costs. For FY
 
-2025, total 2026-06-09-finance costs dropped by 17.6% YoY to S<img
+2025, total 2026-06-09-finance-payroll-budget-control-cayman-treasury costs dropped by 17.6% YoY to S<img
 
 src="_media/oue-reit-singapore-real-estate-analysis/media/image17.png"
 
@@ -1477,7 +1477,7 @@ recommendations.<sup>12</sup>
 
 | **DBS Group Research** | BUY | S\$0.45 | Upgraded 2026-2027 DPU projections by 8-9% following the CPCA divestment news. Notes the divestment avoids significant refurbishment CapEx and transition risks ahead of the 2028 master lease expiry. Views the exit price near book value as proof that the 40% NAV discount is unwarranted.<sup>29</sup> |
 
-| **Maybank Securities** | BUY | S\$0.45 | Highlights the upcoming S\$20 million special distribution and the massive potential savings in 2026-06-09-finance expenses as gearing drops from 41.5% to 36.6%.<sup>29</sup> |
+| **Maybank Securities** | BUY | S\$0.45 | Highlights the upcoming S\$20 million special distribution and the massive potential savings in 2026-06-09-finance-payroll-budget-control-cayman-treasury expenses as gearing drops from 41.5% to 36.6%.<sup>29</sup> |
 
 | **OCBC Research** | BUY | S\$0.40 | Maintained positive outlook on the trust's capital management and portfolio repositioning.<sup>13</sup> |
 
@@ -1733,7 +1733,7 @@ converge with its true intrinsic value.
 
     Valuation - Yahoo Finance, accessed June 30, 2026,
 
-    [<u>https://sg.2026-06-09-finance.yahoo.com/news/oue-reit-divest-crowne-plaza-011200520.html</u>](https://sg.2026-06-09-finance.yahoo.com/news/oue-reit-divest-crowne-plaza-011200520.html)
+    [<u>https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/oue-reit-divest-crowne-plaza-011200520.html</u>](https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/oue-reit-divest-crowne-plaza-011200520.html)
 
 
 
@@ -1741,7 +1741,7 @@ converge with its true intrinsic value.
 
     accessed June 30, 2026,
 
-    [<u>https://sg.2026-06-09-finance.yahoo.com/news/oue-reit-npi-rose-8-062502250.html</u>](https://sg.2026-06-09-finance.yahoo.com/news/oue-reit-npi-rose-8-062502250.html)
+    [<u>https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/oue-reit-npi-rose-8-062502250.html</u>](https://sg.2026-06-09-finance-payroll-budget-control-cayman-treasury.yahoo.com/news/oue-reit-npi-rose-8-062502250.html)
 
 
 

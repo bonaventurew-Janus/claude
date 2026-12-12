@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: [keppel-single-master-contract-owned-by-singapore, janus-positions-as-data-company-not-consultancy, outcome-based-model-defines-client-qualification]
+related: [keppel-single-master-contract-owned-by-singapore, janus-positions-as-data-company-not-consultancy, outcome-based-model-defines-client-qualification, ai-native]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The CEO wants senior staff and the C-suite focused on strategy, content and busi
 
 ## Sources
 
-- [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel|2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`

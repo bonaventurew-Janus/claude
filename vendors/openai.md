@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-11-simar-bonaventure, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-11-23-ai-native-ceo]
+sources: [2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-11-simar-bonaventure, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-11-23-ai-native-ceo, ai-ipo-comps-analysis-request]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -28,3 +28,4 @@ In the [[2026-05-11-simar-bonaventure]] briefing, OpenAI was cited as a market A
 - [[sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent|2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
 - [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
 - [[sources/meetings/2026-11-23-ai-native-ceo|2026-11-23-ai-native-ceo]] — `sources/meetings/2026-11-23-ai-native-ceo.md`
+- [[people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request|ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

@@ -7,7 +7,7 @@ updated: 2026-11-26
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch, 2026-10-22-meet-great-janus-digital-uk]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch, 2026-10-22-meet-great-janus-digital-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -69,3 +69,5 @@ As of 2026-08-31, the [[grosvenor]] estate — associated with the Duke of Westm
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
   - Evidence: June operational readiness) is courted by the Reuben brothers, Richard Livingston and the Duke of Westminster. No raise is planned at the UAE HoldCo level. Zaid agreed to review ma
 - [[2026-10-22-meet-great-janus-digital-uk]] — `sources/meetings/2026-10-22-meet-great-janus-digital-uk.md`
+- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+  - Evidence: private family in the real estate space. I’ve also seen Richard Livingstone and also the Duke of Westminster personally because they want to take us into that market with all the r

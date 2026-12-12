@@ -9,6 +9,7 @@ attendees: [bonaventure-wong, michael-bruck, jehad-altoutou]
 duration_min: 45
 fireflies_id: 01KTK6B7EM4SCPZ5874R8DN7X8
 alternate_fireflies_ids: [01KT080DKD04SW4S0PGRM93GJ0]
+merged_recordings_section: [01KT080DKD04SW4S0PGRM93GJ0]
 audience: department
 departments: [ai-office, office-of-ceo]
 dept_scope: [ai-office, office-of-ceo]
@@ -167,6 +168,13 @@ Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Al
 - arm-secure-enclave
 - lucena-onboarding
 - leave-bot-handover
+
+## Also in the second recording
+
+_Added by janus-brain from the parser's copy "AI Native - CEO" of this meeting, merged into this page on 12 Dec 2026._
+
+- **Decisions:** [[selective-ingest-for-large-external-corpora|Ingest the PM/training corpus selectively, not wholesale]], [[internal-tool-handover-is-a-one-page-install-guide|Internal tool handover is a one-page install and config guide]]
+- **Finding:** The Fireflies Android app takes a long time to start recording - it sits loading as if waiting for a server connection - while the iOS app opens and offers live notes immediately. No newer Android version was available to explain it. (stated by @bonaventure-wong; confidence: medium)
 
 ## Related
 

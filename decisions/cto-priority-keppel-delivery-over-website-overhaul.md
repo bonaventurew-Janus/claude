@@ -9,7 +9,7 @@ status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,7 @@ Jon offered to write an approach paper on the website and multi-geography web pr
 
 ## When
 
-2026-08-11 · meeting [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-08-11 · meeting [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] · decided by [[bonaventure-wong]] · owned by [[jono-austin]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Jon offered to write an approach paper on the website and multi-geography web pr
 
 ## Sources
 
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority|2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`

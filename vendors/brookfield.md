@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
+sources: [2026-05-11-simar-bonaventure, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, passivelogic-technology-applications-and-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[sources/meetings/2026-05-11-simar-bonaventure|2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
+- [[people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market|passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`

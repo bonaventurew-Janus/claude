@@ -42,7 +42,7 @@ digest_body_sha: 3ce726c6e2fbfe7d
 
 # CEO Roundtable Replaced by Town Hall — 20 Nov 2026
 
-**Source:** Fireflies recording, 20 minutes, with [[joyce-woo|Joyce Woo]], [[jon-austin|Jon Austin]], [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael Bruck), [[rosa-wu|Rosa Wu]], [[ann-greed|Ann Greed]], [[emma-mccall|Emma McCall]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), [[michael-long|Michael Long]] and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 20 minutes, with [[joyce-woo|Joyce Woo]], [[jono-austin|Jon Austin]], [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael Bruck), [[rosa-wu|Rosa Wu]], [[ann-greed|Ann Greed]], [[emma-mccall|Emma McCall]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), [[michael-long|Michael Long]] and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 

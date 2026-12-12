@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
-related: [keppel-poc, janus-real-asset-intelligence, keppel-bim-certification]
+related: [keppel-poc, janus-real-asset-intelligence, keppel-bim-certification, data-provenance]
 confidence: high
 ---
 

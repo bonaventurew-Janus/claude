@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: andrey-timokhov
 sources: [2026-04-27-it-ops-status-review]
-related: [ingram-micro, microsoft-365, it-ops]
+related: [ingram-micro, microsoft-365, it-ops, microsoft]
 confidence: high
 ---
 

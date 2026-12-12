@@ -38,7 +38,7 @@ meeting_qa_at: 2026-11-25T08:20:34Z
 fact_checked_at: 2026-11-25
 fact_checked_claims: 48
 reparse_requested: people-labels
-related: [prime-radiant, claude, chatgpt]
+related: [prime-radiant, claude, chatgpt, ai-native]
 digest_body_sha: 25f165a6870dc86d
 ---
 

@@ -40,4 +40,4 @@ Steve Gray's proposed stack included TimescaleDB to model change over time from 
 
 ## Sources
 
-- [[2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`
+- [[sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant|2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`

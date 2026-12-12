@@ -7,7 +7,7 @@ updated: 2026-12-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-29-joyce-call, 2026-06-03-singapore-mas-pathfin-ai-programme]
+sources: [2026-04-29-joyce-call, 2026-06-03-singapore-mas-pathfin-ai-programme, janus-knowledge-handover, janus-project-handover, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,9 @@ _As of 2026-12-02, from 2 sources. janus-brain keeps this section current from t
 
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
 - [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+  - Evidence: r | | Will | BD | | Ned Lowe | MISSION+ (CTO search partner) | | Mohamed | EY / legal | | Eugene Goh | MAS Deputy Director, Financial Infrastructure & AI Office (existing relations
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+  - Evidence: advisory** - **Ned Lowe** — MISSION+ (CTO search partner) - **Mohamed** — EY / legal - **Eugene Goh** — MAS Deputy Director, Financial Infrastructure & AI Office (existing relation
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+  - Evidence: **Will** — BD. **Ned Lowe** — MISSION+ (CTO search partner). **Mohamed** — EY/legal. - **Eugene Goh** — MAS Deputy Director (existing relationship). - **Keppel Corporation** — anch

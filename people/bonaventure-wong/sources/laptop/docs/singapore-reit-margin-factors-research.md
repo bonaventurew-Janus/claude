@@ -17,7 +17,7 @@ extracted_at: '2026-06-12T17:29:44Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\singapore-reit-margin-factors-research'
 language: en
-related: [vault-maintenance-review]
+related: [singapore-reit-margin-factors-research-2]
 ---
 # Singapore REIT Margin Factors Research
 
@@ -1788,9 +1788,3 @@ https://www.deb.uscourts.gov/sites/deb/files/opinions/opinion-motion-dismiss-612
 58. CapitaLand India Trust,
 
 https://investor.clint.com.sg/misc/OCBC_Buy_24_April_2026.pdf
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans-index.md`
-
-Answer is required:

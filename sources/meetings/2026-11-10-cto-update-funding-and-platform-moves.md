@@ -38,7 +38,7 @@ digest_body_sha: 11afe837a93bcf70
 
 # CTO Update: Funding and Platform Moves — 10 Nov 2026
 
-**Source:** Fireflies recording, 43 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[jon-austin|Jon Austin]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 43 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[jono-austin|Jon Austin]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -76,7 +76,7 @@ Jon Austin reported the E2J handover is roughly a day from the platform sitting 
   - Related existing tasks: Janus Fundraising, Capital Raising
   - Search terms: Richard Livingston, investor meeting, regional mandate, fundraising
   - Evidence: **Bonaventure Wong** [08:44]: Haven't set the time that we've been calling for him for the last five months.
-- [ ] **Forward the client meeting invites to Jon Austin.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Tue 10 Nov. Raised by [[jon-austin|Jon Austin]].
+- [ ] **Forward the client meeting invites to Jon Austin.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Tue 10 Nov. Raised by [[jono-austin|Jon Austin]].
   - Why: Jon has none of the client meeting invites because they come from external hosts, so he cannot reliably join the sessions where technical questions will land.
   - Definition of done: Jon holds calendar invites for every client meeting he is expected to attend this week, including Equinox, PHG with JLL and OUE Crowne Plaza.
   - Depends / related: Depends on invites issued by external hosts and on Bonaventure forwarding from his own calendar. He added Jon to the Equinox Google Meet during this call.
@@ -95,7 +95,7 @@ Jon Austin reported the E2J handover is roughly a day from the platform sitting 
   - Related existing tasks: Janus Fundraising, Capital Raising, Three Million Safe Raise
   - Search terms: bridge financing, payroll, runway, fundraising, Bonaventure Wong
   - Evidence: **Bonaventure Wong** [09:17]: And then some bridge financing just to cover us for the next couple of months.
-- [ ] **Write the radical digital-platform restructuring plan into Prime Radiant.** Owner: [[jon-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Write the radical digital-platform restructuring plan into Prime Radiant.** Owner: [[jono-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Jon believes the platform can be built far more cheaply and delivered faster, and Bonaventure wants a worked-out alternative to hold in reserve when talking to investors.
   - Definition of done: A written plan exists in Prime Radiant setting out the restructuring, its cost reduction and its acceleration, and Bonaventure has read it.
   - Depends / related: Depends on Jon getting source code access to the digital platform, on Prime Radiant being available to capture the document, and on Bonaventure's review. Informal and between the two of them.
@@ -108,12 +108,12 @@ Jon Austin reported the E2J handover is roughly a day from the platform sitting 
 - **PHG Singapore with JLL tomorrow.** A preliminary meeting at 3pm Singapore, which Bonaventure rehearses this afternoon. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **OUE and Crowne Plaza on Thursday.** An execution-level conversation about the outcomes they want and whether Janus can deliver them, with Jon invited. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **PHE RFP expected today or Monday.** Send the response out and get it back in as soon as it lands. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
-- **E2J cutover finishing.** The platform should be in a janusd.com-owned GitHub with controls in place in about a day. Owner: [[jon-austin|Jon Austin]].
+- **E2J cutover finishing.** The platform should be in a janusd.com-owned GitHub with controls in place in about a day. Owner: [[jono-austin|Jon Austin]].
 - **NUS introduction tomorrow.** A one-to-one on the side of a board meeting to pitch and set up the next conversation. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 
 ### Longer horizon
 
-- [ ] **Design the Prime Radiant cloud deployment with Naz.** Owner: [[jon-austin|Jon Austin]]. Due Tue 24 Nov.
+- [ ] **Design the Prime Radiant cloud deployment with Naz.** Owner: [[jono-austin|Jon Austin]]. Due Tue 24 Nov.
   - Why: Bonaventure wants the internal cloud version running for the whole team before any decoupling or product work starts, and Jon expects a much better experience than the current internal setup.
   - Definition of done: A cloud deployment design for Prime Radiant is agreed between Jon and Naz and the internal environment is reachable by team members.
   - Depends / related: Depends on Naz, the E2J handover into the janusd.com-owned GitHub, and the hardening work already under way with Henry and Andrey.
@@ -124,10 +124,10 @@ Jon Austin reported the E2J handover is roughly a day from the platform sitting 
   - Evidence: **Jon Austin** [21:47]: And then with navs on board, we're just going to figure out the design for bringing Prime Radiant to cloud.
 - **Regional investor mandate.** A couple of large investors comfortable with Asia matter more than a clean Singapore-only story, with dilution managed later. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Prime Radiant as a product.** Decouple the context layer, decide what is IP, then build the product around it. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
-- **Radical platform restructuring.** Lower the cost of building this and accelerate delivery, with aggressive management ownership. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
+- **Radical platform restructuring.** Lower the cost of building this and accelerate delivery, with aggressive management ownership. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
 - **Clean break before UK deployment.** The gradual detachment ends when the company has to deploy in the UK. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Technology partner to growing funds.** The platform helps funds win capital already in the market, so they drive adoption themselves. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
-- **Rapid data integrations.** Turning customer integration requests round in days, not three to six months. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
+- **Rapid data integrations.** Turning customer integration requests round in days, not three to six months. Owner: [[jono-austin|Jon Austin]]. Horizon: quarter.
 - **Time-saved clock in the offering.** A metric beside the time clock so the value is not taken for granted.
 
 ## Blockers

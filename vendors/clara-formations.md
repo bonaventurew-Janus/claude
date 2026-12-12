@@ -40,3 +40,4 @@ Clara is an ADGM-licensed Company Service Provider (CSP) used by Janus Digital G
 ## Sources
 
 - 2026-adgm-financial-reporting-information-sheet — `people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet|2026-adgm-financial-reporting-information-sheet]] — `people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet.md`

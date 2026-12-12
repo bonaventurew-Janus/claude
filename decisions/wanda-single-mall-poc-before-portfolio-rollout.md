@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
-related: []
+related: [wanda, wanda-commercial]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Victor Chu said repeatedly that he cannot visualise the value above the operatin
 
 ## Sources
 
-- [[2026-07-07-pag-wanda-commercial-ai-partnership-briefing]] — `sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing.md`
+- [[sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing|2026-07-07-pag-wanda-commercial-ai-partnership-briefing]] — `sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing.md`

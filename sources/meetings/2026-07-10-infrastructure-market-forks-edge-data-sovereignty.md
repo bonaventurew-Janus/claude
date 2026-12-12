@@ -40,7 +40,7 @@ digest_body_sha: d0e26269bd696a2a
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty — 10 Jul 2026
 
-**Source:** Fireflies recording, 80 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[jon-austin|Jona]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]] and [[jdg-cr01|jdg-cr01@janusd.com]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 80 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[jono-austin|Jona]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]] and [[jdg-cr01|jdg-cr01@janusd.com]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -59,7 +59,7 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 
 ### This week
 
-- [ ] **Write edge-to-cloud connectivity options position for building sites.** Owner: [[jon-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Write edge-to-cloud connectivity options position for building sites.** Owner: [[jono-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Janus needs documented edge-to-cloud transport options and volumes before it can price the connectivity component of a building deployment or decide whether the client, partner or operator pays.
   - Definition of done: Written position covering point-to-point, internet/API and AWS Direct Connect, with edge-to-cloud volumes and the requirements needed to price each option, reviewed by Bonaventure Wong.
   - Depends / related: Depends on Bonaventure Wong for commercial framing, the PJ department for current Singapore deployment detail, and the edge server hardware specification. Relates to the Keppel Singapore POC and the multi-market architecture paper.
@@ -68,7 +68,7 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
   - Related existing tasks: Infrastructure Migration, AI Native Infrastructure
   - Search terms: direct connect, edge to aws connectivity, point to point, connectivity pricing
   - Evidence: Bonaventure Wong: it would be good to get a point to point what are the requirements and that gives us clear how to price it.
-- [ ] **Draft future-state multi-market AWS architecture paper.** Owner: [[jon-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Draft future-state multi-market AWS architecture paper.** Owner: [[jono-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Janus intends to enter new markets within six to twelve months and needs a repeatable, cost-attributable, sovereignty-compliant deployment pattern rather than ad hoc per-client builds.
   - Definition of done: Written future-state architecture paper with organisation/country/client AWS account model, shared-core / market / client cost tiers, shared-core resiliency position, and a documented new-market and new-client onboarding path.
   - Depends / related: Depends on Bonaventure Wong for data sovereignty constraints, the PJ department for application architecture answers, and Steve Grey for platform and dashboard requirements. Relates to the connectivity position and the Singapore POC.
@@ -77,7 +77,7 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
   - Related existing tasks: Infrastructure Migration, AI Native Infrastructure, Global Expansion 2026
   - Search terms: aws account demarcation, shared core infrastructure, market specific cost, future state architecture
   - Evidence: Jon Austin: there needs to be an assumption about some shared core infrastructure costs
-- [ ] **Present prioritised infrastructure initiative list for investment decision.** Owner: [[jon-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Present prioritised infrastructure initiative list for investment decision.** Owner: [[jono-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Jon needs agreed investment priorities to convert the strategy briefing into funded infrastructure work, and Bonaventure wants to choose explicitly what gets deferred.
   - Definition of done: Prioritised initiative list presented to Bonaventure Wong with an invest-now or defer decision recorded per item.
   - Depends / related: Depends on architecture answers from the PJ department, Obsidian knowledge base access, and Bonaventure Wong for prioritisation. Relates to the multi-market architecture paper.
@@ -86,7 +86,7 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
   - Related existing tasks: Infrastructure Migration
   - Search terms: infrastructure initiative list, investment priorities, hygiene backlog, jon austin
   - Evidence: Jon Austin: present a whole bunch of different initiatives and then we can decide which ones to invest in
-- [ ] **Send architecture question list to the PJ department via Slack.** Owner: [[jon-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Send architecture question list to the PJ department via Slack.** Owner: [[jono-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Jon's architecture recommendations and initiative prioritisation are blocked on application-architecture answers that only the PJ department or Persagy can give, and PJ is the mandated clean-room route.
   - Definition of done: Question list delivered to the PJ department in Slack, with answers received or escalated and open items tracked.
   - Depends / related: Depends on the PJ department in Dubai, Persagy for escalated answers, and Slack access. Relates to the Persagy clean-room routing decision.
@@ -94,7 +94,7 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
   - Parent task: Multi-market infrastructure architecture blueprint
   - Search terms: pj department, architecture question list, persagy escalation
   - Evidence: Jon Austin: I might need to put some questions forward to PJ about some of the architecture and how it works
-- [ ] **Review AI Office proposals and architectural designs with Michael Bruck.** Owner: [[jon-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Review AI Office proposals and architectural designs with Michael Bruck.** Owner: [[jono-austin|Jona]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: Michael Bruck owns the tooling layer that plugs into Janus infrastructure and the AI Office needs a release-gating path onto it; Jon already opened the thread on Slack.
   - Definition of done: Review held with Michael Bruck and a short written view on AI Office proposals, designs and release-gating requirements.
   - Depends / related: Depends on Michael Bruck and the Monday Slack connect; competes with Singapore POC workload, which Bonaventure Wong ranked first.
@@ -102,7 +102,7 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
   - Related existing tasks: Group AI Tooling Policy
   - Search terms: michael bruck, ai office proposals, architectural design review, internal infrastructure release
   - Evidence: Jon Austin: I've got a little, a small piece of work to follow up with Michael as well.
-- [ ] **Set up GitHub source control and release rules for Dubai developers.** Owner: [[jon-austin|Jona]] (not certain).
+- [ ] **Set up GitHub source control and release rules for Dubai developers.** Owner: [[jono-austin|Jona]] (not certain).
   - Why: Developers joining the Dubai entity have no source-control or release process because the China team used a non-GitHub tool, and the rules must exist before they start.
   - Definition of done: GitHub organisation created for the Dubai entity with documented source-code and release-management rules published to developers before onboarding.
   - Depends / related: Depends on the Dubai office (Euclid Wong) and the developer hiring timeline; scoped to Dubai only for tax substance, per Bonaventure Wong.
@@ -118,15 +118,15 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
   - Search terms: slack channel, infrastructure channel, pj department exclusion, chinese wall
   - Evidence: Bonaventure Wong: Keep him, keep that department outside of pj. Keep that separate. Don't put them in.
 - Give Jon Austin access to the Obsidian knowledge base so he can onboard by asking it questions, with Jon acting as the first test of how well it answers. Owner: Rosa Wu / Michael Bruck. Raised by [[bonaventure-wong|Bonaventure Wong]].
-- Jon Austin will spend the coming week processing the briefing, expanding his question backlog and shaping his proposed next steps. Owner: [[jon-austin|Jona]].
-- Jon Austin has an introductory call with Andrew Soane on Monday, alongside connecting with Michael Bruck. Owner: [[jon-austin|Jona]].
+- Jon Austin will spend the coming week processing the briefing, expanding his question backlog and shaping his proposed next steps. Owner: [[jono-austin|Jona]].
+- Jon Austin has an introductory call with Andrew Soane on Monday, alongside connecting with Michael Bruck. Owner: [[jono-austin|Jona]].
 - The Dubai engineering team needs to identify a cost-effective replacement for the Chinese AI APIs it can no longer use. Owner: Dubai engineering (DXB office).
 
 ### Longer horizon
 
-- Harden the current AWS architecture so it is ready to deploy into the markets Janus expects to enter in the next six to twelve months, changing it now rather than after rollout. Owner: [[jon-austin|Jona]]. Horizon: year.
-- Stay cloud-agnostic rather than AWS-only, because not every market has a full AWS region and single-vendor dependence is a pricing and continuity risk. Owner: [[jon-austin|Jona]]. Horizon: quarter.
-- Specify the class of edge computer required at each building to hold the contracted SLA while keeping lower-value model compute off the cloud. Owner: [[jon-austin|Jona]]. Horizon: weeks.
+- Harden the current AWS architecture so it is ready to deploy into the markets Janus expects to enter in the next six to twelve months, changing it now rather than after rollout. Owner: [[jono-austin|Jona]]. Horizon: year.
+- Stay cloud-agnostic rather than AWS-only, because not every market has a full AWS region and single-vendor dependence is a pricing and continuity risk. Owner: [[jono-austin|Jona]]. Horizon: quarter.
+- Specify the class of edge computer required at each building to hold the contracted SLA while keeping lower-value model compute off the cloud. Owner: [[jono-austin|Jona]]. Horizon: weeks.
 - Build a federation of purpose-specific models that can work together or separately on the same shared infrastructure, on the premise that a model without quality data has no value. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Enter the UK after Singapore, driven by 2030 building-certification regulation, ahead of India despite client pull toward India. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Push Singapore's Green Mark assurance cadence from every five years to monthly, and position Janus data provenance for Singapore's carbon-credit exchange ambition. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -136,8 +136,8 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 
 ## Blockers
 
-- Jon Austin cannot finalise his infrastructure next steps and initiative priorities until his backlog of application-architecture questions is answered; he can see the infrastructure layer but not how the application is built, and answers must come through the PJ department, which will escalate to Persagy if needed. No individual owner was named. Blocks [[jon-austin]].
-- The Dubai engineering team can no longer use the Chinese AI APIs it previously relied on and has no GitHub-based source-control or release process, which blocks onboarding the incoming developers. Owner: [[jon-austin|Jona]].
+- Jon Austin cannot finalise his infrastructure next steps and initiative priorities until his backlog of application-architecture questions is answered; he can see the infrastructure layer but not how the application is built, and answers must come through the PJ department, which will escalate to Persagy if needed. No individual owner was named. Blocks [[jono-austin]].
+- The Dubai engineering team can no longer use the Chinese AI APIs it previously relied on and has no GitHub-based source-control or release process, which blocks onboarding the incoming developers. Owner: [[jono-austin|Jona]].
 
 ## Findings
 

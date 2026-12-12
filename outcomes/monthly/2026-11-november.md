@@ -3,7 +3,7 @@ type: pulse
 title: "November 2026 — Office of CEO"
 slug: 2026-11-november
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-12
 period: 2026-11
 period_start: 2026-11-01
 period_end: 2026-11-30
@@ -25,7 +25,7 @@ generated_by: janus-brain
 # November 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **35** meetings (30.4 h) · **79** decisions (21 with no recorded decider) · **8** outputs · **31** highlights across 4 weekly report(s)
+> **35** meetings (30.4 h) · **79** decisions (22 with no recorded decider) · **8** outputs · **31** highlights across 4 weekly report(s)
 
 ## Week by week
 

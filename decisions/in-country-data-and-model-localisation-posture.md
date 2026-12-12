@@ -30,7 +30,7 @@ Bonaventure framed localisation as a differentiator rather than a compliance cho
 
 ## When
 
-2026-07-21 · meeting [[2026-07-21-cto-update-aws-security-and-cost-review]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-07-21 · meeting [[2026-07-21-cto-update-aws-security-and-cost-review]] · decided by [[bonaventure-wong]] · owned by [[jono-austin]]
 
 ## Implications
 
@@ -38,5 +38,5 @@ Bonaventure framed localisation as a differentiator rather than a compliance cho
 
 ## Sources
 
-- [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
-- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
+- [[sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review|2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
+- [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`

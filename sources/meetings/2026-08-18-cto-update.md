@@ -22,7 +22,7 @@ people_review: pending
 # CTO update
 
 **Date:** 2026-08-18
-**Attendees:** [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 37 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZVAPB4E0C8NVHHK16F7YSE6)
 
@@ -37,6 +37,6 @@ people_review: pending
 [View the full transcript in Fireflies](https://app.fireflies.ai/view/01KZVAPB4E0C8NVHHK16F7YSE6)
 
 ## People review
-Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+Checked against Fireflies' current speaker labels (people retrofit). This meeting has no digest yet; when it is written, please confirm:
 
-- Fireflies lists `jon-austin` as a speaker, but the page does not.
+- Fireflies lists `jono-austin` as a speaker, but the page does not.

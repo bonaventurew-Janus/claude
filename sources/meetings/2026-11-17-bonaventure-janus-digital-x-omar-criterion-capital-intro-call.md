@@ -43,7 +43,7 @@ digest_body_sha: 9f06c0dd52483766
 
 # Criterion Capital Intro and Pilot Scoping — 17 Nov 2026
 
-**Source:** Fireflies recording, 34 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[jon-austin|Jona]], [[euclid-wong|Euclid Wong]], Unidentified speaker (unconfirmed: William Aitken), [[kerem-bal|Kerem Bal]], [[omar-aziz|Omar Aziz]], Bonaventure Voice 1 and Bonaventure Voice 2. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 34 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[jono-austin|Jona]], [[euclid-wong|Euclid Wong]], Unidentified speaker (unconfirmed: William Aitken), [[kerem-bal|Kerem Bal]], [[omar-aziz|Omar Aziz]], Bonaventure Voice 1 and Bonaventure Voice 2. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 

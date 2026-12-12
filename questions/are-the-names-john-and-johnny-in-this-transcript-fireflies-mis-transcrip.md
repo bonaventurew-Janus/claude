@@ -35,7 +35,7 @@ Owner confirmation plus a Fireflies speaker-vocabulary rename so 'Jona' transcri
 
 Partial (2026-11-26): The vault already resolves 'Jona'/'jona' as aliases on the jon-austin person page, and jona@janusd.com appears across internal people pages, which supports the mis-transcription reading. But the jon-austin page carries low identity confidence, and no owner confirmation or Fireflies vocabulary rename is recorded.
 
-Evidence: [[jon-austin]], [[jono-austin]]
+Evidence: [[jono-austin]], [[jono-austin]]
 
 ## Sources
 

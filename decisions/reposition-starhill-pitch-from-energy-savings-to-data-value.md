@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: rosa-wu
 sources: [2026-06-30-starhill-global-reit-platform-pitch]
-related: []
+related: [starhill]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Starhill's Singapore chiller sits under a 15-year build-own-operate contract tha
 
 ## Sources
 
-- [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
+- [[sources/meetings/2026-06-30-starhill-global-reit-platform-pitch|2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`

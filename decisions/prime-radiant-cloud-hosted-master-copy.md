@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The per-machine deployment breaks, users delete or disturb local state, and mana
 
 ## When
 
-2026-08-31 · meeting `2026-08-31-company-townhall-apac-uk-pipeline-hiring` · decided by [[bonaventure-wong]]
+2026-08-31 · meeting `2026-08-31-townhall-singapore-pipeline-global-hiring` · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,5 @@ The per-machine deployment breaks, users delete or disturb local state, and mana
 
 ## Sources
 
-- `2026-08-31-company-townhall-apac-uk-pipeline-hiring` — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- `2026-08-31-townhall-singapore-pipeline-global-hiring` — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

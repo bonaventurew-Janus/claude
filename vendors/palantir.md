@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, ai-ipo-comps-analysis-request]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-06-12-druul-proposals-reit-bd|2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch|2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
 - [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request|ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

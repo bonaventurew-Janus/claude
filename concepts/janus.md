@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-04-catch-up, 2026-04-21-associate-investment-banker-interview-wayne-ang, janus-digital-country-head-of-commercial-jd-june, company-setup-weekly-deck-pptx, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-16-jan]
+sources: [2026-06-04-catch-up, 2026-04-21-associate-investment-banker-interview-wayne-ang, janus-digital-country-head-of-commercial-jd-june, company-setup-weekly-deck-pptx, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-16-jan, ai-marketing-strategy-for-cmo, janus-digital-head-of-ai-office-jd, janus-digital-country-head-of-commercial-jd-june10, janus-digital-accountant-manager-jd, bonaventure-wong-janus-bio-1, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd]
 captured_by: bonaventure-wong
 ---
 # Janus
@@ -27,3 +27,10 @@ Janus is structured locally-but-globally: each market is a standalone, self-sust
 - [[sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions|2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
 - [[people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck|janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan|jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/ai-marketing-strategy-for-cmo|ai-marketing-strategy-for-cmo]] — `people/bonaventure-wong/sources/laptop/pdfs/ai-marketing-strategy-for-cmo.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd|janus-digital-head-of-ai-office-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10|janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd|janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/bonaventure-wong-janus-bio-1|bonaventure-wong-janus-bio-1]] — `people/bonaventure-wong/sources/laptop/pdfs/bonaventure-wong-janus-bio-1.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description|janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd|janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`

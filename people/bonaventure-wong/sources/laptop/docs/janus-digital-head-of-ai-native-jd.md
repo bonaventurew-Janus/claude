@@ -297,7 +297,7 @@ The Head of AI Native will transform Janus Digital's internal operations
 
 by deploying AI across every function—from engineering and product
 
-development to sales, marketing, 2026-06-09-finance, legal, and HR. This is not an
+development to sales, marketing, 2026-06-09-finance-payroll-budget-control-cayman-treasury, legal, and HR. This is not an
 
 IT role implementing software tools; it is a strategic leadership
 

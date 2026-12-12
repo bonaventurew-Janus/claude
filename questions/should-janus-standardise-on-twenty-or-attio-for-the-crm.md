@@ -3,7 +3,7 @@ type: question
 title: Should Janus standardise on Twenty or Attio for the CRM?
 slug: should-janus-standardise-on-twenty-or-attio-for-the-crm
 created: 2026-06-11
-updated: 2026-11-26
+updated: 2026-12-11
 status: resolved
 answered_at: 2026-12-11
 resolved_at: 2026-12-11
@@ -15,7 +15,6 @@ captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon, sources/meetings/2026-06-11-meeting-discussion-with-jon.md, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-08-24-crm-rollout-marketing-priority-reset]
 related: [2026-06-11-meeting-discussion-with-jon, twenty, attio, salesforce, twenty-crm-over-salesforce, no-new-crm-licences-until-capture-proves-value, crm-selection, marketing-crm-selection, defer-crm-selection]
-updated: 2026-12-11
 ---
 
 # Should Janus standardise on Twenty or Attio for the CRM?

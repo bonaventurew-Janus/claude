@@ -161,7 +161,7 @@ Janus sells through asset operators. One contract unlocks entire portfolios:
 **IDEAL PARTNER PROFILE**
 • [Nationality] family office or conglomerate with RE exposure
 • Relationships with [Key Local Ministries/Regulators]
-• PropTech, smart building, or sustainable 2026-06-09-finance domain expertise
+• PropTech, smart building, or sustainable 2026-06-09-finance-payroll-budget-control-cayman-treasury domain expertise
 
 **ABOUT JANUS DIGITAL**
 A fourth-generation platform built on 15+ years of dedicated R&D and $100M+ invested capital. Battle-hardened across 10,000+ deployments, 253 cities, and 11 Fortune Global 500 companies. Established in Dubai (ADGM) as a purpose-built vehicle for global expansion — AI-native from day one, scaling to 10 countries in 2026. Mission: Buildings account for 40% of global energy consumption and nearly one-third of all CO₂ emissions — yet most are managed by outdated, fragmented systems that react instead of prevent. Janus exists to change this: proving that AI for Good is also good business by turning every building into a self-optimising, net-zero-ready asset.

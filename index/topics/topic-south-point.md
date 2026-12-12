@@ -2,7 +2,7 @@
 type: index
 title: "South Point"
 slug: topic-south-point
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -23,8 +23,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Open questions
 
 - [[questions/does-the-south-point-poc-cover-only-the-floors-the-foo-family-owns-or-th|Does the South Point POC cover only the floors the Foo family owns, or the whole]] · open · 2026-09-02
-- [[questions/how-should-janus-position-itself-when-the-incumbent-facilities-operator|How should Janus position itself when the incumbent facilities operator, such as]] · open · 2026-09-01
 - [[questions/does-the-incumbent-operator-s-contract-require-janus-to-bring-cbre-into|Does the incumbent operator's contract require Janus to bring CBRE into the Sout]] · open · 2026-09-01
+
+## Answered questions
+
+- [[questions/how-should-janus-position-itself-when-the-incumbent-facilities-operator|How should Janus position itself when the incumbent facilities operator, such as]] · resolved · 2026-09-01
 
 ## Meetings
 

@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
-related: [michael-bruck, group-ai-tooling-policy, ai-tool-proposals-through-ai-office-evaluation]
+related: [michael-bruck, group-ai-tooling-policy, ai-tool-proposals-through-ai-office-evaluation, gemini, fireflies]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure rejected Euclid's request for a weekly stream of tips from the sandb
 
 ## Sources
 
-- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`

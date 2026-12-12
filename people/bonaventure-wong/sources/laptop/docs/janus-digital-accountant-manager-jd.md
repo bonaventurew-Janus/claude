@@ -301,7 +301,7 @@ transparency, and speed.
 
 As we scale from our Dubai headquarters across the UAE, Singapore,
 
-Turkey, Spain, the UK, and beyond, our 2026-06-09-finance function must operate
+Turkey, Spain, the UK, and beyond, our 2026-06-09-finance-payroll-budget-control-cayman-treasury function must operate
 
 with the same rigour and reliability that we promise our partners. The
 
@@ -317,7 +317,7 @@ Critically, Janus Digital operates as an AI-native organisation. We do
 
 not merely sell AI—we use AI across every internal function, including
 
-2026-06-09-finance. The Account Manager will be expected to embrace AI-powered
+2026-06-09-finance-payroll-budget-control-cayman-treasury. The Account Manager will be expected to embrace AI-powered
 
 tools as core to their daily workflow: AI-assisted transaction
 
@@ -359,7 +359,7 @@ leveraging AI tools to automate, accelerate, and enhance financial
 
 processes. This is not a traditional bookkeeping role—it requires a
 
-2026-06-09-finance professional who combines accounting expertise with the
+2026-06-09-finance-payroll-budget-control-cayman-treasury professional who combines accounting expertise with the
 
 intellectual curiosity and adaptability to thrive in an AI-native
 
@@ -445,7 +445,7 @@ task.
 
 - Reconcile partner profit-share calculations with the CFO and partner
 
-  2026-06-09-finance teams, ensuring accuracy of settlement amounts
+  2026-06-09-finance-payroll-budget-control-cayman-treasury teams, ensuring accuracy of settlement amounts
 
 
 
@@ -689,7 +689,7 @@ task.
 
 - Collaborate with the Head of AI Native on identifying and implementing
 
-  AI-powered 2026-06-09-finance automation opportunities
+  AI-powered 2026-06-09-finance-payroll-budget-control-cayman-treasury automation opportunities
 
 
 
@@ -701,7 +701,7 @@ task.
 
 - Contribute to building Janus Digital’s internal knowledge base for
 
-  AI-augmented 2026-06-09-finance processes, documenting workflows and best
+  AI-augmented 2026-06-09-finance-payroll-budget-control-cayman-treasury processes, documenting workflows and best
 
   practices
 
@@ -787,7 +787,7 @@ task.
 
 - Collaborate with the Head of AI Native on AI tool deployment within
 
-  2026-06-09-finance workflows
+  2026-06-09-finance-payroll-budget-control-cayman-treasury workflows
 
 
 
@@ -953,7 +953,7 @@ task.
 
 
 
-- Experience with complementary 2026-06-09-finance tools: Dext, ApprovalMax, Float,
+- Experience with complementary 2026-06-09-finance-payroll-budget-control-cayman-treasury tools: Dext, ApprovalMax, Float,
 
   Syft Analytics, or equivalent Xero add-ons
 
@@ -987,7 +987,7 @@ task.
 
 - Intellectual curiosity about how emerging AI capabilities can
 
-  transform 2026-06-09-finance operations
+  transform 2026-06-09-finance-payroll-budget-control-cayman-treasury operations
 
 
 
@@ -1125,7 +1125,7 @@ financial infrastructure for an innovative commercial model—one where
 
 revenue is tied to outcomes and every transaction tells the story of
 
-value created for our partners. You will be among the first 2026-06-09-finance
+value created for our partners. You will be among the first 2026-06-09-finance-payroll-budget-control-cayman-treasury
 
 professionals to operate in a genuinely AI-native environment, where AI
 
@@ -1133,7 +1133,7 @@ tools are not bolted on but woven into the fabric of how work gets done.
 
 
 
-The successful candidate will join a 2026-06-09-finance function committed to
+The successful candidate will join a 2026-06-09-finance-payroll-budget-control-cayman-treasury function committed to
 
 precision, transparency, and innovation—where accounting excellence and
 

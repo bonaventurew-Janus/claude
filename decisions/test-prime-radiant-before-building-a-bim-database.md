@@ -9,7 +9,7 @@ status: resolved
 owner: steve-gray
 decided_by: bonaventure-wong
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Steve Gray's analysis of the source files argued for a purpose-built Postgres/Po
 
 ## Sources
 
-- [[2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`
+- [[sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant|2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`

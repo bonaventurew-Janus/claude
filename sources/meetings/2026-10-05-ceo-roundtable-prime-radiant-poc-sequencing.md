@@ -40,7 +40,7 @@ digest_body_sha: 7305860dcf3cdc39
 # CEO Roundtable: Prime Radiant and POC Sequencing
 
 **Date:** 2026-10-05
-**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[jon-austin]], [[rosa-wu]], [[euclid-wong]], [[theresa-wong]], [[joyce-woo]], [[ann-greed]], [[emma-mccall]], [[steve-g]], [[andrew-soane]], 9-battery-road, [[jdg-cr01]], Unidentified speaker (unconfirmed: Jdg Cr01 Dxb Office)
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[jono-austin]], [[rosa-wu]], [[euclid-wong]], [[theresa-wong]], [[joyce-woo]], [[ann-greed]], [[emma-mccall]], [[steve-g]], [[andrew-soane]], 9-battery-road, [[jdg-cr01]], Unidentified speaker (unconfirmed: Jdg Cr01 Dxb Office)
 **Duration:** 74 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M3JRPWG89JDKRHCSQARJHRK9)
 

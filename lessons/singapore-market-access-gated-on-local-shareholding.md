@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: joyce-woo
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: [singapore-market-entry, office-of-ceo]
+related: [singapore-market-entry, office-of-ceo, singapore-business-federation, asme, imda]
 confidence: high
 ---
 

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: jonathan-kuah
 sources: [2026-06-30-starhill-global-reit-platform-pitch]
-related: [starhill-global-reit]
+related: [starhill-global-reit, starhill]
 confidence: high
 ---
 

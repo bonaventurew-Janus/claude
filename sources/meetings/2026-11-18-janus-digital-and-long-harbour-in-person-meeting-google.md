@@ -45,7 +45,7 @@ digest_body_sha: 51dd5f4de5984e86
 
 # Long Harbour POC Pitch and Pricing — 18 Nov 2026
 
-**Source:** Fireflies recording, 59 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], [[jon-austin|Jona]], Unidentified speaker (unconfirmed), [[louise-evans|Louise Evans]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: Minette) and Speaker 10000 (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Speaker 10000. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 59 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], [[jono-austin|Jona]], Unidentified speaker (unconfirmed), [[louise-evans|Louise Evans]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: Minette) and Speaker 10000 (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Speaker 10000. Written by janus-brain from the transcript.
 
 ## Summary
 

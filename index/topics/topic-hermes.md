@@ -2,7 +2,7 @@
 type: index
 title: "Hermes"
 slug: topic-hermes
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -24,7 +24,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[questions/which-agent-front-end-should-sit-between-non-technical-staff-and-the-ins|Which agent front end should sit between non-technical staff and the institution]] · open · 2026-06-11
 - [[questions/should-the-agent-layer-be-built-on-hermes-plugged-into-the-claude-agent|Should the agent layer be built on Hermes plugged into the Claude Agent SDK rath]] · open · 2026-06-11
-- [[questions/how-do-non-technical-staff-safely-read-and-write-the-institutional-memor|How do non-technical staff safely read and write the institutional memory withou]] · open · 2026-06-11
+
+## Answered questions
+
+- [[questions/how-do-non-technical-staff-safely-read-and-write-the-institutional-memor|How do non-technical staff safely read and write the institutional memory withou]] · resolved · 2026-06-11
 
 ## Meetings
 

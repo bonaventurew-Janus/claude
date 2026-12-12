@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md]
-related: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
+related: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, slack]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure is open to hybrid in principle but ruled it out for the start of the
 
 ## Sources
 
-- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
+- [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`

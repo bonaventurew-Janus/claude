@@ -35,7 +35,7 @@ Jon was unwilling to point Janus Digital resources at long-range UK work without
 
 ## When
 
-2026-09-01 · meeting [[2026-09-01-cto-update-singapore-poc-bim-strategy]] · decided by [[bonaventure-wong]] · owned by [[jon-austin]]
+2026-09-01 · meeting [[2026-09-01-cto-update-singapore-poc-bim-strategy]] · decided by [[bonaventure-wong]] · owned by [[jono-austin]]
 
 ## Implications
 
@@ -43,4 +43,4 @@ Jon was unwilling to point Janus Digital resources at long-range UK work without
 
 ## Sources
 
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

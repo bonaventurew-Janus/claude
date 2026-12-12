@@ -28,7 +28,7 @@ related: [ai-native]
 # Townhall: Knowledge Base, BIM Engine, Market Expansion
 
 **Date:** 2026-07-27
-**Attendees:** [[michael-bruck]], [[jehad-altoutou]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [[ann-greed]], [[lysander-liu]], [[rosa-wu]], [[emma-mccall]], [[jon-austin]], [[matthew-lai]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]]
+**Attendees:** [[michael-bruck]], [[jehad-altoutou]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [[ann-greed]], [[lysander-liu]], [[rosa-wu]], [[emma-mccall]], [[jono-austin]], [[matthew-lai]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]]
 **Duration:** 75 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXYD9AYXMZ05JF3FB3EFGR0D)
 

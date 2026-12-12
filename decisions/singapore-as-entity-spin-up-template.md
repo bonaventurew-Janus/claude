@@ -18,7 +18,7 @@ confidence: high
 
 ## Decision
 
-The Singapore subsidiary will be the reference implementation for company policy, compliance, 2026-06-09-finance and budget, and every later market spin-up will be cookie-cuttered from what is learned there.
+The Singapore subsidiary will be the reference implementation for company policy, compliance, 2026-06-09-finance-payroll-budget-control-cayman-treasury and budget, and every later market spin-up will be cookie-cuttered from what is learned there.
 
 ## Why
 

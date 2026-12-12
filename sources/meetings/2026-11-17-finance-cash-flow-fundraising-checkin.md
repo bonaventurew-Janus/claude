@@ -135,7 +135,7 @@ The meeting parser listed no checkable claims.
 - Vendor: [[blackstone]] — came back; call and London pilot being coordinated
 - Vendor: [[cbre]] — expected to come back; Ann thinks they would be interested
 - Vendor: [[wework]] — rent to be paid first from bridge funds
-- Person: [[john-austin]] — Ann to review IT and subscription spend with him
+- Person: [[jono-austin]] — Ann to review IT and subscription spend with him
 - Person: [[joyce-woo]] — chasing a silent Singapore investor
 - Person: [[li-dung]] — agreed to join the advisory board
 - Person: [[lord-cecil]] — agreed to join the advisory board

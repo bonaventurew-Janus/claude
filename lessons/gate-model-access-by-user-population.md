@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: jono-austin
 sources: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
-related: [guard-non-technical-access-behind-containerized-agent, group-ai-tooling-policy, ai-native-transformation, microsoft-teams]
+related: [guard-non-technical-access-behind-containerized-agent, group-ai-tooling-policy, ai-native-transformation, microsoft-teams, claude]
 confidence: high
 ---
 

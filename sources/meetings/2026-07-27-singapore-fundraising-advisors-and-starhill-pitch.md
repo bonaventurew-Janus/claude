@@ -198,7 +198,7 @@ Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the
 - Person: alex-financial-advisor — Veron's team lead, may take a personal stake and has Malaysia contacts
 - Person: [[matthew]] — to be added to the Keppel NDA thread and named as the first Prime Radiant programme guinea pig
 - Person: [[steve-grey]] — building the BIM model engine
-- Person: [[john-austin]] — cleaned up the Singapore server for MAS and is tasked with knowledge retention
+- Person: [[jono-austin]] — cleaned up the Singapore server for MAS and is tasked with knowledge retention
 - Person: bernard — introducer to Frasers Property and CapitaLand
 - Person: [[jonathan]] — contact Joyce will pitch the free ingestion pilot to
 - Person: [[brian]] — Keppel counterpart Joyce wants a regular cadence with

@@ -838,3 +838,16 @@ Answer is required:
 - entities/departments/2026-06-09-finance.md -> finance
 - concepts/brian-mort.md
 - concepts/brian-mort.md -> people/brian-mort.md
+- people/john-austin.md
+- people/john-austin.md -> jono-austin
+- people/jon-a.md -> jono-austin
+- people/jon-austin.md
+- people/jon-austin.md -> jono-austin
+- review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-country-head-of-commercial-jd-2.md -> review/orphans-index.md
+- sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md -> 2026-06-08-ai-native-ceo
+- sources/meetings/2026-06-09-finance.md -> 2026-06-09-finance-payroll-budget-control-cayman-treasury
+- sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md -> 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners
+- sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md -> 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure
+- sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md -> 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel
+- sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md -> 2026-08-03-p-to-j-transition-ceo-weekly-meeting
+- sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md -> 2026-08-31-townhall-singapore-pipeline-global-hiring

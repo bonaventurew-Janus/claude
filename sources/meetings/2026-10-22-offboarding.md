@@ -43,7 +43,7 @@ digest_body_sha: 60676940f72071f0
 
 # Offboarding Process and Cost Leakage — 22 Oct 2026
 
-**Source:** Fireflies recording, 25 minutes, with [[jon-austin|Jon Austin]], [[jdg-cr01|jdg-cr01@janusd.com]], [[euclid-wong|Euclid Wong]], [[ann-greed|Ann Greed]], [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[andrey-timokhov|Andrey Timokhov]], [[michael-long|Michael Long]] and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 25 minutes, with [[jono-austin|Jon Austin]], [[jdg-cr01|jdg-cr01@janusd.com]], [[euclid-wong|Euclid Wong]], [[ann-greed|Ann Greed]], [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[andrey-timokhov|Andrey Timokhov]], [[michael-long|Michael Long]] and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 

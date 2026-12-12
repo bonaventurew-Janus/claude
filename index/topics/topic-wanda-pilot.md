@@ -2,7 +2,7 @@
 type: index
 title: "Wanda Pilot"
 slug: topic-wanda-pilot
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -20,9 +20,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - 2026-05-11 · [[decisions/hold-wanda-deck-rework|Hold on reworking the Wanda deck pending more information]] ← newest linked decision
 
-## Open questions
+## Answered questions
 
-- [[questions/does-wanda-want-an-ontology-covering-its-whole-portfolio-or-one-building|Does Wanda want an ontology covering its whole portfolio, or one building at a t]] · open · 2026-05-20
+- [[questions/does-wanda-want-an-ontology-covering-its-whole-portfolio-or-one-building|Does Wanda want an ontology covering its whole portfolio, or one building at a t]] · resolved · 2026-05-20
 
 ## Meetings
 

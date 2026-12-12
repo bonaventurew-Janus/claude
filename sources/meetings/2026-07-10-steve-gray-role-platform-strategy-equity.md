@@ -142,7 +142,7 @@ Despite the 'VC meeting' title, this was Bonaventure Wong walking prospective se
 - Vendor: [[wonder]] — second asset owner being pitched the same outcome-based platform model
 - Vendor: [[tencent]] — Steve Gray's former employer, source of the data-residency lesson, and named competitor
 - Vendor: [[universal-studios]] — Singapore theme park in active discussion as a non-office asset class
-- Person: [[john-austin]] — new CTO, ex-AWS 25 years and Standard Chartered 10 years; owns infrastructure, security and data sovereignty
+- Person: [[jono-austin]] — new CTO, ex-AWS 25 years and Standard Chartered 10 years; owns infrastructure, security and data sovereignty
 - Person: [[ahmed]] — Chief AI Officer named as owner of the physics research team; only the first name was given in the transcript
 - Person: [[lee-dung]] — ex-Citadel and Microsoft, IEEE board connection used to recruit the research team
 - Person: [[michael-bruck]] — considered for an expanded internal technology role but kept outward-facing to sell services

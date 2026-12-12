@@ -44,7 +44,7 @@ digest_body_sha: 61a04e82024a135f
 
 # Townhall: Prime Radiant Company Showcase — 19 Oct 2026
 
-**Source:** Fireflies recording, 66 minutes, with [[jon-austin|Jon Austin]], [[jdg-cr03-dxb-office|jdg-cr03 DXB Office]], [[michael-bruck|Michael Bruck]], [[bonaventure-wong|Bonaventure Wong]], [[jehad-altoutou|Jehad Altoutou]], [[emma-mccall|Emma McCall]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[rosa-wu|Rosa Wu]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[spike-zhao|Spike Zhao]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[andrew-soane|Andrew Soane]], [[dhyey-m|Dhyey Mehta]], [[matthew-lai|matthewl@janusd.com]], [[matthew-s|matthews@janusd.com]], [[henry-m|henrym@janusd.com]], [[michael-long|Michael Long]] and [[jdg-cr03|jdg-cr03@janusd.com]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 66 minutes, with [[jono-austin|Jon Austin]], [[jdg-cr03-dxb-office|jdg-cr03 DXB Office]], [[michael-bruck|Michael Bruck]], [[bonaventure-wong|Bonaventure Wong]], [[jehad-altoutou|Jehad Altoutou]], [[emma-mccall|Emma McCall]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[rosa-wu|Rosa Wu]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[spike-zhao|Spike Zhao]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[andrew-soane|Andrew Soane]], [[dhyey-m|Dhyey Mehta]], [[matthew-lai|matthewl@janusd.com]], [[matthew-s|matthews@janusd.com]], [[henry-m|henrym@janusd.com]], [[michael-long|Michael Long]] and [[jdg-cr03|jdg-cr03@janusd.com]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -84,7 +84,7 @@ Two working rules came out of it. Stop recording meetings on the JDG-CR03 room a
 
 ## Blockers
 
-- Prime Radiant does not run on Linux, so Jon Austin cannot use it until he changes machine or the cloud version ships. Blocks [[jon-austin]]. Owner: not confirmed.
+- Prime Radiant does not run on Linux, so Jon Austin cannot use it until he changes machine or the cloud version ships. Blocks [[jono-austin]]. Owner: not confirmed.
 - The laptop-only deployment stops whenever a laptop is closed, holding back Finance, platform engineering, Singapore and the UK from the rollout. Blocks [[prime-radiant]].
 
 ## Findings

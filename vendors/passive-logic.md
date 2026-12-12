@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-10-druul-creative-presentation, janus-competitor-charts, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-10-20-cto-update]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-10-druul-creative-presentation, janus-competitor-charts, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-10-20-cto-update, druul-creative-presentation-7fa4679f-efc5, passivelogic-technology-applications-and-market]
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-06-10-druul-creative-presentation|2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts|janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
 - [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
+- [[people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5|druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
+- [[people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market|passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`

@@ -10,7 +10,7 @@ departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, offic
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: [round-hill-capital, michael-bickford, roundhill-fairfax, manchester-asset, first-poc-is-always-on-our-balance-sheet, free-pocs-are-a-capital-programme, qualify-existing-epc-contracts-before-savings-share-pricing]
+related: [round-hill-capital, michael-bickford, roundhill-fairfax, manchester-asset, first-poc-is-always-on-our-balance-sheet, free-pocs-are-a-capital-programme, qualify-existing-epc-contracts-before-savings-share-pricing, fairfax, round-hill]
 confidence: high
 ---
 

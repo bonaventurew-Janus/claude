@@ -36,5 +36,5 @@ Analogous to ChatGPT in being a pre-trained large model with multi-task capabili
 
 ## Sources
 
-- [[competitor-analysis-non-traditional-ai]] — `people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai.md`
-- [[janus-competitor-landscape-hgtft]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft.md`
+- [[people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai|competitor-analysis-non-traditional-ai]] — `people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai.md`
+- [[people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft|janus-competitor-landscape-hgtft]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft.md`

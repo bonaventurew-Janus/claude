@@ -32,7 +32,7 @@ digest_body_sha: f413696a512e0f29
 # CTO Check-in — Keppel POC and Market Priorities
 
 **Date:** 2026-07-14
-**Attendees:** [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 29 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXFRH0AH9A6MRJKR360JS96Q)
 
@@ -51,7 +51,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
 
 ## Action items
 
-- [ ] @jon-austin Compile 3/6/12-month technology backlog with business value case per item (due: 2026-07-17)
+- [ ] @jono-austin Compile 3/6/12-month technology backlog with business value case per item (due: 2026-07-17)
   - Why: Jon has finished gathering context from the townhall and team conversations; the output needs to become a prioritised backlog with a value case so Bonaventure can set technology priorities.
   - Definition of done: Backlog document covering 3/6/12-month horizons with a business value case per item, delivered to Bonaventure and reviewed with Henry and the delivery team.
   - Depends / related: Depends on Bonaventure for prioritisation, Henry as sounding board, Rosa Wu's existing backlog, and access to the Obsidian knowledge base.
@@ -59,7 +59,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
   - Related existing tasks: Rosa Wu's maintained delivery backlog
   - Dedupe search terms: technology backlog, business value case, Jon Austin, 12 month roadmap
   - Evidence: Jon Austin: It's already turning into quite a long list, but like something of a backlog, you know, three months, six months, 12 months
-- [ ] @jon-austin Establish working channel with Joyce Woo on the Keppel account (due: 2026-07-15)
+- [ ] @jono-austin Establish working channel with Joyce Woo on the Keppel account (due: 2026-07-15)
   - Why: Joyce Woo is the single account owner for Keppel and the MSA will sit with her; Jon needs a direct channel to run technology matters on the POC.
   - Definition of done: Jon and Joyce have spoken and agreed the routing for Keppel technology and delivery questions.
   - Depends / related: Depends on Joyce Woo; relates to the Keppel MSA and the Keppel South Central POC.
@@ -68,7 +68,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
   - Related existing tasks: Keppel key account management
   - Dedupe search terms: Joyce Woo, Keppel account, channel, Singapore HQ
   - Evidence: Jon Austin: So, yeah, I'll connect with Joyce tomorrow and just. Yeah, please establish that channel.
-- [ ] @jon-austin Cross-check draft backlog with Henry and the existing delivery backlog (due: 2026-07-15; raised by @bonaventure-wong)
+- [ ] @jono-austin Cross-check draft backlog with Henry and the existing delivery backlog (due: 2026-07-15; raised by @bonaventure-wong)
   - Why: Henry has six years at the sister company and acts as the clean room before handover to the technology department, so he can validate items and flag duplicates against Rosa's backlog.
   - Definition of done: Meeting held with Henry, draft items reconciled against Rosa's backlog, duplicates and gaps marked.
   - Depends / related: Depends on Henry's availability and access to Rosa Wu's existing backlog.
@@ -77,7 +77,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
   - Related existing tasks: Compile 3/6/12-month technology backlog
   - Dedupe search terms: Henry, sounding board, backlog reconciliation, Rosa Wu
   - Evidence: Jon Austin: And Henry as well, just spend a bit of time talking to him.
-- [ ] @jon-austin Build Janus assurance position (trust centre) scoped to Keppel
+- [ ] @jono-austin Build Janus assurance position (trust centre) scoped to Keppel
   - Why: Keppel's compliance team is expected to press hard on connectivity and data sovereignty; a documented assurance position pre-empts those objections ahead of the first commercial contract.
   - Definition of done: Assurance pack written — controls inventory plus data-handling description — scoped to Keppel and ready to share externally.
   - Depends / related: Depends on the edge/connectivity architecture, Keppel compliance requirements and Peter's legal framing.
@@ -85,14 +85,14 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
   - Parent task hint: Keppel POC delivery
   - Dedupe search terms: assurance position, trust centre, data sovereignty, Keppel compliance, controls
   - Evidence: Jon Austin: One of, one of the items on my list at the moment is to build like what the assurance position looks like.
-- [ ] @jon-austin Introduce Bonaventure by email to ex-Lend Lease MD in Singapore
+- [ ] @jono-austin Introduce Bonaventure by email to ex-Lend Lease MD in Singapore
   - Why: A former Lend Lease MD in Singapore with development and asset-management experience is a strong BD contact in Janus's priority market; Bonaventure approved the introduction in the meeting.
   - Definition of done: Email introduction sent between Bonaventure and the contact.
   - Depends / related: Permission already given by Bonaventure; depends on the contact agreeing to the introduction.
   - Owner reasoning: Jon proposed the introduction, asked for permission, and Bonaventure granted it and specified email as the channel.
   - Dedupe search terms: Lend Lease, Singapore introduction, Saudi sovereign fund, business development intro
   - Evidence: Jon Austin: I'll set that up. Yeah, I'll just introduce you over email.
-- [ ] @jon-austin Connect Michael Bruck into engineering network and review his technical proposals (raised by @michael-bruck)
+- [ ] @jono-austin Connect Michael Bruck into engineering network and review his technical proposals (raised by @michael-bruck)
   - Why: Michael is out looking for engineers and asked Jon to help; Jon's network is an immediate sourcing route, and the small technical proposals need a senior review.
   - Definition of done: Introductions made from Jon's network to Michael, and written feedback returned on the technical proposals.
   - Depends / related: Depends on Michael Bruck supplying the proposals and role requirements.
@@ -100,7 +100,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
   - Related existing tasks: Engineering recruitment
   - Dedupe search terms: Michael Bruck, engineering network, technical proposals review, engineer sourcing
   - Evidence: Jon Austin: Get him, get him connected into my network where I can and then some actual just, you know, small technical proposals to review.
-- [ ] @jon-austin Set up recurring CEO check-in in Bonaventure's calendar
+- [ ] @jono-austin Set up recurring CEO check-in in Bonaventure's calendar
   - Why: Bonaventure's time is the main constraint on Jon's onboarding and he travels to London from 27 July; a recurring slot protects the cadence.
   - Definition of done: Recurring meeting series created in both calendars.
   - Depends / related: Depends on access to Bonaventure's calendar; Slack remains the fallback channel for anything urgent.
@@ -110,8 +110,8 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
 
 ## 🎯 This week
 
-- @jon-austin Bring additional people in as needed to review the draft backlog before it is finalised.
-- @jon-austin Report back to Bonaventure within a day with progress on the POC, the backlog and any risks identified.
+- @jono-austin Bring additional people in as needed to review the draft backlog before it is finalised.
+- @jono-austin Report back to Bonaventure within a day with progress on the POC, the backlog and any risks identified.
 - @team Confirm whether Jon has been granted access to the Obsidian knowledge base, including the certification content already loaded there. (raised by @bonaventure-wong)
 - @Keppel POC team Start the Keppel POC working session to decide which features and products go into IT testing, now that the transition is official. (raised by @bonaventure-wong)
 
@@ -145,7 +145,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
 ## Blockers
 
 - The Keppel POC working session has not started because the engagement has only just officially transitioned, so the feature and product scope for IT testing is undefined. (blocks: [[keppel-south-central-poc]])
-- Bonaventure's availability is the main constraint on Jon's ramp-up — he carries fundraising alone and leaves for London on 27 July; Slack is offered as the always-on fallback. (blocks: [[jon-austin]]; owner: @bonaventure-wong)
+- Bonaventure's availability is the main constraint on Jon's ramp-up — he carries fundraising alone and leaves for London on 27 July; Slack is offered as the always-on fallback. (blocks: [[jono-austin]]; owner: @bonaventure-wong)
 
 ## Tool mentions
 

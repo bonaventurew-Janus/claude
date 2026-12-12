@@ -5,6 +5,8 @@ slug: should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif
 created: 2026-06-12
 status: resolved
 updated: 2]
+audience: department
+captured_by: claude
 ---
 
 # Should 'Digital' be added to the Janus Digital logo lockup in order to differentiate from the many companies trading under the Janus name?

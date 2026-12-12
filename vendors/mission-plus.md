@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 confidence: low
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-10-20-cto-update]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-10-20-cto-update, janus-knowledge-handover, janus-project-handover, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online|2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - [[sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin|2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
 - [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
+- [[people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover|janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+- [[people/bonaventure-wong/sources/laptop/notes/janus-project-handover|janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+- [[people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff|janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`

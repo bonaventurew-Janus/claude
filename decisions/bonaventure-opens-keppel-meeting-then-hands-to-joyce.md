@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review]
-related: [joyce-woo, keppel, keppel-first-meeting-framed-as-transition-not-pitch]
+related: [joyce-woo, keppel, keppel-first-meeting-framed-as-transition-not-pitch, keppel-relationship]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Bonaventure deliberately stepped back from being the client's peer, both because
 
 ## Sources
 
-- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
+- [[sources/meetings/2026-06-22-keppel-transition-deck-review|2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`

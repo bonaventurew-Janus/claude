@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2025-12-02-janus-digital-global-singapore-strategy]
-related: [wanda-group, keppel, adia, co-sell-building-ai-to-owner-and-operator, partner-led-entry-beats-direct-entry-long-contracts]
+related: [wanda-group, keppel, adia, co-sell-building-ai-to-owner-and-operator, partner-led-entry-beats-direct-entry-long-contracts, wanda]
 confidence: high
 ---
 

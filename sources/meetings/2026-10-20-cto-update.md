@@ -40,7 +40,7 @@ digest_body_sha: e57031aff5c8b174
 
 # CTO Update: Security Backlog, POC Hubs and BIM Hire — 20 Oct 2026
 
-**Source:** Fireflies recording, 51 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[jon-austin|Jon Austin]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 51 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[jono-austin|Jon Austin]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -63,7 +63,7 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
 
 ### This week
 
-- [ ] **Convert application-security findings into PJ backlog work items.** Owner: [[jon-austin|Jon Austin]].
+- [ ] **Convert application-security findings into PJ backlog work items.** Owner: [[jono-austin|Jon Austin]].
   - Why: Open application-layer vulnerabilities are a commercial roadblock, not an active exploit risk. If Keppel or similar prospects accelerate, unresolved findings could delay a POC.
   - Definition of done: Every finding from the April/May application-security assessment exists as a discrete, prioritised work item in the delivery backlog handed to the sister company.
   - Depends / related: Depends on the April/May assessment shared by Euclid Wong, Jon's written priorities note, and the sister company's delivery capacity. Infrastructure findings are already closed out by Henry.
@@ -72,7 +72,7 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
   - Related existing tasks: Application security remediation, Persagy Janus transition delivery backlog
   - Search terms: application security, vulnerability remediation, delivery backlog, Euclid assessment
   - Evidence: **Jon Austin**: it's about kind of just turning those into individual work items and then they use whatever mechanism that they have to go and resolve it.
-- [ ] **Source a senior BIM modeller from Jon's network using the existing JD.** Owner: [[jon-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Source a senior BIM modeller from Jon's network using the existing JD.** Owner: [[jono-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
   - Why: No in-house BIM domain expertise is the stated bottleneck on certification and on productising the BIM work. The previous candidate had the development background but not the modelling experience.
   - Definition of done: A shortlist of senior BIM modellers with AI-assisted modelling experience sourced against the refined JD, with at least one candidate in conversation.
   - Depends / related: Depends on Michael Long for the existing JD and on Bonaventure Wong to refine it. The role is intended to be remote and consultant-based, supported by a project engineer rather than a full-time developer.
@@ -90,7 +90,7 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
   - Related existing tasks: BIM productisation, Janus Digital hiring plan
   - Search terms: BIM modeller JD, job description refine, BIM productisation, domain expertise
   - Evidence: **Bonaventure Wong**: Work with that jd I will refine it and if you're within your network, we'll find somewhere.
-- [ ] **Give feedback on the investor update draft.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 22 Oct. Raised by [[jon-austin|Jon Austin]].
+- [ ] **Give feedback on the investor update draft.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 22 Oct. Raised by [[jono-austin|Jon Austin]].
   - Why: The investor update is the narrative investor-facing document, closer to an annual report than a metrics pack, and is waiting on the CEO's review before it goes out.
   - Definition of done: Written feedback sent to Jon Austin, or confirmation that the update is good to go.
   - Depends / related: Depends on the draft Jon circulated on 19 October and on Bonaventure clearing his office meeting preparation first. He expected to get to it on Thursday.
@@ -116,7 +116,7 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
   - Related existing tasks: Persagy Janus transition, P to J transition
   - Search terms: sister company visit, roadmap sync, decoupling timeline, December trip
   - Evidence: **Bonaventure Wong**: I'll go and see Persuke and maybe we do a trip together.
-- [ ] **Reference-check the Singapore CEO candidate via Mission Plus contacts.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Raised by [[jon-austin|Jon Austin]].
+- [ ] **Reference-check the Singapore CEO candidate via Mission Plus contacts.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Raised by [[jono-austin|Jon Austin]].
   - Why: The candidate is being brought in below his current bank package and the offer is being finalised. An independent reference from people who have worked with him de-risks the hire.
   - Definition of done: A reference conversation with the Mission Plus contacts has happened and the feedback is captured before the offer is confirmed.
   - Depends / related: Depends on Jon Austin's Mission Plus contacts. The candidate has a three-month notice period and Janus cannot match his current bank package.
@@ -125,14 +125,14 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
   - Related existing tasks: Singapore hiring, Janus Digital hiring plan
   - Search terms: Singapore country CEO, reference check, Mission Plus, candidate package
   - Evidence: **Jon Austin**: definitely have a chat to the Mission plus guys because they'll, they would have met him
-- **Sift the sister company's shared documents.** They sent a document pack instead of holding a meeting, and Jon is working through it to establish what he already has. Owner: [[jon-austin|Jon Austin]].
+- **Sift the sister company's shared documents.** They sent a document pack instead of holding a meeting, and Jon is working through it to establish what he already has. Owner: [[jono-austin|Jon Austin]].
 - **Close out the current BIM candidate on Friday.** The decision lands at the end of the week and has been signalled so it will not be a surprise. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Meet the Endura team in Abu Dhabi.** Introductions that would open Thailand, Taiwan, Malaysia, Japan and Korea, treated this quarter as meet-and-greet to find a hook. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Travel to Hong Kong on Monday.** The next CTO call runs from Hong Kong, so the slot may move to a closer time zone before Beijing and then London. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ### Longer horizon
 
-- [ ] **Build the Thailand hiring cost forecast with Michael Long.** Owner: [[jon-austin|Jon Austin]]. Due Wed 28 Oct.
+- [ ] **Build the Thailand hiring cost forecast with Michael Long.** Owner: [[jono-austin|Jon Austin]]. Due Wed 28 Oct.
   - Why: The Thailand hub decision rests on a local-rate cost argument that has not been quantified. Without a model the investment cannot be argued either way.
   - Definition of done: A directional cost model for Thailand-based engineering hiring exists and has been walked through with Bonaventure on the following CTO call.
   - Depends / related: Depends on Michael Long for headcount and HR data, and on Jon's research into local salary rates over the last five years. Feeds the next CTO update.
@@ -153,9 +153,9 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
 ## Blockers
 
 - The sister company will not release the source code and full access until the Cayman entity is connected to the holding company and the shareholders sign off. Blocks [[persagy-janus-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Having no in-house BIM domain expertise is the bottleneck on certification and on turning the BIM work into a scalable product. Blocks [[bim-productisation]]. Owner: [[jon-austin|Jon Austin]].
+- Having no in-house BIM domain expertise is the bottleneck on certification and on turning the BIM work into a scalable product. Blocks [[bim-productisation]]. Owner: [[jono-austin|Jon Austin]].
 - The sister company refuses to convert the BIM library and is not AI-driven, which is holding up the PJ team's work. Blocks [[bim-modelling-automation]].
-- Engineering investment cannot be allocated until a crisp backlog is compiled from the product knowledge currently spread across Bonaventure, Rose and Euclid. Blocks [[prime-radiant]]. Owner: [[jon-austin|Jon Austin]].
+- Engineering investment cannot be allocated until a crisp backlog is compiled from the product knowledge currently spread across Bonaventure, Rose and Euclid. Blocks [[prime-radiant]]. Owner: [[jono-austin|Jon Austin]].
 
 ## Findings
 

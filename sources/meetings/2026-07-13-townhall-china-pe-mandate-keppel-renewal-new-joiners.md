@@ -6,7 +6,7 @@ slug: 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners
 created: 2026-07-13
 recorded_at: "2026-07-13T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, unidentified-emma, unidentified-jona, matthew-s, henry-m, matthew-lai, sunshine-v, wissam-e, spike-z, dhyey-m, jdg-cr03]
+attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, unidentified-emma, jono-austin, matthew-s, henry-m, matthew-lai, sunshine-v, wissam-e, spike-z, dhyey-m, jdg-cr03]
 duration_min: 48
 fireflies_id: 01KWTBKH6K5VQ8GS16W22VP4CG
 fireflies_url: "https://app.fireflies.ai/view/01KWTBKH6K5VQ8GS16W22VP4CG"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-28T13:29:52Z"
+parsed_at: "2026-12-12T08:11:12Z"
 parser_version: 6
 page_layout: 5
 summary: Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update
@@ -27,8 +27,8 @@ original_title: Townhall
 alternate_fireflies_ids: [01KXD1DQVJPMPMHPNHAV7TP1M9]
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-emma, unidentified-jona]
-people_binding_sha: 8291b9eda33d0b72
+unresolved_speakers: [unidentified-emma]
+people_binding_sha: e6d711337fa8f2c6
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 7
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
@@ -36,13 +36,13 @@ meeting_qa_at: 2026-11-28T13:14:11Z
 meeting_qa_score: 0.8
 meeting_qa_version: 1
 reparse_requested: people-labels
-digest_body_sha: 83799f49c1f73d7e
+digest_body_sha: 7a2dee871dfbde35
 related: [keppel]
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026
 
-**Source:** Fireflies recording, 48 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[jehad-altoutou|Jehad Altoutou]], [[andrew-soane|Andrew Soane]], Unidentified speaker (unconfirmed: Emma McCall), Unidentified speaker (unconfirmed: Jona), [[matthew-s|matthews@janusd.com]], [[henry-m|henrym@janusd.com]], [[matthew-lai|matthewl@janusd.com]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[spike-z|spikez@janusd.com]], [[dhyey-m|Dhyey Mehta]] and [[jdg-cr03|jdg-cr03@janusd.com]]. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 48 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[michael-bruck|Michael Bruck]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[mariam-mahmood|Mariam Mahmood]], [[ann-greed|Ann Greed]], [[jehad-altoutou|Jehad Altoutou]], [[andrew-soane|Andrew Soane]], Unidentified speaker (unconfirmed: Emma McCall), [[jono-austin|Jono Austin]], [[matthew-s|matthews@janusd.com]], [[henry-m|henrym@janusd.com]], [[matthew-lai|matthewl@janusd.com]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[spike-z|spikez@janusd.com]], [[dhyey-m|Dhyey Mehta]] and [[jdg-cr03|jdg-cr03@janusd.com]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -50,10 +50,10 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 
 ## Decisions and directions
 
-- **Janus fronts the China PE mandate and subcontracts delivery to the sister company.** Janus takes the lead contractor role on the private-equity-owned China mall management transformation and subcontracts execution to its China sister company. See janus-leads-china-pe-mandate-sister-company-subcontracts.
-- **Sell the client's own platform powered by Janus, not a Janus vendor product.** Keppel and Wanda engagements are positioned as the client's own platform powered by Janus, with Janus absorbing the technology responsibility rather than selling a vendor product. See sell-client-owned-platform-powered-by-janus.
-- **Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company.** Janus will work with the Morgan Stanley Asia-Pac private equity team that has just exited as a new private equity company, giving them the technology and platform while they open Asia-Pac family and institutional doors for Janus. See partner-with-ex-morgan-stanley-apac-pe-team.
-- **Bring on Peter Sawat for legal support.** Janus is taking on Peter Sawat, formerly global head of legal at Mubadala, to provide legal support on the institutional and private equity engagements, with only minor engagement details left to finalise. Not fully settled. See engage-peter-sawat-as-legal-support.
+- **Janus fronts the China PE mandate and subcontracts delivery to the sister company.** Janus takes the lead contractor role on the private-equity-owned China mall management transformation and subcontracts execution to its China sister company. See [[janus-leads-china-pe-mandate-sister-company-subcontracts]].
+- **Sell the client's own platform powered by Janus, not a Janus vendor product.** Keppel and Wanda engagements are positioned as the client's own platform powered by Janus, with Janus absorbing the technology responsibility rather than selling a vendor product. See [[sell-client-owned-platform-powered-by-janus]].
+- **Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company.** Janus will work with the Morgan Stanley Asia-Pac private equity team that has just exited as a new private equity company, giving them the technology and platform while they open Asia-Pac family and institutional doors for Janus. See [[partner-with-ex-morgan-stanley-apac-pe-team]].
+- **Bring on Peter Sawat for legal support.** Janus is taking on Peter Sawat, formerly global head of legal at Mubadala, to provide legal support on the institutional and private equity engagements, with only minor engagement details left to finalise. Not fully settled. See [[engage-peter-sawat-as-legal-support]].
 
 ## Action items
 
@@ -77,7 +77,7 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
   - Evidence: We're just finalizing some smaller details, but it'll be very, very good for him to kind of support us legally
 - **Get the NDA in place as the opening step of the China private equity engagement.** Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Hold the next discussion with the acquired management company's newly installed CFO and CCO, which the private equity owner has agreed to open up. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Work out a travel schedule to meet Joyce Woo and the other new joiners in person, and keep building the platform plan before shifting to execution. Owner: not confirmed. Raised by an unconfirmed speaker.
+- Work out a travel schedule to meet Joyce Woo and the other new joiners in person, and keep building the platform plan before shifting to execution. Owner: [[jono-austin|Jono Austin]].
 
 ### Longer horizon
 
@@ -161,9 +161,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
 - Emma McCall: not identified. Curator/QA override: Fireflies labels him 'Jon Austin' and he introduces himself as John. jon-austin, john-austin, jono-austin and jono all exist, and the email is jona@. Curator should pick the canonical page before he i.
-- Jona: not identified. Curator/QA override: Fireflies labels him 'Jon Austin' and he introduces himself as John. jon-austin, john-austin, jono-austin and jono all exist, and the email is jona@. Curator should pick the canonical page before he i.
 - spikez@janusd.com: inferred from context; currently `spike-z`. Email spikez@janusd.com is on no person page; spike-z is the parser's choice.
-- Unattributed until confirmed: 2 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

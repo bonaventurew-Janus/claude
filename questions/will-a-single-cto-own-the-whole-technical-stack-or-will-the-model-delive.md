@@ -35,7 +35,7 @@ An organisational decision naming either a single CTO remit or the split technic
 
 Partial (2026-11-26): The direction is a split: on 2026-07-28 the technology organisation was layered as infrastructure under the CTO, platform under an incoming hire, then model and apps, and the BIM product is to be led by a separate senior BIM modeller (2026-10-20). John Austin holds the CTO role. Still missing: who owns the model and platform layers now that a platform product officer hire has been deferred (2026-11-19).
 
-Evidence: [[tech-org-layering-infrastructure-platform-model]], [[bim-product-led-by-domain-expert-with-project-engineer]], [[bim-modeler-before-platform-product-officer]], [[john-austin]]
+Evidence: [[tech-org-layering-infrastructure-platform-model]], [[bim-product-led-by-domain-expert-with-project-engineer]], [[bim-modeler-before-platform-product-officer]], [[jono-austin]]
 
 ## Sources
 

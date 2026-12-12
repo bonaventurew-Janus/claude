@@ -28,7 +28,7 @@ child_meetings: [2026-08-04-cto-update-data-sovereignty-engineering-insourcing]
 # CTO Update: Assurance Narrative and Keppel Priority
 
 **Date:** 2026-08-11
-**Attendees:** [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ72NH2AF8Q0C3TQ3QXBYK93)
 
@@ -44,7 +44,7 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
 
 ## Action items
 
-- [ ] @jon-austin Deliver multi-geography infrastructure roadmap to Bonaventure
+- [ ] @jono-austin Deliver multi-geography infrastructure roadmap to Bonaventure
   - Why: Bonaventure needs the infrastructure roadmap to see where commercial blockers sit per market, and Peter Sawat needs it as the basis for the legal framework.
   - Definition of done: Written multi-geography infrastructure roadmap delivered to Bonaventure, covering region sequencing and per-market data residency.
   - Depends / related: Depends on Bonaventure (commercial sequencing) and Peter Sawat (legal review depth). Related to the UK and Singapore lighthouse market plans.
@@ -53,7 +53,7 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
   - Related existing tasks: janus-global-expansion, global-expansion-2026, janus-uk-market-entry, singapore-market-entry
   - Dedupe search terms: multi-geo roadmap, global infrastructure footprint, data residency, jon-austin
   - Evidence: Jon Austin: now I've got the kind of more concise view of what the global footprint will look like just from an infrastructure perspective
-- [ ] @jon-austin Tidy and deliver the engineering in-housing roadmap
+- [ ] @jono-austin Tidy and deliver the engineering in-housing roadmap
   - Why: In-housing is one of Jon's three workstreams and sets where short-term and long-term engineering investment goes.
   - Definition of done: Tidied in-housing / onshoring roadmap delivered to Bonaventure and usable for an investment-priority conversation.
   - Depends / related: Depends on Bonaventure and the engineering team. Parent effort: technology-in-housing.
@@ -62,7 +62,7 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
   - Related existing tasks: technology-in-housing, resequence-in-housing-plan-into-increments, china-rd-team
   - Dedupe search terms: in-housing roadmap, onshoring, engineering insourcing, jon-austin
   - Evidence: Jon Austin: I want to tidy it up before, before it goes to you.
-- [ ] @jon-austin Build tiered security and privacy assurance pack for client boardrooms
+- [ ] @jono-austin Build tiered security and privacy assurance pack for client boardrooms
   - Why: Janus wins credibility in the boardroom but has no technical artefact for due diligence; the assurance pack makes the controls story proactive instead of reactive.
   - Definition of done: Two-tier assurance pack (level 100 C-suite, level 200/300 risk and cyber) ready for client boardrooms and technical due diligence.
   - Depends / related: Depends on the closed phase-one remediation items and the multi-geo infrastructure roadmap. Related to the Keppel POC and the client collateral set.
@@ -71,7 +71,7 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
   - Related existing tasks: keppel-poc, keppel-key-account, investor-white-paper
   - Dedupe search terms: security and privacy assurance, level 100 200 300, technical due diligence, data sovereignty pack
   - Evidence: Jon Austin: what you want to do is not be reactive, you want to be proactive
-- [ ] @bonaventure-wong Lock Singapore visit dates and travel for Jon Austin, week of 24 August (due: 2026-08-13; raised by @jon-austin)
+- [ ] @bonaventure-wong Lock Singapore visit dates and travel for Jon Austin, week of 24 August (due: 2026-08-13; raised by @jono-austin)
   - Why: Jon is flying from Australia and needs dates; the trip also hosts the face-to-face on his longer-term role.
   - Definition of done: Dates and arrival day confirmed to Jon, hotels booked for the three-day window.
   - Depends / related: Depends on Joyce Woo (calendar) and on Temasek, OUE and Keppel confirming their meetings.
@@ -80,7 +80,7 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
   - Related existing tasks: singapore-market-entry, keppel-singapore-poc, janus-digital-singapore
   - Dedupe search terms: singapore trip dates, jon austin travel, temasek oue keppel meetings, week of 24 august
   - Evidence: Bonaventure Wong: I probably prefer you guys come in on a Sunday and then we'll meet up on Monday.
-- [ ] @jon-austin Obtain travel and expense (P&E) policy from HR before Singapore trip (raised by @bonaventure-wong)
+- [ ] @jono-austin Obtain travel and expense (P&E) policy from HR before Singapore trip (raised by @bonaventure-wong)
   - Why: Jon has no expense policy document ahead of international travel for Janus; HR has already been briefed to help.
   - Definition of done: Travel and expense policy in Jon's hands before he books Singapore travel.
   - Depends / related: Depends on Wisam and Sunshine Vundisa in HR, reachable on Slack.
@@ -101,7 +101,7 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
 
 ## 🎯 This week
 
-- @jon-austin Finish reviewing the final version of the current deliverable and brief Henry and Rosa the same afternoon.
+- @jono-austin Finish reviewing the final version of the current deliverable and brief Henry and Rosa the same afternoon.
 - @bonaventure-wong Meet the Qatari prime-ministerial fund in London the same morning to explore a reverse entry into the Qatar market when it is ready.
 - @bonaventure-wong Meet George Taylor, head of Asia-Pac for a family investment-banking group, to explore bringing him onto the Janus board and opening Asia.
 - @bonaventure-wong Conclude the final UK investor discussions with the Rubens and the Livingstons, including Richard's GBP 50m proposal tied to holding Europe.
@@ -119,10 +119,10 @@ Weekly CTO update between Bonaventure Wong (dialling in from London mid-roadshow
 
 ## Findings
 
-- Phase one of the engineering remediation is closed: the initial hygiene and basics have been cleared, Henry delivered his part, and the large risk items were closed in the past week. (stated by @jon-austin)
+- Phase one of the engineering remediation is closed: the initial hygiene and basics have been cleared, Henry delivered his part, and the large risk items were closed in the past week. (stated by @jono-austin)
 - Build-to-rent is now the hot segment because build-to-sell pricing has fallen back to roughly ten-year-ago levels, and that discount is expected to release capital deployment into the assets Janus serves. (stated by @bonaventure-wong; confidence: medium)
 - Pinnacle manages around 70,000 UK properties on behalf of pension funds and large asset managers, and Bonaventure's thesis is that landing a single operator of that scale anywhere in the world propagates as a reference into every other market. (stated by @bonaventure-wong; confidence: medium)
-- Client assurance material needs two altitudes: a level-100 version for the C-suite, who care about the topic but will not go into the weeds, and a level-200/300 version for risk management, cybersecurity and third-party management teams. (stated by @jon-austin)
+- Client assurance material needs two altitudes: a level-100 version for the C-suite, who care about the topic but will not go into the weeds, and a level-200/300 version for risk management, cybersecurity and third-party management teams. (stated by @jono-austin)
 - Steve Grey joins on 1 September; he speaks fluent Mandarin, spent ten years at Tencent, is known to Michael Bruck, and was hired below market on the understanding that pay rises with revenue. He is expected to open partner-roadmap conversations with Adobe, which owns Rivet, and with companies building on Claude. (stated by @bonaventure-wong)
 - Bonaventure's work phone was snatched in London at 06:51 while he was on a call; he returned home, remotely locked and wiped it, and was fully operational again on eSIM within about two hours even though the store was closed. The incident exposed that Janus has no mobile device security or replacement policy, and that a Samsung-native backup restores applications whereas a Google backup restores only content. (stated by @bonaventure-wong)
 

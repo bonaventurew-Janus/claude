@@ -244,7 +244,7 @@ A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai of
 - Person: [[lysander-liu]] — his team holds the second LogMeIn Resolve licence
 - Person: [[andrey-timokhov]] — addressed by name as 'Andre' from the Dubai room; most likely primary IT-Ops speaker
 - Person: [[euclid-wong]] — referenced by name in the Dubai room during the infrastructure discussion
-- Person: [[john-austin]] — named as the prospective CTO expected to propose the infrastructure scenario
+- Person: [[jono-austin]] — named as the prospective CTO expected to propose the infrastructure scenario
 - Vendor: [[wework]] — controls the Dubai office network and quoted the dedicated SSID and VLAN package
 - Vendor: [[microsoft]] — M365 tenant licensing and the proposed annual commitment
 - Vendor: [[almoe]] — quoted the ASUS ExpertBook and supplied the Logitech room bar

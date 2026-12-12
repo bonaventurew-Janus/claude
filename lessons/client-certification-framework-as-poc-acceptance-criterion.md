@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: rosa-wu
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
-related: [keppel, bca-green-mark, keppel-south-central-poc, outcome-based-business-as-a-service]
+related: [keppel, bca-green-mark, keppel-south-central-poc, outcome-based-business-as-a-service, green-mark]
 confidence: high
 ---
 

@@ -2,7 +2,7 @@
 type: index
 title: "Persige"
 slug: topic-persige
-created: 2026-12-10
+created: 2026-12-12
 generated_by: janus-brain
 ---
 
@@ -20,10 +20,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - 2026-02-06 · [[decisions/binder-handover-before-payment|In-person binder handover precedes 400k payment]] ← newest linked decision
 
-## Open questions
+## Answered questions
 
-- [[questions/how-does-the-keppel-relationship-transfer-contractually-from-persige-to|How does the Keppel relationship transfer contractually from Persige to Janus?]] · open · 2026-01-05
-- [[questions/does-janus-take-the-hong-kong-and-macau-markets-or-are-they-left-with-pe|Does Janus take the Hong Kong and Macau markets, or are they left with Persige?]] · open · 2026-01-05
+- [[questions/how-does-the-keppel-relationship-transfer-contractually-from-persige-to|How does the Keppel relationship transfer contractually from Persige to Janus?]] · resolved · 2026-01-05
+- [[questions/does-janus-take-the-hong-kong-and-macau-markets-or-are-they-left-with-pe|Does Janus take the Hong Kong and Macau markets, or are they left with Persige?]] · resolved · 2026-01-05
 
 ## Meetings
 

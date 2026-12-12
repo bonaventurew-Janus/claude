@@ -28,7 +28,7 @@ related: [keppel]
 # Company Townhall: UK Investor Tour and Singapore Keppel Push
 
 **Date:** 2026-08-17
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[andrew-soane]], [[theresa-wong]], [[euclid-wong]], [[andrey-timokhov]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[lysander-liu]], [[rosa-wu]], [[emma-mccall]], [[michael-long]], [[matthew-lai]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[john-austin]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[andrew-soane]], [[theresa-wong]], [[euclid-wong]], [[andrey-timokhov]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[lysander-liu]], [[rosa-wu]], [[emma-mccall]], [[michael-long]], [[matthew-lai]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jono-austin]], [[jdg-cr03-dxb-office]]
 **Duration:** 97 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M076P4MMTMAAPSNFV3FAZKRJ)
 
