@@ -15,23 +15,23 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 37
-decisions_count: 81
+decisions_count: 82
 meetings_count: 40
 meeting_hours: 35.5
-outputs_count: 18
+outputs_count: 24
 generated_by: janus-brain
 ---
 
 # October 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **40** meetings (35.5 h) · **81** decisions (40 with no recorded decider) · **18** outputs · **37** highlights across 5 weekly report(s)
+> **40** meetings (35.5 h) · **82** decisions (41 with no recorded decider) · **24** outputs · **37** highlights across 5 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 28 Sep – 4 Oct | 6 | 12 | 0 | [[2026-09-28 - Week 40\|Week 40]] |
+| 28 Sep – 4 Oct | 6 | 13 | 6 | [[2026-09-28 - Week 40\|Week 40]] |
 | 5 Oct – 11 Oct | 8 | 18 | 5 | [[2026-10-05 - Week 41\|Week 41]] |
 | 12 Oct – 18 Oct | 8 | 14 | 5 | [[2026-10-12 - Week 42\|Week 42]] |
 | 19 Oct – 25 Oct | 7 | 30 | 8 | [[2026-10-19 - Week 43\|Week 43]] |
@@ -41,7 +41,7 @@ generated_by: janus-brain
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 5 | 40 (35.5 h) | 37 | 18 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 5 | 40 (35.5 h) | 37 | 24 |
 | [[joyce-woo\|Joyce Woo]] | 5 | 20 (18.9 h) | 0 | 0 |
 
 ## Highlights
@@ -335,6 +335,12 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
+- [[singapore-market-access-gated-on-local-shareholding|Market access in Singapore is gated on local shareholding, not on capability]] — lesson
+- [[separate-evidence-from-assumptions-in-client-material|Separate evidence from assumptions in client material]] — lesson
+- [[retrofit-discovery-is-data-work-not-ai|Discovery is data work, not AI work — and saying so builds credibility]] — lesson
+- [[in-house-engineering-owners-reject-recurring-contracts|Asset owners with deep in-house engineering reject recurring-revenue contracts]] — lesson
+- [[family-offices-need-a-non-roi-angle|Family offices need a non-ROI angle]] — lesson
+- [[buy-only-agent-accessible-vendor-agnostic-systems|Buy only agent-accessible, vendor-agnostic systems]] — lesson
 - [[match-reference-assets-to-the-prospects-building-stock|Match the reference asset to the prospect's climate and building stock]] — lesson
 - [[incumbent-fm-ai-advises-but-does-not-act|Incumbent facilities-management AI advises but does not act]] — lesson
 - [[climate-comparable-case-studies-for-uk-buyers|Prove savings in the buyer's own climate, not in your best market]] — lesson

@@ -192,7 +192,7 @@ Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across
 - Person: [[rosa-wu]] — built a Claude-designed Roundhill dashboard cited as evidence for in-house AI design capability
 - Person: [[william]] — co-engages Michael Bruck with Bonaventure and holds the Philippines real estate network
 - Person: [[li-hao]] — ADIA-side contact to receive the POC documentation and meet face to face in China
-- Person: [[rose]] — aligning Keppel-facing branding and marketing materials with Andrew
+- Person: [[rosa-wu]] — aligning Keppel-facing branding and marketing materials with Andrew
 - Person: [[tom-roundhill]] — Roundhill team contact whose expectations are to be slowed pending Michael
 - Person: [[roger-reuben]] — prospective client whose compatibility with Michael Bruck is an open question
 - Concept candidate: Ai Native Operating Model — central argument that internal agents plus Slack and Fireflies replace conventional systems of record

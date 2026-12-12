@@ -3,7 +3,7 @@ type: pulse
 title: "September 2026 — Office of CEO"
 slug: 2026-09-september
 created: 2026-11-10
-updated: 2026-12-10
+updated: 2026-12-12
 period: 2026-09
 period_start: 2026-09-01
 period_end: 2026-09-30
@@ -15,32 +15,32 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 32
-decisions_count: 121
+decisions_count: 156
 meetings_count: 45
 meeting_hours: 38.8
-outputs_count: 9
+outputs_count: 48
 generated_by: janus-brain
 ---
 
 # September 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **45** meetings (38.8 h) · **121** decisions (45 with no recorded decider) · **9** outputs · **32** highlights across 4 weekly report(s)
+> **45** meetings (38.8 h) · **156** decisions (62 with no recorded decider) · **48** outputs · **32** highlights across 4 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 31 Aug – 6 Sep | 13 | 46 | 5 | [[2026-08-31 - Week 36\|Week 36]] |
-| 7 Sep – 13 Sep | 14 | 17 | 1 | [[2026-09-07 - Week 37\|Week 37]] |
-| 14 Sep – 20 Sep | 11 | 30 | 2 | [[2026-09-14 - Week 38\|Week 38]] |
-| 21 Sep – 27 Sep | 7 | 28 | 1 | [[2026-09-21 - Week 39\|Week 39]] |
+| 31 Aug – 6 Sep | 13 | 62 | 17 | [[2026-08-31 - Week 36\|Week 36]] |
+| 7 Sep – 13 Sep | 14 | 30 | 11 | [[2026-09-07 - Week 37\|Week 37]] |
+| 14 Sep – 20 Sep | 11 | 35 | 11 | [[2026-09-14 - Week 38\|Week 38]] |
+| 21 Sep – 27 Sep | 7 | 29 | 9 | [[2026-09-21 - Week 39\|Week 39]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 45 (38.8 h) | 62 | 8 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 4 | 45 (38.8 h) | 79 | 47 |
 | [[joyce-woo\|Joyce Woo]] | 4 | 24 (27.3 h) | 0 | 0 |
 
 ## Highlights
@@ -307,10 +307,49 @@ _[[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]]_
 
 - [[verify-agent-sources-render-for-humans|Agent-fetched sources must render for humans, not just for the crawler]] — lesson
 - [[run-agents-where-you-can-observe-them|Unobserved local agents drift; run them where you can watch them]] — lesson
+- [[prime-radiant-instances-diverge-by-owner|Prime Radiant instances diverge by owner, and that divergence is the asset]] — lesson
+- [[federated-departmental-agents-cross-check|Federated departmental agents that cross-check each other beat one company-wide agent]] — lesson
 - [[reopen-stalled-accounts-via-senior-geography|Re-enter a stalled account through a more senior office in another geography]] — lesson
+- [[reconcile-proof-points-against-live-asset-data|Reconcile marketing proof points against live asset data before publishing]] — lesson
+- [[price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] — lesson
+- [[positioning-vocabulary-from-buyer-comprehension|Pick positioning vocabulary from buyer comprehension, not industry trend]] — lesson
+- [[persona-matched-training-beats-exhaustive-documentation|Persona-matched training beats exhaustive documentation]] — lesson
+- [[marketing-supplies-ammunition-not-leads|In high-touch enterprise sales, marketing supplies ammunition, not leads]] — lesson
+- [[first-poc-is-always-on-our-balance-sheet|The first POC is always on our balance sheet - select accordingly]] — lesson
+- [[document-handover-before-transferring-approval-rights|Document the role handover before transferring approval rights]] — lesson
+- [[buyer-comprehension-beats-category-buzzwords|Pick the word the buyer understands, not the word the market is using]] — lesson
+- [[gate-timeline-claims-against-delivery-reality|Gate External Timeline Claims Against Delivery Reality]] — lesson
+- [[assess-ai-proficiency-by-live-tool-use|Assess AI proficiency by watching candidates build, not by asking what tools they use]] — lesson
 - [[poc-economics-stated-in-full-to-two-prospects|POC economics stated in full to two Singapore prospects on the same day]] — pulse
 - [[janus-architect-subscription-structure|Janus Digital for Architects — Subscription Structure]] — brief
+- [[price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] — lesson
+- [[own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] — lesson
+- [[deterministic-last-mile-for-regulated-buyers|Deterministic last mile: let AI generate the idea, let deterministic code produce the answer]] — lesson
+- [[deployment-mechanics-before-outcome-vision|Sceptical asset owners buy deployment mechanics, not outcome vision]] — lesson
+- [[bottleneck-is-model-creation-not-analytics|The scarce asset is the model, not the analytics on top of it]] — lesson
 - [[asset-manager-data-sources-are-mostly-common|Asset-manager data sources are ~80 percent common, so POC learning is reusable inventory]] — lesson
+- [[implementation-path-beats-platform-demo-in-real-assets-ai-sales|In real-assets AI sales the differentiator is the implementation path, not the platform]] — lesson
+- [[test-competitor-ai-claims-against-capability|Test competitor AI claims against capability, not vocabulary]] — lesson
+- [[comparison-grid-levels-you-with-competitors|A comparison grid levels you with the vendors you sit above]] — lesson
+- [[comparison-format-concedes-the-category|A comparison table concedes the category before the content is read]] — lesson
+- [[compare-on-terms-competitors-cannot-co-opt|Compare on the word competitors cannot claim, not the word they have already co-opted]] — lesson
+- [[ai-programmes-gated-by-data-readiness|AI programmes are gated by data readiness, not model capability]] — lesson
+- [[ai-era-defensibility-shifts-from-patents-to-knowledge|In the AI era, defensibility shifts from patents to knowledge and deployment control]] — lesson
+- [[sell-certification-schemes-at-tier-level|Sell certification schemes at tier level, not scheme level]] — lesson
+- [[product-marketing-over-brand-comms-at-go-to-market-stage|Hire product marketing, not brand comms, at the go-to-market stage]] — lesson
+- [[ai-retrieval-needs-a-relational-accelerator-at-scale|AI retrieval needs a relational accelerator at BIM scale]] — lesson
+- [[whole-site-metering-validates-but-cannot-optimise|Whole-site metering validates savings but cannot drive optimisation]] — lesson
+- [[facility-type-benchmarks-beat-blended-savings-claims|Blended savings percentages do not sell to non-real-estate buyers; lead with a facility-type benchmark and a live refere]] — lesson
+- [[channel-protection-opens-the-partner-software-layer|Channel protection, not analytics quality, opens the partner software layer]] — lesson
+- [[weight-market-entry-by-decision-velocity|Weight market entry by decision velocity, not just market size]] — lesson
 - [[singapore-q4-hiring-is-structurally-gated|Singapore Q4 hiring is structurally gated by notice periods and the 13th month]] — lesson
 - [[free-pocs-are-a-capital-programme|Free POCs are a capital programme, not a sales tactic]] — lesson
+- [[token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] — lesson
+- [[no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] — lesson
+- [[bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] — lesson
+- [[sovereignty-and-opex-win-the-contract|Sovereignty plus opex, not model quality, is what wins Janus contracts]] — lesson
+- [[relocation-requirement-throttles-hiring-quality|Relocation requirements, not market conditions, were throttling Janus hiring quality]] — lesson
 - [[fifth-dimension-competitive-analysis|Fifth Dimension AI — they sell the decision, we sell the data under it (competitive analysis)]] — brief
+- [[outcome-based-pricing-removes-capex-objection|Outcome-based pricing removes the capex objection in the built environment]] — lesson
+- [[buyer-comprehension-is-the-real-bottleneck|Janus's bottleneck is buyer comprehension, not pipeline]] — lesson
+- [[bms-data-provenance-gate-before-ai-value|A fifth of building instrumentation is broken before any AI value can be claimed]] — lesson

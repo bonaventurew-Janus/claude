@@ -851,3 +851,5 @@ Answer is required:
 - sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md -> 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel
 - sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md -> 2026-08-03-p-to-j-transition-ceo-weekly-meeting
 - sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md -> 2026-08-31-townhall-singapore-pipeline-global-hiring
+- people/rose.md
+- people/rose.md -> rosa-wu

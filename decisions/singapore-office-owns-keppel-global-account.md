@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model]
-related: [janus-digital-singapore, keppel-relationship, keppel-partnership, persagy]
+related: [janus-digital-singapore, keppel-relationship, keppel-partnership, persagy, keppel]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
