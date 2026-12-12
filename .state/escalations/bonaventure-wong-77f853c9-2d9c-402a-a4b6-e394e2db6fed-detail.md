@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-12T08:23:28Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-12T13:23:48Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+249 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -96,7 +96,7 @@ Pages (3; the first 3 shown):
 
 ### Claude is signed out on the laptop
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:04 to 2026-12-12T08:04 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:04 to 2026-12-12T13:04 UTC.
 
 What the machine logged:
 
@@ -104,7 +104,7 @@ What the machine logged:
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-80 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+80 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (67; the first 60 shown):
 
@@ -171,7 +171,7 @@ Pages (67; the first 60 shown):
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-17 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+17 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (17; the first 17 shown):
 
@@ -195,7 +195,7 @@ Pages (17; the first 17 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-14 time(s), 0 fixed by the machine; 2026-12-11T13:07 to 2026-12-12T08:09 UTC.
+14 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T13:08 UTC.
 
 What the machine logged:
 
@@ -207,7 +207,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2026-12-11T13:07 to 2026-12-12T08:09 UTC.
+12 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T13:08 UTC.
 
 What the machine logged:
 
@@ -217,20 +217,9 @@ What the machine logged:
 - meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
 - meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
 
-### Pages cite a meeting that does not exist
-
-11 time(s), 0 fixed by the machine; 2026-12-11T13:15 to 2026-12-12T08:22 UTC.
-
-What the machine logged:
-
-- Frontmatter source references missing meeting slug: 2026-07-13-<person> — check=source_meeting_slug_resolves; file=decisions/<file>.md; evidence={"source": "2026-07-13-<person>"}
-- Frontmatter source references missing meeting slug: 2026-08-31-<person> — check=source_meeting_slug_resolves; file=decisions/<file>.md; evidence={"source": "2026-08-31-<person>"}
-- Frontmatter source references missing meeting slug: 2026-07-20-p-to-j-<person> — check=source_meeting_slug_resolves; file=decisions/<file>.md; evidence={"source": "2026-07-20-p-to-j-<person>"}
-- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
-
 ### A meeting was held for the next sync
 
-10 time(s), 0 fixed by the machine; 2026-12-11T13:04 to 2026-12-12T08:04 UTC.
+10 time(s), 0 fixed by the machine; 2026-12-12T08:04 to 2026-12-12T13:04 UTC.
 
 What the machine logged:
 
@@ -254,7 +243,7 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+7 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -268,7 +257,7 @@ Pages (5; the first 7 shown):
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -278,7 +267,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:00 to 2026-12-12T08:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:00 to 2026-12-12T13:00 UTC.
 
 What the machine logged:
 
@@ -286,7 +275,7 @@ What the machine logged:
 
 ### A sync ran without Claude
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:06 to 2026-12-12T08:08 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:08 to 2026-12-12T13:08 UTC.
 
 What the machine logged:
 
@@ -294,7 +283,7 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:06 to 2026-12-12T08:08 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:08 to 2026-12-12T13:08 UTC.
 
 What the machine logged:
 
@@ -302,7 +291,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:07 to 2026-12-12T08:09 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T13:09 UTC.
 
 What the machine logged:
 
@@ -310,7 +299,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:08 to 2026-12-12T08:11 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:11 to 2026-12-12T13:11 UTC.
 
 What the machine logged:
 
@@ -318,33 +307,28 @@ What the machine logged:
 
 ### Weekly report written without its AI part: Claude signed out
 
-2 time(s), 0 fixed by the machine; 2026-12-11T13:14 to 2026-12-12T08:20 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T08:20 to 2026-12-12T13:20 UTC.
 
 What the machine logged:
 
 - 2026-W49 report has no AI part
 
+### Pages cite a meeting that does not exist
+
+2 time(s), 0 fixed by the machine; 2026-12-12T08:22 to 2026-12-12T13:23 UTC.
+
+What the machine logged:
+
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
+
 ### Dates in the wrong format [lint: date_format]
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (2; the first 2 shown):
 
 - `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
 - `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
-
-### Content was held back from publishing
-
-1 time(s), 0 fixed by the machine; 2026-12-11T13:15 UTC.
-
-What the machine logged:
-
-- 2 file(s) held back, the rest published — the Claude step failed this fire; 2 new lint/QA error(s) hold back 2 file(s); those file(s) are held back and everything else publishes: decisions/<file>.md, decisions/<file>.md. Held back 5 fire(s) in a row since 2026-12-10T04:54:17Z; 2 file(s) wait on this machine, everything else published. Held-back files: decisions/<file>.md, decisions/<file>.md.
-
-Pages (2):
-
-- `decisions/internal-tool-handover-is-a-one-page-install-guide.md`
-- `decisions/selective-ingest-for-large-external-corpora.md`
 
 ### The same person may have two pages
 
@@ -364,7 +348,7 @@ What the machine logged:
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -372,7 +356,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-12T13:23 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -380,7 +364,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-12T13:23 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -392,7 +376,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-12T08:22 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-12T13:23 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -406,7 +390,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-11T13:00 to 2026-12-12T08:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-12T08:00 to 2026-12-12T13:00 UTC.
 
 What the machine logged:
 
