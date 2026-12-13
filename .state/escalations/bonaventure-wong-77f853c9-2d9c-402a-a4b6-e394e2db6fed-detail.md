@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-12T13:23:48Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-13T09:50:10Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+249 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -96,7 +96,7 @@ Pages (3; the first 3 shown):
 
 ### Claude is signed out on the laptop
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:04 to 2026-12-12T13:04 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:04 to 2026-12-13T09:34 UTC.
 
 What the machine logged:
 
@@ -104,7 +104,7 @@ What the machine logged:
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-80 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+80 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (67; the first 60 shown):
 
@@ -171,7 +171,7 @@ Pages (67; the first 60 shown):
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-17 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+17 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (17; the first 17 shown):
 
@@ -195,7 +195,7 @@ Pages (17; the first 17 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-14 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T13:08 UTC.
+14 time(s), 0 fixed by the machine; 2026-12-12T13:08 to 2026-12-13T09:38 UTC.
 
 What the machine logged:
 
@@ -207,7 +207,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T13:08 UTC.
+12 time(s), 0 fixed by the machine; 2026-12-12T13:08 to 2026-12-13T09:38 UTC.
 
 What the machine logged:
 
@@ -219,7 +219,7 @@ What the machine logged:
 
 ### A meeting was held for the next sync
 
-10 time(s), 0 fixed by the machine; 2026-12-12T08:04 to 2026-12-12T13:04 UTC.
+10 time(s), 0 fixed by the machine; 2026-12-12T13:04 to 2026-12-13T09:34 UTC.
 
 What the machine logged:
 
@@ -229,21 +229,9 @@ What the machine logged:
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M95KHK4K77XARBJ3GMPJDT20 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9A4MG2X5RA9N7Z0TJQ9X2GA transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 
-### The same meeting was recorded twice
-
-7 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T08:09 UTC.
-
-What the machine logged:
-
-- collapsed 1 duplicate meeting(s) sharing fireflies_id into 2026-06-08-ai-<person> — fireflies_id=01KT080DKD04SW4S0PGRM93GJ0, 01KTK6B7EM4SCPZ5874R8DN7X8; kept 2026-06-08-ai-<person> (merge target: lists 01KT080DKD04SW4S0PGRM93GJ0 in alternate_fireflies_ids); merged 0 unique item(s) from + retired 2026-06-08-ai-<person>; 3 item(s) only the retired page had are on the kept page under '## Also in the 
-- collapsed 1 duplicate meeting(s) sharing fireflies_id into 2026-06-09-<person> — fireflies_id=01KT2TFDHMC360RTXV2ZWF2849, 01KTNHF0AQ9HD4XAAFHB8WJ78K; kept 2026-06-09-<person> (merge target: lists 01KT2TFDHMC360RTXV2ZWF2849 in alternate_fireflies_ids); merged 0 unique item(s) from + retired 2026-06-09-finance; 6 item(s) only the retired page had are on the kept page under '## Also in the second rec
-- collapsed 1 duplicate meeting(s) sharing fireflies_id into 2026-07-13-<person> — fireflies_id=01KWTBKH6K5VQ8GS16W22VP4CG, 01KXD1DQVJPMPMHPNHAV7TP1M9; kept 2026-07-13-<person> (merge target: lists 01KXD1DQVJPMPMHPNHAV7TP1M9 in alternate_fireflies_ids); merged 31 unique item(s) from + retired 2026-07-13-<person> (restorable: _retire.py restore). Likely a <person> race, a <person> parse, or the parse
-- collapsed 1 duplicate meeting(s) sharing fireflies_id into 2026-07-13-p-to-j-<person> — fireflies_id=01KXD48MAXEAZ4T2H9SQ5PMBN8, 01KXD4KN5BCF4CQDA44XTV0SWS; kept 2026-07-13-p-to-j-<person> (merge target: lists 01KXD4KN5BCF4CQDA44XTV0SWS in alternate_fireflies_ids); merged 0 unique item(s) from + retired 2026-07-13-p-to-j-<person> (restorable: _retire.py restore). Likely a <person> race, a <person>
-- collapsed 1 duplicate meeting(s) sharing fireflies_id into 2026-07-20-<person> — fireflies_id=01KXZ8ZR4KTJF4V0QGYHG5GHFB, 01KXZKS4E779P0ATZ760W5K0K4; kept 2026-07-20-<person> (merge target: lists 01KXZKS4E779P0ATZ760W5K0K4 in alternate_fireflies_ids); merged 0 unique item(s) from + retired 2026-07-20-p-to-j-<person>; 3 item(s) only the retired page had are on the kept page under '## Also in the se
-
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+7 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -257,7 +245,7 @@ Pages (5; the first 7 shown):
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -267,7 +255,7 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:00 to 2026-12-12T13:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:00 to 2026-12-13T09:30 UTC.
 
 What the machine logged:
 
@@ -275,7 +263,7 @@ What the machine logged:
 
 ### A sync ran without Claude
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:08 to 2026-12-12T13:08 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:08 to 2026-12-13T09:37 UTC.
 
 What the machine logged:
 
@@ -283,7 +271,7 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:08 to 2026-12-12T13:08 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:08 to 2026-12-13T09:37 UTC.
 
 What the machine logged:
 
@@ -291,7 +279,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:09 to 2026-12-12T13:09 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:09 to 2026-12-13T09:38 UTC.
 
 What the machine logged:
 
@@ -299,7 +287,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:11 to 2026-12-12T13:11 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:11 to 2026-12-13T09:40 UTC.
 
 What the machine logged:
 
@@ -307,7 +295,7 @@ What the machine logged:
 
 ### Weekly report written without its AI part: Claude signed out
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:20 to 2026-12-12T13:20 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:20 to 2026-12-13T09:48 UTC.
 
 What the machine logged:
 
@@ -315,7 +303,7 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-2 time(s), 0 fixed by the machine; 2026-12-12T08:22 to 2026-12-12T13:23 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-12T13:23 to 2026-12-13T09:49 UTC.
 
 What the machine logged:
 
@@ -323,32 +311,24 @@ What the machine logged:
 
 ### Dates in the wrong format [lint: date_format]
 
-2 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (2; the first 2 shown):
 
 - `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
 - `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
 
-### The same person may have two pages
+### Publishing waits while Obsidian is open
 
-1 time(s), 0 fixed by the machine; 2026-12-12T08:04 UTC.
-
-What the machine logged:
-
-- 3 duplicate person identity candidate group(s) — Review .state/<file>.json before merging identities.
-
-### Duplicate pages need the curator
-
-1 time(s), 0 fixed by the machine; 2026-12-12T08:10 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-13T09:34 UTC.
 
 What the machine logged:
 
-- 4 duplicate page(s) listed for the curator, not retired — enriched 1, <person> 2, <person> 1. Each says something the page kept does not, or a person wrote it, or two different pages share a slug. List: .state/<file>.json.
+- Content publication deferred: this vault is open in Obsidian. janus-brain never rebases, stashes or commits content while a human may be editing; telemetry still publishes.
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-12T13:22 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -356,7 +336,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-12T13:23 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -364,7 +344,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-12T13:23 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -376,7 +356,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-12T13:23 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-13T09:49 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -390,7 +370,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-12T08:00 to 2026-12-12T13:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-12T13:00 to 2026-12-13T09:30 UTC.
 
 What the machine logged:
 
