@@ -1,14 +1,14 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-13T13:13:36Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-17T08:54:58Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+251 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
-Pages (95; the first 60 shown):
+Pages (96; the first 60 shown):
 
 - `index/topics/topic-vault-maintenance-review.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
 - `index/types/type-presentations.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -94,27 +94,11 @@ Pages (3; the first 3 shown):
 - `inbox/_to_delete/_to_delete_tmp-keppel.md`: slug `keppel-south-central-poc` ≠ filename stem `_to_delete_tmp-keppel`
 - `people/christophe-lai-wai (1).md`: slug `christophe-lai-wai` ≠ filename stem `christophe-lai-wai (1)`
 
-### Claude is signed out on the laptop
-
-2 time(s), 0 fixed by the machine; 2026-12-13T09:34 to 2026-12-13T13:04 UTC.
-
-What the machine logged:
-
-- Claude CLI not authenticated (headless sync did no content work) — Exit code 1. Output matched an <person> marker. Run `claude login` interactively once on this machine, then re-run: <file>.ps1 -InstallAutoSync. See <path-class:external>
-
-### The sync's required checks failed
-
-1 time(s), 0 fixed by the machine; 2026-12-13T10:03 UTC.
-
-What the machine logged:
-
-- <person>: 1 required check(s) failed — see <path-class:external>
-
 ### `related:` entries that match no page [lint: related_resolve]
 
-80 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+81 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
-Pages (67; the first 60 shown):
+Pages (68; the first 60 shown):
 
 - `briefs/fifth-dimension-competitive-analysis.md`: `related:` entry `gb` does not resolve to any vault file
 - `briefs/fifth-dimension-competitive-analysis.md`: `related:` entry `sg` does not resolve to any vault file
@@ -177,11 +161,23 @@ Pages (67; the first 60 shown):
 - `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`: `related:` entry `2026-07-27-town-hall` does not resolve to any vault file
 - `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`: `related:` entry `2026-07-21-cto-update` does not resolve to any vault file
 
+### Meetings skipped: Fireflies has no transcript for them
+
+21 time(s), 0 fixed by the machine; 2026-12-17T03:04 to 2026-12-17T08:43 UTC.
+
+What the machine logged:
+
+- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+
 ### Pages with no properties block [lint: frontmatter_present]
 
-17 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+19 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
-Pages (17; the first 17 shown):
+Pages (19; the first 19 shown):
 
 - `outputs/meeting-brief-2026-11-10.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-11-16.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
@@ -196,26 +192,16 @@ Pages (17; the first 17 shown):
 - `outputs/meeting-brief-2026-12-07.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-08.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-09.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+- `outputs/meeting-brief-2026-12-14.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+- `outputs/meeting-brief-2026-12-17.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `Prime Radinet/Welcome.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/2025-9-5-keppel-persagy-keppel-legal-05-09-25-final-signed/img-039.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/employment-contract-liu-ziyang-signed-20260205-1/img-010.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/qtn57710-janus-digital/img-053.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 
-### Meetings skipped: Fireflies has no transcript for them
-
-14 time(s), 0 fixed by the machine; 2026-12-13T09:38 to 2026-12-13T13:05 UTC.
-
-What the machine logged:
-
-- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2026-12-13T09:38 to 2026-12-13T13:05 UTC.
+18 time(s), 0 fixed by the machine; 2026-12-17T03:03 to 2026-12-17T08:43 UTC.
 
 What the machine logged:
 
@@ -225,21 +211,9 @@ What the machine logged:
 - meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
 - meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
 
-### A meeting was held for the next sync
-
-10 time(s), 0 fixed by the machine; 2026-12-13T09:34 to 2026-12-13T13:04 UTC.
-
-What the machine logged:
-
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9FT6D040QV3WWWTA5SCMSBB transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9F69GSWGEM1C0WFF547K7A5 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M91PB79JAC8SD0MJHERY9PN3 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M95KHK4K77XARBJ3GMPJDT20 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-- queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M9A4MG2X5RA9N7Z0TJQ9X2GA transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
-
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+7 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -251,25 +225,9 @@ Pages (5; the first 7 shown):
 - `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
 - `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 
-### Weekly report written without its AI part: Claude signed out
-
-3 time(s), 0 fixed by the machine; 2026-12-12T13:20 to 2026-12-13T13:11 UTC.
-
-What the machine logged:
-
-- 2026-W49 report has no AI part
-
-### Pages cite a meeting that does not exist
-
-3 time(s), 0 fixed by the machine; 2026-12-12T13:23 to 2026-12-13T13:13 UTC.
-
-What the machine logged:
-
-- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
-
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -279,23 +237,49 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-13T09:30 to 2026-12-13T13:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-17T02:52 to 2026-12-17T08:00 UTC.
 
 What the machine logged:
 
 - <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
 
-### A sync ran without Claude
+### Meeting speakers not confirmed
 
-2 time(s), 0 fixed by the machine; 2026-12-13T09:37 to 2026-12-13T13:04 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-17T03:07 to 2026-12-17T08:12 UTC.
 
 What the machine logged:
 
-- degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=1). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
+- people review needed on 7 meeting(s): speakers not confirmed — 2026-12-08 CEO Roundtable Singapore Focus and Keppel Reorg; 2026-12-08 Criterion Capital Trocadero Discovery Follow-Up; 2026-12-08 Janus Equitix Intro; 2026-12-14 CEO Roundtable Onboarding Journey Plan; 2026-12-14 Company Townhall December Update; 2026-12-14 Company Townhall Strategy and Cost Reset; 2026-12-15 Almaly Janus Digital Kaza
+- people review needed on 7 meeting(s): speakers not confirmed — 2026-12-07 P to J Transition CEO Weekly; 2026-12-07 Singapore Update: Delayed Funding and CPF; 2026-12-07 Company Townhall (Postponed, CEO Absent); 2026-12-08 Criterion Capital Trocadero Discovery Follow-Up; 2026-12-08 Janus Equitix Intro; 2026-12-14 Company Townhall Strategy and Cost Reset; 2026-12-15 Almaly Janus Digital Kazakhstan P
+
+### Dates in the wrong format [lint: date_format]
+
+2 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
+
+Pages (2; the first 2 shown):
+
+- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
+- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
+
+### Meeting notes waiting for a curator decision
+
+1 time(s), 0 fixed by the machine; 2026-12-17T08:16 UTC.
+
+What the machine logged:
+
+- 174 meeting note(s) awaiting a curator decision — These are blocked on human judgement (person_merge, ambiguous_source, topic_merge, missing_transcript) and are deliberately NOT re-driven by the machine re-QA slice, which would burn Opus reaching the same verdict. Resolve with: <file>.py --vault <v> --<person>
+
+### Same-day meeting pages that may be duplicates
+
+1 time(s), 0 fixed by the machine; 2026-12-17T08:16 UTC.
+
+What the machine logged:
+
+- 23 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2026-12-13T09:37 to 2026-12-13T13:04 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-17T08:42 UTC.
 
 What the machine logged:
 
@@ -303,7 +287,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2026-12-13T09:38 to 2026-12-13T13:05 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-17T08:44 UTC.
 
 What the machine logged:
 
@@ -311,32 +295,23 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2026-12-13T09:40 to 2026-12-13T13:07 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-17T08:46 UTC.
 
 What the machine logged:
 
 - 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
-### Dates in the wrong format [lint: date_format]
+### Pages cite a meeting that does not exist
 
-2 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
-
-Pages (2; the first 2 shown):
-
-- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
-- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
-
-### Publishing waits while Obsidian is open
-
-1 time(s), 0 fixed by the machine; 2026-12-13T09:34 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 What the machine logged:
 
-- Content publication deferred: this vault is open in Obsidian. janus-brain never rebases, stashes or commits content while a human may be editing; telemetry still publishes.
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -344,7 +319,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -352,7 +327,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -364,7 +339,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-13T13:13 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-17T08:54 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -378,12 +353,20 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-13T09:30 to 2026-12-13T13:00 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-17T02:53 to 2026-12-17T08:01 UTC.
 
 What the machine logged:
 
-- required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: <person>
+- required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: none
 
 Pages (1):
 
 - `connector:monday`
+
+### A meeting's parser credited the wrong person, and it was corrected
+
+1 time(s), 1 fixed by the machine; 2026-12-17T03:07 UTC.
+
+What the machine logged:
+
+- parser named the wrong person 1 time(s); corrected before writing — 2026-12-10 PAG & Persagy Meeting: <person> DXB Office is <person>, not <person>
