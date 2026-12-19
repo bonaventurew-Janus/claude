@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-18T13:54:36Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-19T08:57:35Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+249 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -96,7 +96,7 @@ Pages (3; the first 3 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-81 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+81 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (68; the first 60 shown):
 
@@ -163,7 +163,7 @@ Pages (68; the first 60 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-21 time(s), 0 fixed by the machine; 2026-12-18T08:09 to 2026-12-18T13:43 UTC.
+21 time(s), 0 fixed by the machine; 2026-12-18T09:06 to 2026-12-19T08:49 UTC.
 
 What the machine logged:
 
@@ -175,9 +175,9 @@ What the machine logged:
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-19 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+20 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
-Pages (19; the first 19 shown):
+Pages (20; the first 20 shown):
 
 - `outputs/meeting-brief-2026-11-10.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-11-16.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
@@ -194,6 +194,7 @@ Pages (19; the first 19 shown):
 - `outputs/meeting-brief-2026-12-09.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-14.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `outputs/meeting-brief-2026-12-17.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
+- `outputs/meeting-brief-2026-12-19.md`: no frontmatter, outside the vault's content folders (`outputs/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and give it
 - `Prime Radinet/Welcome.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/2025-9-5-keppel-persagy-keppel-legal-05-09-25-final-signed/img-039.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/employment-contract-liu-ziyang-signed-20260205-1/img-010.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
@@ -201,7 +202,7 @@ Pages (19; the first 19 shown):
 
 ### Meetings skipped
 
-18 time(s), 0 fixed by the machine; 2026-12-18T08:09 to 2026-12-18T13:43 UTC.
+18 time(s), 0 fixed by the machine; 2026-12-18T09:06 to 2026-12-19T08:49 UTC.
 
 What the machine logged:
 
@@ -213,7 +214,7 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+7 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -225,9 +226,41 @@ Pages (5; the first 7 shown):
 - `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
 - `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 
+### Obsidian Git pulls with Merge instead of Rebase
+
+3 time(s), 0 fixed by the machine; 2026-12-18T09:05 to 2026-12-19T08:48 UTC.
+
+What the machine logged:
+
+- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Two pages may be one meeting recorded twice
+
+3 time(s), 0 fixed by the machine; 2026-12-18T09:06 to 2026-12-19T08:49 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
+
+### Meeting pages credit the wrong person
+
+3 time(s), 0 fixed by the machine; 2026-12-18T09:08 to 2026-12-19T08:51 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
+### Pages cite a meeting that does not exist
+
+3 time(s), 0 fixed by the machine; 2026-12-18T09:15 to 2026-12-19T08:57 UTC.
+
+What the machine logged:
+
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
+
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -237,64 +270,15 @@ Pages (3; the first 3 shown):
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2026-12-18T08:00 to 2026-12-18T13:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-18T13:00 to 2026-12-19T08:00 UTC.
 
 What the machine logged:
 
 - <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
 
-### Obsidian Git pulls with Merge instead of Rebase
-
-2 time(s), 0 fixed by the machine; 2026-12-18T09:05 to 2026-12-18T13:42 UTC.
-
-What the machine logged:
-
-- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
-
-### Two pages may be one meeting recorded twice
-
-2 time(s), 0 fixed by the machine; 2026-12-18T09:06 to 2026-12-18T13:43 UTC.
-
-What the machine logged:
-
-- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
-
-### Meeting pages credit the wrong person
-
-2 time(s), 0 fixed by the machine; 2026-12-18T09:08 to 2026-12-18T13:45 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
-
-### Pages cite a meeting that does not exist
-
-2 time(s), 0 fixed by the machine; 2026-12-18T09:15 to 2026-12-18T13:54 UTC.
-
-What the machine logged:
-
-- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
-
-### Dates in the wrong format [lint: date_format]
-
-2 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
-
-Pages (2; the first 2 shown):
-
-- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
-- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
-
-### Meeting speakers not confirmed
-
-1 time(s), 0 fixed by the machine; 2026-12-18T08:11 UTC.
-
-What the machine logged:
-
-- people review needed on 2 meeting(s): speakers not confirmed — 2026-12-07 Company Townhall (Postponed, CEO Absent); 2026-12-18 Keppel Partnership and Persegi Contract Handover. Each page has a ## People review section.
-
 ### Meeting notes waiting for a curator decision
 
-1 time(s), 0 fixed by the machine; 2026-12-18T13:06 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-18T13:06 to 2026-12-19T08:09 UTC.
 
 What the machine logged:
 
@@ -302,11 +286,20 @@ What the machine logged:
 
 ### Same-day meeting pages that may be duplicates
 
-1 time(s), 0 fixed by the machine; 2026-12-18T13:06 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-18T13:06 to 2026-12-19T08:09 UTC.
 
 What the machine logged:
 
 - 23 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
+
+### Dates in the wrong format [lint: date_format]
+
+2 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
+
+Pages (2; the first 2 shown):
+
+- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
+- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
 
 ### A meeting's claims could not be listed
 
@@ -316,9 +309,17 @@ What the machine logged:
 
 - claims failed: 2026-12-08-<person>-9x2ga — Claude exited 0 without writing <<person>:.state>'s own process because background jobs failed here: 2026-12-08-<person>-x-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
 
+### Meeting speakers not confirmed
+
+1 time(s), 0 fixed by the machine; 2026-12-19T08:09 UTC.
+
+What the machine logged:
+
+- people review needed on 2 meeting(s): speakers not confirmed — 2026-02-17 P to J Transition CEO Weekly; 2026-03-05 Patrimium Family Office Partner Pitch. Each page has a ## People review section.
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -326,7 +327,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -334,7 +335,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -346,7 +347,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-18T13:54 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-19T08:57 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -360,7 +361,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-18T08:01 to 2026-12-18T13:01 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-18T13:01 to 2026-12-19T08:01 UTC.
 
 What the machine logged:
 
