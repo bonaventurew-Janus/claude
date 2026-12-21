@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-21T08:15:14Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-21T13:18:58Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+249 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Pages missing a required property [lint: required_fields]
 
-3 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (1; the first 3 shown):
 
@@ -96,7 +96,7 @@ Pages (1; the first 3 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -106,7 +106,7 @@ Pages (3; the first 3 shown):
 
 ### Pages with a missing or unknown type [lint: type_set]
 
-1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -114,7 +114,7 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-81 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+81 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (68; the first 60 shown):
 
@@ -181,7 +181,7 @@ Pages (68; the first 60 shown):
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-20 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+20 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (20; the first 20 shown):
 
@@ -206,33 +206,9 @@ Pages (20; the first 20 shown):
 - `Prime Radinet/_media/employment-contract-liu-ziyang-signed-20260205-1/img-010.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/qtn57710-janus-digital/img-053.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 
-### Meetings skipped: Fireflies has no transcript for them
-
-13 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-21T08:07 UTC.
-
-What the machine logged:
-
-- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-
-### Meetings skipped
-
-11 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-21T08:07 UTC.
-
-What the machine logged:
-
-- meeting skipped: 2026-06-04-re-1533475-h-b-<person> (Email thread with no spoken content and transcript unavailable from Fireflies MC) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-08-25-aug-25-03-09-pm-01m0vw1jtrtc8x9dmdwje1svnh (duplicate recording of 2026-08-25-<person> (same 2) — manifest=<file>.json; meeting_file=<<person>:.state>'I'll send you another deck just to let you have a little bit more on the case study side' and 'Let's meet later when I'm back'; existing note fireflies_id 01M0RYT03JN6XYWJ30NZ0QRDZ6 captured 25 min vs this bot's partial <
-- meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
-- meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
-- meeting skipped: 2026-09-08-<person> (Fireflies holds metadata only for this meeting: fireflies_get_transcript returne) — manifest=<file>.json; meeting_file=<path-class:sources>'Speakers: No speakers' and 'Sentences: No sentences' (audio/video URLs and a <file>.76 min duration exist, but no transcription); fireflies_get_summary also returned 'No summary'. There is no raw transcript text to parse, 
-
 ### A person's profile refresh wrote no result
 
-8 time(s), 0 fixed by the machine; 2026-12-21T08:07 UTC.
+16 time(s), 0 fixed by the machine; 2026-12-21T08:07 to 2026-12-21T13:07 UTC.
 
 What the machine logged:
 
@@ -240,9 +216,45 @@ What the machine logged:
 - <person> failed: <person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: hamad: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
 - <person> failed: pm-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: hamad: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
 
+### Meetings skipped: Fireflies has no transcript for them
+
+14 time(s), 0 fixed by the machine; 2026-12-21T08:07 to 2026-12-21T13:07 UTC.
+
+What the machine logged:
+
+- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+
+### A meeting's quality review wrote no result
+
+12 time(s), 0 fixed by the machine; 2026-12-21T08:06 to 2026-12-21T13:06 UTC.
+
+What the machine logged:
+
+- <person> failed: 2026-04-07-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-04-06-ai-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-04-03-<person>-m-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-04-01-uk-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-03-27-ey-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+
+### Meetings skipped
+
+12 time(s), 0 fixed by the machine; 2026-12-21T08:07 to 2026-12-21T13:08 UTC.
+
+What the machine logged:
+
+- meeting skipped: 2026-05-08-<person> (Fireflies transcript has no speakers and no sentences (empty transcript) — nothi) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-04-re-1533475-h-b-<person> (Email thread with no spoken content and transcript unavailable from Fireflies MC) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-08-25-aug-25-03-09-pm-01m0vw1jtrtc8x9dmdwje1svnh (duplicate recording of 2026-08-25-<person> (same 2) — manifest=<file>.json; meeting_file=<<person>:.state>'I'll send you another deck just to let you have a little bit more on the case study side' and 'Let's meet later when I'm back'; existing note fireflies_id 01M0RYT03JN6XYWJ30NZ0QRDZ6 captured 25 min vs this bot's partial <
+- meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
+- meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
+
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+7 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -254,21 +266,9 @@ Pages (5; the first 7 shown):
 - `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
 - `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 
-### A meeting's quality review wrote no result
-
-6 time(s), 0 fixed by the machine; 2026-12-21T08:06 UTC.
-
-What the machine logged:
-
-- <person> failed: 2026-04-07-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-04-06-ai-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-04-03-<person>-m-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-04-01-uk-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-03-27-ey-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -276,42 +276,9 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
-### Two pages may be one meeting recorded twice
-
-2 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-21T08:07 UTC.
-
-What the machine logged:
-
-- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
-
-### Meeting pages credit the wrong person
-
-2 time(s), 0 fixed by the machine; 2026-12-20T13:10 to 2026-12-21T08:08 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
-
-### Pages cite a meeting that does not exist
-
-2 time(s), 0 fixed by the machine; 2026-12-20T13:15 to 2026-12-21T08:14 UTC.
-
-What the machine logged:
-
-- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
-
-### Dates in the wrong format [lint: date_format]
-
-2 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
-
-Pages (2; the first 2 shown):
-
-- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
-- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
-
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-1 time(s), 0 fixed by the machine; 2026-12-21T08:00 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-21T08:00 to 2026-12-21T13:00 UTC.
 
 What the machine logged:
 
@@ -319,11 +286,54 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-1 time(s), 0 fixed by the machine; 2026-12-21T08:07 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-21T08:07 to 2026-12-21T13:07 UTC.
 
 What the machine logged:
 
 - Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Two pages may be one meeting recorded twice
+
+2 time(s), 0 fixed by the machine; 2026-12-21T08:07 to 2026-12-21T13:08 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
+
+### Meeting pages credit the wrong person
+
+2 time(s), 0 fixed by the machine; 2026-12-21T08:08 to 2026-12-21T13:10 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
+### Pages cite a meeting that does not exist
+
+2 time(s), 0 fixed by the machine; 2026-12-21T08:14 to 2026-12-21T13:18 UTC.
+
+What the machine logged:
+
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
+
+### A maintenance step failed
+
+2 time(s), 0 fixed by the machine; 2026-12-21T13:17 to 2026-12-21T13:17 UTC.
+
+What the machine logged:
+
+- deterministic maintenance pass completed with 1 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> ex
+- deterministic maintenance pass had failing step(s) — See <path-class:external>
+- failing steps in the last maintenance pass: link-people-evidence (exit 124)
+
+### Dates in the wrong format [lint: date_format]
+
+2 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
+
+Pages (2; the first 2 shown):
+
+- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
+- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
 
 ### Content was held back from publishing
 
@@ -339,7 +349,7 @@ Pages (1):
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -347,7 +357,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -355,7 +365,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -367,7 +377,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-21T13:18 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -381,7 +391,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-1 time(s), 1 fixed by the machine; 2026-12-21T08:01 UTC.
+2 time(s), 2 fixed by the machine; 2026-12-21T08:01 to 2026-12-21T13:01 UTC.
 
 What the machine logged:
 
