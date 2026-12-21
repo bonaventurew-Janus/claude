@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-20T13:16:02Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-21T08:15:14Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+249 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -84,9 +84,19 @@ Pages (6; the first 6 shown):
 - `projects/claude.md`: slug `claude` used in 2 files: projects\claude.md, vendors\claude.md
 - `vendors/claude.md`: slug `claude` used in 2 files: projects\claude.md, vendors\claude.md
 
+### Pages missing a required property [lint: required_fields]
+
+3 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+
+Pages (1; the first 3 shown):
+
+- `gemini-scribe/Prompts/example-expert.md`: missing required `type:` (for type `<unset>`)
+- `gemini-scribe/Prompts/example-expert.md`: missing required `title:` (for type `<unset>`)
+- `gemini-scribe/Prompts/example-expert.md`: missing required `slug:` (for type `<unset>`)
+
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -94,9 +104,17 @@ Pages (3; the first 3 shown):
 - `inbox/_to_delete/_to_delete_tmp-keppel.md`: slug `keppel-south-central-poc` ≠ filename stem `_to_delete_tmp-keppel`
 - `people/christophe-lai-wai (1).md`: slug `christophe-lai-wai` ≠ filename stem `christophe-lai-wai (1)`
 
+### Pages with a missing or unknown type [lint: type_set]
+
+1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+
+Pages (1; the first 1 shown):
+
+- `gemini-scribe/Prompts/example-expert.md`: frontmatter missing `type:`
+
 ### `related:` entries that match no page [lint: related_resolve]
 
-81 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+81 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (68; the first 60 shown):
 
@@ -163,7 +181,7 @@ Pages (68; the first 60 shown):
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-20 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+20 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (20; the first 20 shown):
 
@@ -188,23 +206,9 @@ Pages (20; the first 20 shown):
 - `Prime Radinet/_media/employment-contract-liu-ziyang-signed-20260205-1/img-010.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/qtn57710-janus-digital/img-053.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 
-### `sources:` entries that match no page [lint: sources_resolve]
-
-7 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
-
-Pages (5; the first 7 shown):
-
-- `concepts/per-seat-cost-model.md`: `sources:` entry `it-budget-built-from-per-seat-cost-and-headcount` does not resolve to any vault file
-- `concepts/per-seat-cost-model.md`: `sources:` entry `it-budget-planned-globally-first` does not resolve to any vault file
-- `concepts/streaming-capital.md`: `sources:` entry `2026-04-07-bonaventureahmed-01knn652egbty28csaabdy9ngx` does not resolve to any vault file
-- `concepts/streaming-capital.md`: `sources:` entry `2026-04-08-bonaventureahmed-01kng2ch7x4hwp1tev74wrs0x3` does not resolve to any vault file
-- `concepts/two-pillar-org-model.md`: `sources:` entry `two-pillar-local-operating-model` does not resolve to any vault file
-- `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
-- `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
-
 ### Meetings skipped: Fireflies has no transcript for them
 
-6 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-20T13:08 UTC.
+13 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-21T08:07 UTC.
 
 What the machine logged:
 
@@ -216,7 +220,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-5 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-20T13:08 UTC.
+11 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-21T08:07 UTC.
 
 What the machine logged:
 
@@ -226,9 +230,45 @@ What the machine logged:
 - meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
 - meeting skipped: 2026-09-08-<person> (Fireflies holds metadata only for this meeting: fireflies_get_transcript returne) — manifest=<file>.json; meeting_file=<path-class:sources>'Speakers: No speakers' and 'Sentences: No sentences' (audio/video URLs and a <file>.76 min duration exist, but no transcription); fireflies_get_summary also returned 'No summary'. There is no raw transcript text to parse, 
 
+### A person's profile refresh wrote no result
+
+8 time(s), 0 fixed by the machine; 2026-12-21T08:07 UTC.
+
+What the machine logged:
+
+- <person> failed: hamad — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: hamad: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: <person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: hamad: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: pm-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: hamad: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+
+### `sources:` entries that match no page [lint: sources_resolve]
+
+7 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+
+Pages (5; the first 7 shown):
+
+- `concepts/per-seat-cost-model.md`: `sources:` entry `it-budget-built-from-per-seat-cost-and-headcount` does not resolve to any vault file
+- `concepts/per-seat-cost-model.md`: `sources:` entry `it-budget-planned-globally-first` does not resolve to any vault file
+- `concepts/streaming-capital.md`: `sources:` entry `2026-04-07-bonaventureahmed-01knn652egbty28csaabdy9ngx` does not resolve to any vault file
+- `concepts/streaming-capital.md`: `sources:` entry `2026-04-08-bonaventureahmed-01kng2ch7x4hwp1tev74wrs0x3` does not resolve to any vault file
+- `concepts/two-pillar-org-model.md`: `sources:` entry `two-pillar-local-operating-model` does not resolve to any vault file
+- `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
+- `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
+
+### A meeting's quality review wrote no result
+
+6 time(s), 0 fixed by the machine; 2026-12-21T08:06 UTC.
+
+What the machine logged:
+
+- <person> failed: 2026-04-07-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-04-06-ai-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-04-03-<person>-m-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-04-01-uk-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-03-27-ey-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-04-07-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -236,18 +276,9 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
-### Dates in the wrong format [lint: date_format]
-
-2 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
-
-Pages (2; the first 2 shown):
-
-- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
-- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
-
 ### Two pages may be one meeting recorded twice
 
-1 time(s), 0 fixed by the machine; 2026-12-20T13:08 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-20T13:08 to 2026-12-21T08:07 UTC.
 
 What the machine logged:
 
@@ -255,7 +286,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-1 time(s), 0 fixed by the machine; 2026-12-20T13:10 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-20T13:10 to 2026-12-21T08:08 UTC.
 
 What the machine logged:
 
@@ -263,15 +294,52 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-1 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-20T13:15 to 2026-12-21T08:14 UTC.
 
 What the machine logged:
 
 - Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
 
+### Dates in the wrong format [lint: date_format]
+
+2 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+
+Pages (2; the first 2 shown):
+
+- `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
+- `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
+
+### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
+
+1 time(s), 0 fixed by the machine; 2026-12-21T08:00 UTC.
+
+What the machine logged:
+
+- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
+
+### Obsidian Git pulls with Merge instead of Rebase
+
+1 time(s), 0 fixed by the machine; 2026-12-21T08:07 UTC.
+
+What the machine logged:
+
+- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Content was held back from publishing
+
+1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
+
+What the machine logged:
+
+- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 1 fire(s) in a row since 2026-12-21T08:14:39Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
+
+Pages (1):
+
+- `gemini-scribe/Prompts/example-expert.md`
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -279,7 +347,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -287,7 +355,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -299,7 +367,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-20T13:15 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-21T08:14 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -308,3 +376,17 @@ Pages (5; the first 5 shown):
 - `sources/meetings/2026-05-04-townhall.md`: One or more manifest decisions were not persisted as decisions/*.md.
 - `sources/meetings/2026-05-05-singapore-market.md`: One or more manifest decisions were not persisted as decisions/*.md.
 - `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`: One or more manifest decisions were not persisted as decisions/*.md.
+
+## Fixed by the machine in the last 24 hours
+
+### Required connections (Fireflies, Monday, …) are not set up on the laptop
+
+1 time(s), 1 fixed by the machine; 2026-12-21T08:01 UTC.
+
+What the machine logged:
+
+- required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: none
+
+Pages (1):
+
+- `connector:monday`
