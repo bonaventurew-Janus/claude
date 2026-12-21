@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md]
-related: [2026-10-19-singapore-pipeline-country-role-review]
+sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md, sources/meetings/2026-12-15-janus-digital-presentation-almaly-janus-digital.md]
+related: [2026-10-19-singapore-pipeline-country-role-review, 2026-12-15-janus-digital-presentation-almaly-janus-digital]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27

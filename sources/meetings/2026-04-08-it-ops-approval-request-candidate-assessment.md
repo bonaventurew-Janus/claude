@@ -27,12 +27,12 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: e6abf3856ae099af
-meeting_qa_status: pass
-meeting_qa_at: 2026-11-07T08:32:10Z
-meeting_qa_blocked_count: 1
-meeting_qa_score: 0.95
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-12-20T08:28:16Z
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.6
 meeting_qa_version: 1
-meeting_qa_blocked_on: other
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
 related: [fireflies]
 digest_body_sha: afd4f8a00a72e020
 ---

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: [2026-05-12-ai-native-ceo]
+sources: [2026-05-12-ai-native-ceo, sources/meetings/2026-05-12-ai-native-ceo.md]
 related: [michael-bruck, emma-mccall, 2026-05-12-ai-native-ceo, crm-off-critical-path, prime-radiant]
 audience: department
 captured_by: bonaventure-wong

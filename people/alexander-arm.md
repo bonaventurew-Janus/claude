@@ -3,7 +3,7 @@ type: person
 title: Alexander Arm
 slug: alexander-arm
 created: 2026-06-08
-updated: 2026-09-28
+updated: 2026-12-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,32 +14,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: 495cad07ef6dc2c2
+profile_at: 2026-12-20
+profile_body_sha: b2405669cd5b09a5
+profile_inputs_sha: 91ae80f5541172ed
 ---
 
 # Alexander Arm
 
-## Role
+## Profile (kept current by janus-brain)
 
-Contact at [[arm]] (the chip-IP licensor), first name Alexander only — surname not captured in the source. Explicitly described as "not senior management." His specialty is how AI can provision devices more automatically.
+Alexander Arm is a contact at [[arm]], the chip-IP licensor, working on AI-driven device provisioning. As of the 2026-06-08 source he was a possible technical contact for an exploratory idea on using ARM secure enclaves to sign sensor data for Janus's sensor-provenance work. It was a single scheduled call, not a partnership.
 
-## Org / affiliation
+- **Role:** not stated in the sources · ARM (chip-IP licensor)
+- **Relationship to Janus Digital:** External contact — External contact at [[arm]]; proposed by Jehad Altoutou as a technical contact for a secure-enclave signing idea; not a live partnership as of 2026-06-08
+- **Relevance:** Low — Only a single exploratory call on a long-horizon sensor-provenance idea; no live work or decision depends on him yet.
+- **Works on:** [[arm]] (his employer; proposed secure-enclave signing partner)
+- **Latest interactions:**
+  - 2026-06-08 · [[2026-06-08-ai-native-ceo|CEO AI-Native Onboarding and Keppel Provenance]] — named in the onboarding session as an ARM contact for Bonaventure the next morning; no NDA in place
+- **Open threads:**
+  - Exploratory call with Bonaventure Wong on the morning of 2026-06-09 on ARM secure-enclave signing for sensor provenance; outcome not in the sources ([[2026-06-08-ai-native-ceo]])
 
-[[arm]] — licenses chip IP (rather than selling finished chips) to manufacturers such as Broadcom, MediaTek and Qualcomm.
-
-## What they do
-
-Works on AI-driven device provisioning at ARM. Was scheduled to have a recorded call with Bonaventure the morning of 2026-06-09 to probe whether ARM secure-enclave technology could provide cryptographic, tamper-proof sensor-data signing for Janus's sensor-provenance work — no NDA was in place for that call, so some topics were expected to be off-limits.
-
-## Janus context
-
-External vendor contact, explored as a potential technical partner for a long-horizon idea (raised by Jehad Altoutou) to use ARM secure enclaves to cryptographically prove sensor data has not been tampered with, in service of Janus's Keppel sensor-provenance/certification work. As of the 2026-06-08 source, this was a single scheduled exploratory call, not a live partnership.
-
-## Related
-
-- [[arm]] — his employer, proposed as a secure-enclave signing partner
-- [[jehad-altoutou]] — raised the idea and directed Bonaventure to have the conversation
-- [[bonaventure-wong]] — scheduled to hold the recorded call with him
+_As of 2026-12-20, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

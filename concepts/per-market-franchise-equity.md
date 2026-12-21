@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-06-singapore, uk-per-market-franchise-equity, sources/meetings/2026-06-03-nelsons-legal.md]
-related: [2026-06-03-nelsons-legal]
+sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-06-singapore, uk-per-market-franchise-equity, sources/meetings/2026-06-03-nelsons-legal.md, sources/meetings/2026-05-06-singapore.md, sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md]
+related: [2026-06-03-nelsons-legal, 2026-05-06-singapore, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 captured_by: claude
 ---
 

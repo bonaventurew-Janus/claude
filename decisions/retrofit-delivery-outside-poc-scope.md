@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
-related: []
+sources: [2026-09-02-poc-journey-costing-and-questionnaire-review, sources/meetings/2026-12-08-ceo-roundtable-9x2ga.md]
+related: [2026-12-08-ceo-roundtable-9x2ga]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

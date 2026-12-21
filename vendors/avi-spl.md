@@ -6,8 +6,8 @@ created: 2026-04-27
 updated: 2026-04-27
 status: active
 confidence: low
-sources: [2026-04-27-it-ops-status-review]
-related: []
+sources: [2026-04-27-it-ops-status-review, sources/meetings/2026-04-27-it-ops-status-review.md]
+related: [2026-04-27-it-ops-status-review]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

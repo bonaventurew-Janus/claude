@@ -2,7 +2,7 @@
 type: index
 title: "Tsinghua"
 slug: topic-tsinghua
-created: 2026-12-10
+created: 2026-12-19
 generated_by: janus-brain
 ---
 
@@ -26,5 +26,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong is splitting the Persagy-to-Janus (P to J) transition into two owned tracks, technology (product, platform and code) and… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong is splitting the Persagy-to-Janus (P to J) transition into two owned tracks, technology (product, platform and code) and… · 2026-02-17
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06

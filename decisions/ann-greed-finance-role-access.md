@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-07-finance-airwallex-xero-bank-feed-setup]
-related: [ann-greed, xero, airwallex, bonaventure-wong]
+sources: [2026-04-07-finance-airwallex-xero-bank-feed-setup, sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md]
+related: [ann-greed, xero, airwallex, bonaventure-wong, 2026-04-07-finance-airwallex-xero-bank-feed-setup]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

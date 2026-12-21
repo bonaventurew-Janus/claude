@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-21-marketing-brand-positioning-messaging]
-related: []
+sources: [2026-04-21-marketing-brand-positioning-messaging, sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md]
+related: [2026-04-21-marketing-brand-positioning-messaging]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

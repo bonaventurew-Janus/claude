@@ -6,7 +6,7 @@ created: 2026-10-01
 updated: 2026-10-02
 status: active
 confidence: low
-sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-ceo-roundtable, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-cto-update-funding-and-platform-moves, 2026-11-10-singapore-update, 2026-11-23-ceo-roundtable]
+sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-ceo-roundtable, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-cto-update-funding-and-platform-moves, 2026-11-10-singapore-update, 2026-11-23-ceo-roundtable, 2026-12-14-townhall-7s9exs, 2026-12-08-ceo-roundtable-9x2ga]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -55,6 +55,8 @@ The lead depends entirely on the advisor making the introduction — the same me
 - [[sources/meetings/2026-11-10-cto-update-funding-and-platform-moves|2026-11-10-cto-update-funding-and-platform-moves]] — `sources/meetings/2026-11-10-cto-update-funding-and-platform-moves.md`
 - [[sources/meetings/2026-11-10-singapore-update|2026-11-10-singapore-update]] — `sources/meetings/2026-11-10-singapore-update.md`
 - [[sources/meetings/2026-11-23-ceo-roundtable|2026-11-23-ceo-roundtable]] — `sources/meetings/2026-11-23-ceo-roundtable.md`
+- [[sources/meetings/2026-12-14-townhall-7s9exs|2026-12-14-townhall-7s9exs]] — `sources/meetings/2026-12-14-townhall-7s9exs.md`
+- [[sources/meetings/2026-12-08-ceo-roundtable-9x2ga|2026-12-08-ceo-roundtable-9x2ga]] — `sources/meetings/2026-12-08-ceo-roundtable-9x2ga.md`
 
 ---
 

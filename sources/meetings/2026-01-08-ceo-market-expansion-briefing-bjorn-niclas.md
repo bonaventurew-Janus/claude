@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-10T05:42:50Z"
+parsed_at: "2026-12-16T07:38:49Z"
 parser_version: 6
 page_layout: 5
 summary: "Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global entity in late February or early March, after two to four weeks of training in Dubai"
@@ -26,13 +26,13 @@ confidence_overall: high
 original_title: Bjorn-Ceo
 people_review: clear
 speaker_resolution: labelled
-people_binding_sha: f0a72855fd182d74
-digest_body_sha: 12ef7739ef384283
+people_binding_sha: 04e4a902b7952431
+digest_body_sha: e622b5beea21bba8
 ---
 
 # CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026
 
-**Source:** Fireflies recording, 112 minutes, with [[bonaventure-wong|Bonaventure Wong]] and Bjorn Niclas. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 112 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[bjorn-niclas|Bjorn Niclas]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 

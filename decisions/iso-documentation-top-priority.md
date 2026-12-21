@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
-sources: [2026-05-04-townhall]
-related: [iso-9001]
+sources: [2026-05-04-townhall, sources/meetings/2026-05-04-townhall.md]
+related: [iso-9001, 2026-05-04-townhall]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

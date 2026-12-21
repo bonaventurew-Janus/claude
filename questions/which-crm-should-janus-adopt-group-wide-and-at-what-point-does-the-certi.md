@@ -9,8 +9,8 @@ audience: department
 captured_at: "2026-09-15T13:35:15.989621+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, sources/meetings/2026-05-04-townhall.md]
+related: [2026-05-04-townhall]
 ---
 
 # Which CRM should Janus adopt group-wide, and at what point does the certification and ecosystem-partner funnel justify onboarding it?

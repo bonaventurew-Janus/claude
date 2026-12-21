@@ -3,7 +3,7 @@ type: person
 title: amer@altajir.ae
 slug: amer-al-tajir
 created: 2026-08-18
-updated: 2026-09-28
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -15,36 +15,27 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-28
-stub_fill_body_sha: 5707cd3a37a94326
+profile_at: 2026-12-19
+profile_body_sha: 624fe5bc276732ea
+profile_inputs_sha: 18d27b3b7948e799
 ---
 
 # amer@altajir.ae
 
-## Role
+## Profile (kept current by janus-brain)
 
-Not stated in the source material. Amer Al Tajir attended the 2026-08-18 exploratory call as part of the Al Tajir Group delegation; no title or specific role was recorded in the excerpt.
+Amer Al Tajir is on the Al Tajir Group side of the Park Tower, Knightsbridge redevelopment talks with Janus Digital. He attended the first exploratory call on 18 Aug 2026, where Al Tajir Group was asked to describe its roadmap. No job title is stated in the sources.
 
-## Org / affiliation
+- **Role:** not stated in the sources · Al Tajir Group
+- **Relationship to Janus Digital:** External contact — Al Tajir Group, owner of Park Tower in Knightsbridge; attended the exploratory call of 18 Aug 2026 as part of the Al Tajir Group delegation
+- **Relevance:** Medium — Prospective Park Tower redevelopment engagement with Al Tajir Group, which is gated on hotel operator selection.
+- **Works on:** [[park-tower-engagement-gated-on-operator-selection]] (Park Tower redevelopment, prospective engagement)
+- **Latest interactions:**
+  - 2026-08-18 · [[2026-08-18-al-tajir-park-tower-platform-discussion|Al Tajir Park Tower Platform Discussion]] — first exploratory call on the Park Tower redevelopment; Janus brought no deck and asked Al Tajir Group to describe its roadmap
+- **Open threads:**
+  - Engagement with Al Tajir Group on Park Tower is gated on hotel operator selection ([[park-tower-engagement-gated-on-operator-selection]])
 
-Al Tajir Group — the source identifies Al Tajir Group as the owner of Park Tower in Knightsbridge. Amer's email address (amer@altajir.ae) matches the group's domain, indicating affiliation with Al Tajir Group, alongside fellow attendees [[marcus-whibley]] and [[william-aitken]].
-
-## What they do
-
-No source material yet — populate when context grows.
-
-## Janus context
-
-As of 2026-08-18, Amer Al Tajir was an attendee on Janus Digital's first exploratory call with Al Tajir Group about the redevelopment of Park Tower, Knightsbridge. Janus deliberately brought no deck and asked the Al Tajir Group side to describe their roadmap instead. Janus positioned itself as a physics-based, vendor-agnostic AI layer sitting above BMS, HVAC, lighting, fire alarm, security cameras, lifts and escalators — claiming roughly 30% savings on energy, utilities and manpower, longer equipment life, and net-operating-income/valuation uplift, on a software-only footprint of about 1 TB on an ordinary edge server rather than a plant room. Janus also offered to work from the design stage onward, producing the BIM digital twin and handing it to the operator at handover. The engagement was discussed as gated on hotel operator selection ([[park-tower-engagement-gated-on-operator-selection]]).
-
-## Related
-
-- [[marcus-whibley]]
-- [[william-aitken]]
-- [[park-tower-engagement-gated-on-operator-selection]]
-- [[bonaventure-wong]]
-- [[euclid-wong]]
-- [[rosa-wu]]
-- [[andrew-soane]]
+_As of 2026-12-19, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

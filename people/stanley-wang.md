@@ -7,7 +7,7 @@ updated: 2026-12-02
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2025-12-08-janus-digital-transition-singapore-sync, 2026-05-08-stanley-meeting, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-22-stanley, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2025-12-08-janus-digital-transition-singapore-sync, 2026-05-08-stanley-meeting, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-22-stanley, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-12-07-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -76,3 +76,4 @@ Given the unresolved identity question flagged in the sources themselves, this r
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[2026-12-07-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-12-07-p-to-j-transition-ceo-weekly-meeting.md`

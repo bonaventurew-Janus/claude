@@ -3,7 +3,7 @@ type: person
 title: Duke Of Westminster
 slug: duke-of-westminster
 created: 2026-03-05
-updated: 2026-11-26
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,29 +12,30 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-26
-profile_body_sha: bace0c9bc3773d50
-profile_inputs_sha: 2716cd93f67133f1
+profile_at: 2026-12-19
+profile_body_sha: 0a863c50542569db
+profile_inputs_sha: 5e9fc2fa79c952a1
 ---
 # Duke Of Westminster
 
 ## Profile (kept current by janus-brain)
 
-External contact, not a Janus employee. Named in March 2026 as a prospective UK-market investor for the 19 March London meeting round, and linked to the Grosvenor estate, which Janus has been trying to reach through intermediaries (as of 30 Jul 2026).
+External contact, not a Janus employee, with a personal connection to the Grosvenor estate. Named as a prospective UK-market investor in March 2026 meeting briefings. As of 31 Aug 2026 the Grosvenor estate asked Janus to revisit a proof-of-concept conversation.
 
-- **Role:** not stated in the sources (referred to as "Duke of Westminster") · Grosvenor estate (external)
-- **Relationship to Janus Digital:** External contact — Prospective UK-market investor named for the 19 March 2026 London meetings; the Grosvenor estate is the target of the UK property-owner outreach. No Janus-internal role.
-- **Relevance:** Medium — Tied to the UK market entry investor round and to the Grosvenor Estates outreach in the UK property-owner pipeline, where the contact has not yet opened Grosvenor's office (as of 30 Jul 2026).
-- **Works on:** [[grosvenor]] (estate; POC conversation reopened 31 Aug 2026); [[uk-market-entry]] (UK pipeline and targeting)
+- **Role:** not stated in the sources · External — personal connection to the Grosvenor estate
+- **Relationship to Janus Digital:** External contact — External contact, not a Janus employee, with no Janus-internal role. Named as a prospective UK-market investor for the 19 March 2026 London meetings.
+- **Relevance:** Medium — Tied to the UK market-entry investor round and to the Grosvenor estate proof-of-concept conversation reopened on 31 Aug 2026.
+- **Works on:** [[grosvenor]] (estate linked to the Duke; POC conversation reopened 31 Aug 2026); [[uk-market-entry]] (prospective UK-market investor round)
 - **Latest interactions:**
   - 2026-08-31 · recruitment meeting
   - 2026-08-10 · recruitment meeting
-  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — listed in the UK property-owner pipeline; Grosvenor's office not yet opened
-  - 2026-03-05 · [[2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — named as a prospective UK-market investor for the 19 March London meeting
+  - 2026-07-30 · [[2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — Listed in the UK property-owner pipeline; Aitken knows him personally, but that has not yet opened Grosvenor's office
+  - 2026-03-05 · [[2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — Named as a prospective UK-market investor for the 19 March London meetings
 - **Open threads:**
-  - Reach a Grosvenor Estates contact or get a named intermediary to make the introduction ([[2026-07-30-uk-property-pipeline-london-trip]])
+  - Reach a Grosvenor Estates contact, or get a named intermediary to make the introduction ([[2026-07-30-uk-property-pipeline-london-trip]])
+  - Respond to the Grosvenor estate's request to discuss a proof of concept (reopened 31 Aug 2026) ([[grosvenor]])
 
-_As of 2026-11-26, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-19, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

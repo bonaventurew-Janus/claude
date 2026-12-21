@@ -3,7 +3,7 @@ type: person
 title: Sunshine Vundisa
 slug: sunshine-v
 created: 2026-03-02
-updated: 2026-11-19
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: active
 confidence: medium
@@ -16,29 +16,31 @@ employee_id:
 aliases: [Sunshine Vundisa, sunshine janusd, sunshine-janusd, sunshinev@janusd.com, sunshinev janusd com, sunshinev-janusd-com]
 merged_from: [sunshinev-janusd-com]
 stub_filled_at: 2026-11-06
-profile_at: 2026-11-19
-profile_body_sha: 6504e26f6fd4ed7a
-profile_inputs_sha: 74e3144cc6c9b1e8
+profile_at: 2026-12-19
+profile_body_sha: 773afab1364c11e4
+profile_inputs_sha: 0a8d9ef9023ebb72
 ---
 
 # Sunshine Vundisa
 
 ## Profile (kept current by janus-brain)
 
-Executive Assistant in Janus Digital's Executive Office (Office of the CEO), based most likely in Dubai. She supports office administration and recruitment coordination, and attends the company-wide townhalls, most recently the 19 Oct 2026 Prime Radiant showcase. Staff are directed to her, with Wissam Essadki, for administrative process questions.
+Executive Assistant in Janus Digital's Executive Office (Office of the CEO), supporting office administration and recruitment coordination. Staff are directed to her, with [[wissam-e]], for administrative process questions, and she attends company-wide townhalls.
 
 - **Role:** Executive Assistant · Janus Digital — Executive Office (Office of the CEO)
-- **Relationship to Janus Digital:** Employee — Executive Office / Office of the CEO; works with [[bonaventure-wong]]; start date not stated in the sources
-- **Relevance:** Medium — Executive-office admin and recruitment-support contact who co-attends hiring interviews with HR and is a named point of contact for staff admin questions.
-- **Works on:** [[mariam-mahmood]] (co-attends hiring interviews with HR); [[wissam-e]] (paired admin/HR Slack contact); [[bonaventure-wong]] (supports the CEO's office)
+- **Relationship to Janus Digital:** Employee — Executive Office (Office of the CEO); works with [[bonaventure-wong]]; start date not stated in the sources
+- **Relevance:** Medium — Executive-office administration and recruitment-support contact for staff process questions; not tied to a specific project or account in the sources.
 - **Latest interactions:**
   - 2026-10-19 · [[2026-10-19-townhall|Townhall: Training and Certification Programme Showcase — 19 Oct 2026]]
-  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — attended the company showcase of Prime Radiant
+  - 2026-10-19 · [[2026-10-19-townhall-prime-radiant-showcase|Townhall: Prime Radiant Company Showcase — 19 Oct 2026]] — attended the company-wide showcase of Prime Radiant, its first company-wide showing
   - 2026-08-31 · recruitment meeting
   - 2026-08-24 · recruitment meeting
   - 2026-08-24 · recruitment meeting
+- **Open threads:**
+  - Training & Culture: with Wissam Essadki, develop a plan to enforce recording consistently across the organisation (as of 24 May 2026 minutes)
+  - Office admin procurement items from the 2 Mar 2026 sync (hotel stay extension, branded glassware order, office phone line) were left open; current status is not in the sources
 
-_As of 2026-11-19, from 31 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-19, from 32 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

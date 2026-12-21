@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-singapore-ceo]
+sources: [2026-05-12-singapore-ceo, sources/meetings/2026-05-12-singapore-ceo.md]
 related: [keppel, capitaland, 2026-05-12-singapore-ceo, keep-keppel-workshop-end-may, singapore-market, capital-land, centre-point]
 audience: department
 captured_by: bonaventure-wong

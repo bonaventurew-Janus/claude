@@ -9,8 +9,8 @@ owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [gb]
 captured_by: claude
-sources: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
-related: [criterion-capital, london-poc-assets]
+sources: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, sources/meetings/2026-12-08-janus-digital-x-criterion-capital-follow-up-call.md]
+related: [criterion-capital, london-poc-assets, 2026-12-08-janus-digital-x-criterion-capital-follow-up-call]
 audience: department
 ---
 # The Trocadero POC (Criterion Capital)

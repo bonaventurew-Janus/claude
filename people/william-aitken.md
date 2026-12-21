@@ -3,41 +3,41 @@ type: person
 title: William Aitken
 slug: william-aitken
 created: 2026-03-25
-updated: 2026-11-19
+updated: 2026-12-17
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md, 2026-10-07-cbre-intro-call-postponed-to-16-october, 2026-10-07-longharbour-follow-up-discussion-janus-digital, 2026-11-10-10-00-meeting-janus-equitix, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, sources/meetings/2026-10-07-cbre-intro-call-postponed-to-16-october.md]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md, 2026-10-07-cbre-intro-call-postponed-to-16-october, 2026-10-07-longharbour-follow-up-discussion-janus-digital, 2026-11-10-10-00-meeting-janus-equitix, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, sources/meetings/2026-10-07-cbre-intro-call-postponed-to-16-october.md, 2026-12-14-townhall-7s9exs]
 related: [2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch, 2026-10-07-cbre-intro-call-postponed-to-16-october]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-19
-profile_body_sha: 790fd06a210ee1bb
-profile_inputs_sha: 41e6cdfc471a3e51
+profile_at: 2026-12-17
+profile_body_sha: f0078d37e70f4355
+profile_inputs_sha: 077f868b39fcf5bb
 ---
 # William Aitken
 
 ## Profile (kept current by janus-brain)
 
-Principal at ACRS Capital and an external introducer who brings UK and European prospects, investors and bankers to Janus Digital. He joins pitches and follow-up calls on the Janus side, most recently with CBRE (16 Oct 2026) and Long Harbour (7 Oct 2026). He is not a Janus employee.
+Principal at ACRS Capital and an external introducer who brings UK and European prospects, investors and bankers to Janus Digital. He joins pitches and follow-up calls on the Janus side, most recently the CBRE pitch (16 Oct 2026) and the Long Harbour demo (7 Oct 2026). He is not a Janus employee.
 
 - **Role:** Principal, ACRS Capital · ACRS Capital (external introducer to Janus Digital)
-- **Relationship to Janus Digital:** Partner — External introducer and deal-broker working with Bonaventure Wong on UK and Europe expansion; not a Janus employee
-- **Relevance:** High — Source of several live UK and European introductions (Round Hill, Long Harbour, CBRE, Hummingbird, Al Tajir, Permira, Morgan Stanley), though none had closed as of the sources.
+- **Relationship to Janus Digital:** Partner — External introducer and deal-broker at [[acrs-capital]] working with Bonaventure Wong on UK and Europe expansion; not a Janus employee
+- **Relevance:** High — Source of several live UK and European introductions (Round Hill, Hummingbird, Long Harbour, CBRE, Al Tajir, Permira, Morgan Stanley); none had closed in the sources reviewed.
 - **Works on:** [[acrs-capital]] (his firm; vehicle for introductions); [[uk-market-entry]] (UK go-to-market outreach); [[round-hill-capital]] (introduced Round Hill, Mar 2026); [[permira]] (brokered Permira introduction); [[george-taylor]] (brokered Morgan Stanley introduction)
 - **Latest interactions:**
   - 2026-10-16 · [[2026-10-16-cbre-building-operations-platform-pitch|CBRE Building Operations Platform Pitch — 16 Oct 2026]] — attended the CBRE pitch; he made the introduction
-  - 2026-10-07 · [[2026-10-07-longharbour-follow-up-discussion-janus-digital|Long Harbour Platform Demo and POC Terms — 7 Oct 2026]] — introduced Long Harbour; argued the case for a share of disposal uplift
+  - 2026-10-07 · [[2026-10-07-longharbour-follow-up-discussion-janus-digital|Long Harbour Platform Demo and POC Terms — 7 Oct 2026]] — introduced Long Harbour; argued for a savings share on uplift at disposal
   - 2026-10-07 · [[2026-10-07-cbre-intro-call-postponed-to-16-october|CBRE Intro Call Postponed to — 7 Oct 2026]] — proposed Janus reply to CBRE and host the rescheduled call
   - 2026-09-16 · [[2026-09-16-hummingbird-big-box-energy-savings-benchmark|Hummingbird Big-Box Energy Savings Benchmark — 16 Sep 2026]] — introduced Hummingbird Capital; took an action to find the Ennismore contact
   - 2026-08-18 · [[2026-08-18-al-tajir-park-tower-platform-discussion|Al Tajir Park Tower Platform Discussion]] — joined on the Janus side as UK partner
 - **Open threads:**
   - Identify the Ennismore contact for the Shoreditch hotel candidate site (action owned by him, as of 16 Sep 2026) ([[2026-09-16-hummingbird-big-box-energy-savings-benchmark]])
-  - Open question from Long Harbour: whether the savings share extends to uplift at disposal (Bonaventure said no, Aitken said it should) ([[2026-10-07-longharbour-follow-up-discussion-janus-digital]])
+  - Open question from Long Harbour: whether the savings share extends to uplift at disposal (Bonaventure said no, Aitken said it should; as of 7 Oct 2026) ([[2026-10-07-longharbour-follow-up-discussion-janus-digital]])
 
-_As of 2026-11-19, from 12 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-17, from 13 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -99,3 +99,5 @@ Note on aliasing: Fireflies attendee parsing has produced alias sprawl for this 
   - Evidence: ong|Euclid Wong, Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: William Aitken), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Uni
 - [[2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]] — `sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md`
   - Evidence: g, Jona, Euclid Wong, Unidentified speaker (unconfirmed: William Aitken), Kerem Bal, Omar Aziz, bonaventure-voice-1|Bonaventure Voi
+- [[2026-12-14-townhall-7s9exs]] — `sources/meetings/2026-12-14-townhall-7s9exs.md`
+  - Evidence: ps in a single day. The vault's UK pages (the phased UK entry decision of 2026-07-22, the William Aitken engagement decision, the UK market entry project) cover planning and ground

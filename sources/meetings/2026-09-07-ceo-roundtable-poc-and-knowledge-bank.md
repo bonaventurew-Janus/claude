@@ -6,7 +6,7 @@ slug: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 created: 2026-09-07
 recorded_at: "2026-09-07T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, unidentified-michaelb, euclid-wong, theresa-wong, rosa-wu, andrew-soane, unidentified-steveg, unidentified-jona]
+attendees: [bonaventure-wong, joyce-woo, unidentified-michaelb, euclid-wong, theresa-wong, rosa-wu, andrew-soane, unidentified-steveg, jono-austin]
 duration_min: 123
 fireflies_id: 01M1QXDANVN4GME4VVYG8BT554
 fireflies_url: "https://app.fireflies.ai/view/01M1QXDANVN4GME4VVYG8BT554"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T13:18:23Z"
+parsed_at: "2026-12-16T07:39:45Z"
 parser_version: 6
 page_layout: 5
 summary: "Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday slot, tied to the Monday-based COO/CEO office tracking that is about to come online"
@@ -28,31 +28,31 @@ related: [2026-08-28-round-table-list, 2026-08-20-keppel-janus-partnership-nda-p
 child_meetings: [2026-08-20-keppel-janus-partnership-nda-poc, 2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-michaelb, unidentified-steveg, unidentified-jona]
-people_binding_sha: 059943fe25c8dc8f
-reparse_requested: people-labels
+unresolved_speakers: [unidentified-michaelb, unidentified-steveg]
+people_binding_sha: 08aef7677bd0db74
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.78
 meeting_qa_blocked_count: 7
 meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
 meeting_qa_at: 2026-11-24T13:22:25Z
-digest_body_sha: b452cf1627f67bf1
+reparse_requested: people-labels
+digest_body_sha: d57c0e852ef016e6
 ---
 
 # CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026
 
-**Source:** Fireflies recording, 123 minutes, with [[bonaventure-wong|Bonaventurew]], [[joyce-woo|Joycew]], Unidentified speaker (unconfirmed: Michaelb), [[euclid-wong|Euclidw]], [[theresa-wong|Theresaw]], [[rosa-wu|Rosaw]], [[andrew-soane|Andrews]], Unidentified speaker (unconfirmed: Steveg) and Unidentified speaker (unconfirmed: Jona). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 123 minutes, with [[bonaventure-wong|Bonaventurew]], [[joyce-woo|Joycew]], Unidentified speaker (unconfirmed: Michaelb), [[euclid-wong|Euclidw]], [[theresa-wong|Theresaw]], [[rosa-wu|Rosaw]], [[andrew-soane|Andrews]], Unidentified speaker (unconfirmed: Steveg) and [[jono-austin|Jona]]. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
-Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday slot, tied to the Monday-based COO/CEO office tracking that is about to come online. He then walked the group through the commercial pipeline - Keppel (legal has returned NDA comments; a joint venture was floated where Keppel takes roughly 70 percent and shares the remainder), OUE (NDA outstanding, candidate assets weighed between Mandarin Gallery, Hilton Orchard, OUE Downtown and Crowne Plaza Changi, plus a Park Tower mandate to help select the operator), the Fu family oil-terminal and bunkering estate, and UK counterparties Equinox, Long Harbour, Pinnacle and CBRE. The agreed commercial posture is that Janus funds the proof of concept itself and does not bill the client, running it as a gated journey that converts institutional owners into paying clients, with a market playbook of five POCs converted to revenue then another five, giving ten revenue buildings in year one as the country CEO's KPI. The second half opened a new direction: a regulated, banking-grade knowledge vault where captured operating knowledge is accounted as an asset rather than a spend, run as its own P&L alongside the building-operator platform and a BIM/physics SaaS for architects at 500 to 1,000 dollars a month. Jona challenged the positioning, arguing the consultancies (CapGemini, Cognizant, TCS, Palantir) already sell federated data warehouses, so Janus must own the language of knowledge, context and harnesses. Left unresolved: how the knowledge layer gets priced, how knowledge is valued as a balance-sheet asset, whether MAS-style regulation is attainable, which OUE asset becomes the POC, and how five simultaneous POCs get staffed without new headcount. Singapore logistics (a WeWork ten-person space, Coliwoo serviced apartments, a 1 October target) are blocked on a confirmed headcount and duration.
+Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday slot, tied to the Monday-based COO/CEO office tracking that is about to come online. He then walked the group through the commercial pipeline - Keppel (legal has returned NDA comments; a joint venture was floated where Keppel takes roughly 70 percent and shares the remainder), OUE (NDA outstanding, candidate assets weighed between Mandarin Gallery, Hilton Orchard, OUE Downtown and Crowne Plaza Changi, plus a Park Tower mandate to help select the operator), the Fu family oil-terminal and bunkering estate, and UK counterparties Equinox, Long Harbour, Pinnacle and CBRE. The agreed commercial posture is that Janus funds the proof of concept itself and does not bill the client, running it as a gated journey that converts institutional owners into paying clients, with a market playbook of five POCs converted to revenue then another five, giving ten revenue buildings in year one as the country CEO's KPI. The second half opened a new direction: a regulated, banking-grade knowledge vault where captured operating knowledge is accounted as an asset rather than a spend, run as its own P&L alongside the building-operator platform and a BIM/physics SaaS for architects at 500 to 1,000 dollars a month. Jono Austin challenged the positioning, arguing the consultancies (CapGemini, Cognizant, TCS, Palantir) already sell federated data warehouses, so Janus must own the language of knowledge, context and harnesses. Left unresolved: how the knowledge layer gets priced, how knowledge is valued as a balance-sheet asset, whether MAS-style regulation is attainable, which OUE asset becomes the POC, and how five simultaneous POCs get staffed without new headcount. Singapore logistics (a WeWork ten-person space, Coliwoo serviced apartments, a 1 October target) are blocked on a confirmed headcount and duration.
 
 ## Decisions and directions
 
-- **Monday forum splits into a monthly town hall and a weekly C-suite session.** The Monday all-hands town hall moves to a monthly cadence and the weekly Monday slot becomes a C-suite strategy and delivery-tracking session. Not fully settled. See monday-forum-monthly-town-hall-weekly-c-suite.
-- **Janus funds the proof of concept rather than billing the client.** Proof-of-concept engagements are paid for by Janus and delivered free to the counterparty, run as a gated journey the client can exit at any stage. See janus-funds-poc-not-billed-to-client.
-- **Five POCs per market, converted to revenue, as the country KPI.** Every new market runs five proof of concepts, converts them into revenue and then repeats, targeting ten revenue-generating buildings in the first year as the country CEO's KPI. Not fully settled. See five-pocs-per-market-conversion-playbook.
+- **Monday forum splits into a monthly town hall and a weekly C-suite session.** The Monday all-hands town hall moves to a monthly cadence and the weekly Monday slot becomes a C-suite strategy and delivery-tracking session. Not fully settled. See [[monday-forum-monthly-town-hall-weekly-c-suite]].
+- **Janus funds the proof of concept rather than billing the client.** Proof-of-concept engagements are paid for by Janus and delivered free to the counterparty, run as a gated journey the client can exit at any stage. See [[janus-funds-poc-not-billed-to-client]].
+- **Five POCs per market, converted to revenue, as the country KPI.** Every new market runs five proof of concepts, converts them into revenue and then repeats, targeting ten revenue-generating buildings in the first year as the country CEO's KPI. Not fully settled. See [[five-pocs-per-market-conversion-playbook]].
 
 ## Action items
 
@@ -134,7 +134,7 @@ Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthl
 ## Findings
 
 - **Janus's differentiating first step is data hygiene.** Checking provenance, labelling, matching and drift across meters and electricity usage before any modelling. No incumbent does this, and it is currently bundled free into the POC even though the team intends to charge for it later. (Bonaventurew)
-- The competitive set for these accounts is not proptech but the consultancies and platform vendors (CapGemini, Cognizant, TCS, Palantir) selling federated data warehouses and data mesh, so Janus must consistently use the language of knowledge, context and harnesses rather than data lakes and search. (speaker not confirmed)
+- The competitive set for these accounts is not proptech but the consultancies and platform vendors (CapGemini, Cognizant, TCS, Palantir) selling federated data warehouses and data mesh, so Janus must consistently use the language of knowledge, context and harnesses rather than data lakes and search. (Jona)
 - Singapore's carbon tax and electricity prices have both doubled this year, creating cost pressure on asset owners that makes the efficiency and sustainability pitch far easier to land. (Bonaventurew, not certain)
 - Keppel controls assets only in Singapore, Vietnam and part of Malaysia, so it has to resell capability as a service; the shape floated is a joint-venture platform where Keppel takes roughly 70 percent and shares the remainder, with Janus branded inside a Keppel-fronted offering. (Bonaventurew, not certain)
 - **NDA status across the Singapore pipeline.** Keppel's legal has produced comments not yet sent, an NDA has gone to the Fu family (three generations in oil terminals and concrete), and OUE remains outstanding, against a 1 October target for the Singapore office. (Joycew)
@@ -151,7 +151,7 @@ Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthl
 - Can captured operating knowledge be recognised and valued as a balance-sheet asset rather than an expense, and by what valuation method? (Bonaventurew)
 - Would MAS or an equivalent regulator accept a regulated knowledge-bank framework with no training on client data and no cross-border data movement? (Bonaventurew)
 - Which OUE asset should become the proof of concept - Mandarin Gallery, Hilton Orchard, OUE Downtown or Crowne Plaza Changi? (Bonaventurew)
-- How will Janus staff five simultaneous POCs per market without adding headcount ahead of revenue? (speaker not confirmed)
+- How will Janus staff five simultaneous POCs per market without adding headcount ahead of revenue? (Jona)
 
 ## Topics
 
@@ -205,8 +205,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 
 - Michaelb: could be more than one person; candidates: `michael-bruck`. Inferred from context; candidate: michael-bruck.
 - Steveg: could be more than one person; candidates: `steve-g`. Inferred from context; candidate: steve-g.
-- Jona: could be more than one person; candidates: `john-austin`, `jon-austin`. Inferred from context; 2 people are called Jona.
-- Unattributed until confirmed: 2 in action items, 1 in blockers, 1 in findings, 1 in long horizon, 1 in open questions
+- Unattributed until confirmed: 2 in action items, 1 in blockers, 1 in long horizon
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

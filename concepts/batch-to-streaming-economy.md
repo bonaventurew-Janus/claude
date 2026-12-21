@@ -9,8 +9,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-18-marketing-ceo, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-07-16-country-head-commercial-sg-first-interview, 2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+sources: [2026-05-18-marketing-ceo, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-07-16-country-head-commercial-sg-first-interview, 2026-02-19-sweden-market-expansion-bjorn-niclas, sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md]
+related: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
 ---
 
 # Batch-to-Streaming Economy

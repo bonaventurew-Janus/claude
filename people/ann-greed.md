@@ -4,43 +4,43 @@ title: Ann Greed
 slug: ann-greed
 aliases: [anng@janusd.com, Ann Greed, anng]
 created: 2026-06-03
-updated: 2026-12-01
+updated: 2026-12-18
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-09-08-finance, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-06-09-it-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-finance, 2026-05-12-singapore-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-12-finance, 2026-05-04-townhall, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-27-ceo-ai-native-iso-strategy, 2026-04-07-finance-airwallex-xero-bank-feed-setup, 2026-03-27-ey-uae-tax-structuring-intro-call, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-05-12-ai-native-ceo, 2026-06-17-it-meeting, 2026-06-05-finance, 2026-06-03-nelsons-legal, 2026-06-03-dinner-difc, 2026-06-02-finance, 2026-05-18-marketing-ceo, 2026-04-27-it-ops-status-review, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-21-singapore-market-entry-readiness-review, 2026-05-19-hr-weekly, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-06-16-ai-native-ceo, 2026-11-02-ceo-roundtable, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-10-27-ceo-roundtable, 2026-10-19-townhall, 2026-10-22-offboarding, 2026-10-19-townhall-prime-radiant-showcase, 2026-11-10-finance-cash-runway-bridge-financing, 2026-10-07-finance-01m48cfb, 2026-11-17-finance-cash-flow-fundraising-checkin, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-ceo-roundtable-replaced-by-town-hall, 2026-11-23-ceo-roundtable, sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md, 2026-11-30-ceo-roundtable, sources/meetings/2026-05-19-finance.md, janus-knowledge-handover, janus-project-handover, janus-thread-handoff]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-09-08-finance, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-06-09-it-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-finance, 2026-05-12-singapore-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-12-finance, 2026-05-04-townhall, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-27-ceo-ai-native-iso-strategy, 2026-04-07-finance-airwallex-xero-bank-feed-setup, 2026-03-27-ey-uae-tax-structuring-intro-call, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-05-12-ai-native-ceo, 2026-06-17-it-meeting, 2026-06-05-finance, 2026-06-03-nelsons-legal, 2026-06-03-dinner-difc, 2026-06-02-finance, 2026-05-18-marketing-ceo, 2026-04-27-it-ops-status-review, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-21-singapore-market-entry-readiness-review, 2026-05-19-hr-weekly, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-06-16-ai-native-ceo, 2026-11-02-ceo-roundtable, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-10-27-ceo-roundtable, 2026-10-19-townhall, 2026-10-22-offboarding, 2026-10-19-townhall-prime-radiant-showcase, 2026-11-10-finance-cash-runway-bridge-financing, 2026-10-07-finance-01m48cfb, 2026-11-17-finance-cash-flow-fundraising-checkin, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-20-ceo-roundtable-replaced-by-town-hall, 2026-11-23-ceo-roundtable, sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md, 2026-11-30-ceo-roundtable, sources/meetings/2026-05-19-finance.md, janus-knowledge-handover, janus-project-handover, janus-thread-handoff, 2026-12-07-townhall, 2026-12-11-townhall]
 related: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-05-19-finance]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-12-01
-profile_body_sha: c87a6392c8d2280b
-profile_inputs_sha: c02a4edfb60f118b
+profile_at: 2026-12-18
+profile_body_sha: 0ac1ceefd4051787
+profile_inputs_sha: 613874d3696ccfa9
 ---
 # Ann Greed
 
 ## Profile (kept current by janus-brain)
 
-Financial Controller at Janus Digital and the operational owner of the finance stack: the Xero accounting close, the Airwallex bank-feed and card setup, and the company budget/forecast workbook. She holds regular Finance sessions with Bonaventure Wong on entity structure, funding and cash flow, and is the finance approver for other departments' vendor, licence and card requests.
+Financial Controller at Janus Digital and the operational owner of the finance stack: the Xero month-end close, the Airwallex bank feed and cards, and the company budget and forecast workbook. She works regularly with [[bonaventure-wong]] on entity structure, funding and the budget, and is the finance approver for other departments' vendor, licence and card requests (as of Dec 2026, from sources up to 7 Dec 2026).
 
 - **Role:** Financial Controller · Janus Digital — Finance
-- **Relationship to Janus Digital:** Employee — Finance, working with the CEO/CFO function ([[bonaventure-wong]]); internal teammate
-- **Relevance:** High — Owns the Xero/Airwallex accounting setup, the budget/forecast workbook and finance-side approvals for vendors, cards and licences across departments.
-- **Works on:** [[xero]] (month-end close, entity structure); [[airwallex]] (bank feed, cards, bill import); [[company-budget-forecast]] (authors the budget workbook); [[capital-raising]] (capital raise bookkeeping); [[wework]] (office invoice follow-up); [[kpmg]] (NDA logistics)
+- **Relationship to Janus Digital:** Employee — Finance; reports into the CEO/CFO function and works with [[bonaventure-wong]]. Internal teammate.
+- **Relevance:** High — Owns the Xero and Airwallex finance setup, the company budget workbook, and the finance approvals that other departments' vendor, licence and card requests depend on.
+- **Works on:** [[xero]] (month-end close and entity structure); [[airwallex]] (bank feed, cards and bill import); [[company-budget-forecast]] (authors the company budget workbook); [[capital-raising]] (capital raise bookkeeping); [[wework]] (office invoice follow-up); [[kpmg]] (NDA logistics)
 - **Latest interactions:**
-  - 2026-11-30 · [[2026-11-30-ceo-roundtable|CEO Roundtable Weekly Sync — 30 Nov 2026]] — listed among the attendees of the weekly roundtable
-  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among the attendees of the town hall
-  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — on the invitee list; the roundtable was replaced by a town hall
+  - 2026-12-07 · [[2026-12-07-townhall|Company Townhall (Postponed, CEO Absent) — 7 Dec 2026]] — listed among attendees; the townhall was postponed because the CEO did not join
+  - 2026-11-30 · [[2026-11-30-ceo-roundtable|CEO Roundtable Weekly Sync — 30 Nov 2026]] — listed among attendees of the weekly CEO roundtable
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — listed among attendees; funding secured and UK and Singapore POC pipeline
+  - 2026-11-20 · [[2026-11-20-ceo-roundtable-replaced-by-town-hall|CEO Roundtable Replaced by Town Hall — 20 Nov 2026]] — on the invitee list; the roundtable was switched to a town hall that day
   - 2026-11-05 · [[2026-11-05-company-town-hall-payroll-pipeline-roadmap|Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026]]
-  - 2026-10-27 · [[2026-10-27-ceo-roundtable|CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026]] — listed among the attendees
 - **Open threads:**
-  - Chase the WeWork office invoice ([[wework]])
+  - Chase the WeWork office invoice and its charges ([[wework]])
   - Coordinate the KPMG NDA logistics ([[kpmg]])
   - Allocate the Singapore AWS cost with a 90/10 split ([[aws]])
-  - Finance approval of Airwallex card limits for vendor subscriptions, e.g. the Monday.com Pro upgrade (raised 20 Jul 2026) ([[airwallex]])
-  - Reconcile the 3.5M capital injection once the HNB bank statement arrives from Bonaventure (raised 10 Jul 2026) ([[2026-07-10-finance-budget-entity-structure-review]])
+  - Finance approval of Airwallex card limits for the Monday.com Pro upgrade (raised July 2026) ([[airwallex]])
+  - Reconcile the 3.5M capital injection once the HNB bank statement arrives from Bonaventure (raised July 2026) ([[2026-07-10-finance-budget-entity-structure-review]])
 
-_As of 2026-12-01, from 58 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-18, from 62 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -156,3 +156,5 @@ Ann is an internal teammate and the operational owner of Janus's finance stack. 
   - Evidence: * — Singapore CEO (40 yrs institutional capital; started May 2026) - **Andrew** — CMO - **Ann Greed** — Financial Controller - **Ting Wen Wong** — Company Manager - **Will** — BD *
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
   - Evidence: itutional capital; started May 2026). *Leads all June workstreams.* - **Andrew** — CMO. **Ann Greed** — Financial Controller. **Hamad Saeed Al Badi** — Co-Founder. **Ting Wen Wong*
+- [[2026-12-07-townhall]] — `sources/meetings/2026-12-07-townhall.md`
+- [[2026-12-11-townhall]] — `sources/meetings/2026-12-11-townhall.md`

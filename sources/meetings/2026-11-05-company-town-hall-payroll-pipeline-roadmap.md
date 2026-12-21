@@ -6,16 +6,16 @@ slug: 2026-11-05-company-town-hall-payroll-pipeline-roadmap
 created: 2026-11-05
 recorded_at: "2026-11-05T10:30:00Z"
 captured_by: bonaventure-wong
-attendees: [euclid-wong, jehad-altoutou, emma-mccall, ann-greed, spike-zhao, joyce-woo, jdg-cr03, andrey-timokhov, rosa-wu, michael-long, dhyey-m, bonaventure-wong, michael-bruck, wissam-e, lysander-liu, henry-m, matthew-s]
+attendees: [euclid-wong, jehad-altoutou, emma-mccall, ann-greed, spike-zhao, joyce-woo, jdg-cr03, andrey-timokhov, rosa-wu, michael-long, dhyey-m, bonaventure-wong, michael-bruck, wissam-e, jono-austin, lysander-liu, henry-m, matthew-s, unidentified-legal, unidentified-c-188b6tkvn9rfeg7hm71ojgmqkef5e]
 duration_min: 58
 fireflies_id: 01M6N33JGG5TK1Z07HWKT03G95
 fireflies_url: "https://app.fireflies.ai/view/01M6N33JGG5TK1Z07HWKT03G95"
 audience: org
-departments: [ai-office, finance, it-ops, office-of-ceo, pm, training]
-dept_scope: [ai-office, finance, it-ops, office-of-ceo, pm, training]
+departments: [office-of-ceo, ai-office, it-ops, finance, pm, training]
+dept_scope: [office-of-ceo, ai-office, it-ops, finance, pm, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-06T05:28:45Z"
+parsed_at: "2026-12-16T07:40:25Z"
 parser_version: 6
 page_layout: 5
 summary: "Salaries are late because the company's funds are frozen behind a bank's internal review, and leadership is arranging bridge financing to cover people until it clears; the review has asked nothing for two weeks and the Hong Kong Inland Revenue has not replied"
@@ -26,8 +26,8 @@ confidence_overall: medium
 original_title: Town Hall Meeting - 9E
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-jona, unidentified-legal, unidentified-c-188b6tkvn9rfeg7hm71ojgmqkef5e]
-people_binding_sha: ac09802274710aea
+unresolved_speakers: [unidentified-legal, unidentified-c-188b6tkvn9rfeg7hm71ojgmqkef5e]
+people_binding_sha: 52dbb26d4f10b7dd
 fact_checked_at: 2026-11-06
 fact_checked_claims: 6
 meeting_qa_at: 2026-11-07T08:32:11Z
@@ -37,12 +37,12 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.74
 reparse_requested: people-labels
-digest_body_sha: 074bf381764bf030
+digest_body_sha: ec37b166a08005c6
 ---
 
 # Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026
 
-**Source:** Fireflies recording, 58 minutes, with [[euclid-wong|Euclid Wong]], [[jehad-altoutou|Jehad Altoutou]], [[emma-mccall|Emma McCall]], [[ann-greed|Ann Greed]], [[spike-zhao|Spike Zhao]], [[joyce-woo|Joyce Woo]], [[jdg-cr03|jdg-cr03@janusd.com]], [[andrey-timokhov|Andrey Timokhov]], [[rosa-wu|Rosa Wu]], [[michael-long|Michael Long]], [[dhyey-m|Dhyey Mehta]], [[bonaventure-wong|Bonaventure Wong]], [[michael-bruck|Michael Bruck]], [[wissam-e|Wissam Essadki]], [[lysander-liu|Lysander Liu]], [[henry-m|henrym@janusd.com]] and [[matthew-s|matthews@janusd.com]]. Some speakers are not yet confirmed. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 58 minutes, with [[euclid-wong|Euclid Wong]], [[jehad-altoutou|Jehad Altoutou]], [[emma-mccall|Emma McCall]], [[ann-greed|Ann Greed]], [[spike-zhao|Spike Zhao]], [[joyce-woo|Joyce Woo]], [[jdg-cr03|jdg-cr03@janusd.com]], [[andrey-timokhov|Andrey Timokhov]], [[rosa-wu|Rosa Wu]], [[michael-long|Michael Long]], [[dhyey-m|Dhyey Mehta]], [[bonaventure-wong|Bonaventure Wong]], [[michael-bruck|Michael Bruck]], [[wissam-e|Wissam Essadki]], [[jono-austin|Jono Austin]], [[lysander-liu|Lysander Liu]], [[henry-m|henrym@janusd.com]], [[matthew-s|matthews@janusd.com]], Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -152,7 +152,6 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
 - Spike Zhao: inferred from context; currently `spike-zhao`. Email spikez@janusd.com is on no person page; spike-zhao is the parser's choice.
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
-- A speaker: not identified. Email jona@janusd.com is on no person page.
 - A speaker: not identified. Email legal@janusd.com is on no person page.
 - A speaker: not identified. Email c_188b6tkvn9rfeg7hm71ojgmqkef5e@resource.calendar.google.com is on no person page.
 

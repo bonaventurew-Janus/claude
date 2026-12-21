@@ -9,8 +9,8 @@ audience: department
 captured_at: "2026-09-26T08:27:59.688688+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
-related: []
+sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md]
+related: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
 ---
 
 # Which named Janus participant is the interviewer recorded in this transcript under the shared 'jdg-cr02 DXB Office' room account?

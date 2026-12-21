@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-12-12
+updated: 2026-12-21
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -21,6 +21,7 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[2026-06-04]] - `review/orphans-index.md`
 - [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans-index.md`
 - [[Clippings/Home]] - `review/orphans-index.md`
+- [[gemini-scribe/Prompts/example-expert]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans-index.md`
 - [[people/bonaventure-wong/sources/laptop/docs/based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build]] - `review/orphans-index.md`

@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, recording-102-transcript, 2026-06-01-townhall, sources/meetings/2026-06-01-townhall.md]
-related: [2026-06-01-townhall]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, recording-102-transcript, 2026-06-01-townhall, sources/meetings/2026-06-01-townhall.md, sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md]
+related: [2026-06-01-townhall, 2026-04-30-interview-for-the-role-of-cco-alastair]
 captured_by: claude
 ---
 

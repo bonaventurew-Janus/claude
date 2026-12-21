@@ -8,8 +8,8 @@ status: active
 owner: bonaventure-wong
 departments: [marketing, office-of-ceo]
 countries: [sg]
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-03-kuo-international-second-meeting, 2026-05-06-singapore, sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md]
-related: [target-capital-owners-not-operators, singapore-marketing-launch, white-paper-form, andrew-soane, joyce-woo, prime-radiant, janus-real-asset-intelligence, reit-commercialization, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-03-kuo-international-second-meeting, 2026-05-06-singapore, sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md, sources/meetings/2026-05-12-marketing-ceo.md, sources/meetings/2026-05-06-singapore.md]
+related: [target-capital-owners-not-operators, singapore-marketing-launch, white-paper-form, andrew-soane, joyce-woo, prime-radiant, janus-real-asset-intelligence, reit-commercialization, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-05-12-marketing-ceo, 2026-05-06-singapore]
 audience: department
 captured_by: bonaventure-wong
 ---

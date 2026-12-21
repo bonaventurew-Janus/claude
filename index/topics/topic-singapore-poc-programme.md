@@ -2,7 +2,7 @@
 type: index
 title: "Singapore Poc Programme"
 slug: topic-singapore-poc-programme
-created: 2026-12-12
+created: 2026-12-17
 generated_by: janus-brain
 ---
 
@@ -26,8 +26,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
+- [[sources/meetings/2026-12-08-ceo-roundtable-9x2ga|CEO Roundtable Singapore Focus and Keppel Reorg — 8 Dec 2026]] — Janus is putting all its effort into Singapore and pausing the UK for about 60 days, until the NDA and discovery stages are done · 2026-12-08
 - [[sources/meetings/2026-11-24-cto-update|CEO-CTO Update: Singapore POC, Security Backlog, Roadmap — 24 Nov 2026]] — Bonaventure and Jon agreed to put the whole team behind the Singapore POCs, with Keppel first, and aim to have them running by January,… · 2026-11-24
-- [[sources/meetings/2026-11-23-ceo-roundtable|CEO Roundtable: Singapore POC Pipeline and Fundraising — 23 Nov 2026]] — Bonaventure set the company's focus to the Singapore POCs before the UK, with Asia made fully operational to support a regional fundraise · 2026-11-23
 - [[sources/meetings/2026-11-12-cpca-x-janus-meeting|OUE Crowne Plaza Changi Airport POC Discovery — 12 Nov 2026]] — Janus and the OUE / IHG team agreed that Crowne Plaza Changi Airport is the asset to look at first, and that the next step is an exchange… · 2026-11-12
 - [[sources/meetings/2026-11-10-singapore-update|Singapore Regional Raise and Pipeline Update — 10 Nov 2026]] — Bonaventure has restructured the raise from a Singapore-only offer into a regional Asia round, because the investors who can open doors… · 2026-11-10
 - [[sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics|AI Native CEO: Decision Layer and Value Metrics — 9 Nov 2026]] — Michael Bruck is steering Prime Radiant from a knowledge store toward a decision and judgement layer, and Jehad Altoutou's Epistemic… · 2026-11-09

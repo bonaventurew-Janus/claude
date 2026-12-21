@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-19-iso-discussion, standardize-input-output-capsule, iso-process-standardisation, iso-workflow, sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md]
-related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-05-19-iso-discussion, standardize-input-output-capsule, iso-process-standardisation, iso-workflow, sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md, sources/meetings/2026-05-08-iso-implentation.md]
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation]
 captured_by: claude
 ---
 

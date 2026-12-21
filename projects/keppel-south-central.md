@@ -7,8 +7,8 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-10-01-singapore-market-entry-advisory-meeting, sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md, sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md]
-related: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-07-16-country-head-commercial-sg-first-interview]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-10-01-singapore-market-entry-advisory-meeting, sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md, sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md, 2026-12-08-ceo-roundtable-9x2ga, sources/meetings/2026-12-08-ceo-roundtable-9x2ga.md, sources/meetings/2026-12-18-keppel-partnership-persegi-handover.md, 2026-12-18-keppel-partnership-persegi-handover]
+related: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-07-16-country-head-commercial-sg-first-interview, 2026-12-08-ceo-roundtable-9x2ga, 2026-12-18-keppel-partnership-persegi-handover]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
@@ -42,3 +42,5 @@ As of 2026-07-16, Keppel South Central was described as roughly 20% occupied and
 
 - [[sources/meetings/2026-07-16-country-head-commercial-sg-first-interview|2026-07-16-country-head-commercial-sg-first-interview]] — `sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md`
 - [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
+- [[sources/meetings/2026-12-08-ceo-roundtable-9x2ga|2026-12-08-ceo-roundtable-9x2ga]] — `sources/meetings/2026-12-08-ceo-roundtable-9x2ga.md`
+- [[sources/meetings/2026-12-18-keppel-partnership-persegi-handover|2026-12-18-keppel-partnership-persegi-handover]] — `sources/meetings/2026-12-18-keppel-partnership-persegi-handover.md`

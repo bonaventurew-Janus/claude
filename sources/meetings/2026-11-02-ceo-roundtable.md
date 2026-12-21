@@ -6,7 +6,7 @@ slug: 2026-11-02-ceo-roundtable
 created: 2026-11-02
 recorded_at: "2026-11-02T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, michael-bruck, joyce-woo, janus-legal-team, jdg-cr02-dxb-office-voice-1, jdg-cr02-dxb-office-voice-2, theresa-wong, rosa-wu, emma-mccall, ann-greed, unidentified-steveg, unidentified-jona]
+attendees: [bonaventure-wong, euclid-wong, michael-bruck, joyce-woo, janus-legal-team, jdg-cr02-dxb-office-voice-1, jdg-cr02-dxb-office-voice-2, theresa-wong, rosa-wu, emma-mccall, ann-greed, unidentified-steveg, jono-austin]
 duration_min: 85
 fireflies_id: 01M5TR7FJ5MNM4YBT2ZV4HBQ5Z
 fireflies_url: "https://app.fireflies.ai/view/01M5TR7FJ5MNM4YBT2ZV4HBQ5Z"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T01:23:02Z"
+parsed_at: "2026-12-16T07:40:19Z"
 parser_version: 6
 page_layout: 5
 summary: "Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account and two unidentified voices on the Dubai room line"
@@ -26,21 +26,21 @@ confidence_overall: medium
 original_title: CEO RoundTable
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-steveg, unidentified-jona]
-people_binding_sha: 746fc8d6eaa9ffe2
-reparse_requested: people-labels
+unresolved_speakers: [unidentified-steveg]
+people_binding_sha: 81bdd6de3fdf210d
 meeting_qa_score: 0.82
 meeting_qa_blocked_count: 9
 meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-12T08:40:19Z
-digest_body_sha: c6953ee12185721c
+reparse_requested: people-labels
+digest_body_sha: 38eb323c951bf3fc
 ---
 
 # CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026
 
-**Source:** Fireflies recording, 85 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[michael-bruck|Michael Bruck]], [[joyce-woo|Joyce Woo]], Janus Legal Team, Jdg Cr02 Dxb Office Voice 1, Jdg Cr02 Dxb Office Voice 2, [[theresa-wong|Theresa Wong]], [[rosa-wu|Rosa Wu]], [[emma-mccall|Emma McCall]], [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 85 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[michael-bruck|Michael Bruck]], [[joyce-woo|Joyce Woo]], Janus Legal Team, Jdg Cr02 Dxb Office Voice 1, Jdg Cr02 Dxb Office Voice 2, [[theresa-wong|Theresa Wong]], [[rosa-wu|Rosa Wu]], [[emma-mccall|Emma McCall]], [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed) and [[jono-austin|Jono Austin]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -209,7 +209,7 @@ Not checked: this meeting is private.
 - Vendor: [[long-harbour]] — has agreed to a POC; three buildings to walk through during the London trip
 - Vendor: [[resorts-world-sentosa]] — meeting on next week's agenda with Chen Hao joining
 - Vendor: [[sunway]] — Malaysian group raised as a prospect; the listed entities in the group identified as the way in
-- Person: andrew-hockyard — named as one of the main Endura counterparts for the engagement
+- Person: [[andrew-hockyard]] — named as one of the main Endura counterparts for the engagement
 - Person: [[richard-livingston]] — has offered GBP 50 million for Europe, which the holdco structure is designed to accept
 - Person: michael-yao — runs post-acquisition efficiency at Endura; identified as a second entry point
 - Person: michael-chong — named as one of the main Endura counterparts for the engagement
@@ -229,7 +229,6 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 
 - Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
 - A speaker: not identified. Email steveg@janusd.com is on no person page.
-- A speaker: not identified. Email jona@janusd.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

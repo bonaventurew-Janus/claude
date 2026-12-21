@@ -3,7 +3,7 @@ type: person
 title: Zhang Avril Non Pg
 slug: zhang-avril-non-pg
 created: 2026-11-02
-updated: 2026-11-17
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -18,9 +18,9 @@ kind: external
 identity_source: fireflies-label
 first_seen: 2026-11-02-jll-janus-digital
 organization: jll
-profile_at: 2026-11-17
-profile_body_sha: 6ff82146a82b5c32
-profile_inputs_sha: 3f1521b6bee40941
+profile_at: 2026-12-19
+profile_body_sha: 9dce1d0bd126c3ce
+profile_inputs_sha: 08f41a23308c0c8c
 ---
 
 # Zhang Avril Non Pg
@@ -29,11 +29,11 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Profile (kept current by janus-brain)
 
-JLL China attendee on the 2 Nov 2026 introduction call between Janus Digital and JLL's global technology function. That call is the only source that names her; her title and responsibilities are not stated.
+Attendee from JLL China on the 2 Nov 2026 introduction call between Janus Digital and JLL's global technology function, where an AI proof-of-concept was scoped. Her job title and responsibilities are not stated in the sources.
 
 - **Role:** not stated in the sources · JLL (China)
-- **Relationship to Janus Digital:** External contact — External contact at [[jll]]; first seen in [[2026-11-02-jll-janus-digital]] on 2 Nov 2026
-- **Relevance:** Low — Attended the first JLL and Janus Digital introduction and AI PoC scoping call; no other involvement is recorded as of 2 Nov 2026.
+- **Relationship to Janus Digital:** External contact — External contact at [[jll]]; first seen on the 2 Nov 2026 JLL Partnership Intro and AI PoC Scoping call
+- **Relevance:** Low — Attended the first JLL and Janus Digital introduction and AI PoC scoping call; no other involvement is recorded in the sources as of 2 Nov 2026.
 - **Works on:** [[jll]] (JLL partnership introduction)
 - **Latest interactions:**
   - 2026-11-02 · [[2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]] — attended the JLL introduction and AI PoC scoping call
@@ -42,7 +42,7 @@ JLL China attendee on the 2 Nov 2026 introduction call between Janus Digital and
   - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]]
   - 2026-06-16 · [[2026-06-16-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]]
 
-_As of 2026-11-17, from 6 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-19, from 7 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

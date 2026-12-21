@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md]
-related: [pause-uae-emphasize-singapore-uk, emphasize-singapore-uk-pause-uae, pause-uae-market-redeploy-capital, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
+sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md, sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md]
+related: [pause-uae-emphasize-singapore-uk, emphasize-singapore-uk-pause-uae, pause-uae-market-redeploy-capital, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

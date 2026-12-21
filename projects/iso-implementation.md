@@ -7,8 +7,8 @@ updated: 2026-09-30
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-27-ceo-ai-native-iso-strategy, sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
-related: [2026-04-27-ceo-ai-native-iso-strategy, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
+sources: [2026-04-27-ceo-ai-native-iso-strategy, sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md, sources/meetings/2026-05-04-townhall.md]
+related: [2026-04-27-ceo-ai-native-iso-strategy, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-04-townhall]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30

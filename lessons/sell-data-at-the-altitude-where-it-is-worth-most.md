@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-04-08-cco-interview-brian-mort-first-round, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md]
-related: [bonaventure-wong, adia, keppel, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: [2026-04-08-cco-interview-brian-mort-first-round, sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md, sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md, sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md]
+related: [bonaventure-wong, adia, keppel, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
 confidence: high
 ---
 

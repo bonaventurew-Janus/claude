@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-05-12-ai-native-ceo]
-related: [michael-bruck, training-first-rollout, fireflies, obsidian]
+sources: [2026-05-12-ai-native-ceo, sources/meetings/2026-05-12-ai-native-ceo.md]
+related: [michael-bruck, training-first-rollout, fireflies, obsidian, 2026-05-12-ai-native-ceo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

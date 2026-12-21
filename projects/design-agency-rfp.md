@@ -7,8 +7,8 @@ updated: 2026-11-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-27-marketing-ceo-go-to-market-sync]
-related: []
+sources: [2026-04-27-marketing-ceo-go-to-market-sync, sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md]
+related: [2026-04-27-marketing-ceo-go-to-market-sync]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-11

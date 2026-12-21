@@ -3,7 +3,7 @@ type: person
 title: Bernard Vantage Point
 slug: bernard-vantage-point
 created: 2026-05-12
-updated: 2026-09-27
+updated: 2026-12-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,34 +12,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
-stub_fill_body_sha: ce2f3654abb04acb
+profile_at: 2026-12-20
+profile_body_sha: cd04908c95e2e7b6
+profile_inputs_sha: 30c5418958da7435
 ---
 
 # Bernard Vantage Point
 
-## Role
+## Profile (kept current by janus-brain)
 
-External investor-relationship contact at Vantage Point, known in Janus sources only by first name and firm ("Bernard at Vantage Point"). Not a Janus employee.
+Investor-relationship contact at Vantage Point, an external investment and advisory firm, known to Janus by first name and firm. As of 2026-07-10 he manages Vantage Point's relationship with a large family office and has access to contacts at Temasek Trust.
 
-## Org or affiliation
+- **Role:** Investor-relationship contact (job title not stated in the sources) · Vantage Point (external investment and advisory firm)
+- **Relationship to Janus Digital:** External contact — External contact at Vantage Point, not a Janus employee; the direct relationship on the Janus side is held by [[joyce-woo]]
+- **Relevance:** Medium — A possible capital-introduction route into Temasek Trust and a possible attendee for the Singapore client roundtable series, as of 2026-07-10.
+- **Works on:** [[temasek-trust]] (introduction to Temasek Trust, requested through Joyce Woo); [[client-roundtable]] (possible invitee to the Singapore roundtable); [[janus-digital-singapore]] (Singapore investor outreach contact)
+- **Latest interactions:**
+  - 2026-07-10 · [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]]
+  - 2026-05-12 · [[2026-05-12-singapore-ceo|Singapore - CEO]] — named as Joyce Woo's Vantage Point contact in the Singapore market launch plan for investor meetings
+- **Open threads:**
+  - Joyce Woo was to ask Bernard to arrange a meeting with Temasek Trust (status as of 2026-07-10) ([[temasek-trust]])
+  - Possible invitation to Janus's first Singapore client roundtable (discussed as of 2026-07-10) ([[client-roundtable]])
 
-Vantage Point, an external investment/advisory firm. As of 2026-05-12, Joyce Woo named Bernard as her contact there.
-
-## What they do
-
-Bernard manages the Vantage Point relationship with a large family office — as of 2026-05-12 described as an approximately USD 600M Indonesian family office — and, per the 2026-07-10 Singapore weekly review, has access to contacts at Temasek Trust. Joyce Woo holds the direct relationship with him on Janus's side.
-
-## Janus context
-
-As of 2026-05-12, Joyce Woo was asked to reach out to Bernard among a short list of investor contacts (alongside Orion 5, Capital Land, and Income Insurance's Dave Chua) while lining up investor meetings for Bonaventure Wong's Singapore trip that month. By 2026-07-10, the relationship had become a more specific ask: Joyce committed to asking Bernard to arrange a meeting with Temasek Trust, prompted by Temasek reporting a strong year and earmarking a sizeable allocation to AI investments, and the team also discussed inviting Bernard to Janus's first Singapore client roundtable. Janus's interest in Bernard is as a capital-introduction route into Temasek Trust and as a possible attendee for the roundtable series being built to reach Singapore asset-management decision-makers.
-
-## Related
-
-- [[joyce-woo]]
-- [[temasek-trust]]
-- [[temasek]]
-- [[client-roundtable]]
-- [[janus-digital-singapore]]
+_As of 2026-12-20, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

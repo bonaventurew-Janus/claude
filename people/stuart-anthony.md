@@ -3,7 +3,7 @@ type: person
 title: Stuart Anthony
 slug: stuart-anthony
 created: 2026-06-10
-updated: 2026-12-01
+updated: 2026-12-20
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,28 +13,28 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-20
-profile_at: 2026-12-01
-profile_body_sha: 36f204a5cbc87e65
-profile_inputs_sha: 5519df4b2d35bafd
+profile_at: 2026-12-20
+profile_body_sha: 052f033cb7483f91
+profile_inputs_sha: 78fd9085f0e3e844
 ---
 # Stuart Anthony
 
 ## Profile (kept current by janus-brain)
 
-Creative director at Druul Creative, the agency engaged for the Janus Digital brand identity project. As of June 2026 he co-presented Druul's brand concepts and tagline recommendation to Janus leadership with Simon Phillips.
+Stuart Anthony is a member of the Druul Creative team, the external agency engaged for the Janus Digital brand identity project. He co-presented Druul's first brand concepts and tagline recommendation to Janus leadership on 10 Jun 2026, and as of 12 Jun 2026 his view was wanted on the logo lockup question.
 
-- **Role:** Creative Director · Druul Creative
-- **Relationship to Janus Digital:** Vendor contact — External contact at [[druul-creative]], working with [[simon-phillips-druul]] on the Janus Digital brand identity project
-- **Relevance:** Medium — Druul's creative lead on the Janus rebrand; his view is wanted on the logo lockup question and the consolidated feedback round as of 12 Jun 2026.
+- **Role:** Creative director (as described in the 10 Jun 2026 meeting summary; no title stated elsewhere in the sources) · Druul Creative (external agency), Janus Digital brand identity project
+- **Relationship to Janus Digital:** Vendor contact — External contact at [[druul-creative]], working with [[simon-phillips-druul]] on the Janus Digital brand identity project; no start date stated
+- **Relevance:** Medium — Druul's creative lead on the Janus brand identity project, whose input is wanted on the logo lockup and the consolidated feedback round.
 - **Works on:** [[druul-creative-brand-project]] (Janus brand identity project); [[druul-creative]] (agency he represents)
 - **Latest interactions:**
-  - 2026-06-12 · [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — named as a Druul brand specialist whose view is wanted on the logo lockup
-  - 2026-06-10 · [[2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — co-presented Druul's brand concepts to Bonaventure Wong and Andrew Soane
+  - 2026-06-12 · [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — named as a Druul brand specialist whose view is wanted on the logo lockup question
+  - 2026-06-10 · [[2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — co-presented Druul's brand concepts and tagline recommendation to Bonaventure Wong and Andrew Soane
 - **Open threads:**
   - Written recommendation from Druul's brand specialists on the logo lockup form, awaited as of 12 Jun 2026 ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
-  - Consolidated Janus feedback to be sent to Druul, with a revised concept round expected ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
+  - Consolidated Janus feedback to be sent to Druul, with a revised concept round to follow; creative work was paused pending the leadership decision on concept direction as of 10 Jun 2026 ([[2026-06-10-druul-creative-presentation]])
 
-_As of 2026-12-01, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-20, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

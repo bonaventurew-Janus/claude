@@ -28,7 +28,6 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
 related: [data-sovereignty]
-reparse_requested: people-labels
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.86

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
-related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, morgan-stanley]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, sources/meetings/2026-12-14-townhall-7s9exs.md]
+related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, morgan-stanley, 2026-12-14-townhall-7s9exs]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

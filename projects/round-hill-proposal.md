@@ -7,8 +7,8 @@ updated: 2026-09-30
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-04-20-round-hill-capital-manchester-pitch-prep]
-related: []
+sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-04-20-round-hill-capital-manchester-pitch-prep, sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md]
+related: [2026-04-21-marketing-brand-positioning-messaging]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-30

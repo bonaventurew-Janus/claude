@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md]
-related: [keppel, 2026-07-14-cto-checkin-keppel-poc-market-priorities]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md, sources/meetings/2026-12-18-keppel-partnership-persegi-handover.md]
+related: [keppel, 2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-12-18-keppel-partnership-persegi-handover]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

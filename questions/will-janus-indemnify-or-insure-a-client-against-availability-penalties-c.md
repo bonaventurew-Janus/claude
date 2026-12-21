@@ -9,8 +9,8 @@ audience: department
 captured_at: "2026-11-17T08:19:49.973368+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md]
-related: [equitix, 2026-11-10-10-00-meeting-janus-equitix]
+sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md, sources/meetings/2026-12-08-janus-equitix-intro.md]
+related: [equitix, 2026-11-10-10-00-meeting-janus-equitix, 2026-12-08-janus-equitix-intro]
 ---
 
 # Will Janus indemnify or insure a client against availability penalties caused by the control layer in a critical facility?

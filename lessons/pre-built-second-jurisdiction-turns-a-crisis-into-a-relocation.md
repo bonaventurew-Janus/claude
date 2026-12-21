@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
-related: [janus-digital-singapore, singapore-entity-setup, janus-digital-hiring-plan, uk-market-entry]
+sources: [2026-03-01-regional-crisis-business-continuity-singapore-base, sources/meetings/2026-05-12-singapore-ceo.md, sources/meetings/2026-05-05-singapore-market.md]
+related: [janus-digital-singapore, singapore-entity-setup, janus-digital-hiring-plan, uk-market-entry, 2026-05-12-singapore-ceo, 2026-05-05-singapore-market]
 confidence: high
 ---
 

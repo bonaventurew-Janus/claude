@@ -3,13 +3,13 @@ type: person
 title: Paul Wolpe
 slug: paul-wolpe
 created: 2026-11-18
-updated: 2026-11-21
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [2026-11-18-black-stone-meeting-with-paul-wolpe, 2026-11-19-pag-poc, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-17-60-anson-road-rfp-response-strategy]
+sources: [2026-11-18-black-stone-meeting-with-paul-wolpe, 2026-11-19-pag-poc, 2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline, 2026-11-17-60-anson-road-rfp-response-strategy, 2026-12-14-townhall-7s9exs, 2026-12-14-townhall, 2026-12-08-ceo-roundtable-9x2ga]
 related: [blackstone]
 audience: department
 captured_by: bonaventure-wong
@@ -18,9 +18,9 @@ kind: external
 identity_source: fireflies-label
 first_seen: 2026-11-18-black-stone-meeting-with-paul-wolpe
 organization: blackstone
-profile_at: 2026-11-21
-profile_body_sha: 75f4b3b3dffc4f90
-profile_inputs_sha: 5f29130720f0e8c9
+profile_at: 2026-12-19
+profile_body_sha: def34145935b0379
+profile_inputs_sha: 6342c432eaa96788
 ---
 
 # Paul Wolpe
@@ -29,21 +29,22 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Profile (kept current by janus-brain)
 
-Real estate contact at Blackstone who heard the Janus intro pitch on 18 Nov 2026. Janus presented its physical-environment AI and a gain-share proof of concept; the Blackstone side said it would review the material and brainstorm European assets to trial. His job title is not stated in the vault.
+Real estate contact at Blackstone. He received Janus's intro pitch on 18 Nov 2026 for its physical-environment AI and a gain-share proof of concept. As of the sources, Blackstone had made no commitment and said it would review the material and brainstorm European assets to trial.
 
 - **Role:** not stated in the sources · Blackstone — real estate
-- **Relationship to Janus Digital:** External contact — Prospect contact at [[blackstone]]; first seen in the 18 Nov 2026 intro pitch meeting
+- **Relationship to Janus Digital:** External contact — Contact at prospect organisation [[blackstone]]; first met at the intro pitch on 18 Nov 2026
 - **Relevance:** Medium — Contact at a prospective client that may trial Janus's physical-environment AI on European assets after reviewing the pitch material.
-- **Works on:** [[blackstone]] (prospect organisation); [[bim-digital-twin]] (demonstrated in the pitch)
+- **Works on:** [[blackstone]] (prospect organisation); [[bim-digital-twin]] (demonstrated in the intro pitch)
 - **Latest interactions:**
-  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — named as the Blackstone contact from the 18 Nov pitch; a claim about his title was marked unverified
-  - 2026-11-19 · [[2026-11-19-pag-poc|PAG RFP Response and UK POC Pipeline — 19 Nov 2026]] — his 18 Nov pitch referenced when checking claims about Blackstone
-  - 2026-11-18 · [[2026-11-18-black-stone-meeting-with-paul-wolpe|Blackstone Intro Pitch with Paul Wolpe — 18 Nov 2026]] — intro pitch of physical-environment AI and gain-share proof of concept
-  - 2026-11-17 · [[2026-11-17-60-anson-road-rfp-response-strategy|60 Anson Road RFP Response Strategy — 17 Nov 2026]]
+  - 2026-12-14 · [[2026-12-14-townhall|Company Townhall Strategy and Cost Reset — 14 Dec 2026]] — company update that names Blackstone; the vault records only the 18 Nov pitch to him
+  - 2026-12-14 · [[2026-12-14-townhall-7s9exs|Company Townhall December Update — 14 Dec 2026]] — company update that names Blackstone; the vault records only the 18 Nov pitch to him
+  - 2026-12-08 · [[2026-12-08-ceo-roundtable-9x2ga|CEO Roundtable Singapore Focus and Keppel Reorg — 8 Dec 2026]]
+  - 2026-11-20 · [[2026-11-20-townhall-funding-secured-uk-singapore-poc-pipeline|Town Hall: Funding Secured, UK and Singapore POC Pipeline — 20 Nov 2026]] — names him as the Blackstone contact from the 18 Nov pitch
+  - 2026-11-18 · [[2026-11-18-black-stone-meeting-with-paul-wolpe|Blackstone Intro Pitch with Paul Wolpe — 18 Nov 2026]] — intro pitch of Janus's physical-environment AI and gain-share proof of concept; no commitment made
 - **Open threads:**
-  - Blackstone to review the material and brainstorm a set of European assets to trial ([[2026-11-18-black-stone-meeting-with-paul-wolpe]])
+  - Blackstone to review the Janus material and brainstorm a set of European assets to trial ([[2026-11-18-black-stone-meeting-with-paul-wolpe]])
 
-_As of 2026-11-21, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-19, from 7 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -75,6 +76,12 @@ External contact; first seen in [[2026-11-18-black-stone-meeting-with-paul-wolpe
   - Evidence: , unverified], unconfirmed) | Unverified. Not in the vault. The Blackstone POC page names Paul Wolpe as the contact from the 18 Nov pitch and gives Blackstone's real-estate portfol
 - [[2026-11-17-60-anson-road-rfp-response-strategy]] — `sources/meetings/2026-11-17-60-anson-road-rfp-response-strategy.md`
   - Evidence: email from a Blackstone head of AI Global. The Blackstone pages cover the 18 Nov pitch to Paul Wolpe and a UK listing contact, not this person. | | The 60 Anson Road building's chi
+- [[2026-12-14-townhall-7s9exs]] — `sources/meetings/2026-12-14-townhall-7s9exs.md`
+  - Evidence: ation accepting this challenge. The Blackstone POC page (2026-11-19) names the contact as Paul Wolpe, gives no title, and says no commitment was made. The 20 Nov town hall page mar
+- [[2026-12-14-townhall]] — `sources/meetings/2026-12-14-townhall.md`
+  - Evidence: , unverified], unconfirmed) | Unverified. Not in the vault. The Blackstone POC page names Paul Wolpe as the contact from the 18 Nov pitch but records no global head of real estate
+- [[2026-12-08-ceo-roundtable-9x2ga]] — `sources/meetings/2026-12-08-ceo-roundtable-9x2ga.md`
+  - Evidence: e Europe POC page records the three-property discovery scope and the 18 Nov 2026 pitch to Paul Wolpe, but no page records a Blackstone contact saying that doing those three would m
 
 ---
 

@@ -3,9 +3,9 @@ type: person
 title: Alex Finexis
 slug: alex-finexis
 created: 2026-07-31
-updated: 2026-09-28
+updated: 2026-12-19
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 identity_confidence: low
 aliases: []
@@ -13,30 +13,23 @@ sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: [finexis]
 audience: department
 captured_by: bonaventure-wong
+profile_at: 2026-12-19
+profile_body_sha: e21dc0f573f3ae30
+profile_inputs_sha: 57e236c09c588132
 ---
 # Alex Finexis
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Profile (kept current by janus-brain)
 
-## Role
+Alex Finexis has a stub page in the Office of the CEO vault. The sources do not state their role or organisation, and the only record is their listing against a meeting on 31 Jul 2026.
 
-(Title, team, primary department.)
+- **Role:** not stated in the sources · not stated in the sources
+- **Relationship to Janus Digital:** Other — Not stated in the sources; listed against the meeting 'Singapore Funding Round and Keppel POC Transition' on 31 Jul 2026.
+- **Relevance:** Low — Nothing in the sources shows what they own or decide for Janus Digital's work.
+- **Latest interactions:**
+  - 2026-07-31 · [[2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]]
 
-## Org / affiliation
-
-(Company, vendor, client, department, or unknown.)
-
-## What they do
-
-(Responsibilities, ownership areas, decision authority, or expertise.)
-
-## Janus context
-
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
-
-## Related
-
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+_As of 2026-12-19, from 1 source. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

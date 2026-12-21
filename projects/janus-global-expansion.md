@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-28-certification-programme-ceo-check-in]
-related: []
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-28-certification-programme-ceo-check-in, sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md, sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md]
+related: [2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

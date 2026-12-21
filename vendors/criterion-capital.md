@@ -6,8 +6,8 @@ created: 2026-11-17
 updated: 2026-11-17
 status: active
 confidence: low
-sources: [sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
-related: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]
+sources: [sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md, 2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, 2026-12-08-janus-digital-x-criterion-capital-follow-up-call, sources/meetings/2026-12-08-janus-digital-x-criterion-capital-follow-up-call.md]
+related: [2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call, samantha-ridge, marcus-crooks, 2026-12-08-janus-digital-x-criterion-capital-follow-up-call]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -33,6 +33,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call|2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call]] — `sources/meetings/2026-11-17-bonaventure-janus-digital-x-omar-criterion-capital-intro-call.md`
+- [[sources/meetings/2026-12-08-janus-digital-x-criterion-capital-follow-up-call|2026-12-08-janus-digital-x-criterion-capital-follow-up-call]] — `sources/meetings/2026-12-08-janus-digital-x-criterion-capital-follow-up-call.md`
 
 ---
 

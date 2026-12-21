@@ -9,8 +9,8 @@ owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
 captured_by: claude
-sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-singapore-update]
-related: [resorts-world-sentosa, singapore-poc-assets]
+sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff, 2026-11-10-singapore-update, 2026-12-14-ceo-roundtable, sources/meetings/2026-12-14-ceo-roundtable.md]
+related: [resorts-world-sentosa, singapore-poc-assets, 2026-12-14-ceo-roundtable]
 audience: department
 ---
 # Resorts World Sentosa POC (Resorts World Sentosa)
@@ -49,3 +49,4 @@ Scope: Relationship first, and a route into Malaysia; an opening into the resort
 - [Asgam: on schedule for 2030](https://asgam.com/2026/03/24/kt-lim-says-rws-2-0-expansion-progressing-on-schedule-new-look-management-team-to-build-collective-rhythm/)
 
 _Asset page written 2026-11-19 from Prime Radiant meeting records and public sources, alongside the Singapore POC one-pager. Items marked unverified come from transcript-only attribution._
+- [[sources/meetings/2026-12-14-ceo-roundtable|2026-12-14-ceo-roundtable]] — `sources/meetings/2026-12-14-ceo-roundtable.md`

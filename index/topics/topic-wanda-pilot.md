@@ -2,7 +2,7 @@
 type: index
 title: "Wanda Pilot"
 slug: topic-wanda-pilot
-created: 2026-12-12
+created: 2026-12-17
 generated_by: janus-brain
 ---
 

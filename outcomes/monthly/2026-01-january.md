@@ -3,7 +3,7 @@ type: pulse
 title: "January 2026 — Office of CEO"
 slug: 2026-01-january
 created: 2026-11-18
-updated: 2026-12-11
+updated: 2026-12-19
 period: 2026-01
 period_start: 2026-01-01
 period_end: 2026-01-31
@@ -15,31 +15,31 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 11
-decisions_count: 14
+decisions_count: 36
 meetings_count: 9
 meeting_hours: 11.2
-outputs_count: 6
+outputs_count: 7
 generated_by: janus-brain
 ---
 
 # January 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **9** meetings (11.2 h) · **14** decisions (5 with no recorded decider) · **6** outputs · **11** highlights across 3 weekly report(s)
+> **9** meetings (11.2 h) · **36** decisions (26 with no recorded decider) · **7** outputs · **11** highlights across 3 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 29 Dec – 4 Jan | 2 | 0 | 0 | [[2025-12-29 - Week 1\|Week 1]] |
-| 5 Jan – 11 Jan | 6 | 13 | 6 | [[2026-01-05 - Week 2\|Week 2]] |
+| 29 Dec – 4 Jan | 2 | 16 | 0 | [[2025-12-29 - Week 1\|Week 1]] |
+| 5 Jan – 11 Jan | 6 | 19 | 7 | [[2026-01-05 - Week 2\|Week 2]] |
 | 26 Jan – 1 Feb | 1 | 1 | 0 | [[2026-01-26 - Week 5\|Week 5]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 9 (11.2 h) | 7 | 6 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 9 (11.2 h) | 8 | 7 |
 | [[joyce-woo\|Joyce Woo]] | 2 | 7 (10.9 h) | 2 | 0 |
 
 ## Highlights
@@ -163,6 +163,7 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
+- [[shared-capture-account-for-company-meeting-memory|Meeting capture defaults to personal drives, so company memory needs a shared capture account]] — lesson
 - [[price-from-client-margin-not-feature-gating|Price from the client's own margin, not by gating features]] — lesson
 - [[onboarding-a-hire-still-serving-notice|A hire on notice can work with you, as long as nothing is papered]] — lesson
 - [[hiring-during-a-notice-period|Hire during a notice period by splitting the contract from the systems]] — lesson

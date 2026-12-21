@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T13:18:24Z"
+parsed_at: "2026-12-16T07:39:46Z"
 parser_version: 6
 page_layout: 5
 summary: "Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream ahead of the October POC wave"
@@ -29,9 +29,9 @@ parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steve]
-people_binding_sha: e16ad93b03d918cc
+people_binding_sha: 09b9c33d9a8d7843
 reparse_requested: people-labels
-digest_body_sha: 1294dc4b4b86fc80
+digest_body_sha: 934d5ac293646ad2
 ---
 
 # CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026
@@ -44,11 +44,11 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 
 ## Decisions and directions
 
-- **Build BIM accuracy first, dashboards second.** The first stage of the BIM programme is to build the BIM as accurately as possible and join the physical data to the digital twin; operating dashboards are built on top only after that. Not fully settled. See bim-accuracy-before-operating-dashboards.
-- **Position the offering as a live BIM covering design, construction and upgrade.** Janus will pitch a "live BIM" that extends beyond design and construction into operations and upgrade, and will sell the bridge to the operating side rather than a static model. Not fully settled. See position-bim-as-live-bim-through-operations.
-- **Position Janus as a data company, not proptech.** Janus is to be presented as a data and knowledge company that happens to do BIM, explicitly not as proptech. Not fully settled. See position-janus-as-data-company-not-proptech.
-- **Own the component library and data dictionary, not the 3D modelling.** Janus's sellable asset is ownership of the component library and data dictionary inside Prime Radiant - the knowledge of how equipment fits and behaves - not 3D modelling capability. Not fully settled. See own-component-library-not-3d-modelling.
-- **Give AI agents functional names, not human names.** Janus's AI agents will be named functionally rather than given human first names. Not fully settled. See functional-names-for-ai-agents.
+- **Build BIM accuracy first, dashboards second.** The first stage of the BIM programme is to build the BIM as accurately as possible and join the physical data to the digital twin; operating dashboards are built on top only after that. Not fully settled. See [[bim-accuracy-before-operating-dashboards]].
+- **Position the offering as a live BIM covering design, construction and upgrade.** Janus will pitch a "live BIM" that extends beyond design and construction into operations and upgrade, and will sell the bridge to the operating side rather than a static model. Not fully settled. See [[position-bim-as-live-bim-through-operations]].
+- **Position Janus as a data company, not proptech.** Janus is to be presented as a data and knowledge company that happens to do BIM, explicitly not as proptech. Not fully settled. See [[position-janus-as-data-company-not-proptech]].
+- **Own the component library and data dictionary, not the 3D modelling.** Janus's sellable asset is ownership of the component library and data dictionary inside Prime Radiant - the knowledge of how equipment fits and behaves - not 3D modelling capability. Not fully settled. See [[own-component-library-not-3d-modelling]].
+- **Give AI agents functional names, not human names.** Janus's AI agents will be named functionally rather than given human first names. Not fully settled. See [[functional-names-for-ai-agents]].
 
 ## Action items
 
@@ -124,8 +124,8 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 - Project: [[bim-model-engine]] — the from-documents BIM generation engine Steve is prototyping
 - Project: [[certification-programme]] — certifying third-party architects and engineers to prepare BIM inputs
 - Project: [[keppel-bim-certification]] — Keppel named as the counterparty the certification audit runs through
-- Decision: productise-bim-as-standalone-offering — extended in this meeting with the live-BIM and multi-revenue-stream framing
-- Decision: certification-not-training — restated - 'no more training, they already know', certification instead
+- Decision: [[productise-bim-as-standalone-offering]] — extended in this meeting with the live-BIM and multi-revenue-stream framing
+- Decision: [[certification-not-training]] — restated - 'no more training, they already know', certification instead
 - Person: [[rosa-wu]] — named to share the Brixos document package with Steve
 - Person: [[emma]] — the existing component library and certification programme work is attributed to her
 - Vendor: [[jll]] — cited as a large operator that does not use BIM because nobody bridged it to operations
@@ -150,7 +150,6 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
-- Jono Austin: inferred from context; currently `jono-austin`. Email jona@janusd.com is on no person page; jono-austin is the parser's choice.
 - Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred from context; 7 people are called Steve.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.

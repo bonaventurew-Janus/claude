@@ -3,7 +3,7 @@ type: person
 title: Steve Monaghan
 slug: steve-monaghan
 created: 2026-05-11
-updated: 2026-11-28
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,25 +13,27 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
 stub_fill_body_sha: 759fe96235ccd779
-profile_at: 2026-11-28
-profile_body_sha: 39c02499097b3eeb
-profile_inputs_sha: 38fff1373a5a2e4d
+profile_at: 2026-12-19
+profile_body_sha: dd29d48308fcf6be
+profile_inputs_sha: adae5b6f2eceea8f
 ---
 
 # Steve Monaghan
 
 ## Profile (kept current by janus-brain)
 
-Candidate for the CFO role at Janus Digital, in recruitment as of 10 Aug 2026; not yet a confirmed Janus hire. Co-author of the business manuscript "Time Shapes Money" published under Human AI Pte Ltd.
+Candidate for the CFO seat at Janus Digital, in recruitment as of 10 Aug 2026 and not yet a confirmed hire. Co-author, with Rob Evans, of the business manuscript "Time Shapes Money" (draft v13.7, June 2026), published under Human AI Pte Ltd, Singapore.
 
-- **Role:** CFO candidate (not yet a Janus title holder) · Janus Digital — recruitment, Office of the CEO
-- **Relationship to Janus Digital:** Candidate — Candidate for the CFO role; recruitment led by [[bonaventure-wong]]; named with [[steve-grey]] as an incoming senior hire (as of 10 Aug 2026)
-- **Relevance:** Medium — A prospective senior finance hire for Janus Digital; no confirmed role or start date yet.
+- **Role:** CFO candidate (not yet a Janus title holder) · Janus Digital — Office of the CEO (recruitment)
+- **Relationship to Janus Digital:** Candidate — Candidate for the CFO role; recruitment led by [[bonaventure-wong]]; not yet a confirmed hire as of 10 Aug 2026
+- **Relevance:** Medium — Prospective senior finance hire for the CFO seat; no confirmed role or start date yet.
 - **Latest interactions:**
   - 2026-08-10 · recruitment meeting
   - 2026-05-11 · [[2026-05-11-townhall|Townhall]]
+- **Open threads:**
+  - CFO recruitment still open; he is not yet a confirmed hire ([[bonaventure-wong]])
 
-_As of 2026-11-28, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-19, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

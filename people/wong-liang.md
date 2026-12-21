@@ -3,41 +3,41 @@ type: person
 title: Wong Liang
 slug: wong-liang
 created: 2026-05-11
-updated: 2026-11-29
+updated: 2026-12-18
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, janus-keppel-agenda-june-25, janus-keppel-agenda]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-12-18-keppel-partnership-persegi-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
-profile_at: 2026-11-29
-profile_body_sha: d2866e27042ee2c4
-profile_inputs_sha: 2db0928379184f42
+profile_at: 2026-12-18
+profile_body_sha: 52989b119594b76b
+profile_inputs_sha: 7ff2cf0913e89d49
 ---
 # Wong Liang
 
 ## Profile (kept current by janus-brain)
 
-Executive at [[keppel]] (Keppel Urban Solutions), named in Janus documents as Wong Liang Kit, President, China and CEO, Keppel Urban Solutions. He led the Keppel team in the first full Janus-Keppel introduction meeting on 25 Jun 2026. He is the Keppel-side principal for the Janus relationship.
+President, China and CEO of Keppel Urban Solutions, and the Keppel-side principal in the Janus-Keppel relationship. He is not a Janus employee. As of 18 Dec 2026 he takes part in the talks on continuing Janus work at Keppel South Central, where the existing contract is still with Persegi pending novation.
 
-- **Role:** President, China and CEO, Keppel Urban Solutions (also referred to as Keppel's Regional / Asia Regional CEO) · Keppel — Keppel Urban Solutions
-- **Relationship to Janus Digital:** Client — External executive at Keppel, not a Janus employee; Keppel-side principal in the Keppel relationship, which Joyce Woo owns end to end as the global account owner (as of 22 Jun 2026)
-- **Relevance:** High — Leads the Keppel team in the Janus-Keppel relationship, which covers the proof of concept, the planned workshop and the outcome-based proposal discussed in June-July 2026.
-- **Works on:** [[keppel]] (Keppel relationship); [[keppel-urban-solutions]] (his Keppel business unit)
+- **Role:** President, China and CEO (also referred to in meeting notes as Keppel's Regional or Asia Regional CEO) · Keppel — Keppel Urban Solutions
+- **Relationship to Janus Digital:** Client — External executive at Keppel Urban Solutions, not a Janus employee; Keppel-side principal for the Keppel relationship, which Joyce Woo owns as global account owner (as of 22 Jun 2026)
+- **Relevance:** High — Keppel-side principal for the proof of concept, the South Central contract handover and the outcome-based proposal Keppel has requested.
+- **Works on:** [[keppel]] (Keppel relationship); [[keppel-poc]] (proof of concept at Keppel); [[keppel-urban-solutions]] (his Keppel business unit)
 - **Latest interactions:**
+  - 2026-12-18 · [[2026-12-18-keppel-partnership-persegi-handover|Keppel Partnership and Persegi Contract Handover — 18 Dec 2026]] — Keppel South Central contract handover; raised how savings in an outcome-based deal would be booked
   - 2026-07-02 · [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|Singapore REIT Pipeline: Starhill, Haier and Keppel]] — recorded as the Keppel contact who requested an outcome-based proposal
-  - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]] — led the Keppel team in the first full introduction meeting; opened with questions on the Janus-Persagy relationship and on what outcome-aligned means
-  - 2026-06-22 · [[2026-06-22-keppel-transition-deck-review|Keppel Transition Deck Review]] — named as the Keppel-side principal Bonaventure Wong would not pair with directly; deck reviewed ahead of the first meeting
-  - 2026-05-25 · [[2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — decision to run the Keppel workshop with or without his sponsorship after the proof of concept ends on 30 Jun
-  - 2026-05-11 · [[2026-05-11-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO weekly meeting]] — reported as keen to promote Janus/Persequor into Keppel headquarters
+  - 2026-06-25 · [[2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]] — led the Keppel team in the first full introduction meeting
+  - 2026-06-22 · [[2026-06-22-keppel-transition-deck-review|Keppel Transition Deck Review]] — named as the Keppel-side principal in the deck review ahead of the first meeting
+  - 2026-05-25 · [[2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Keppel workshop agreed to run after the proof of concept closes, with or without his sponsorship
 - **Open threads:**
-  - Outcome-based proposal for Keppel requested (as recorded 2 Jul 2026) ([[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]])
-  - Who is Bonaventure Wong's counterpart on the Keppel side, since he will not pair with Wong Liang Kit (open question, 22 Jun 2026) ([[2026-06-22-keppel-transition-deck-review]])
-  - Keppel workshop date for end June or early July, to be proposed by Rosa Wu (decision of 25 May 2026) ([[2026-05-25-p-to-j-transition-ceo-weekly-meeting]])
+  - How savings in the outcome-based Keppel South Central deal are booked, asset side or operations side (as of 18 Dec 2026) ([[2026-12-18-keppel-partnership-persegi-handover]])
+  - Proof-of-concept energy-management check on hold until the building gets Green Max certification; Keppel wants the first PoC finished ([[2026-12-18-keppel-partnership-persegi-handover]])
+  - Outcome-based proposal requested by Keppel (recorded 2 Jul 2026) ([[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]])
 
-_As of 2026-11-29, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-18, from 8 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -62,3 +62,5 @@ External contact — an executive at [[keppel]] (Keppel Urban Solutions), not a 
   - Evidence: over an intensive 60 days. On Keppel, the POC ends 30 June under the half-year contract; Wong Liang Kit's sponsorship is now uncertain because the Singapore-entity investment premi
 - [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
 - [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
+- [[2026-12-18-keppel-partnership-persegi-handover]] — `sources/meetings/2026-12-18-keppel-partnership-persegi-handover.md`
+  - Evidence: g|Euclid Wong - Traveling, Unidentified speaker (unconfirmed: Howard), Wong Liang Kit, Wong Liang Kit Re, Unidentified speaker (unconfirmed), lim

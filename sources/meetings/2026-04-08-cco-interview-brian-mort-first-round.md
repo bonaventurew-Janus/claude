@@ -29,8 +29,14 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emmanuel]
 people_binding_sha: 8b2554ae5a25fc03
 reparse_requested: people-labels
-digest_body_sha: 95b49a2fc16ac651
 related: [difc]
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy, topic_merge"
+meeting_qa_blocked_count: 9
+meeting_qa_score: 0.72
+meeting_qa_version: 1
+meeting_qa_at: 2026-12-20T08:28:16Z
+meeting_qa_status: awaiting-curator
+digest_body_sha: 95b49a2fc16ac651
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026

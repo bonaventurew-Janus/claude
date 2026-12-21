@@ -7,8 +7,8 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-05-12-finance]
-related: []
+sources: [2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-05-12-finance, sources/meetings/2026-05-11-simar-bonaventure.md]
+related: [2026-05-11-simar-bonaventure]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

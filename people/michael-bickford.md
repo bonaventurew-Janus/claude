@@ -7,8 +7,8 @@ updated: 2026-12-02
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-05-14-adia, 2026-05-06-singapore, 2026-04-08-round-hill-manchester-asset-brief, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-10-22-meet-great-janus-digital-uk]
-related: []
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-05-14-adia, 2026-05-06-singapore, 2026-04-08-round-hill-manchester-asset-brief, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-10-22-meet-great-janus-digital-uk, sources/meetings/2026-05-11-simar-bonaventure.md]
+related: [2026-05-11-simar-bonaventure]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20

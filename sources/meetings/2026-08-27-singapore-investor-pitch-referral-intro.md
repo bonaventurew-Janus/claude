@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-26T08:30:50Z"
+parsed_at: "2026-12-16T07:39:41Z"
 parser_version: 6
 page_layout: 5
 summary: "A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser through the Janus platform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask"
@@ -27,14 +27,14 @@ original_title: "Aug 27, 10:15 AM"
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-bonaventure, unidentified-alex]
-people_binding_sha: 335ceae36b6d501b
+people_binding_sha: b45568386af1da2d
 meeting_qa_score: 0.68
 meeting_qa_at: 2026-11-26T08:16:31Z
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
-digest_body_sha: 94c312cfc06dd6da
+digest_body_sha: 8e9778ea8cd74e17
 ---
 
 # Singapore Investor Pitch and Referral Intro — 27 Aug 2026
@@ -47,7 +47,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 
 ## Decisions and directions
 
-- **Lead investor referrals with a service engagement, then invite equity.** For the adviser's Singapore referrals, Janus will lead with a service/POC engagement and only then invite the client to consider an equity stake, rather than opening with an equity ask. Not fully settled. See lead-referrals-with-service-engagement-then-equity.
+- **Lead investor referrals with a service engagement, then invite equity.** For the adviser's Singapore referrals, Janus will lead with a service/POC engagement and only then invite the client to consider an equity stake, rather than opening with an equity ask. Not fully settled. See [[lead-referrals-with-service-engagement-then-equity]].
 
 ## Action items
 
@@ -146,8 +146,8 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 - Vendor: [[mas]] — deputy-director conversation on carbon-credit verification and a possible Singapore exchange
 - Vendor: [[lhn-group]] — referral target through the adviser's Coliwoo management contact
 - Vendor: [[phoenix-asset-management]] — proposed investor introduction next door
-- Decision: keppel-urban-solutions-single-contract-rollout — restated: benchmark then 30/70 value share, becoming a service inside Keppel globally
-- Decision: keppel-full-decoupling-frank-disclosure — decoupling from the civil-law sister company and re-establishing a Singapore signing entity was explained
+- Decision: [[keppel-urban-solutions-single-contract-rollout]] — restated: benchmark then 30/70 value share, becoming a service inside Keppel globally
+- Decision: [[keppel-full-decoupling-frank-disclosure]] — decoupling from the civil-law sister company and re-establishing a Singapore signing entity was explained
 - Concept: [[keppel-partnership]] — the partner-led market-entry model was the central strategic argument
 
 ## Tool mentions
@@ -164,7 +164,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - Speaker 1 (Bonaventure Wong): not identified. Curator/QA override: The Speaker 1 to Bonaventure Wong binding rests on inference only. The transcript never says Bonaventure, and Speaker 3 says 'Thank you, Alex' right after Speaker 1's last turn, so Speaker 1 may be Al.
-- Alex: not identified. First name only (Alex); no page, and a first name is not enough to create one.
+- Alex: could be more than one person; candidates: `alex-financial-advisor`, `alex-finexis`, `alex-laurent`. Inferred from context; 3 people are called Alex.
 - Unattributed until confirmed: 2 in action items, 1 in blockers, 14 in findings, 7 in long horizon, 2 in open questions, 4 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.

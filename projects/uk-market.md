@@ -7,8 +7,8 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md, sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md, sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md, sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md, sources/meetings/2026-06-08-marketing-ceo.md, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md]
-related: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-07-30-uk-property-pipeline-london-trip, 2026-06-08-marketing-ceo, 2026-05-25-townhall-singapore-launch-ai-tooling]
+sources: [2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md, sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md, sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md, sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md, sources/meetings/2026-06-08-marketing-ceo.md, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md, sources/meetings/2026-05-11-simar-bonaventure.md, sources/meetings/2026-05-05-singapore-market.md, sources/meetings/2026-05-04-townhall.md]
+related: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-07-30-uk-property-pipeline-london-trip, 2026-06-08-marketing-ceo, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-11-simar-bonaventure, 2026-05-05-singapore-market, 2026-05-04-townhall]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-11-04

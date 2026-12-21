@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md]
-related: [2026-11-10-10-00-meeting-janus-equitix]
+sources: [2026-11-10-10-00-meeting-janus-equitix, sources/meetings/2026-11-10-10-00-meeting-janus-equitix.md, sources/meetings/2026-12-08-janus-equitix-intro.md]
+related: [2026-11-10-10-00-meeting-janus-equitix, 2026-12-08-janus-equitix-intro]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -6,7 +6,7 @@ slug: 2026-11-10-10-00-meeting-janus-equitix
 created: 2026-11-10
 recorded_at: "2026-11-10T10:00:00Z"
 captured_by: bonaventure-wong
-attendees: [00-boardroom, bonaventure-wong, rosa-wu, euclid-wong, unidentified-jona, unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden]
+attendees: [00-boardroom, bonaventure-wong, rosa-wu, euclid-wong, jono-austin, unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden]
 duration_min: 66
 fireflies_id: 01M72ESDH33MYNSBPX79RPPMXZ
 fireflies_url: "https://app.fireflies.ai/view/01M72ESDH33MYNSBPX79RPPMXZ"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-17T08:57:16Z"
+parsed_at: "2026-12-16T07:40:27Z"
 parser_version: 6
 page_layout: 5
 summary: "Janus Digital pitched its physics-based real asset intelligence platform to Equitix's social infrastructure team in Equitix's London boardroom, and the two sides landed on a Janus-funded proof of concept on a UK asset, entered through the facilities-management contractor rather than through the fund"
@@ -27,23 +27,23 @@ original_title: "10:00 Meeting - Janus & Equitix"
 alternate_fireflies_ids: [01M72F4PWK3B0H4XG0ZJMTM18X]
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-jona, unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden, unidentified-board-room]
-people_binding_sha: 2265913a2abe4b6b
+unresolved_speakers: [unidentified-william, unidentified-pharding, unidentified-hcrossley, unidentified-lholden, unidentified-board-room]
+people_binding_sha: d00a32cf87c351f8
 meeting_qa_blocked_count: 8
 meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-11-19T07:37:30Z
 meeting_qa_score: 0.76
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy, topic_merge"
 meeting_qa_version: 1
-reparse_requested: people-labels
-related: [equitix, real-asset-intelligence]
 non_person_attendees: [unidentified-board-room]
-digest_body_sha: f32a23fc425778e3
+reparse_requested: people-labels
+digest_body_sha: bb72f4ea7c5c4b27
+related: [equitix, real-asset-intelligence]
 ---
 
 # Equitix UK Social Infrastructure POC Discussion — 10 Nov 2026
 
-**Source:** Fireflies recording, 66 minutes, with 00 Boardroom, [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: William Aitken), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 66 minutes, with 00 Boardroom, [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[euclid-wong|Euclid Wong]] and [[jono-austin|Jono Austin]], Unidentified speaker (unconfirmed: William Aitken), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -167,7 +167,6 @@ Not checked: this meeting is private.
 
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
-- A speaker: not identified. Email jona@janusd.com is on no person page.
 - William Aitken: not identified. Curator/QA override: Fireflies merged all speakers under one room label (two voices, shared name, unverified), and voice 1 mixes Janus and Equitix speakers. No decision, commitment, claim or quote in this meeting can be a.
 - A speaker: not identified. Email pharding@equitix.com is on no person page.
 - A speaker: not identified. Email hcrossley@equitix.com is on no person page.

@@ -6,7 +6,7 @@ slug: 2026-11-30-ceo-roundtable
 created: 2026-11-30
 recorded_at: "2026-11-30T09:30:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, theresa-wong, unidentified-michael, joyce-woo, rosa-wu, unidentified-emma, ann-greed, unidentified-steveg, unidentified-jona, michael-long, unidentified-legal, jdg-cr02]
+attendees: [bonaventure-wong, euclid-wong, theresa-wong, unidentified-michael, joyce-woo, rosa-wu, unidentified-emma, ann-greed, unidentified-steveg, jono-austin, michael-long, unidentified-legal, jdg-cr02]
 duration_min: 41
 fireflies_id: 01M83A2N53YVFAHZAQ1Z4A58EC
 fireflies_url: "https://app.fireflies.ai/view/01M83A2N53YVFAHZAQ1Z4A58EC"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-12-01T11:55:29Z"
+parsed_at: "2026-12-16T07:40:39Z"
 parser_version: 6
 page_layout: 5
 summary: "Bonaventure is replacing most one-to-ones with a group roundtable at the start of each week, so departments stay aligned and the commercial pipeline keeps moving"
@@ -26,8 +26,8 @@ confidence_overall: medium
 original_title: CEO RoundTable
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-michael, unidentified-michael, unidentified-emma, unidentified-steveg, unidentified-jona, unidentified-legal]
-people_binding_sha: a36c53e8eab342ff
+unresolved_speakers: [unidentified-michael, unidentified-michael, unidentified-emma, unidentified-steveg, unidentified-legal]
+people_binding_sha: d03ec91593828989
 meeting_qa_blocked_count: 9
 meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-12-01T11:41:07Z
@@ -37,12 +37,12 @@ meeting_qa_score: 0.72
 fact_checked_at: 2026-12-01
 fact_checked_claims: 60
 reparse_requested: people-labels
-digest_body_sha: c23fee95656cdaef
+digest_body_sha: 3be0ec7ed1e29b68
 ---
 
 # CEO Roundtable Weekly Sync — 30 Nov 2026
 
-**Source:** Fireflies recording, 41 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael Bruck), [[joyce-woo|Joyce Woo]], [[rosa-wu|Rosa Wu]], Unidentified speaker (unconfirmed: Emma McCall), [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), [[michael-long|Michael Long]], Unidentified speaker (unconfirmed) and [[jdg-cr02|jdg-cr02@janusd.com]]. Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 41 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael Bruck), [[joyce-woo|Joyce Woo]], [[rosa-wu|Rosa Wu]], Unidentified speaker (unconfirmed: Emma McCall), [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed), [[jono-austin|Jono Austin]], [[michael-long|Michael Long]], Unidentified speaker (unconfirmed) and [[jdg-cr02|jdg-cr02@janusd.com]]. Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -251,7 +251,6 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Michael Bruck: not identified. Curator/QA override: jdg-cr02 DXB Office is a conference-room capture account, and two voices share the label. No statement under it should be attributed to a named person (who proposed the Assessify sequencing, who leads.
 - Emma McCall: not identified. Curator/QA override: Attendee michaelb@janusd.com and michaelb@janusd.io were bound to michael-bruck on the email prefix alone. The meeting note links michael-long instead, and the transcript says only 'Michael' without a.
 - A speaker: not identified. Email steveg@janusd.com is on no person page.
-- A speaker: not identified. Email jona@janusd.com is on no person page.
 - A speaker: not identified. Email legal@janusd.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.

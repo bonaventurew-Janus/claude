@@ -6,7 +6,7 @@ slug: 2026-10-27-ceo-roundtable
 created: 2026-10-27
 recorded_at: "2026-10-27T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [jdg-cr02 DXB Office, Bonaventure Wong, bonaventure-wong, jdg-cr02, michael-bruck, emma-mccall, rosa-wu, joyce-woo, euclid-wong, theresa-wong, ann-greed]
+attendees: [bonaventure-wong, jdg-cr02, michael-bruck, emma-mccall, rosa-wu, joyce-woo, jono-austin, euclid-wong, theresa-wong, ann-greed, unidentified-steveg, unidentified-legal]
 duration_min: 114
 fireflies_id: 01M58QF0Y3QRKXXJHXNVDSR0EZ
 fireflies_url: "https://app.fireflies.ai/view/01M58QF0Y3QRKXXJHXNVDSR0EZ"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-06T13:22:41Z"
+parsed_at: "2026-12-16T07:40:11Z"
 parser_version: 6
 page_layout: 5
 summary: "Bonaventure is setting a Q1 deadline: the POCs convert to contracts by end of January, and the certification programme has to be ready before they do"
@@ -26,9 +26,9 @@ confidence_overall: medium
 original_title: CEO RoundTable
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-jona, unidentified-steveg, unidentified-legal]
+unresolved_speakers: [unidentified-steveg, unidentified-legal]
 merged_speaker_ids: [jdg-cr02@janusd.com]
-people_binding_sha: 57a8651706bb6e26
+people_binding_sha: 4c5c74ddf3818399
 meeting_qa_blocked_count: 4
 meeting_qa_version: 1
 meeting_qa_score: 0.78
@@ -37,14 +37,14 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 fact_checked_at: 2026-11-26
 fact_checked_claims: 47
-related: [certification-programme]
 reparse_requested: people-labels
-digest_body_sha: 8e87e58c8cf0578c
+related: [certification-programme]
+digest_body_sha: b7427e3de27d289d
 ---
 
 # CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026
 
-**Source:** Fireflies recording, 114 minutes, with Jdg Cr02 Dxb Office, Bonaventure Wong, [[bonaventure-wong|Bonaventure Wong]], [[jdg-cr02|jdg-cr02 DXB Office]], [[michael-bruck|Michael Bruck]], [[emma-mccall|Emma McCall]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]] and [[ann-greed|Ann Greed]]. Some speakers are not yet confirmed. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 114 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[jdg-cr02|jdg-cr02 DXB Office]], [[michael-bruck|Michael Bruck]], [[emma-mccall|Emma McCall]], [[rosa-wu|Rosa Wu]], [[joyce-woo|Joyce Woo]], [[jono-austin|Jono Austin]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], [[ann-greed|Ann Greed]], Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -306,7 +306,6 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
 - Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
-- A speaker: not identified. Email jona@janusd.com is on no person page.
 - A speaker: not identified. Email steveg@janusd.com is on no person page.
 - A speaker: not identified. Email legal@janusd.com is on no person page.
 

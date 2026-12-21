@@ -2,7 +2,7 @@
 type: index
 title: "Company In A Box"
 slug: topic-company-in-a-box
-created: 2026-12-12
+created: 2026-12-19
 generated_by: janus-brain
 ---
 
@@ -26,5 +26,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|Singapore MAS Pathfin.AI Programme]] — The call worked through MAS's Pathfin.AI programme form, which asks Janus to name a client already in production - something Janus does not… · 2026-06-03
 - [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall: Singapore Launch and AI Tooling — 25 May 2026]] — Janus leads with Singapore as its first deployment market and the UK as the second, and stops selling Dubai in recruitment and go-to-market… · 2026-05-25
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]] — Company-wide townhall run from the Dubai office with Bonaventure Wong dialling in and most department voices captured through the shared… · 2026-05-18
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong is splitting the Persagy-to-Janus (P to J) transition into two owned tracks, technology (product, platform and code) and… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong is splitting the Persagy-to-Janus (P to J) transition into two owned tracks, technology (product, platform and code) and… · 2026-02-17
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026]] — Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global… · 2026-01-08

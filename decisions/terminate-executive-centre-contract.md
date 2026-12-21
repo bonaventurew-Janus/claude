@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
-related: [the-executive-centre, pause-uae-market]
+sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md]
+related: [the-executive-centre, pause-uae-market, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

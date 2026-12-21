@@ -9,7 +9,7 @@ owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
 captured_by: claude
-sources: [2026-11-06-bms-ai-for-60-anson, 2026-11-17-60-anson-road-rfp-response-strategy, sources/meetings/2026-11-24-pag-rfp-discussion.md]
+sources: [2026-11-06-bms-ai-for-60-anson, 2026-11-17-60-anson-road-rfp-response-strategy, sources/meetings/2026-11-24-pag-rfp-discussion.md, 2026-12-14-ceo-roundtable]
 related: [pag, singapore-poc-assets, 2026-11-24-pag-rfp-discussion]
 audience: department
 ---
@@ -54,3 +54,4 @@ Scope: HVAC energy-savings RFP; Janus Digital replying with a deeper data reques
 - [IPE: PAG Real Assets](https://hub.ipe.com/pag-real-estate/424855.supplier)
 
 _Asset page written 2026-11-19 from Prime Radiant meeting records and public sources, alongside the Singapore POC one-pager. Items marked unverified come from transcript-only attribution._
+- [[sources/meetings/2026-12-14-ceo-roundtable|2026-12-14-ceo-roundtable]] — `sources/meetings/2026-12-14-ceo-roundtable.md`

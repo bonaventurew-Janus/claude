@@ -3,7 +3,7 @@ type: pulse
 title: "November 2025 — Office of CEO"
 slug: 2025-11-november
 created: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-19
 period: 2025-11
 period_start: 2025-11-01
 period_end: 2025-11-30
@@ -15,30 +15,30 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 11
-decisions_count: 0
+decisions_count: 24
 meetings_count: 3
 meeting_hours: 4.1
-outputs_count: 0
+outputs_count: 1
 generated_by: janus-brain
 ---
 
 # November 2025 — Office of CEO
 
 > [!info] The month at a glance
-> **3** meetings (4.1 h) · **0** decisions · **0** outputs · **11** highlights across 2 weekly report(s)
+> **3** meetings (4.1 h) · **24** decisions (12 with no recorded decider) · **1** outputs · **11** highlights across 2 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
-| 17 Nov – 23 Nov | 1 | 0 | 0 | [[2025-11-17 - Week 47\|Week 47]] |
-| 24 Nov – 30 Nov | 2 | 0 | 0 | [[2025-11-24 - Week 48\|Week 48]] |
+| 17 Nov – 23 Nov | 1 | 10 | 1 | [[2025-11-17 - Week 47\|Week 47]] |
+| 24 Nov – 30 Nov | 2 | 14 | 0 | [[2025-11-24 - Week 48\|Week 48]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 2 | 3 (4.1 h) | 0 | 0 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 2 | 3 (4.1 h) | 12 | 1 |
 | [[joyce-woo\|Joyce Woo]] | 2 | 3 (4.1 h) | 0 | 0 |
 
 ## Highlights
@@ -155,7 +155,7 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
-_No briefs, lessons or reports were published this month._
+- [[whole-product-knowledge-concentration-in-acquisitions|In a platform acquisition, the whole-product picture lives in one person, not in the documentation]] — lesson
 
 ## Coverage and caveats
 

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-06-singapore]
-related: []
+sources: [2026-05-06-singapore, sources/meetings/2026-05-06-singapore.md]
+related: [2026-05-06-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

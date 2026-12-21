@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-12-ai-native-ceo, readme-1, 2026-06-03-training-certification-design-market-update]
-related: []
+sources: [2026-05-12-ai-native-ceo, readme-1, 2026-06-03-training-certification-design-market-update, sources/meetings/2026-05-12-ai-native-ceo.md]
+related: [2026-05-12-ai-native-ceo]
 captured_by: claude
 ---
 

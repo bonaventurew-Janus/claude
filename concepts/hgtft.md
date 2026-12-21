@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-competitor-landscape-hgtft, janus-digital-country-head-of-commercial-jd-june10]
+sources: [janus-competitor-landscape-hgtft, janus-digital-country-head-of-commercial-jd-june10, 2026-12-07-p-to-j-transition-ceo-weekly-meeting]
 related: [building-generative-operation-simulator, multiphysics-time-series-forecasting]
 captured_by: claude
 ---
@@ -37,3 +37,7 @@ It is the concrete technical mechanism underlying Janus's "physics-based AI" pos
 
 - [[building-generative-operation-simulator]]
 - [[multiphysics-time-series-forecasting]]
+
+## Sources
+
+- [[sources/meetings/2026-12-07-p-to-j-transition-ceo-weekly-meeting|2026-12-07-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-12-07-p-to-j-transition-ceo-weekly-meeting.md`

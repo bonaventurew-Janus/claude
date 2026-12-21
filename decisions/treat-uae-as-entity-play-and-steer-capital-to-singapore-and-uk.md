@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
-related: []
+sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-05-11-simar-bonaventure.md]
+related: [2026-05-11-simar-bonaventure]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

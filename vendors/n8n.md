@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-ceo-ai-native-iso-strategy, 2026-04-06-ai-native-ceo]
+sources: [2026-04-27-ceo-ai-native-iso-strategy, 2026-04-06-ai-native-ceo, sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-04-27-ceo-ai-native-iso-strategy]
 ---
 # N8N
 

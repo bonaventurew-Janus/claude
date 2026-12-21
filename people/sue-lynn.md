@@ -7,8 +7,8 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-11-17-janus-digital-group-meeting, 2025-12-02-janus-digital-global-singapore-strategy, 2026-05-12-marketing-ceo]
-related: []
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-11-17-janus-digital-group-meeting, 2025-12-02-janus-digital-global-singapore-strategy, 2026-05-12-marketing-ceo, sources/meetings/2026-05-12-marketing-ceo.md]
+related: [2026-05-12-marketing-ceo]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25

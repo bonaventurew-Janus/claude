@@ -7,8 +7,8 @@ updated: 2026-09-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design]
-related: []
+sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md]
+related: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

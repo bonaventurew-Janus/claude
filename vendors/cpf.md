@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-04-singapore-setup-in-a-box, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-04-singapore-setup-in-a-box, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-12-07-singapore-update]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,4 @@ It is a compliance/payroll obligation Janus must handle as part of Singapore HR 
 
 - [[sources/meetings/2026-06-04-singapore-setup-in-a-box|2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-12-07-singapore-update|2026-12-07-singapore-update]] — `sources/meetings/2026-12-07-singapore-update.md`

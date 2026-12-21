@@ -9,8 +9,8 @@ audience: department
 departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md]
-related: [office-of-ceo, wayne-ang, joyce-woo, 2026-04-21-associate-investment-banker-interview-wayne-ang]
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md, sources/meetings/2026-05-05-singapore-market.md]
+related: [office-of-ceo, wayne-ang, joyce-woo, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-05-05-singapore-market]
 confidence: high
 ---
 

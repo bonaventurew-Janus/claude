@@ -6,17 +6,16 @@ slug: 2026-11-03-oue-discussion
 created: 2026-11-03
 recorded_at: "2026-11-03T05:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, euclid-wong, rosa-wu, jdg-cr02, unidentified-jona]
+attendees: [bonaventure-wong, joyce-woo, euclid-wong, rosa-wu, jono-austin, jdg-cr02]
 duration_min: 84
 fireflies_id: 01M6FP4YRS10400Q6T33F0NCD3
 fireflies_url: "https://app.fireflies.ai/view/01M6FP4YRS10400Q6T33F0NCD3"
-alternate_fireflies_ids: [01M6FXJFX64TXY1RP6XY8Y7TJ8]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T01:23:05Z"
+parsed_at: "2026-12-16T07:40:22Z"
 parser_version: 6
 page_layout: 5
 summary: "An 84-minute internal working session between the Dubai office and the Singapore team on how Janus should approach the OUE proof-of-concept at the Changi airport hotel complex, where OUE is the newly-installed asset owner and IHG (heard variously as ISG/IHD/IHC) is the operating brand"
@@ -25,13 +24,11 @@ decisions: [oue-kickoff-introductions-only, oue-poc-read-only-integration-first,
 action_items_count: 4
 confidence_overall: medium
 original_title: OUE Discussion
+alternate_fireflies_ids: [01M6FXJFX64TXY1RP6XY8Y7TJ8]
 people_review: pending
-speaker_resolution: unresolved
-unresolved_speakers: [unidentified-jona]
+speaker_resolution: labelled
 merged_speaker_ids: [Joyce Woo, Joyce Woo, jdg-cr02@janusd.com]
-people_binding_sha: 2be59bc4491c1239
-reparse_requested: people-labels
-related: [changi-airport]
+people_binding_sha: a40f46db3dfb5778
 fact_checked_at: 2026-11-25
 fact_checked_claims: 55
 meeting_qa_at: 2026-11-12T08:40:19Z
@@ -40,12 +37,13 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 5
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.8
-digest_body_sha: 7bf1c715acc54eb1
+related: [changi-airport]
+digest_body_sha: d76864cd6d0b1cf7
 ---
 
 # OUE Airport Hotel POC Strategy — 3 Nov 2026
 
-**Source:** Fireflies recording, 84 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[rosa-wu|Rosa Wu]], [[jdg-cr02|jdg-cr02 DXB Office]] and Unidentified speaker (unconfirmed). Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 84 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[rosa-wu|Rosa Wu]], [[jono-austin|Jono Austin]] and [[jdg-cr02|jdg-cr02 DXB Office]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -267,7 +265,6 @@ Claims from the meeting and the open questions it raised, checked against primar
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - Joyce Woo: Fireflies gives this name to more than one voice; currently `joyce-woo`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-- A speaker: not identified. Email jona@janusd.com is on no person page.
 - Joyce Woo: Fireflies gives this name to more than one voice; currently `joyce-woo`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 

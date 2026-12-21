@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: michael-bruck
-sources: [2026-04-27-ceo-ai-native-iso-strategy]
-related: [processes-as-text-specs, iso-implementation-is-top-priority, notion, figma]
+sources: [2026-04-27-ceo-ai-native-iso-strategy, sources/meetings/2026-05-08-iso-implentation.md, sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md]
+related: [processes-as-text-specs, iso-implementation-is-top-priority, notion, figma, 2026-05-08-iso-implentation, 2026-04-27-ceo-ai-native-iso-strategy]
 confidence: high
 ---
 

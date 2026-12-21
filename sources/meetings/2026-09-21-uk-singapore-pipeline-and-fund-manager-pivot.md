@@ -6,16 +6,16 @@ slug: 2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot
 created: 2026-09-21
 recorded_at: "2026-09-21T06:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, unidentified-michael, unidentified-steve, rosa-wu, andrew-soane, emma-m, unidentified-jona]
+attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, unidentified-michael, unidentified-steve, rosa-wu, andrew-soane, emma-m, jono-austin]
 duration_min: 67
 fireflies_id: 01M2EKRAG6F7RTR0G0AQPWMYN8
 fireflies_url: "https://app.fireflies.ai/view/01M2EKRAG6F7RTR0G0AQPWMYN8"
 audience: department
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T13:18:30Z"
+parsed_at: "2026-12-16T07:39:53Z"
 parser_version: 6
 page_layout: 5
 summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
@@ -28,21 +28,21 @@ related: [2026-09-14-ceo-roundtable, keppel]
 child_meetings: [2026-09-14-ceo-roundtable]
 people_review: pending
 speaker_resolution: unresolved
-unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
-people_binding_sha: cd19e49484c8a33f
-reparse_requested: people-labels
+unresolved_speakers: [unidentified-michael, unidentified-steve]
+people_binding_sha: ad270d190539339a
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-21T08:15:32Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 9
-digest_body_sha: 6279a5ace6dce122
+reparse_requested: people-labels
+digest_body_sha: 9ac9078b957b1318
 ---
 
 # CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026
 
-**Source:** Fireflies recording, 67 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael), Unidentified speaker (unconfirmed: Steve), [[rosa-wu|Rosa W]], [[andrew-soane|Andrew Soane]], [[emma-m|Emma M]] and Unidentified speaker (unconfirmed: Jona). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 67 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[joyce-woo|Joyce Woo]], [[euclid-wong|Euclid Wong]], [[theresa-wong|Theresa Wong]], Unidentified speaker (unconfirmed: Michael), Unidentified speaker (unconfirmed: Steve), [[rosa-wu|Rosa W]], [[andrew-soane|Andrew Soane]], [[emma-m|Emma M]] and [[jono-austin|Jona]]. Not yet confirmed: Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -50,10 +50,10 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 
 ## Decisions and directions
 
-- **Sell to fund managers, not facility managers.** Janus will stop leading commercial conversations with facility managers and instead target fund managers and heads of AI and technology strategy inside fully integrated asset managers. See sell-to-fund-managers-not-facility-managers.
-- **No-cost three-building discovery, with KPI-gated POCs.** Janus will offer a free, time-only discovery on about three buildings rather than a priced POC, and will fund POCs itself, but every POC must carry an explicit objective and KPI that gates progression to the next stage. See no-cost-discovery-with-kpi-gated-pocs.
-- **Push Round Hill toward a London asset, not the Manchester property.** Janus will not pursue Round Hill's partly-occupied Manchester property as the pilot site and has asked instead for an existing London asset. Not fully settled. See round-hill-pilot-on-london-asset-not-manchester.
-- **Ship the architect application as a paid B2B professional product.** The architect-facing application will be sold as a paid professional B2B seat product, indicatively around USD 1,000 per seat, rather than as a consumer-facing frontier-LLM interface. Not fully settled. See architect-application-as-b2b-professional-product.
+- **Sell to fund managers, not facility managers.** Janus will stop leading commercial conversations with facility managers and instead target fund managers and heads of AI and technology strategy inside fully integrated asset managers. See [[sell-to-fund-managers-not-facility-managers]].
+- **No-cost three-building discovery, with KPI-gated POCs.** Janus will offer a free, time-only discovery on about three buildings rather than a priced POC, and will fund POCs itself, but every POC must carry an explicit objective and KPI that gates progression to the next stage. See [[no-cost-discovery-with-kpi-gated-pocs]].
+- **Push Round Hill toward a London asset, not the Manchester property.** Janus will not pursue Round Hill's partly-occupied Manchester property as the pilot site and has asked instead for an existing London asset. Not fully settled. See [[round-hill-pilot-on-london-asset-not-manchester]].
+- **Ship the architect application as a paid B2B professional product.** The architect-facing application will be sold as a paid professional B2B seat product, indicatively around USD 1,000 per seat, rather than as a consumer-facing frontier-LLM interface. Not fully settled. See [[architect-application-as-b2b-professional-product]].
 
 ## Action items
 
@@ -219,7 +219,6 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Michael: could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-chung`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred surname 'bruck' is never said in the transcript.
 - Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred surname 'gray' is never said in the transcript.
 - Emmam: inferred from context; currently `emma-m`. Inferred name verified in transcript.
-- Jona: could be more than one person; candidates: `john-austin`, `jon-austin`. Inferred from context; 2 people are called Jona.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

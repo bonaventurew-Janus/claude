@@ -3,7 +3,7 @@ type: person
 title: Ahmed Tawazi
 slug: ahmed-tawazi
 created: 2026-05-11
-updated: 2026-09-25
+updated: 2026-12-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,9 +13,30 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
 stub_fill_body_sha: 3b13d9d2f78d86f8
+profile_at: 2026-12-20
+profile_body_sha: 3cbcbcdaf5feff37
+profile_inputs_sha: 9d756882ed551110
 ---
 
 # Ahmed Tawazi
+
+## Profile (kept current by janus-brain)
+
+Ahmed Tawazi is being recruited as Chief AI Officer for [[janus]], with a start expected around Q4 2026. He was previously head of AI and ML research at Apple Global. As of the latest source (2026-08-12) no source confirms he has formally joined.
+
+- **Role:** Chief AI Officer (incoming) · Janus
+- **Relationship to Janus Digital:** Candidate — Recruited as Chief AI Officer for [[janus]]; expected to join around Q4 2026; not confirmed as joined as of 2026-09-25
+- **Relevance:** Medium — Planned lead for Janus AI research and development; not yet confirmed as joined, so no current work is recorded.
+- **Works on:** [[janus]] (incoming Chief AI Officer role)
+- **Latest interactions:**
+  - 2026-07-15 · interview
+  - 2026-06-04 · [[2026-06-04-catch-up|Physical AI Pitch and Game-Dev Collaboration Catch-Up]] — named as incoming Chief AI Officer from Q4 2026 in the Janus physical AI pitch
+  - 2026-06-04 · [[2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — named as incoming Chief AI Officer in Q3 or Q4 2026 in the Janus AI leadership plan
+  - 2026-05-11 · [[2026-05-11-meetingdiscussion-with-jon-austin-online|Meeting/Discussion with Jon Austin - (Online)]]
+- **Open threads:**
+  - Confirm start date and formal joining as Chief AI Officer; not confirmed in sources as of 2026-09-25 ([[2026-06-04-catch-up-am]])
+
+_As of 2026-12-20, from 4 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

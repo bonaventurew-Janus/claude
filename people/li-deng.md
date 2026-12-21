@@ -3,7 +3,7 @@ type: person
 title: Li Deng
 slug: li-deng
 created: 2026-02-09
-updated: 2026-11-26
+updated: 2026-12-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,32 +13,33 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
 stub_fill_body_sha: 1a5243e4b7b2a25c
-profile_at: 2026-11-26
-profile_body_sha: 9af39eacb12ed8e9
-profile_inputs_sha: 2dc6b23b99c24a7d
+profile_at: 2026-12-19
+profile_body_sha: 1df9f60f543ea229
+profile_inputs_sha: 8ce646330f704817
 ---
 
 # Li Deng
 
 ## Profile (kept current by janus-brain)
 
-Described in Janus sources as a former Microsoft global chief AI officer, later at Citadel, and currently chief AI officer of Vatic Labs. Cited in Janus pitches and partner meetings (Keppel, OUE) as an AI-leadership addition to an advisory or research board, and as helping recruit an AI R&D team in the UAE. Whether the board role has been formally completed is not confirmed in the sources.
+Li Deng is described in Janus sources as a former Microsoft global chief AI officer, later at Citadel, and as chief AI officer of Vatic Labs, an Abu Dhabi agentic-AI platform. As of 2026-09-03 the Janus advisory or research board role is described but not confirmed as completed, and the background is marked as unverified in the meeting notes.
 
-- **Role:** Advisory / research board member (as described); Chief AI Officer at Vatic Labs · External; board connection to Janus Digital via Vatic Labs
-- **Relationship to Janus Digital:** Advisor — Described as an incoming advisory/research board member for Janus; connected through the Vatic Labs board with [[jehad-altoutou]]; no formal start date in the sources (as of 2026-09-03)
-- **Relevance:** Medium — Their AI-leadership background is used in Janus pitches and partner conversations (Keppel, OUE), and they are named as helping build an AI R&D team, but no concrete deliverable is recorded.
-- **Works on:** [[vatic-labs]] (Chief AI Officer there); [[keppel]] (credential cited in NDA/POC meeting)
+- **Role:** Chief AI Officer, Vatic Labs (as described in sources); advisory board member for Janus Digital (described, not confirmed) · Vatic Labs (external); Janus Digital advisory / research board (not confirmed)
+- **Relationship to Janus Digital:** Advisor — Described as an incoming advisory / research board member for Janus Digital; no start date or completed appointment in the sources. Connected to Janus through the Vatic Labs board with [[jehad-altoutou]].
+- **Relevance:** Medium — Their AI-leadership background is cited in Janus partner and investor pitches (Keppel, OUE); no concrete deliverable for Janus is recorded.
+- **Works on:** [[vatic-labs]] (Chief AI Officer there, as described); [[keppel]] (AI-leadership credential cited in partnership talks)
 - **Latest interactions:**
-  - 2026-09-03 · [[2026-09-03-oue-janus-platform-pitch-poc-terms|OUE x Janus — platform demo, POC journey and commercial terms]] — advisory bench credential referenced in OUE pitch (rendered "Lee D")
-  - 2026-08-20 · [[2026-08-20-keppel-janus-partnership-nda-poc|Keppel × Janus — partnership direction, NDA, POC extension]] — named as joining the research board
+  - 2026-09-03 · [[2026-09-03-oue-janus-platform-pitch-poc-terms|OUE x Janus — platform demo, POC journey and commercial terms]] — named as an advisory-bench reference in the platform pitch; the credential is marked unverified in the notes
+  - 2026-08-20 · [[2026-08-20-keppel-janus-partnership-nda-poc|Keppel × Janus — partnership direction, NDA, POC extension]] — named as joining the research board, as stated in the notes (unverified)
   - 2026-07-16 · recruitment meeting
-  - 2026-06-04 · [[2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — named as invited onto the Janus AI group board
+  - 2026-06-04 · [[2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — named as invited onto the Janus AI group board in the notes
   - 2026-05-11 · [[2026-05-11-meetingdiscussion-with-jon-austin-online|Meeting/Discussion with Jon Austin - (Online)]]
 - **Open threads:**
-  - Formal confirmation of the advisory/research board role is still pending in the handover notes
-  - AI R&D team recruitment in the UAE, with their help (noted Feb 2026) ([[2026-02-09-greece-market-entry-christos-vlachos]])
+  - Confirm whether the advisory / research board role has been formally completed; still pending in the handover notes
+  - The ex-Microsoft and Citadel background is still marked unverified in the OUE pitch notes ([[2026-09-03-oue-janus-platform-pitch-poc-terms]])
+  - Helping build the UAE AI R&D team, as noted in the February 2026 call ([[2026-02-09-greece-market-entry-christos-vlachos]])
 
-_As of 2026-11-26, from 7 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-19, from 10 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 

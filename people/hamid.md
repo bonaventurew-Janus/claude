@@ -3,17 +3,37 @@ type: person
 title: Hamid
 slug: hamid
 created: 2026-05-22
-updated: 2026-09-20
+updated: 2026-12-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-cco-interview-brian-mort-first-round, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-02-09-greece-market-entry-christos-vlachos, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-10-19-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-19-p-to-j-transition-ceo-weekly-meeting, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-finance-01m48cfb, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]
+sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-cco-interview-brian-mort-first-round, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-02-09-greece-market-entry-christos-vlachos, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-10-19-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-19-p-to-j-transition-ceo-weekly-meeting, 2026-11-16-p-to-j-transition-ceo-weekly-meeting, 2026-10-07-finance-01m48cfb, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-12-07-p-to-j-transition-ceo-weekly-meeting]
 related: [2026-10-19-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
+profile_at: 2026-12-20
+profile_body_sha: 64e936cc02f8676d
+profile_inputs_sha: 726c20d50e8c2318
 ---
 # Hamid
+
+## Profile (kept current by janus-brain)
+
+Hamid is a co-founder and co-shareholder of Janus Digital's global holding company, alongside [[bonaventure-wong]], and is described in the sources as its chairman. He is also CFO of the ADIA-owned asset-management group that Janus services, as of 19 Feb 2026.
+
+- **Role:** Co-founder and co-shareholder; chairman (as described in the sources) · Janus Digital — global holding company
+- **Relationship to Janus Digital:** Partner — Co-founder and co-shareholder of Janus's global holding company with [[bonaventure-wong]] (CEO); CFO of the ADIA-owned asset-management group [[adia]] (as of 19 Feb 2026)
+- **Relevance:** High — Co-shareholder of the holding company and the link into the ADIA-owned group, Janus's largest disclosed account.
+- **Works on:** [[adia]] (CFO of the ADIA-owned asset-management group)
+- **Latest interactions:**
+  - 2026-07-17 · [[2026-07-17-singapore-weekly-meeting|Singapore weekly Meeting]] — Covered client leads and the ADIA route, which the team will pursue through another channel
+  - 2026-04-08 · interview
+  - 2026-04-03 · [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions|Janus Pitch to M Meyer for Real-Estate Introductions]] — Pitch and introductions; Bonaventure and Hamid travel to Singapore as the first-market template
+  - 2026-04-01 · [[2026-04-01-uk-second-market-plan-singapore-funding-close|UK Second Market Plan and Singapore Funding Close]]
+  - 2026-03-05 · [[2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — UK market entry briefing; Hamid is named as co-shareholder of the decoupled entity
+
+_As of 2026-12-20, from 9 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Role
 
@@ -55,3 +75,4 @@ Hamid and Bonaventure originally seed-invested together in a China-based firm fo
 - [[2026-10-07-finance-01m48cfb]] — `sources/meetings/2026-10-07-finance-01m48cfb.md`
 - [[jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]] — `people/bonaventure-wong/sources/laptop/docs/jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53.md`
   - Evidence: :38**\ Speaker 1\ Currently Janus Digital global holding company has four shareholders Hamid's family my family and. Our personal investment as well myself and Hamid as well that w
+- [[2026-12-07-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-12-07-p-to-j-transition-ceo-weekly-meeting.md`

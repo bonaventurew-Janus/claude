@@ -3,7 +3,7 @@ type: person
 title: Simon Phillips
 slug: simon-phillips-druul
 created: 2026-06-10
-updated: 2026-12-01
+updated: 2026-12-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,9 +13,9 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-25
-profile_at: 2026-12-01
-profile_body_sha: ae2e74a0b00e6edd
-profile_inputs_sha: 5519df4b2d35bafd
+profile_at: 2026-12-20
+profile_body_sha: 1b8634f3270a7df6
+profile_inputs_sha: 78fd9085f0e3e844
 ---
 
 # Simon Phillips
@@ -25,18 +25,17 @@ profile_inputs_sha: 5519df4b2d35bafd
 Brand strategist at Druul Creative, the external agency engaged for the Janus Digital rebrand. With Stuart Anthony he presented Druul's first brand concepts to Bonaventure Wong and Andrew Soane on 10 Jun 2026. The latest source is dated 12 Jun 2026.
 
 - **Role:** Brand strategist · Druul Creative (external agency to Janus Digital)
-- **Relationship to Janus Digital:** Vendor contact — Druul Creative contact on the Janus brand engagement, alongside [[stuart-anthony]]; Janus-side contacts are [[andrew-soane]] and [[bonaventure-wong]]
-- **Relevance:** Medium — One of Druul's two points of contact on the Janus rebrand, whose input is needed on the logo lockup and the concept feedback round (as of 12 Jun 2026).
+- **Relationship to Janus Digital:** Vendor contact — Druul Creative contact on the Janus brand engagement, alongside [[stuart-anthony]]; Janus-side contacts are [[andrew-soane]] and [[bonaventure-wong]]. Not a Janus employee.
+- **Relevance:** Medium — One of Druul's two brand specialists on the Janus rebrand, whose input is wanted on the logo lockup and the concept feedback round (as of 12 Jun 2026).
 - **Works on:** [[druul-rebranding]] (Janus rebrand engagement); [[druul-creative-brand-project]] (brand project workstream); [[druul-creative]] (the agency he represents)
 - **Latest interactions:**
-  - 2026-06-12 · [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — named as a Druul brand specialist whose view is wanted on the logo lockup and the consolidated feedback round
-  - 2026-06-10 · [[2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — presented Druul's first brand concepts with Stuart Anthony; owned the action to send the Miro creative board link
+  - 2026-06-12 · [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — named as a Druul brand specialist whose view is wanted on the logo lockup
+  - 2026-06-10 · [[2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — presented Druul's first brand concepts with Stuart Anthony; owns the action to send the Miro creative board link
 - **Open threads:**
   - Send the Miro creative board link to Bonaventure Wong and Andrew Soane (due 10 Jun 2026); completion is not recorded in the sources. ([[2026-06-10-druul-creative-presentation]])
-  - Written recommendation from Druul's brand specialists (Simon Phillips and Stuart Anthony) on the logo lockup form, as of 12 Jun 2026. ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
-  - Revised concept round from Druul following Janus's consolidated feedback, confirmed for the week after 12 Jun 2026. ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
+  - Written recommendation from Druul's brand specialists (Simon Phillips and Stuart Anthony) on the logo lockup form, as of 12 Jun 2026; completion is not recorded in the sources. ([[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]])
 
-_As of 2026-12-01, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
+_As of 2026-12-20, from 5 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

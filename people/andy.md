@@ -3,9 +3,9 @@ type: person
 title: Andy
 slug: andy
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-12-19
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 identity_confidence: low
 aliases: []
@@ -13,31 +13,28 @@ sources: [2026-11-23-ceo-roundtable, 2026-10-12-singapore-update-oman-deal-inves
 related: []
 audience: department
 captured_by: bonaventure-wong
+profile_at: 2026-12-19
+profile_body_sha: 548e1430b4ee3012
+profile_inputs_sha: 51470ed1223313e6
 ---
 
 # Andy
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Profile (kept current by janus-brain)
 
-## Role
+Andy is named in the sources as Andy Nicholson of PAG's real assets team, which is evaluating Janus Digital's building AI platform for PAG's Asia-Pacific portfolio. As of 9 Sep 2026 his open questions are how building data is gathered and how the audit and benchmark are set, and Janus's next step is to send PAG a step-by-step POC process.
 
-(Title, team, primary department.)
+- **Role:** not stated in the sources · PAG — Real Assets team
+- **Relationship to Janus Digital:** External contact — PAG Real Assets contact, named in the intro call of 8 Sep 2026 and its debrief of 9 Sep 2026; the page was created from a Singapore market-entry meeting, so whether it is the same Andy is not confirmed
+- **Relevance:** Medium — Counterpart on the PAG Singapore POC, where the next steps depend on answering his questions on data collection and deployment.
+- **Latest interactions:**
+  - 2026-09-09 · [[2026-09-09-pag-singapore-poc-process-next-steps|PAG Singapore POC Process Next Steps — 9 Sep 2026]] — internal debrief: his questions on street-level data gathering were not yet answered; next step is to send PAG the step-by-step POC process
+  - 2026-09-08 · [[2026-09-08-pag-real-assets-ai-platform-intro|PAG Real Assets AI Platform Intro]] — intro call on deploying the platform across PAG's Asia-Pacific portfolio; he asked how data is obtained and how audit and benchmark are set
+- **Open threads:**
+  - Send PAG the updated one-page POC process and ask for two or three candidate use cases or buildings ([[2026-09-09-pag-singapore-poc-process-next-steps]])
+  - Write the PAG deployment walkthrough with two or three worked building examples, raised in the intro call ([[2026-09-08-pag-real-assets-ai-platform-intro]])
 
-## Org / affiliation
-
-(Company, vendor, client, department, or unknown.)
-
-## What they do
-
-(Responsibilities, ownership areas, decision authority, or expertise.)
-
-## Janus context
-
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
-
-## Related
-
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+_As of 2026-12-19, from 2 sources. janus-brain keeps this section current from the vault's sources. An edit inside it stops that, and the page is listed for the curator; keep your own notes in a section of their own._
 
 ## Sources
 

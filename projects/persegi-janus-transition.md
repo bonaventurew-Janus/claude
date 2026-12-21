@@ -7,7 +7,7 @@ updated: 2026-11-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-11-24-cto-update, sources/meetings/2026-11-24-cto-update.md]
+sources: [2026-11-24-cto-update, sources/meetings/2026-11-24-cto-update.md, 2026-12-18-keppel-partnership-persegi-handover]
 related: [2026-11-24-cto-update]
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-11-24-cto-update|2026-11-24-cto-update]] — `sources/meetings/2026-11-24-cto-update.md`
+- [[sources/meetings/2026-12-18-keppel-partnership-persegi-handover|2026-12-18-keppel-partnership-persegi-handover]] — `sources/meetings/2026-12-18-keppel-partnership-persegi-handover.md`
 
 ---
 
