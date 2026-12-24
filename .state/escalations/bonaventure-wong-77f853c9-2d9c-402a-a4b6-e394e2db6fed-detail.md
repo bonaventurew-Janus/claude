@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-23T13:19:37Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-12-24T08:17:19Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+249 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+6 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Pages missing a required property [lint: required_fields]
 
-3 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (1; the first 3 shown):
 
@@ -96,7 +96,7 @@ Pages (1; the first 3 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -106,7 +106,7 @@ Pages (3; the first 3 shown):
 
 ### Pages with a missing or unknown type [lint: type_set]
 
-1 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -114,7 +114,7 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-81 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+81 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (68; the first 60 shown):
 
@@ -179,30 +179,9 @@ Pages (68; the first 60 shown):
 - `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`: `related:` entry `2026-07-27-town-hall` does not resolve to any vault file
 - `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`: `related:` entry `2026-07-21-cto-update` does not resolve to any vault file
 
-### A person's profile refresh wrote no result
-
-24 time(s), 0 fixed by the machine; 2026-12-23T05:33 to 2026-12-23T13:06 UTC.
-
-What the machine logged:
-
-- <person> failed: <person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: <person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: li-hao — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: <person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-
-### Meetings skipped: Fireflies has no transcript for them
-
-21 time(s), 0 fixed by the machine; 2026-12-23T05:33 to 2026-12-23T13:07 UTC.
-
-What the machine logged:
-
-- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-
 ### Pages with no properties block [lint: frontmatter_present]
 
-20 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+20 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (20; the first 20 shown):
 
@@ -227,21 +206,41 @@ Pages (20; the first 20 shown):
 - `Prime Radinet/_media/employment-contract-liu-ziyang-signed-20260205-1/img-010.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/qtn57710-janus-digital/img-053.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 
-### A meeting's quality review wrote no result
+### A person's profile refresh wrote no result
 
-18 time(s), 0 fixed by the machine; 2026-12-23T05:32 to 2026-12-23T13:05 UTC.
+16 time(s), 0 fixed by the machine; 2026-12-23T13:06 to 2026-12-24T08:09 UTC.
 
 What the machine logged:
 
-- <person> failed: 2026-03-20-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-03-20-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-03-12-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-03-20-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-03-05-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-03-20-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-02-19-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-03-20-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-- <person> failed: 2026-02-17-p-to-j-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-03-20-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: <person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: <person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+
+### Meetings skipped: Fireflies has no transcript for them
+
+14 time(s), 0 fixed by the machine; 2026-12-23T13:07 to 2026-12-24T08:09 UTC.
+
+What the machine logged:
+
+- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+
+### A meeting's quality review wrote no result
+
+12 time(s), 0 fixed by the machine; 2026-12-23T13:05 to 2026-12-24T08:08 UTC.
+
+What the machine logged:
+
+- <person> failed: 2026-02-06-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-02-06-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-01-30-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-02-06-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-01-08-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-02-06-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-01-06-p-to-j-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-02-06-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
+- <person> failed: 2026-01-05-<person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: 2026-02-06-<person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
 
 ### Meetings skipped
 
-18 time(s), 0 fixed by the machine; 2026-12-23T05:33 to 2026-12-23T13:08 UTC.
+12 time(s), 0 fixed by the machine; 2026-12-23T13:07 to 2026-12-24T08:10 UTC.
 
 What the machine logged:
 
@@ -253,7 +252,7 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+7 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -273,43 +272,10 @@ What the machine logged:
 
 - deterministic maintenance pass completed with 1 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> ex
 - deterministic maintenance pass had failing step(s) — See <path-class:external>
-- failing steps in the last maintenance pass: link-people-evidence (exit 124)
-
-### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
-
-3 time(s), 0 fixed by the machine; 2026-12-23T05:25 to 2026-12-23T13:00 UTC.
-
-What the machine logged:
-
-- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
-
-### Obsidian Git pulls with Merge instead of Rebase
-
-3 time(s), 0 fixed by the machine; 2026-12-23T05:33 to 2026-12-23T13:07 UTC.
-
-What the machine logged:
-
-- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
-
-### Two pages may be one meeting recorded twice
-
-3 time(s), 0 fixed by the machine; 2026-12-23T05:34 to 2026-12-23T13:08 UTC.
-
-What the machine logged:
-
-- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
-
-### Meeting pages credit the wrong person
-
-3 time(s), 0 fixed by the machine; 2026-12-23T05:35 to 2026-12-23T13:11 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
 ### Pages cite a meeting that does not exist
 
-3 time(s), 0 fixed by the machine; 2026-12-23T05:40 to 2026-12-23T13:19 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-23T08:21 to 2026-12-24T08:17 UTC.
 
 What the machine logged:
 
@@ -317,7 +283,7 @@ What the machine logged:
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+3 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -325,22 +291,46 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
+### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
+
+2 time(s), 0 fixed by the machine; 2026-12-23T13:00 to 2026-12-24T08:00 UTC.
+
+What the machine logged:
+
+- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
+
+### Obsidian Git pulls with Merge instead of Rebase
+
+2 time(s), 0 fixed by the machine; 2026-12-23T13:07 to 2026-12-24T08:09 UTC.
+
+What the machine logged:
+
+- Obsidian Git pulls with Merge in this vault; the rule is Rebase — Obsidian Git pulls with Merge in this vault (its settings say syncMethod=merge). A pull that merges writes merge commits into the department repo (Office of the CEO, 2026-11-09) and is what corrupted 76 files on 2026-08-17; the rule is Rebase. janus-brain does not change the plugin's settings. In Obsidian: Settings -> Community plug
+
+### Two pages may be one meeting recorded twice
+
+2 time(s), 0 fixed by the machine; 2026-12-23T13:08 to 2026-12-24T08:10 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or mark the extra page `duplicate_of: <slug of the page to keep>` and the next sync retires it into that page. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person
+
+### Meeting pages credit the wrong person
+
+2 time(s), 0 fixed by the machine; 2026-12-23T13:11 to 2026-12-24T08:11 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
 ### Dates in the wrong format [lint: date_format]
 
-2 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+2 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (2; the first 2 shown):
 
 - `questions/after-the-poc-closes-will-keppel-pay-to-use-the-janus-platform-across-it.md`: `updated: 2026-12-116` not in YYYY-MM-DD form
 - `questions/should-digital-be-added-to-the-janus-digital-logo-lockup-in-order-to-dif.md`: `updated: 2]` not in YYYY-MM-DD form
-
-### The sync schedule had stopped and the watchdog restarted it
-
-1 time(s), 0 fixed by the machine; 2026-12-23T05:25 UTC.
-
-What the machine logged:
-
-- watchdog <person> a dead sync scheduler — last-status was stale (>=21h); re-enabled + started JanusBrainSync; Task Scheduler confirms the fire launched.
 
 ### The meeting backlog could not be counted
 
@@ -352,7 +342,7 @@ What the machine logged:
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-24T08:16 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -360,7 +350,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+1 time(s), 0 fixed by the machine; 2026-12-24T08:17 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -368,7 +358,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-24T08:17 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -380,7 +370,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-23T13:19 UTC.
+5 time(s), 0 fixed by the machine; 2026-12-24T08:17 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -394,7 +384,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2026-12-23T08:01 to 2026-12-23T13:01 UTC.
+1 time(s), 1 fixed by the machine; 2026-12-23T13:01 UTC.
 
 What the machine logged:
 
@@ -403,3 +393,16 @@ What the machine logged:
 Pages (1):
 
 - `connector:monday`
+
+### Required connections were repaired
+
+1 time(s), 1 fixed by the machine; 2026-12-24T08:02 UTC.
+
+What the machine logged:
+
+- required connector(s) repaired without a human: fireflies — A declared dependency was registered but unauthenticated. A token credential was present on this machine, so the run registered a <person> MCP server for it and the re-probe now classifies it connected.
+
+Pages (2):
+
+- `connector:fireflies`
+- `~/.claude.json (user-scope MCP registry)`
