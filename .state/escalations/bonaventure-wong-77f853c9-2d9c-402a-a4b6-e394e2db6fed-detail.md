@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-12-30T08:15:50Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2027-01-01T11:43:20Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+249 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+6 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -86,7 +86,7 @@ Pages (6; the first 6 shown):
 
 ### Pages missing a required property [lint: required_fields]
 
-3 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (1; the first 3 shown):
 
@@ -96,7 +96,7 @@ Pages (1; the first 3 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -106,7 +106,7 @@ Pages (3; the first 3 shown):
 
 ### Pages with a missing or unknown type [lint: type_set]
 
-1 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -114,7 +114,7 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-81 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+81 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (68; the first 60 shown):
 
@@ -181,7 +181,7 @@ Pages (68; the first 60 shown):
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-20 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+20 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (20; the first 20 shown):
 
@@ -208,7 +208,7 @@ Pages (20; the first 20 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-7 time(s), 0 fixed by the machine; 2026-12-30T07:58 to 2026-12-30T07:59 UTC.
+7 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-01T11:32 UTC.
 
 What the machine logged:
 
@@ -220,7 +220,7 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+7 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -234,7 +234,7 @@ Pages (5; the first 7 shown):
 
 ### Meetings skipped
 
-6 time(s), 0 fixed by the machine; 2026-12-30T07:58 to 2026-12-30T07:59 UTC.
+6 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-01T11:32 UTC.
 
 What the machine logged:
 
@@ -244,17 +244,9 @@ What the machine logged:
 - meeting skipped: 2026-09-01-<person> (Empty transcript. Fireflies returned zero sentences and zero speakers for transc) — manifest=<file>.json; meeting_file=<path-class:sources><email>; Desmond does not appear in the participant list, so the Google Meet likely never captured a <person> conversation. With no sentences there is no source of truth, and the contract forbids inventing co
 - meeting skipped: 2026-09-03-sep-03-03-14-pm-01m1k1w92zsexhzy2bsqybbrq9 (duplicate recording of 2026-09-03-<person> (same 68-min ) — manifest=<file>.json; meeting_file=<<person>:.state>
 
-### A person's profile refresh wrote no result
-
-3 time(s), 0 fixed by the machine; 2026-12-30T07:58 UTC.
-
-What the machine logged:
-
-- <person> failed: <person> — Claude exited 1 without writing <<person>:.state>'s own process because background jobs failed here: <person>: its background job ended Failed without an exit code after 0s (An error occurred while starting the background process. Error reported: An error occurred trying to start process '<path-class:external>
-
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -262,19 +254,9 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
-### A maintenance step failed
-
-2 time(s), 0 fixed by the machine; 2026-12-30T08:14 to 2026-12-30T08:14 UTC.
-
-What the machine logged:
-
-- deterministic maintenance pass completed with 2 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> ex
-- deterministic maintenance pass had failing step(s) — See <path-class:external>
-- failing steps in the last maintenance pass: link-people-evidence (exit 124), curate-orphans (exit 124)
-
 ### Dates in the wrong format [lint: date_format]
 
-2 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+2 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -283,7 +265,7 @@ Pages (2; the first 2 shown):
 
 ### The sync schedule had stopped and the watchdog restarted it
 
-1 time(s), 0 fixed by the machine; 2026-12-30T07:50 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:25 UTC.
 
 What the machine logged:
 
@@ -291,7 +273,7 @@ What the machine logged:
 
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-1 time(s), 0 fixed by the machine; 2026-12-30T07:51 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:25 UTC.
 
 What the machine logged:
 
@@ -299,7 +281,7 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-1 time(s), 0 fixed by the machine; 2026-12-30T07:58 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:32 UTC.
 
 What the machine logged:
 
@@ -307,7 +289,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-1 time(s), 0 fixed by the machine; 2026-12-30T07:59 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:33 UTC.
 
 What the machine logged:
 
@@ -315,7 +297,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-1 time(s), 0 fixed by the machine; 2026-12-30T08:02 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:34 UTC.
 
 What the machine logged:
 
@@ -323,7 +305,7 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-1 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:43 UTC.
 
 What the machine logged:
 
@@ -331,11 +313,11 @@ What the machine logged:
 
 ### Content was held back from publishing
 
-1 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:43 UTC.
 
 What the machine logged:
 
-- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 1 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
+- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 2 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
 
 Pages (1):
 
@@ -343,7 +325,7 @@ Pages (1):
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:42 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -351,7 +333,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-01T11:43 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -359,7 +341,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+5 time(s), 0 fixed by the machine; 2027-01-01T11:43 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -371,7 +353,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-12-30T08:15 UTC.
+5 time(s), 0 fixed by the machine; 2027-01-01T11:43 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -385,12 +367,13 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-1 time(s), 1 fixed by the machine; 2026-12-30T07:52 UTC.
+1 time(s), 1 fixed by the machine; 2027-01-01T11:27 UTC.
 
 What the machine logged:
 
-- required connector(s) not registered: monday — monday: not registered with the Claude CLI on this machine at all, so nothing from them is taken in. The run tried to register them from a token saved on this machine (monday: no token for it is saved on this machine). Connected in Claude Code: none
+- required connector(s) not registered: fireflies, monday — Meetings come in by the direct Fireflies fetch, which uses the Fireflies API key; the Fireflies connection inside Claude Code is only a fallback. The last successful direct fetch was 2026-12-30T07:56:45Z, more than 48 hours ago. Claude Code has no Fireflies connection either. Claude Desktop's connectors are not visible to scheduled runs unl
 
-Pages (1):
+Pages (2):
 
+- `connector:fireflies`
 - `connector:monday`
