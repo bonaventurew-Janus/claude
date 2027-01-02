@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2027-01-02T06:50:17Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2027-01-02T08:15:19Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-249 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+249 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (95; the first 60 shown):
 
@@ -73,7 +73,7 @@ Pages (95; the first 60 shown):
 
 ### Two pages share one name (slug) [lint: slug_unique]
 
-6 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+6 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (6; the first 6 shown):
 
@@ -84,9 +84,23 @@ Pages (6; the first 6 shown):
 - `projects/claude.md`: slug `claude` used in 2 files: projects\claude.md, vendors\claude.md
 - `vendors/claude.md`: slug `claude` used in 2 files: projects\claude.md, vendors\claude.md
 
+### Content was held back from publishing
+
+3 time(s), 0 fixed by the machine; 2027-01-01T11:43 to 2027-01-02T08:15 UTC.
+
+What the machine logged:
+
+- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 2 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
+- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 3 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
+- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 4 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
+
+Pages (1):
+
+- `gemini-scribe/Prompts/example-expert.md`
+
 ### Pages missing a required property [lint: required_fields]
 
-3 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (1; the first 3 shown):
 
@@ -96,7 +110,7 @@ Pages (1; the first 3 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-3 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -104,22 +118,9 @@ Pages (3; the first 3 shown):
 - `inbox/_to_delete/_to_delete_tmp-keppel.md`: slug `keppel-south-central-poc` ≠ filename stem `_to_delete_tmp-keppel`
 - `people/christophe-lai-wai (1).md`: slug `christophe-lai-wai` ≠ filename stem `christophe-lai-wai (1)`
 
-### Content was held back from publishing
-
-2 time(s), 0 fixed by the machine; 2027-01-01T11:43 to 2027-01-02T06:50 UTC.
-
-What the machine logged:
-
-- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 2 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
-- 1 file(s) held back, the rest published — 2 new lint/QA error(s) in 1 file(s) this fire changed; those file(s) are held back and everything else publishes: <person>/Prompts/<file>.md. Held back 3 fire(s) in a row since 2026-12-30T08:15:26Z; 1 file(s) wait on this machine, everything else published. Held-back files: <person>/Prompts/<file>.md.
-
-Pages (1):
-
-- `gemini-scribe/Prompts/example-expert.md`
-
 ### Pages with a missing or unknown type [lint: type_set]
 
-1 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -127,7 +128,7 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-81 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+81 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (68; the first 60 shown):
 
@@ -192,9 +193,21 @@ Pages (68; the first 60 shown):
 - `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`: `related:` entry `2026-07-27-town-hall` does not resolve to any vault file
 - `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`: `related:` entry `2026-07-21-cto-update` does not resolve to any vault file
 
+### Meetings skipped: Fireflies has no transcript for them
+
+21 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-02T08:05 UTC.
+
+What the machine logged:
+
+- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
+- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
+
 ### Pages with no properties block [lint: frontmatter_present]
 
-20 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+20 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (20; the first 20 shown):
 
@@ -219,21 +232,9 @@ Pages (20; the first 20 shown):
 - `Prime Radinet/_media/employment-contract-liu-ziyang-signed-20260205-1/img-010.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 - `Prime Radinet/_media/qtn57710-janus-digital/img-053.png.md`: no frontmatter, outside the vault's content folders (`Prime Radinet/`): read as a working document (a brief, a draft, a hand-off), not a wiki page, so not counted as an error. If it is meant to be a page, move it into a content folder and g
 
-### Meetings skipped: Fireflies has no transcript for them
-
-14 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-02T06:40 UTC.
-
-What the machine logged:
-
-- meeting skipped: 2026-06-02-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-02-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-<person> (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-03-re-1533475-h-b-<person> (No transcript content: Fireflies returned empty transcript with no speakers or s) — manifest=<file>.json; meeting_file=<path-class:sources>
-- meeting skipped: 2026-06-05-finance (no transcript sentences available via Fireflies API (verified 2026-09-26; metada) — manifest=<file>.json; meeting_file=<path-class:sources>
-
 ### Meetings skipped
 
-12 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-02T06:40 UTC.
+18 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-02T08:05 UTC.
 
 What the machine logged:
 
@@ -245,7 +246,7 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-7 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+7 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (5; the first 7 shown):
 
@@ -257,19 +258,9 @@ Pages (5; the first 7 shown):
 - `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
 - `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 
-### Source pages edited after capture [lint: source_immutability]
-
-3 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
-
-Pages (3; the first 3 shown):
-
-- `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
-- `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
-- `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
-
 ### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
 
-2 time(s), 0 fixed by the machine; 2027-01-01T11:25 to 2027-01-02T03:44 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:25 to 2027-01-02T08:00 UTC.
 
 What the machine logged:
 
@@ -277,7 +268,7 @@ What the machine logged:
 
 ### Obsidian Git pulls with Merge instead of Rebase
 
-2 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-02T06:39 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:32 to 2027-01-02T08:04 UTC.
 
 What the machine logged:
 
@@ -285,7 +276,7 @@ What the machine logged:
 
 ### Two pages may be one meeting recorded twice
 
-2 time(s), 0 fixed by the machine; 2027-01-01T11:33 to 2027-01-02T06:40 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:33 to 2027-01-02T08:05 UTC.
 
 What the machine logged:
 
@@ -293,7 +284,7 @@ What the machine logged:
 
 ### Meeting pages credit the wrong person
 
-2 time(s), 0 fixed by the machine; 2027-01-01T11:34 to 2027-01-02T06:41 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:34 to 2027-01-02T08:07 UTC.
 
 What the machine logged:
 
@@ -301,15 +292,25 @@ What the machine logged:
 
 ### Pages cite a meeting that does not exist
 
-2 time(s), 0 fixed by the machine; 2027-01-01T11:43 to 2027-01-02T06:50 UTC.
+3 time(s), 0 fixed by the machine; 2027-01-01T11:43 to 2027-01-02T08:15 UTC.
 
 What the machine logged:
 
 - Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
 
+### Source pages edited after capture [lint: source_immutability]
+
+3 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
+
+Pages (3; the first 3 shown):
+
+- `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
+- `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
+- `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
+
 ### Dates in the wrong format [lint: date_format]
 
-2 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+2 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -326,7 +327,7 @@ What the machine logged:
 
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2027-01-02T06:49 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-02T08:14 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -334,7 +335,7 @@ Pages (1; the first 1 shown):
 
 ### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
 
-1 time(s), 0 fixed by the machine; 2027-01-02T06:50 UTC.
+1 time(s), 0 fixed by the machine; 2027-01-02T08:15 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -342,7 +343,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-5 time(s), 0 fixed by the machine; 2027-01-02T06:50 UTC.
+5 time(s), 0 fixed by the machine; 2027-01-02T08:15 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -354,7 +355,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2027-01-02T06:50 UTC.
+5 time(s), 0 fixed by the machine; 2027-01-02T08:15 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -368,7 +369,7 @@ Pages (5; the first 5 shown):
 
 ### Required connections (Fireflies, Monday, …) are not set up on the laptop
 
-2 time(s), 2 fixed by the machine; 2027-01-01T11:27 to 2027-01-02T03:45 UTC.
+3 time(s), 3 fixed by the machine; 2027-01-01T11:27 to 2027-01-02T08:01 UTC.
 
 What the machine logged:
 
